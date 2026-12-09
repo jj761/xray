@@ -6,8 +6,8 @@
   "description": "Grade functions and threshold constants.",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
     }
   }
 }

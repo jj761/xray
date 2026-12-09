@@ -11,6 +11,11 @@
     }
   },
   "dependencies": {
+    "@xray/analyzers": "workspace:*",
+    "@xray/netguard": "workspace:*",
+    "@xray/shared": "workspace:*",
+    "bullmq": "^6.7.13",
+    "ioredis": "^6.1.1",
     "playwright": "1.65.2"
   }
 }

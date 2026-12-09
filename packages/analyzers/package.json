@@ -6,8 +6,11 @@
   "description": "Pure functions from raw capture to section results.",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
     }
+  },
+  "dependencies": {
+    "@xray/shared": "workspace:*"
   }
 }
