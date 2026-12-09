@@ -1,0 +1,7 @@
+node_modules
+dist
+coverage
+pnpm-lock.yaml
+results
+PLAN.md
+IMPLEMENTATION_PLAN.md
