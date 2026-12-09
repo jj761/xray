@@ -1,0 +1,13 @@
+{
+  "name": "@xray/scoring",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Grade functions and threshold constants.",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  }
+}

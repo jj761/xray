@@ -1,0 +1,13 @@
+{
+  "name": "@xray/netguard",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "URL validation, IP policy and guarded outbound connections.",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  }
+}
