@@ -10,6 +10,16 @@ const EnvSchema = z.object({
   SCAN_CONCURRENCY: z.coerce.number().int().min(1).max(16).default(2),
   /** Hard limit for one scan (PLAN.md section 10.2). */
   SCAN_DEADLINE_MS: z.coerce.number().int().min(1000).default(60_000),
+  /** Time for the recording pass, both loads together (PLAN.md section 10.2: 25 s). */
+  RECORD_BUDGET_MS: z.coerce.number().int().min(1000).default(25_000),
+  /**
+   * The Chrome sandbox. Always on in production; the switch exists only for a development
+   * machine that cannot provide one, and production refuses to start with it off.
+   */
+  CHROME_SANDBOX: z
+    .enum(['true', 'false', '1', '0'])
+    .transform((v) => v === 'true' || v === '1')
+    .default(true),
   /** Shown in the scanner User-Agent so site owners can find the policy page. */
   SCANNER_DOMAIN: z.string().default('localhost'),
 });
@@ -23,6 +33,9 @@ export function loadWorkerConfig(
   if (!parsed.success) {
     const problems = parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; ');
     throw new Error(`Invalid worker configuration: ${problems}`);
+  }
+  if (parsed.data.NODE_ENV === 'production' && !parsed.data.CHROME_SANDBOX) {
+    throw new Error('Refusing to start in production with the Chrome sandbox off');
   }
   return parsed.data;
 }

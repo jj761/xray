@@ -5,6 +5,7 @@ import {
 } from '@xray/netguard';
 import {
   DENYLIST_KEY,
+  ORPHANS_KEY,
   SCAN_QUEUE,
   STREAM_FIELD,
   STREAM_MAX_LEN,
@@ -12,12 +13,16 @@ import {
   ScanJobSchema,
   decodeEvent,
   scanStreamKey,
+  screenshotKey,
   type ScanEvent,
 } from '@xray/shared';
 import { Worker } from 'bullmq';
 import { Redis } from 'ioredis';
 import { pino } from 'pino';
+import { scannerSuffix } from './browser/flags.js';
+import { BrowserPool } from './browser/pool.js';
 import { loadWorkerConfig } from './config.js';
+import { recordPage } from './record.js';
 import { runScan } from './scan.js';
 
 assertNoRelaxedPolicyInProduction();
@@ -27,7 +32,16 @@ const log = pino({ level: config.LOG_LEVEL });
 // BullMQ's blocking commands need unlimited retries on the connection.
 const redis = new Redis(config.REDIS_URL, { maxRetriesPerRequest: null });
 const resolver = new SystemResolver();
-const userAgent = `XRayScanner/1.0 (+https://${config.SCANNER_DOMAIN}/scanner)`;
+const userAgent = scannerSuffix(config.SCANNER_DOMAIN);
+
+// One browser for this process, shared by SCAN_CONCURRENCY scans on separate contexts.
+const pool = new BrowserPool({
+  sandbox: config.CHROME_SANDBOX,
+  log,
+  onOrphans: (count) => {
+    void redis.incrby(ORPHANS_KEY, count).catch(() => undefined);
+  },
+});
 
 /** Checks an event against the shared schemas, then appends it to the scan's stream. */
 async function publish(scanId: string, event: ScanEvent): Promise<void> {
@@ -53,6 +67,17 @@ const worker = new Worker(
       makeContext: (denylist) => createNetContext({ resolver, denylist, userAgent }),
       denylist: async () => new Set(await redis.smembers(DENYLIST_KEY)),
       deadlineMs: config.SCAN_DEADLINE_MS,
+      record: (url, ctx) =>
+        recordPage(url, {
+          pool,
+          ctx,
+          userAgentSuffix: userAgent,
+          budgetMs: config.RECORD_BUDGET_MS,
+        }),
+      // Screenshots wait in Redis until the API moves them to object storage.
+      storeScreenshot: async (scanId, name, image) => {
+        await redis.set(screenshotKey(scanId, name), image, 'EX', STREAM_TTL_SECONDS);
+      },
       log,
     });
   },
@@ -77,6 +102,7 @@ log.info({ concurrency: config.SCAN_CONCURRENCY }, 'worker started');
 
 const shutdown = async () => {
   await worker.close();
+  await pool.close();
   await redis.quit();
 };
 process.on('SIGINT', () => void shutdown().then(() => process.exit(0)));

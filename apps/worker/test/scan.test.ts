@@ -1,6 +1,8 @@
 import { createNetContext } from '@xray/netguard';
 import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
 import { decodeEvent, type ScanEvent, type ScanJob } from '@xray/shared';
+import { sampleCapture } from '@xray/shared/testing';
+import type { RecordResult } from '../src/record.js';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { runScan, type ScanDeps } from '../src/scan.js';
 
@@ -60,7 +62,12 @@ describe('runScan: a normal page', () => {
   it('emits intake, quick, the overview section and done, in that order', async () => {
     await runScan(job(), deps());
     expect(types()).toEqual(['status:intake', 'status:quick', 'section', 'done']);
-    expect(overview()).toMatchObject({ status: 'ok' });
+    // Without a browser the page data is missing, so the section is partial and says why.
+    expect(overview()).toMatchObject({ status: 'partial' });
+    const data = (overview() as Extract<ScanEvent, { type: 'section' }>).data as {
+      page: { missingReason: string };
+    };
+    expect(data.page.missingReason).toBe('browser_not_run');
   });
 
   it('fills the overview from the real response', async () => {
@@ -245,5 +252,156 @@ describe('runScan: failures end the scan cleanly', () => {
       }),
     );
     expect(events.at(-1)).toEqual({ type: 'error', reason: 'internal_error' });
+  });
+});
+
+describe('runScan: quick checks and the recording pass in parallel', () => {
+  const webp = Buffer.from('RIFF0000WEBPVP8 ');
+  const recorded = (over: Partial<Extract<RecordResult, { ok: true }>> = {}): RecordResult => ({
+    ok: true,
+    capture: sampleCapture(),
+    screenshots: { desktop: webp, phone: webp, missingReason: null },
+    ...over,
+  });
+  const sections = () =>
+    events.filter((e): e is Extract<ScanEvent, { type: 'section' }> => e.type === 'section');
+  const dataOf = (e: Extract<ScanEvent, { type: 'section' }> | undefined) =>
+    e?.data as {
+      page: { requestCount: number | null; missingReason: string | null };
+      screenshots: { desktop: string | null; phone: string | null; missingReason: string | null };
+      blockedBySite: { vendor: string } | null;
+      http: { status: number };
+    };
+
+  it('sends Overview twice when the browser is slower: first with page data pending, then complete', async () => {
+    const stored: string[] = [];
+    await runScan(
+      job(),
+      deps({
+        record: async () => {
+          await new Promise((r) => setTimeout(r, 300));
+          return recorded();
+        },
+        storeScreenshot: async (scanId, name) => {
+          stored.push(`${scanId}/${name}`);
+        },
+      }),
+    );
+    expect(types()).toEqual([
+      'status:intake',
+      'status:quick',
+      'status:recording',
+      'section',
+      'section',
+      'done',
+    ]);
+    const [first, last] = sections();
+    expect(first?.status).toBe('ok');
+    expect(dataOf(first).page.missingReason).toBe('browser_pending');
+    expect(last?.status).toBe('ok');
+    expect(dataOf(last).page).toMatchObject({ requestCount: 6, missingReason: null });
+    expect(dataOf(last).screenshots).toEqual({
+      desktop: '/api/scans/abcdefghij/screenshots/desktop.webp',
+      phone: '/api/scans/abcdefghij/screenshots/phone.webp',
+      missingReason: null,
+    });
+    expect(stored).toEqual(['abcdefghij/desktop', 'abcdefghij/phone']);
+    for (const e of events) expect(decodeEvent(JSON.stringify(e))?.problem).toBeUndefined();
+  });
+
+  it('sends Overview once when the browser finishes first', async () => {
+    origin.setHandler((req, res) => {
+      if (req.url === '/robots.txt') {
+        res.writeHead(404);
+        res.end();
+        return;
+      }
+      setTimeout(() => {
+        res.writeHead(200, { 'content-type': 'text/html' });
+        res.end('slow');
+      }, 300);
+    });
+    await runScan(job(), deps({ record: async () => recorded(), storeScreenshot: async () => {} }));
+    expect(sections()).toHaveLength(1);
+    expect(dataOf(sections()[0]).page.missingReason).toBeNull();
+  });
+
+  it('marks Overview partial with the reason when the browser fails', async () => {
+    await runScan(job(), deps({ record: async () => ({ ok: false, reason: 'timeout' }) }));
+    const last = sections().at(-1);
+    expect(last?.status).toBe('partial');
+    expect(dataOf(last).page.missingReason).toBe('timeout');
+    expect(dataOf(last).http.status).toBe(200); // quick check data is still there
+    expect(events.at(-1)?.type).toBe('done');
+  });
+
+  it('withholds page data and screenshots when the browser met a bot challenge', async () => {
+    const capture = sampleCapture();
+    capture.document = {
+      ...capture.document,
+      status: 403,
+      headers: { 'cf-mitigated': 'challenge' },
+    };
+    await runScan(
+      job(),
+      deps({ record: async () => recorded({ capture }), storeScreenshot: async () => {} }),
+    );
+    const last = sections().at(-1);
+    expect(last?.status).toBe('partial');
+    expect(dataOf(last).blockedBySite?.vendor).toBe('Cloudflare');
+    expect(dataOf(last).screenshots.desktop).toBeNull();
+  });
+
+  it('reports screenshots as not stored when handing them over fails, and still finishes', async () => {
+    await runScan(
+      job(),
+      deps({
+        record: async () => recorded(),
+        storeScreenshot: async () => {
+          throw new Error('redis down');
+        },
+      }),
+    );
+    const last = sections().at(-1);
+    expect(dataOf(last).screenshots).toEqual({
+      desktop: null,
+      phone: null,
+      missingReason: 'screenshot_not_stored',
+    });
+    expect(events.at(-1)?.type).toBe('done');
+  });
+
+  it('never starts the browser when robots.txt disallows the scanner', async () => {
+    origin.setHandler((req, res) => {
+      res.writeHead(200, { 'content-type': 'text/plain' });
+      res.end('User-agent: XRayScanner\nDisallow: /\n');
+    });
+    let recordCalls = 0;
+    await runScan(
+      job(),
+      deps({
+        record: async () => {
+          recordCalls++;
+          return recorded();
+        },
+      }),
+    );
+    expect(events.at(-1)).toEqual({ type: 'error', reason: 'robots_disallowed' });
+    expect(recordCalls).toBe(0);
+  });
+
+  it('gives the browser the same network context as the quick checks', async () => {
+    let seen: unknown;
+    await runScan(
+      job(),
+      deps({
+        record: async (_url, ctx) => {
+          seen = ctx;
+          return recorded();
+        },
+        storeScreenshot: async () => {},
+      }),
+    );
+    expect((seen as { pinned: Map<string, string> }).pinned.get('site.example')).toBe('127.0.0.1');
   });
 });
