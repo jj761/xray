@@ -17,7 +17,8 @@
     "infra:up": "docker compose -f infra/docker-compose.yml up -d",
     "infra:down": "docker compose -f infra/docker-compose.yml down",
     "worker:chrome": "docker compose -f infra/docker-compose.yml --profile worker run --rm --build worker",
-    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm lint:text && pnpm test"
+    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm lint:text && pnpm test",
+    "test:integration": "vitest run --config vitest.integration.config.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
