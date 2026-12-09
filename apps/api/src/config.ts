@@ -20,6 +20,14 @@ const EnvSchema = z.object({
   /** Scans that can run at once across workers. Used only for the Retry-After estimate. */
   WORKER_SLOTS: z.coerce.number().int().min(1).default(2),
   MAX_SSE_CLIENTS: z.coerce.number().int().min(1).default(500),
+  /** Object storage for screenshots. The defaults match the dev SeaweedFS in infra/. */
+  S3_ENDPOINT: z.string().url().default('http://127.0.0.1:8333'),
+  S3_REGION: z.string().default('us-east-1'),
+  S3_BUCKET: z.string().default('xray'),
+  S3_ACCESS_KEY_ID: z.string().default('xray_dev_only'),
+  S3_SECRET_ACCESS_KEY: z.string().default('xray_dev_only'),
+  /** Path style URLs (http://host/bucket/key). SeaweedFS needs it; R2 works either way. */
+  S3_FORCE_PATH_STYLE: bool.default(true),
 });
 
 export type Config = z.infer<typeof EnvSchema>;

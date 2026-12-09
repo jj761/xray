@@ -3,10 +3,13 @@ import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
 import {
   SCAN_QUEUE,
   ScanJobSchema,
+  newScanId,
   scanStreamKey,
+  screenshotKey,
   type ScanEvent,
   type ScanJob,
 } from '@xray/shared';
+import { sampleCapture } from '@xray/shared/testing';
 import { Queue, Worker } from 'bullmq';
 import type { FastifyInstance } from 'fastify';
 import { Redis } from 'ioredis';
@@ -18,15 +21,82 @@ import { createDb, createPool, type Db } from '../../apps/api/src/db.js';
 import { Finalizer } from '../../apps/api/src/finalizer.js';
 import { runMigrations } from '../../apps/api/src/migrate.js';
 import { ScanService } from '../../apps/api/src/scan-service.js';
+import {
+  createS3Store,
+  screenshotObjectKey,
+  type ObjectStore,
+} from '../../apps/api/src/storage.js';
 import { appendEvent } from '../../apps/api/src/stream.js';
+import type { RecordResult } from '../../apps/worker/src/record.js';
 import { runScan } from '../../apps/worker/src/scan.js';
 
-// The API, the finalizer and a worker run in this process against a real Redis (database 1)
-// and a real Postgres (xray_test). The scanned "website" is a local test origin.
+// The API, the finalizer and a worker run in this process against a real Redis (database 1),
+// a real Postgres (xray_test) and real object storage (SeaweedFS, bucket xray-test). The
+// scanned "website" is a local test origin. Chrome is not part of this suite (it runs in the
+// worker image, see pnpm test:browser:docker), so the recording pass is a stand-in that
+// returns a fixed capture and two small images, a little later than the quick checks.
 
 const REDIS_URL = process.env.TEST_REDIS_URL ?? 'redis://127.0.0.1:6379/1';
 const DATABASE_URL =
   process.env.TEST_DATABASE_URL ?? 'postgres://xray:xray_dev_only@127.0.0.1:5432/xray_test';
+const S3_ENDPOINT = process.env.TEST_S3_ENDPOINT ?? 'http://127.0.0.1:8333';
+
+/** The smallest valid WebP file (1x1), with one byte changed per name so the two differ. */
+const webp = (tag: number) =>
+  Buffer.from([
+    0x52,
+    0x49,
+    0x46,
+    0x46,
+    0x1a,
+    0,
+    0,
+    0,
+    0x57,
+    0x45,
+    0x42,
+    0x50,
+    0x56,
+    0x50,
+    0x38,
+    0x4c,
+    0x0d,
+    0,
+    0,
+    0,
+    0x2f,
+    0,
+    0,
+    0,
+    0x10,
+    0x07,
+    0x10,
+    0x11,
+    0x11,
+    0x88,
+    0x88,
+    0xfe,
+    0x07,
+    tag,
+  ]);
+const DESKTOP_IMAGE = webp(1);
+const PHONE_IMAGE = webp(2);
+
+/** Stand-in for the recording pass. */
+let recordStandIn: (url: string) => Promise<RecordResult> = async (url) => {
+  await new Promise((r) => setTimeout(r, 150));
+  const capture = sampleCapture();
+  capture.finalUrl = url;
+  capture.document = { ...capture.document, url };
+  return {
+    ok: true,
+    capture,
+    screenshots: { desktop: DESKTOP_IMAGE, phone: PHONE_IMAGE, missingReason: null },
+  };
+};
+const defaultRecord = recordStandIn;
+/** Screenshot names the stand-in worker does not hand over, to test a missing Redis copy. */
+let withheld = new Set<string>();
 
 const log = pino({ level: 'silent' });
 let origin: Origin;
@@ -40,6 +110,7 @@ let service: ScanService;
 let worker: Worker | undefined;
 let baseUrl: string;
 let config: Config;
+let store: ObjectStore;
 let nextHost = 0;
 
 const host = () => `site${nextHost++}.example`;
@@ -67,6 +138,11 @@ async function startWorker(): Promise<void> {
           }),
         denylist: async () => new Set(),
         deadlineMs: 10_000,
+        record: (url) => recordStandIn(url),
+        storeScreenshot: async (scanId, name, image) => {
+          if (withheld.has(name)) return;
+          await redis.set(screenshotKey(scanId, name), image, 'EX', 3600);
+        },
       });
     },
     { connection: redis.duplicate({ maxRetriesPerRequest: null }), concurrency: 2 },
@@ -141,6 +217,8 @@ afterAll(async () => {
 
 beforeEach(async () => {
   origin.setHandler(defaultSite);
+  recordStandIn = defaultRecord;
+  withheld = new Set();
   await redis.flushdb();
   await pool.query('truncate scans, reports, denylist, optout_requests cascade');
   config = loadConfig({
@@ -150,12 +228,16 @@ beforeEach(async () => {
     MAX_WAITING: '3',
     IP_LIMIT_10MIN: '100',
     IP_LIMIT_DAY: '100',
+    S3_ENDPOINT,
+    S3_BUCKET: 'xray-test',
   });
+  store = createS3Store(config);
+  await store.ensureBucket();
   queue = new Queue<ScanJob>(SCAN_QUEUE, {
     connection: redis.duplicate({ maxRetriesPerRequest: null }),
   });
   await queue.obliterate({ force: true });
-  finalizer = new Finalizer({ redis, db, log });
+  finalizer = new Finalizer({ redis, db, log, store });
   service = new ScanService({
     config,
     redis,
@@ -172,6 +254,7 @@ beforeEach(async () => {
     service,
     finalizer,
     logger: log,
+    store,
     queueWaiting: () => queue.getWaitingCount(),
   });
   baseUrl = await app.listen({ port: 0, host: '127.0.0.1' });
@@ -193,7 +276,16 @@ describe('a scan from request to stored report', () => {
     const scanId = accepted.body.scanId as string;
 
     const frames = await readStream(scanId);
-    expect(frames.map((f) => f.type)).toEqual(['status', 'status', 'status', 'section', 'done']);
+    // queued, intake, quick, recording; Overview from the quick checks, then the full one.
+    expect(frames.map((f) => f.type)).toEqual([
+      'status',
+      'status',
+      'status',
+      'status',
+      'section',
+      'section',
+      'done',
+    ]);
     expect(frames.at(-2)?.event).toMatchObject({
       type: 'section',
       section: 'overview',
@@ -302,6 +394,7 @@ describe('resuming an event stream', () => {
     await redis.del(scanStreamKey(scanId));
 
     const frames = await readStream(scanId);
+    // Replay sends each stored section once, in its final form.
     expect(frames.map((f) => f.type)).toEqual(['section', 'done']);
     expect(frames.map((f) => f.id)).toEqual(['1-0', '2-0']);
 
@@ -525,5 +618,91 @@ describe('health and metrics', () => {
     const res = await fetch(`${baseUrl}/dev/raw`);
     expect(res.status).toBe(200);
     expect(await res.text()).toContain('X-Ray raw events');
+  });
+});
+
+describe('screenshots', () => {
+  const shotUrl = (scanId: string, name: string) =>
+    `${baseUrl}/api/scans/${scanId}/screenshots/${name}`;
+
+  it('uploads both screenshots to object storage when the scan ends and serves them from there', async () => {
+    await startWorker();
+    const accepted = await post({ url: target(host()) });
+    const scanId = accepted.body.scanId as string;
+    await readStream(scanId);
+    await settle();
+
+    expect(await store.get(screenshotObjectKey(scanId, 'desktop'))).toEqual(DESKTOP_IMAGE);
+    expect(await store.get(screenshotObjectKey(scanId, 'phone'))).toEqual(PHONE_IMAGE);
+
+    // Served from storage even after the Redis copy is gone.
+    await redis.del(screenshotKey(scanId, 'desktop'), screenshotKey(scanId, 'phone'));
+    const res = await fetch(shotUrl(scanId, 'desktop.webp'));
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('image/webp');
+    expect(res.headers.get('x-content-type-options')).toBe('nosniff');
+    expect(res.headers.get('cache-control')).toContain('immutable');
+    expect(Buffer.from(await res.arrayBuffer())).toEqual(DESKTOP_IMAGE);
+
+    const report = (await (await fetch(`${baseUrl}/api/reports/${scanId}`)).json()) as {
+      sections: { overview: { data: { screenshots: Record<string, string | null> } } };
+    };
+    expect(report.sections.overview.data.screenshots).toEqual({
+      desktop: `/api/scans/${scanId}/screenshots/desktop.webp`,
+      phone: `/api/scans/${scanId}/screenshots/phone.webp`,
+      missingReason: null,
+    });
+  });
+
+  it('serves a screenshot from Redis while the scan is still running', async () => {
+    const scanId = newScanId();
+    await redis.set(screenshotKey(scanId, 'phone'), PHONE_IMAGE, 'EX', 60);
+    const res = await fetch(shotUrl(scanId, 'phone.webp'));
+    expect(res.status).toBe(200);
+    expect(res.headers.get('cache-control')).toBe('no-store');
+    expect(Buffer.from(await res.arrayBuffer())).toEqual(PHONE_IMAGE);
+  });
+
+  it('removes a screenshot from the report when it could not be stored', async () => {
+    // The worker reports a desktop image but its Redis copy never arrives (or has expired).
+    withheld = new Set(['desktop']);
+    await startWorker();
+    const accepted = await post({ url: target(host()) });
+    const scanId = accepted.body.scanId as string;
+    await readStream(scanId);
+    await settle();
+    expect(await store.get(screenshotObjectKey(scanId, 'desktop'))).toBeNull();
+    expect(await store.get(screenshotObjectKey(scanId, 'phone'))).toEqual(PHONE_IMAGE);
+    const report = (await (await fetch(`${baseUrl}/api/reports/${scanId}`)).json()) as {
+      sections: { overview: { data: { screenshots: Record<string, string | null> } } };
+    };
+    expect(report.sections.overview.data.screenshots).toEqual({
+      desktop: null,
+      phone: `/api/scans/${scanId}/screenshots/phone.webp`,
+      missingReason: 'screenshot_not_stored',
+    });
+  });
+
+  it('marks Overview partial and stores no images when the recording pass fails', async () => {
+    recordStandIn = async () => ({ ok: false, reason: 'timeout' });
+    await startWorker();
+    const accepted = await post({ url: target(host()) });
+    const scanId = accepted.body.scanId as string;
+    const frames = await readStream(scanId);
+    expect(frames.at(-2)?.event).toMatchObject({ type: 'section', status: 'partial' });
+    await settle();
+    expect(await store.get(screenshotObjectKey(scanId, 'desktop'))).toBeNull();
+    const res = await fetch(shotUrl(scanId, 'desktop.webp'));
+    expect(res.status).toBe(404);
+  });
+
+  it.each([
+    ['a bad scan id', 'not!an!id', 'desktop.webp'],
+    ['an unknown name', 'abcdefghij', 'tablet.webp'],
+    ['a missing extension', 'abcdefghij', 'desktop'],
+    ['a path escape', 'abcdefghij', '..%2Fdesktop.webp'],
+  ])('answers 404 for %s', async (_label, id, name) => {
+    const res = await fetch(shotUrl(id, name));
+    expect(res.status).toBe(404);
   });
 });

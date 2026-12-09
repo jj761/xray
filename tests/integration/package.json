@@ -5,6 +5,7 @@
   "type": "module",
   "description": "Tests that run the API and worker together against real Redis and Postgres.",
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1188.0",
     "@xray/netguard": "workspace:*",
     "@xray/shared": "workspace:*",
     "bullmq": "^6.7.13",

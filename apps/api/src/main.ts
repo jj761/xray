@@ -9,6 +9,7 @@ import { createDb, createPool } from './db.js';
 import { Finalizer } from './finalizer.js';
 import { runMigrations } from './migrate.js';
 import { ScanService } from './scan-service.js';
+import { createS3Store } from './storage.js';
 
 // Production must run with the strict network policy only (PLAN.md section 6.8).
 assertNoRelaxedPolicyInProduction();
@@ -28,7 +29,10 @@ const denied = await db.selectFrom('denylist').select('domain').execute();
 await redis.del(DENYLIST_KEY);
 if (denied.length > 0) await redis.sadd(DENYLIST_KEY, ...denied.map((d) => d.domain));
 
-const finalizer = new Finalizer({ redis, db, log: logger });
+const store = createS3Store(config);
+await store.ensureBucket();
+
+const finalizer = new Finalizer({ redis, db, log: logger, store });
 const service = new ScanService({ config, redis, db, queue, finalizer, log: logger });
 const app = await buildApp({
   config,
@@ -37,6 +41,7 @@ const app = await buildApp({
   finalizer,
   service,
   logger,
+  store,
   queueWaiting: () => queue.getWaitingCount(),
 });
 

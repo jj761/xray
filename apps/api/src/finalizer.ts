@@ -1,15 +1,19 @@
 import {
   DURATIONS_KEY,
   REPORT_SCHEMA_VERSION,
+  SCREENSHOT_NAMES,
   decodeEvent,
   scanStreamKey,
+  screenshotKey,
   type FailReason,
+  type OverviewSection,
   type ReportSections,
 } from '@xray/shared';
 import type { FastifyBaseLogger } from 'fastify';
 import type { Redis } from 'ioredis';
 import { keyHash } from './cache-key.js';
 import type { Db } from './db.js';
+import { screenshotObjectKey, type ObjectStore } from './storage.js';
 import { appendEvent, readEntries } from './stream.js';
 
 // The finalizer turns a finished scan into a stored report (PLAN.md section 8.3). It reads the
@@ -27,6 +31,8 @@ export interface FinalizerDeps {
   redis: Redis;
   db: Db;
   log: FastifyBaseLogger;
+  /** Where screenshots are kept. Without one they stay in Redis until they expire. */
+  store?: ObjectStore;
 }
 
 export class Finalizer {
@@ -126,6 +132,7 @@ export class Finalizer {
               ...(event.data !== undefined ? { data: event.data } : {}),
             };
           } else if (event.type === 'done') {
+            await this.storeScreenshots(scanId, sections);
             await this.finish(scanId, { sections, durationMs: event.durationMs });
             return;
           } else if (event.type === 'error') {
@@ -144,6 +151,30 @@ export class Finalizer {
     } finally {
       this.connections.delete(conn);
       conn.disconnect();
+    }
+  }
+
+  /**
+   * Moves the scan's screenshots from Redis to object storage. A screenshot that cannot be
+   * moved is removed from the report (with the reason) so the report never links to an image
+   * that will disappear when its Redis copy expires.
+   */
+  private async storeScreenshots(scanId: string, sections: ReportSections): Promise<void> {
+    const { store, redis, log } = this.deps;
+    const overview = sections.overview?.data as OverviewSection | undefined;
+    if (!store || !overview?.screenshots) return;
+    const shots = overview.screenshots;
+    for (const name of SCREENSHOT_NAMES) {
+      if (shots[name] === null) continue;
+      try {
+        const image = await redis.getBuffer(screenshotKey(scanId, name));
+        if (!image) throw new Error('the screenshot is no longer in Redis');
+        await store.put(screenshotObjectKey(scanId, name), image, 'image/webp');
+      } catch (error) {
+        log.warn({ err: error, scanId, name }, 'could not store a screenshot');
+        shots[name] = null;
+        shots.missingReason ??= 'screenshot_not_stored';
+      }
     }
   }
 

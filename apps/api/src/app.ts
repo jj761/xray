@@ -1,10 +1,14 @@
 import {
+  ORPHANS_KEY,
+  SCREENSHOT_NAMES,
   ScanRequestSchema,
   decodeEvent,
   isScanId,
   isTerminalEvent,
   scanStreamKey,
+  screenshotKey,
   type ScanEvent,
+  type ScreenshotName,
 } from '@xray/shared';
 import Fastify, { type FastifyBaseLogger, type FastifyInstance } from 'fastify';
 import type { Redis } from 'ioredis';
@@ -15,6 +19,7 @@ import { RAW_EVENTS_PAGE } from './dev-page.js';
 import type { Finalizer } from './finalizer.js';
 import { loadReport, replayEvents } from './reports.js';
 import type { ScanService } from './scan-service.js';
+import { screenshotObjectKey, type ObjectStore } from './storage.js';
 import { readEntries, sanitizeLastId } from './stream.js';
 
 export interface AppDeps {
@@ -26,6 +31,8 @@ export interface AppDeps {
   /** Returns the number of scans waiting in the queue (for the metrics endpoint). */
   queueWaiting: () => Promise<number>;
   logger: FastifyBaseLogger;
+  /** Object storage for screenshots. Without it screenshots are served from Redis only. */
+  store?: ObjectStore;
 }
 
 const HEARTBEAT_MS = 15_000;
@@ -62,6 +69,15 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
     registers: [metrics],
     async collect() {
       this.set(await deps.queueWaiting());
+    },
+  });
+
+  new Gauge({
+    name: 'xray_worker_orphans_total',
+    help: 'Browser contexts and Chrome processes the worker watchdog had to clean up',
+    registers: [metrics],
+    async collect() {
+      this.set(Number((await redis.get(ORPHANS_KEY)) ?? 0));
     },
   });
 
@@ -140,6 +156,31 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
     if (!report) return reply.code(404).send({ reason: 'not_found' });
     return reply.header('cache-control', 'public, max-age=60').send(report);
   });
+
+  // Screenshots: object storage once the scan is stored, Redis while it is still running.
+  app.get<{ Params: { id: string; name: string } }>(
+    '/api/scans/:id/screenshots/:name',
+    async (req, reply) => {
+      const { id } = req.params;
+      const name = req.params.name.replace(/\.webp$/, '') as ScreenshotName;
+      if (!isScanId(id) || !req.params.name.endsWith('.webp') || !SCREENSHOT_NAMES.includes(name)) {
+        return reply.code(404).send({ reason: 'not_found' });
+      }
+      let image = deps.store ? await deps.store.get(screenshotObjectKey(id, name)) : null;
+      // A stored screenshot never changes; one still in Redis may yet be replaced or dropped.
+      let cache = 'public, max-age=31536000, immutable';
+      if (!image) {
+        image = await redis.getBuffer(screenshotKey(id, name));
+        cache = 'no-store';
+      }
+      if (!image) return reply.code(404).send({ reason: 'not_found' });
+      return reply
+        .header('content-type', 'image/webp')
+        .header('cache-control', cache)
+        .header('x-content-type-options', 'nosniff')
+        .send(image);
+    },
+  );
 
   app.get<{ Params: { id: string }; Querystring: { lastEventId?: string } }>(
     '/api/scans/:id/events',
