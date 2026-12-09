@@ -9,3 +9,4 @@ export * from './pin.js';
 export * from './connector.js';
 export * from './guarded-fetch.js';
 export * from './tls-info.js';
+export * from './egress-proxy.js';

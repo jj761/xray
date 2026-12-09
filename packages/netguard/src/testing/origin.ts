@@ -11,6 +11,8 @@ export interface Origin {
   port: number;
   /** TCP connections accepted. A "must not be reached" server asserts this stays 0. */
   readonly connections: number;
+  /** TCP connections currently open. Used to prove nothing is left dangling. */
+  readonly open: number;
   readonly requests: RecordedRequest[];
   setHandler(handler: RequestListener): void;
   close(): Promise<void>;
@@ -46,6 +48,9 @@ export async function startOrigin(initial?: RequestListener): Promise<Origin> {
     port: address.port,
     get connections() {
       return connections;
+    },
+    get open() {
+      return sockets.size;
     },
     requests,
     setHandler(next) {
