@@ -6,15 +6,28 @@ scanner does, how it identifies itself, and how a site owner can stop it.
 ## How the scanner identifies itself
 
 Every request carries the User-Agent token `XRayScanner`, followed by a link to this page.
-The full string is `XRayScanner/1.0 (+https://<our domain>/scanner)`.
+Requests made directly by the scanner send `XRayScanner/1.0 (+https://<our domain>/scanner)`.
+Requests made by the headless browser send the browser's own User-Agent (it names
+`HeadlessChrome`) with the same `XRayScanner/1.0 (+https://<our domain>/scanner)` at the end, so
+the page renders as it would for that browser and the scanner is still easy to recognize.
 
 ## What one scan does
 
 - It fetches `/robots.txt` once.
 - If allowed, it fetches the page the visitor asked for, following up to 5 redirects.
 - It opens one TLS connection to read the certificate and the negotiated protocol.
-- Later stages (from M3) load the page once in a headless browser, the way a visitor would, and
-  run Lighthouse on it. Those loads also fetch the page's images, scripts and styles.
+- It loads the page in a headless browser twice: once at desktop size to record what the page
+  loads, and once at phone size for a screenshot. These loads also fetch the page's images,
+  scripts and styles.
+- From a later version it also runs Lighthouse on the page, which adds 1 or 3 more loads.
+
+So one scan is **3 or 5 loads of the page** (2 browser loads, plus 1 or 3 Lighthouse runs),
+plus the direct requests for the page itself and `robots.txt`. Until Lighthouse is added it is
+2 browser loads.
+
+The browser does not keep cookies or storage between scans, does not register service workers,
+and never contacts private or internal addresses: every request it makes goes through the same
+network checks as the direct requests.
 
 There is no crawling: the scanner never follows links to other pages of the site.
 
@@ -24,7 +37,9 @@ There is no crawling: the scanner never follows links to other pages of the site
   subdomains) per minute, whoever asks.
 - A finished report is reused for 24 hours. A visitor can ask for a new scan of the same page
   at most once an hour.
-- Hard caps per scan: 500 requests, 25 MB transferred, 6 connections to one host at a time.
+- Hard caps per scan, for both browser loads together: 500 requests, 25 MB transferred, 6
+  connections to one host at a time.
+- A scan ends within 60 seconds whatever the page does; the browser part has 25 seconds.
 
 ## robots.txt
 
