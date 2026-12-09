@@ -14,6 +14,22 @@ docker compose -f infra/docker-compose.yml up -d
 pnpm check
 ```
 
+Run the API and a worker (settings and defaults are in `.env.example`):
+
+```
+pnpm dev:api
+pnpm dev:worker
+```
+
+Then open http://127.0.0.1:3001/dev/raw, a bare page that starts a scan and shows its raw events.
+
+Integration tests need the compose services and a `xray_test` database:
+
+```
+docker exec xray-dev-postgres-1 psql -U xray -d xray -c "create database xray_test"
+pnpm test:integration
+```
+
 Browser worker smoke check (starts Chromium with its sandbox on, inside the worker image):
 
 ```
