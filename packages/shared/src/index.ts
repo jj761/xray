@@ -5,3 +5,4 @@ export * from './events.js';
 export * from './report.js';
 export * from './ids.js';
 export * from './queue.js';
+export * from './api.js';

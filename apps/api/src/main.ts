@@ -1,0 +1,55 @@
+import { DENYLIST_KEY, SCAN_QUEUE, type ScanJob } from '@xray/shared';
+import { assertNoRelaxedPolicyInProduction } from '@xray/netguard';
+import { Queue } from 'bullmq';
+import { Redis } from 'ioredis';
+import { pino } from 'pino';
+import { buildApp } from './app.js';
+import { loadConfig } from './config.js';
+import { createDb, createPool } from './db.js';
+import { Finalizer } from './finalizer.js';
+import { runMigrations } from './migrate.js';
+import { ScanService } from './scan-service.js';
+
+// Production must run with the strict network policy only (PLAN.md section 6.8).
+assertNoRelaxedPolicyInProduction();
+
+const config = loadConfig();
+const logger = pino({ level: config.LOG_LEVEL });
+const pool = createPool(config.DATABASE_URL);
+const db = createDb(pool);
+const redis = new Redis(config.REDIS_URL);
+const queue = new Queue<ScanJob>(SCAN_QUEUE, { connection: redis });
+
+// Migrations run on every start (PLAN.md section 15.3).
+const applied = await runMigrations(pool);
+
+// The worker has no database access, so the API publishes the denylist to Redis.
+const denied = await db.selectFrom('denylist').select('domain').execute();
+await redis.del(DENYLIST_KEY);
+if (denied.length > 0) await redis.sadd(DENYLIST_KEY, ...denied.map((d) => d.domain));
+
+const finalizer = new Finalizer({ redis, db, log: logger });
+const service = new ScanService({ config, redis, db, queue, finalizer, log: logger });
+const app = await buildApp({
+  config,
+  redis,
+  db,
+  finalizer,
+  service,
+  logger,
+  queueWaiting: () => queue.getWaitingCount(),
+});
+
+const resumed = await finalizer.recover();
+logger.info({ migrationsApplied: applied, scansResumed: resumed }, 'api starting');
+
+const shutdown = async () => {
+  await app.close();
+  await queue.close();
+  await redis.quit();
+  await pool.end();
+};
+process.on('SIGINT', () => void shutdown().then(() => process.exit(0)));
+process.on('SIGTERM', () => void shutdown().then(() => process.exit(0)));
+
+await app.listen({ port: config.PORT, host: config.HOST });
