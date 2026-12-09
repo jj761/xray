@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # typecheck, lint, format check, text rules, unit tests (includes the SSRF suite)
+      - run: pnpm check
+      # fails if coverage of packages/netguard drops below the thresholds in vitest.config.ts
+      - run: pnpm coverage
