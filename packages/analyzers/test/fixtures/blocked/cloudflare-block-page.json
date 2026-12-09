@@ -1,0 +1,7 @@
+{
+  "expect": "Cloudflare",
+  "status": 403,
+  "headers": { "server": "cloudflare" },
+  "cookieNames": ["__cf_bm"],
+  "text": "<html><head><title>Attention Required! | Cloudflare</title></head><body>Sorry, you have been blocked</body></html>"
+}

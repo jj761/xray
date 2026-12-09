@@ -110,6 +110,9 @@ importers:
       '@xray/shared':
         specifier: workspace:*
         version: link:../shared
+      tldts:
+        specifier: ^7.6.6
+        version: 7.6.6
 
   packages/detect: {}
 

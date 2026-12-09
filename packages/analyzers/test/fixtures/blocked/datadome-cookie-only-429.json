@@ -1,0 +1,7 @@
+{
+  "expect": "DataDome",
+  "status": 429,
+  "headers": { "content-type": "text/html" },
+  "cookieNames": ["datadome"],
+  "text": "<html><body>Too many requests</body></html>"
+}

@@ -1,6 +1,7 @@
 import { OverviewSectionSchema } from '@xray/shared';
 import { describe, expect, it } from 'vitest';
-import { buildOverview, type OverviewInput } from './overview.js';
+import { sampleCapture } from '@xray/shared/testing';
+import { buildOverview, cookieNamesFrom, type OverviewInput } from './overview.js';
 
 const base = (): OverviewInput => ({
   inputUrl: 'http://example.com/',
@@ -98,14 +99,15 @@ describe('buildOverview', () => {
     expect(buildOverview(input).http.server).toBe('first');
   });
 
-  it('marks everything that needs the browser or the IP database as missing, with a reason', () => {
+  it('marks page data as pending until the browser has run, and IP data as missing', () => {
     const o = buildOverview(base());
     expect(o.page).toEqual({
       transferBytes: null,
       requestCount: null,
       loadMs: null,
       thirdPartyDomains: null,
-      missingReason: 'browser_not_run',
+      blockedRequests: null,
+      missingReason: 'browser_pending',
     });
     expect(o.hosting).toMatchObject({
       edge: 'unknown',
@@ -113,9 +115,77 @@ describe('buildOverview', () => {
       location: null,
       missingReason: 'ip_database_not_loaded',
     });
-    expect(o.screenshots).toEqual({ desktop: null, phone: null });
+    expect(o.screenshots).toEqual({ desktop: null, phone: null, missingReason: 'browser_pending' });
+    expect(o.blockedBySite).toBeNull();
   });
 
+  it('fills page numbers and screenshots from a finished recording pass', () => {
+    const shots = { desktop: '/d.webp', phone: '/p.webp', missingReason: null };
+    const o = buildOverview({
+      ...base(),
+      browser: { state: 'ok', capture: sampleCapture(), screenshots: shots },
+    });
+    expect(OverviewSectionSchema.safeParse(o).success).toBe(true);
+    expect(o.page).toMatchObject({ requestCount: 6, loadMs: 821, missingReason: null });
+    expect(o.screenshots).toEqual(shots);
+  });
+
+  it('states why page data is missing when the browser failed', () => {
+    const o = buildOverview({ ...base(), browser: { state: 'failed', reason: 'timeout' } });
+    expect(o.page.missingReason).toBe('timeout');
+    expect(o.page.requestCount).toBeNull();
+    expect(o.screenshots.missingReason).toBe('timeout');
+  });
+
+  it('reports a bot challenge seen by the browser and withholds page data and screenshots', () => {
+    const capture = sampleCapture();
+    capture.document = {
+      ...capture.document,
+      status: 403,
+      headers: { server: 'cloudflare', 'cf-mitigated': 'challenge' },
+    };
+    const o = buildOverview({
+      ...base(),
+      browser: {
+        state: 'ok',
+        capture,
+        screenshots: { desktop: '/d', phone: '/p', missingReason: null },
+      },
+    });
+    expect(o.blockedBySite).toEqual({
+      vendor: 'Cloudflare',
+      evidence: '403, header cf-mitigated: challenge',
+    });
+    expect(o.page.missingReason).toBe('blocked_by_site');
+    expect(o.screenshots).toEqual({ desktop: null, phone: null, missingReason: 'blocked_by_site' });
+  });
+
+  it('uses the quick check verdict until the browser has an answer', () => {
+    const input = base();
+    input.fetch.status = 403;
+    input.fetch.headers = { 'set-cookie': ['datadome=abc; Path=/'] };
+    const o = buildOverview(input);
+    expect(o.blockedBySite?.vendor).toBe('DataDome');
+    // The browser may still get through, so page data stays pending rather than withheld.
+    expect(o.page.missingReason).toBe('browser_pending');
+    // If the browser then fails, the quick check verdict stands.
+    const failed = buildOverview({ ...input, browser: { state: 'failed', reason: 'timeout' } });
+    expect(failed.blockedBySite?.vendor).toBe('DataDome');
+    expect(failed.page.missingReason).toBe('blocked_by_site');
+  });
+
+  it('trusts the browser over the quick check when the browser got through', () => {
+    const input = base();
+    input.fetch.status = 403;
+    input.fetch.headers = { 'cf-mitigated': 'challenge' };
+    const shots = { desktop: '/d', phone: '/p', missingReason: null };
+    const o = buildOverview({
+      ...input,
+      browser: { state: 'ok', capture: sampleCapture(), screenshots: shots },
+    });
+    expect(o.blockedBySite).toBeNull();
+    expect(o.page.missingReason).toBeNull();
+  });
   it('passes the robots result through and reports a truncated document', () => {
     const input = base();
     input.robots = { checked: true, wildcardDisallowsPath: true };
@@ -123,5 +193,13 @@ describe('buildOverview', () => {
     const o = buildOverview(input);
     expect(o.robots.wildcardDisallowsPath).toBe(true);
     expect(o.http.documentTruncated).toBe(true);
+  });
+});
+
+describe('cookieNamesFrom', () => {
+  it('keeps names and drops values', () => {
+    expect(cookieNamesFrom(['a=1; Path=/', ' b=2', '=nameless'])).toEqual(['a', 'b']);
+    expect(cookieNamesFrom('c=3')).toEqual(['c']);
+    expect(cookieNamesFrom(undefined)).toEqual([]);
   });
 });

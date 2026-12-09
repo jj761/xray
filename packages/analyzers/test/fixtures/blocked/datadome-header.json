@@ -1,0 +1,7 @@
+{
+  "expect": "DataDome",
+  "status": 403,
+  "headers": { "x-datadome": "protected", "content-type": "text/html" },
+  "cookieNames": ["datadome"],
+  "text": "<html><body><script src=\"https://ct.captcha-delivery.com/c.js\"></script></body></html>"
+}

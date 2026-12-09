@@ -1,0 +1,7 @@
+{
+  "expect": null,
+  "status": 404,
+  "headers": { "server": "cloudflare" },
+  "cookieNames": [],
+  "text": "<html><body>Not found</body></html>"
+}

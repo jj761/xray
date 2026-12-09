@@ -1,0 +1,8 @@
+{
+  "expect": null,
+  "status": 405,
+  "headers": { "x-amzn-waf-action": "captcha" },
+  "cookieNames": [],
+  "text": "",
+  "note": "405 is not a challenge status in PLAN.md 7.3, so this must NOT be reported; see aws-waf-block-403"
+}

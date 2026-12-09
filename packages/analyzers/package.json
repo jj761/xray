@@ -11,6 +11,7 @@
     }
   },
   "dependencies": {
-    "@xray/shared": "workspace:*"
+    "@xray/shared": "workspace:*",
+    "tldts": "^7.6.6"
   }
 }

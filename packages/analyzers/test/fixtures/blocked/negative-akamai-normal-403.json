@@ -1,0 +1,7 @@
+{
+  "expect": null,
+  "status": 403,
+  "headers": { "server": "AkamaiGHost" },
+  "cookieNames": [],
+  "text": "<html><body>This content is not available in your region.</body></html>"
+}

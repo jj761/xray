@@ -1,0 +1,7 @@
+{
+  "expect": "Imperva",
+  "status": 403,
+  "headers": { "x-iinfo": "8-1234567-0 0NNN RT(1700000000000 0) q(0 -1 -1 -1) r(0 -1)" },
+  "cookieNames": ["visid_incap_123456", "incap_ses_1_123456"],
+  "text": "<html><body>Request unsuccessful. Incapsula incident ID: 0-0000000000</body></html>"
+}

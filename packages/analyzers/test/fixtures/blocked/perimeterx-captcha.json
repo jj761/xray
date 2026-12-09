@@ -1,0 +1,7 @@
+{
+  "expect": "PerimeterX",
+  "status": 403,
+  "headers": { "content-type": "text/html" },
+  "cookieNames": ["_pxhd"],
+  "text": "<html><head><title>Access to this page has been denied</title></head><body><div id=\"px-captcha\"></div></body></html>"
+}

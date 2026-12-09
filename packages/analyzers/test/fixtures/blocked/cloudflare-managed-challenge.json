@@ -1,0 +1,11 @@
+{
+  "expect": "Cloudflare",
+  "status": 403,
+  "headers": {
+    "server": "cloudflare",
+    "cf-mitigated": "challenge",
+    "content-type": "text/html; charset=UTF-8"
+  },
+  "cookieNames": [],
+  "text": "<!DOCTYPE html><html><head><title>Just a moment...</title></head><body></body></html>"
+}

@@ -1,0 +1,7 @@
+{
+  "expect": null,
+  "status": 200,
+  "headers": { "server": "cloudflare", "cf-ray": "8a1b2c3d4e5f-AMS" },
+  "cookieNames": ["__cf_bm"],
+  "text": "<html><head><title>Just a moment of your time: our blog</title><script src=\"/cdn-cgi/challenge-platform/scripts/jsd/main.js\"></script></head></html>"
+}

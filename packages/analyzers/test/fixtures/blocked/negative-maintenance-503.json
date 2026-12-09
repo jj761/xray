@@ -1,0 +1,7 @@
+{
+  "expect": null,
+  "status": 503,
+  "headers": { "server": "Apache", "retry-after": "3600" },
+  "cookieNames": [],
+  "text": "<html><body><h1>Down for maintenance</h1>We will be back soon.</body></html>"
+}

@@ -1,0 +1,7 @@
+{
+  "expect": "AWS WAF",
+  "status": 403,
+  "headers": { "x-amzn-waf-action": "challenge", "server": "awselb/2.0" },
+  "cookieNames": [],
+  "text": "<html><body>Request blocked.</body></html>"
+}
