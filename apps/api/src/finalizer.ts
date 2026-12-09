@@ -41,6 +41,9 @@ export class Finalizer {
     if (this.stopped || this.tracking.has(scanId)) return;
     const run = this.follow(scanId)
       .catch((error: unknown) => {
+        // Shutting down closes the reading connection. The scan is still running: leave it
+        // for recover() on the next start instead of marking it failed.
+        if (this.stopped) return;
         this.deps.log.error({ err: error, scanId }, 'finalizer failed');
         return this.finish(scanId, { failed: 'internal_error' }).catch(() => undefined);
       })
