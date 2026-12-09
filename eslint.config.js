@@ -42,7 +42,13 @@ export default tseslint.config(
     rules: { 'no-restricted-globals': 'off' },
   },
   {
-    files: ['packages/netguard/**/*.ts', '**/*.test.ts', 'scripts/**/*.ts'],
+    // Test helpers start local servers (test origins and "victim" servers that must not be reached).
+    files: [
+      'packages/netguard/**/*.ts',
+      '**/*.test.ts',
+      'apps/worker/test/**/*.ts',
+      'scripts/**/*.ts',
+    ],
     rules: { 'no-restricted-imports': 'off', 'no-restricted-globals': 'off' },
   },
 );

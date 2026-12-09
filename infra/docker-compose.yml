@@ -45,6 +45,7 @@ services:
     build:
       context: ..
       dockerfile: apps/worker/Dockerfile
+      target: runtime
     profiles: ['worker']
     init: true
     ipc: host
@@ -52,6 +53,24 @@ services:
       - seccomp=./seccomp/chrome.json
     depends_on:
       redis: { condition: service_healthy }
+
+  # Browser tests (SSRF, hang, crash, recording) in the production browser setup.
+  # docker compose -f infra/docker-compose.yml --profile test run --rm worker-test
+  worker-test:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+      target: test
+    profiles: ['test']
+    init: true
+    ipc: host
+    security_opt:
+      - seccomp=./seccomp/chrome.json
+    environment:
+      NODE_ENV: test
+    volumes:
+      # Measured results (the RSS soak) are written back to the repository.
+      - ../results:/app/results
 
 volumes:
   pgdata:

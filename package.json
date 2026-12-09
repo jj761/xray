@@ -16,11 +16,13 @@
     "coverage": "vitest run --coverage",
     "infra:up": "docker compose -f infra/docker-compose.yml up -d",
     "infra:down": "docker compose -f infra/docker-compose.yml down",
-    "worker:chrome": "docker compose -f infra/docker-compose.yml --profile worker run --rm --build worker",
+    "worker:chrome": "docker compose -f infra/docker-compose.yml --profile worker run --rm --build worker pnpm exec tsx src/chrome-version.ts",
     "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm lint:text && pnpm test",
     "test:integration": "vitest run --config vitest.integration.config.ts",
     "dev:api": "tsx watch apps/api/src/main.ts",
-    "dev:worker": "tsx watch apps/worker/src/main.ts"
+    "dev:worker": "tsx watch apps/worker/src/main.ts",
+    "test:browser": "vitest run --config vitest.browser.config.ts",
+    "test:browser:docker": "docker compose -f infra/docker-compose.yml --profile test run --rm --build worker-test"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -6,3 +6,7 @@ results
 bench
 PLAN.md
 IMPLEMENTATION_PLAN.md
+docs/PROGRESS.md
+docs/DECISIONS.md
+docs/HUMAN_STEPS.md
+.env

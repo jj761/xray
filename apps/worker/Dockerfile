@@ -1,5 +1,5 @@
 # Worker image. The base image version must match the playwright npm version in apps/worker.
-FROM mcr.microsoft.com/playwright:v1.65.2-noble
+FROM mcr.microsoft.com/playwright:v1.65.2-noble AS base
 
 WORKDIR /app
 ENV PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 \
@@ -18,14 +18,26 @@ COPY packages/detect/package.json packages/detect/
 COPY packages/analyzers/package.json packages/analyzers/
 COPY packages/scoring/package.json packages/scoring/
 COPY packages/geo/package.json packages/geo/
-RUN pnpm install --frozen-lockfile --filter @xray/worker...
+COPY tests/integration/package.json tests/integration/
 
+# Test image: the whole workspace with dev tools, used to run the browser tests in the same
+# Linux, sandbox and seccomp setup as production. Never deployed.
+# docker compose -f infra/docker-compose.yml --profile test run --rm worker-test
+FROM base AS test
+RUN pnpm install --frozen-lockfile
+COPY . .
+RUN chown -R pwuser:pwuser /app
+USER pwuser
+CMD ["pnpm", "test:browser"]
+
+# Runtime image: the worker and the packages it needs.
+FROM base AS runtime
+RUN pnpm install --frozen-lockfile --filter @xray/worker...
 COPY tsconfig.base.json ./
 COPY apps/worker apps/worker
 COPY packages packages
-
 # Never run Chrome as root: the sandbox must stay on.
 RUN chown -R pwuser:pwuser /app
 USER pwuser
 WORKDIR /app/apps/worker
-CMD ["pnpm", "exec", "tsx", "src/chrome-version.ts"]
+CMD ["pnpm", "exec", "tsx", "src/main.ts"]
