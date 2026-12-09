@@ -1,0 +1,48 @@
+import js from '@eslint/js';
+import tseslint from 'typescript-eslint';
+
+// Only packages/netguard may open outbound connections (PLAN.md section 6).
+// Everything else must go through it, so these modules and global fetch are banned elsewhere.
+const bannedModules = [
+  'http',
+  'https',
+  'net',
+  'tls',
+  'node:http',
+  'node:https',
+  'node:net',
+  'node:tls',
+];
+
+export default tseslint.config(
+  { ignores: ['**/dist/**', '**/node_modules/**', '**/coverage/**', 'results/**'] },
+  js.configs.recommended,
+  ...tseslint.configs.recommended,
+  {
+    files: ['**/*.ts', '**/*.tsx'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          paths: bannedModules.map((name) => ({
+            name,
+            message: 'Outbound connections must go through packages/netguard.',
+          })),
+        },
+      ],
+      'no-restricted-globals': [
+        'error',
+        { name: 'fetch', message: 'Use guardedFetch from packages/netguard.' },
+      ],
+    },
+  },
+  {
+    // The web app runs in the browser and talks only to our own API.
+    files: ['apps/web/**/*.ts', 'apps/web/**/*.tsx'],
+    rules: { 'no-restricted-globals': 'off' },
+  },
+  {
+    files: ['packages/netguard/**/*.ts', '**/*.test.ts', 'scripts/**/*.ts'],
+    rules: { 'no-restricted-imports': 'off', 'no-restricted-globals': 'off' },
+  },
+);
