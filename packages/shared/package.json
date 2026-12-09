@@ -6,8 +6,15 @@
   "description": "Shared zod schemas and types.",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./testing": {
+      "types": "./src/fixtures.ts",
+      "default": "./src/fixtures.ts"
     }
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
   }
 }
