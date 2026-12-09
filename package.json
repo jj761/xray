@@ -13,6 +13,7 @@
     "format:check": "prettier --check .",
     "lint:text": "tsx scripts/no-dashes.ts",
     "test": "vitest run",
+    "coverage": "vitest run --coverage",
     "infra:up": "docker compose -f infra/docker-compose.yml up -d",
     "infra:down": "docker compose -f infra/docker-compose.yml down",
     "worker:chrome": "docker compose -f infra/docker-compose.yml --profile worker run --rm --build worker",
