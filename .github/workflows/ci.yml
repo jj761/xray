@@ -46,5 +46,28 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      # API, finalizer and worker together against real Redis and Postgres
+      # S3 compatible storage for screenshots. Started here rather than as a service because
+      # the image needs a command, which services cannot set.
+      - name: Start SeaweedFS
+        run: |
+          docker run -d --name s3 -p 127.0.0.1:8333:8333 chrislusf/seaweedfs:4.57 server -dir=/data -s3 -s3.port=8333 -ip.bind=0.0.0.0
+          for i in $(seq 1 60); do
+            curl -fsS -o /dev/null http://127.0.0.1:8333/ && exit 0
+            sleep 1
+          done
+          docker logs s3
+          exit 1
+      # API, finalizer and worker together against real Redis, Postgres and object storage
       - run: pnpm test:integration
+
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The browser suites (SSRF through the browser, pool hang and crash, the recording pass)
+      # run inside the worker image, as a non root user with the Chrome sandbox and the
+      # seccomp profile on, the same way as in production.
+      # Ubuntu 24.04 runners block unprivileged user namespaces through AppArmor, and the Chrome
+      # sandbox needs them. Any host that runs the worker needs the same setting.
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+      - run: docker compose -f infra/docker-compose.yml --profile test run --rm --build worker-test
