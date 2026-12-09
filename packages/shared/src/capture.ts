@@ -91,7 +91,8 @@ export interface MainDocument {
   headers: Record<string, string>;
   /** Names of cookies the document response set. */
   setCookieNames: string[];
-  /** Start of the visible text of the page, for blocked-by-site signatures. At most 4 KB. */
+  /** Start of the page HTML, for blocked-by-site signatures (challenge scripts often sit past the
+   * first few KB). At most 16 KB. */
   textSnippet: string;
 }
 
@@ -132,6 +133,6 @@ export const CAPTURE_LIMITS = {
   metaTags: 100,
   scriptSrcs: 200,
   links: 200,
-  textSnippetChars: 4096,
+  textSnippetChars: 16_384,
   coverageEntries: 200,
 } as const;
