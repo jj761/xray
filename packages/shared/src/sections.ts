@@ -48,12 +48,27 @@ export const OverviewSectionSchema = z.object({
     requestCount: z.number().int().nullable(),
     loadMs: z.number().int().nullable(),
     thirdPartyDomains: z.number().int().nullable(),
+    /** Requests the scanner refused to make for the page (unsafe address, budget). */
+    blockedRequests: z.number().int().nullable(),
     missingReason: z.string().nullable(),
   }),
+  /** API paths of the screenshots (WebP). Null when not taken, with the reason. */
   screenshots: z.object({
     desktop: z.string().nullable(),
     phone: z.string().nullable(),
+    missingReason: z.string().nullable(),
   }),
+  /**
+   * Set when the site answered with a bot challenge or block page (PLAN.md section 7.3). The
+   * report then shows only what was gathered without the browser.
+   */
+  blockedBySite: z
+    .object({
+      vendor: z.string(),
+      /** What matched, for example "header cf-mitigated: challenge". */
+      evidence: z.string(),
+    })
+    .nullable(),
   robots: z.object({
     /** True when robots.txt was fetched and read. */
     checked: z.boolean(),

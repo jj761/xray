@@ -6,3 +6,4 @@ export * from './report.js';
 export * from './ids.js';
 export * from './queue.js';
 export * from './api.js';
+export * from './capture.js';
