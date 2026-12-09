@@ -1,0 +1,83 @@
+import {
+  assertNoRelaxedPolicyInProduction,
+  createNetContext,
+  SystemResolver,
+} from '@xray/netguard';
+import {
+  DENYLIST_KEY,
+  SCAN_QUEUE,
+  STREAM_FIELD,
+  STREAM_MAX_LEN,
+  STREAM_TTL_SECONDS,
+  ScanJobSchema,
+  decodeEvent,
+  scanStreamKey,
+  type ScanEvent,
+} from '@xray/shared';
+import { Worker } from 'bullmq';
+import { Redis } from 'ioredis';
+import { pino } from 'pino';
+import { loadWorkerConfig } from './config.js';
+import { runScan } from './scan.js';
+
+assertNoRelaxedPolicyInProduction();
+
+const config = loadWorkerConfig();
+const log = pino({ level: config.LOG_LEVEL });
+// BullMQ's blocking commands need unlimited retries on the connection.
+const redis = new Redis(config.REDIS_URL, { maxRetriesPerRequest: null });
+const resolver = new SystemResolver();
+const userAgent = `XRayScanner/1.0 (+https://${config.SCANNER_DOMAIN}/scanner)`;
+
+/** Checks an event against the shared schemas, then appends it to the scan's stream. */
+async function publish(scanId: string, event: ScanEvent): Promise<void> {
+  const decoded = decodeEvent(JSON.stringify(event));
+  if (!decoded || decoded.problem) {
+    // Our own code produced something the API would refuse. Fail loudly instead of sending it.
+    throw new Error(`worker produced an invalid event: ${decoded?.problem ?? 'unreadable'}`);
+  }
+  const key = scanStreamKey(scanId);
+  await redis
+    .multi()
+    .xadd(key, 'MAXLEN', '~', STREAM_MAX_LEN, '*', STREAM_FIELD, JSON.stringify(event))
+    .expire(key, STREAM_TTL_SECONDS)
+    .exec();
+}
+
+const worker = new Worker(
+  SCAN_QUEUE,
+  async (bullJob) => {
+    const job = ScanJobSchema.parse(bullJob.data);
+    await runScan(job, {
+      emit: (event) => publish(job.scanId, event),
+      makeContext: (denylist) => createNetContext({ resolver, denylist, userAgent }),
+      denylist: async () => new Set(await redis.smembers(DENYLIST_KEY)),
+      deadlineMs: config.SCAN_DEADLINE_MS,
+      log,
+    });
+  },
+  {
+    connection: redis,
+    concurrency: config.SCAN_CONCURRENCY,
+    // A job whose worker died is retried once, then fails (PLAN.md section 10.2).
+    maxStalledCount: 1,
+  },
+);
+
+worker.on('failed', (bullJob, error) => {
+  log.error({ err: error, jobId: bullJob?.id }, 'job failed');
+  // A job that failed outside runScan (for example a stall) still has to end its scan.
+  if (bullJob?.id) {
+    publish(bullJob.id, { type: 'error', reason: 'internal_error' }).catch(() => undefined);
+  }
+});
+worker.on('error', (error) => log.error({ err: error }, 'worker error'));
+
+log.info({ concurrency: config.SCAN_CONCURRENCY }, 'worker started');
+
+const shutdown = async () => {
+  await worker.close();
+  await redis.quit();
+};
+process.on('SIGINT', () => void shutdown().then(() => process.exit(0)));
+process.on('SIGTERM', () => void shutdown().then(() => process.exit(0)));

@@ -90,6 +90,13 @@ export class NetContext {
     this.dispatcher = undefined;
     await d?.close();
   }
+
+  /** Drops every open connection at once. Used when a scan runs out of time. */
+  async destroy(): Promise<void> {
+    const d = this.dispatcher;
+    this.dispatcher = undefined;
+    await d?.destroy();
+  }
 }
 
 export function createNetContext(options: NetContextOptions): NetContext {
