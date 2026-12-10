@@ -439,14 +439,24 @@ export async function recordPage(url: string, options: RecordOptions): Promise<R
           if (status >= 300 && status < 400) return;
           if (r.request().isNavigationRequest() && r.frame() === page.mainFrame()) lastDocument = r;
         });
+        // A renderer crash does not always make goto reject: it can leave goto waiting for a
+        // load event that never comes, until the budget runs out. Fail the scan as soon as the
+        // page reports the crash, during the load and while waiting for the network to settle.
+        const crash = new Promise<never>((_, reject) => {
+          page.once('crash', () => reject(new Error('Page crashed')));
+        });
+        crash.catch(() => undefined);
         options.onPage?.(page, cdp);
 
         let response;
         try {
-          response = await page.goto(url, {
-            waitUntil: 'load',
-            timeout: Math.max(1000, deadline - Date.now()),
-          });
+          response = await Promise.race([
+            page.goto(url, {
+              waitUntil: 'load',
+              timeout: Math.max(1000, deadline - Date.now()),
+            }),
+            crash,
+          ]);
         } catch (error) {
           const message = String((error as Error)?.message ?? error);
           // The browser or the page died: that is the scanner's failure, not the site's. Let
@@ -457,7 +467,10 @@ export async function recordPage(url: string, options: RecordOptions): Promise<R
         if (!response) return { failed: 'http_error' } as const;
         const doc: PlaywrightResponse = lastDocument ?? response;
 
-        const idle = await waitNetworkIdle(rec, options.idleCapMs ?? 15_000, deadline - 2000);
+        const idle = await Promise.race([
+          waitNetworkIdle(rec, options.idleCapMs ?? 15_000, deadline - 2000),
+          crash,
+        ]);
         milestones.networkIdleMs = idle.at === null ? null : idle.at - navStart;
         milestones.networkIdleCapped = idle.capped;
 
