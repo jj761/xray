@@ -3,7 +3,13 @@ import { startOrigin, type Origin } from '@xray/netguard/testing';
 import type { Browser } from 'playwright';
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
 import { BrowserPool } from '../src/browser/pool.js';
-import { HAS_PROC, processesWith } from '../src/browser/processes.js';
+import {
+  HAS_PROC,
+  killPids,
+  listProcesses,
+  processesWith,
+  processTree,
+} from '../src/browser/processes.js';
 import { recordPage } from '../src/record.js';
 import { SANDBOX, SUFFIX, scanContext } from './helpers.js';
 
@@ -88,21 +94,31 @@ describe('hang', () => {
 });
 
 describe('crash', () => {
-  it('fails a scan whose renderer crashes, and the next scan succeeds', async () => {
-    const pool = newPool();
-    const result = await record(pool, '/commit-then-slow', 20_000, {
-      onPage: (
-        page: { once: (e: 'domcontentloaded', f: () => void) => void },
-        cdp: { send: (m: 'Page.crash') => Promise<unknown> },
-      ) => {
-        // Crash the renderer that holds the committed page, while load is still pending.
-        page.once('domcontentloaded', () => void cdp.send('Page.crash').catch(() => undefined));
-      },
-    });
-    expect(result).toMatchObject({ ok: false, reason: 'internal_error' });
-    const next = await record(pool, '/fine');
-    expect(next.ok).toBe(true);
-  });
+  it.skipIf(!HAS_PROC)(
+    'fails a scan whose renderer crashes, and the next scan succeeds',
+    async () => {
+      const pool = newPool();
+      const browserPid = await pool.browserPid();
+      const result = await record(pool, '/commit-then-slow', 20_000, {
+        onPage: (page: { once: (e: 'domcontentloaded', f: () => void) => void }) => {
+          // Kill the renderer that holds the committed page while load is still pending, which
+          // is what a real renderer crash does. (CDP Page.crash had no effect on the CI runner.)
+          page.once('domcontentloaded', () => {
+            const all = listProcesses();
+            const tree = new Set(processTree(browserPid!, all));
+            killPids(
+              all
+                .filter((p) => tree.has(p.pid) && p.cmdline.includes('--type=renderer'))
+                .map((p) => p.pid),
+            );
+          });
+        },
+      });
+      expect(result).toMatchObject({ ok: false, reason: 'internal_error' });
+      const next = await record(pool, '/fine');
+      expect(next.ok).toBe(true);
+    },
+  );
 
   it('relaunches after the browser process is killed mid scan, and the next scan succeeds', async () => {
     const pool = newPool();
