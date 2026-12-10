@@ -72,6 +72,24 @@ services:
       # Measured results (the RSS soak) are written back to the repository.
       - ../results:/app/results
 
+  # Detection benchmark capture (pnpm bench:capture): the worker image scanning the benchmark
+  # sites once each, writing signal snapshots back into the repository.
+  bench-capture:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+      target: test
+    profiles: ['bench']
+    init: true
+    ipc: host
+    security_opt:
+      - seccomp=./seccomp/chrome.json
+    environment:
+      NODE_ENV: development
+    command: ['pnpm', 'exec', 'tsx', 'bench/detect/capture.ts']
+    volumes:
+      - ../bench/detect/fixtures:/app/bench/detect/fixtures
+
 volumes:
   pgdata:
   s3data:

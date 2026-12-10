@@ -120,9 +120,24 @@ importers:
 
   bench:
     dependencies:
+      '@xray/analyzers':
+        specifier: workspace:*
+        version: link:../packages/analyzers
       '@xray/detect':
         specifier: workspace:*
         version: link:../packages/detect
+      '@xray/netguard':
+        specifier: workspace:*
+        version: link:../packages/netguard
+      '@xray/shared':
+        specifier: workspace:*
+        version: link:../packages/shared
+      '@xray/worker':
+        specifier: workspace:*
+        version: link:../apps/worker
+      zod:
+        specifier: ^4.6.7
+        version: 4.6.7
 
   packages/analyzers:
     dependencies:

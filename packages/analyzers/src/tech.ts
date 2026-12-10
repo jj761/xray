@@ -16,6 +16,29 @@ const absolute = (src: string, base: string): string => {
   }
 };
 
+/**
+ * DNS records as the rules need them. A TXT record of the form name=token (domain verification
+ * for some service) keeps only its name: the service is the signal, the token is not needed.
+ * SPF records stay whole, since their include: hosts name the mail providers.
+ */
+export function dnsForSnapshot(records: CapturedDnsRecord[]): SignalSnapshot['dns'] {
+  const out: SignalSnapshot['dns'] = [];
+  const seen = new Set<string>();
+  for (const r of records) {
+    let value = r.value;
+    if (r.type === 'TXT' && !/^v=spf1\b/i.test(value)) {
+      const m = /^([\w.-]+?)[=:]/.exec(value);
+      if (!m) continue;
+      value = m[1]!.toLowerCase();
+    }
+    const key = `${r.type} ${value}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({ type: r.type, value });
+  }
+  return out;
+}
+
 /** The engine's input from a recording. Cookie values, queries and fragments are left out. */
 export function snapshotFromCapture(capture: RawCapture, dns: CapturedDnsRecord[]): SignalSnapshot {
   const cookies = new Set<string>(capture.document.setCookieNames);
@@ -39,7 +62,7 @@ export function snapshotFromCapture(capture: RawCapture, dns: CapturedDnsRecord[
     requestUrls: [...urls],
     jsGlobals: { ...capture.probe.globals },
     selectors: { ...capture.probe.selectors },
-    dns: dns.map((d) => ({ type: d.type, value: d.value })),
+    dns: dnsForSnapshot(dns),
   };
 }
 
@@ -62,7 +85,7 @@ export function snapshotFromHeaders(
     requestUrls: [],
     jsGlobals: {},
     selectors: {},
-    dns: dns.map((d) => ({ type: d.type, value: d.value })),
+    dns: dnsForSnapshot(dns),
   };
 }
 

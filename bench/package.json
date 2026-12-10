@@ -5,6 +5,11 @@
   "type": "module",
   "description": "Detection benchmark: site list, signal capture, labels and scoring.",
   "dependencies": {
-    "@xray/detect": "workspace:*"
+    "@xray/analyzers": "workspace:*",
+    "@xray/detect": "workspace:*",
+    "@xray/netguard": "workspace:*",
+    "@xray/shared": "workspace:*",
+    "@xray/worker": "workspace:*",
+    "zod": "^4.6.7"
   }
 }

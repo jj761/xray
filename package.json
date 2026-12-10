@@ -25,7 +25,9 @@
     "test:browser:docker": "docker compose -f infra/docker-compose.yml --profile test run --rm --build worker-test",
     "rules:schema": "tsx packages/detect/src/write-schema.ts",
     "bench:split": "tsx bench/detect/split.ts",
-    "test:browser:soak": "docker compose -f infra/docker-compose.yml --profile test run --rm --build -e XRAY_SOAK=1 worker-test"
+    "test:browser:soak": "docker compose -f infra/docker-compose.yml --profile test run --rm --build -e XRAY_SOAK=1 worker-test",
+    "bench:capture": "docker compose -f infra/docker-compose.yml --profile bench run --rm --build bench-capture",
+    "bench:detect": "tsx bench/detect/run.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

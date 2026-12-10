@@ -2,7 +2,13 @@ import { loadRules } from '@xray/detect';
 import { TechSectionSchema } from '@xray/shared';
 import { sampleCapture, sampleRequest } from '@xray/shared/testing';
 import { describe, expect, it } from 'vitest';
-import { buildTech, snapshotFromCapture, snapshotFromHeaders, SNAPSHOT_MAX_URLS } from './tech.js';
+import {
+  buildTech,
+  dnsForSnapshot,
+  snapshotFromCapture,
+  snapshotFromHeaders,
+  SNAPSHOT_MAX_URLS,
+} from './tech.js';
 
 const rules = {
   ...loadRules([
@@ -66,6 +72,26 @@ describe('snapshotFromCapture', () => {
       sampleRequest({ url: `https://site.example/r${i}` }),
     );
     expect(snapshotFromCapture(capture, []).requestUrls).toHaveLength(SNAPSHOT_MAX_URLS);
+  });
+});
+
+describe('dnsForSnapshot', () => {
+  it('keeps SPF and MX whole, cuts verification tokens to the name, and drops other TXT', () => {
+    expect(
+      dnsForSnapshot([
+        { type: 'MX', value: '1 aspmx.l.google.com.' },
+        { type: 'TXT', value: 'v=spf1 include:_spf.google.com ~all' },
+        { type: 'TXT', value: 'google-site-verification=abc123secret' },
+        { type: 'TXT', value: 'Google-Site-Verification=other' },
+        { type: 'TXT', value: 'MS=ms1234' },
+        { type: 'TXT', value: 'some free text without a key' },
+      ]),
+    ).toEqual([
+      { type: 'MX', value: '1 aspmx.l.google.com.' },
+      { type: 'TXT', value: 'v=spf1 include:_spf.google.com ~all' },
+      { type: 'TXT', value: 'google-site-verification' },
+      { type: 'TXT', value: 'ms' },
+    ]);
   });
 });
 

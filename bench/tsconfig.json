@@ -6,5 +6,21 @@
   },
   "include": ["**/*.ts"],
   "exclude": ["dist", "node_modules"],
-  "references": [{ "path": "../packages/detect" }]
+  "references": [
+    {
+      "path": "../packages/shared"
+    },
+    {
+      "path": "../packages/netguard"
+    },
+    {
+      "path": "../packages/detect"
+    },
+    {
+      "path": "../packages/analyzers"
+    },
+    {
+      "path": "../apps/worker"
+    }
+  ]
 }
