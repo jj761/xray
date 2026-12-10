@@ -25,6 +25,7 @@ COPY --chown=pwuser:pwuser packages/analyzers/package.json packages/analyzers/
 COPY --chown=pwuser:pwuser packages/scoring/package.json packages/scoring/
 COPY --chown=pwuser:pwuser packages/geo/package.json packages/geo/
 COPY --chown=pwuser:pwuser tests/integration/package.json tests/integration/
+COPY --chown=pwuser:pwuser bench/package.json bench/
 
 # Test image: the whole workspace with dev tools, used to run the browser tests in the same
 # Linux, sandbox and seccomp setup as production. Never deployed.

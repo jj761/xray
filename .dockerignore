@@ -3,7 +3,8 @@
 **/coverage
 .git
 results
-bench
+bench/detect/fixtures
+bench/compare-wappalyzer/downloaded
 PLAN.md
 IMPLEMENTATION_PLAN.md
 docs/PROGRESS.md

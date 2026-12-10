@@ -115,8 +115,17 @@ importers:
         specifier: ^2.0.5
         version: 2.0.5
 
+  bench:
+    dependencies:
+      '@xray/detect':
+        specifier: workspace:*
+        version: link:../packages/detect
+
   packages/analyzers:
     dependencies:
+      '@xray/detect':
+        specifier: workspace:*
+        version: link:../detect
       '@xray/shared':
         specifier: workspace:*
         version: link:../shared
@@ -124,7 +133,14 @@ importers:
         specifier: ^7.6.6
         version: 7.6.6
 
-  packages/detect: {}
+  packages/detect:
+    dependencies:
+      ret:
+        specifier: ^0.7.0
+        version: 0.7.0
+      zod:
+        specifier: ^4.6.7
+        version: 4.6.7
 
   packages/geo: {}
 
@@ -1415,6 +1431,10 @@ packages:
   ret@0.5.1:
     resolution: {integrity: sha512-Z/nyvABwcRnRD2mMP7Kz6G1dFZZqX1mNErOnxF42OCQKE07b9k9hK9SQxHL3LFEZUdzQaLM4dId1E/E6Vm4WhA==}
     engines: {node: '>=10'}
+
+  ret@0.7.0:
+    resolution: {integrity: sha512-obKsEk96AhpwA4y3VXNMjY0bq5UukMECyKfz4u1wWwskiCa5Z1ruSqAXU0VfylTAgwBJ9UUs9ojoBc3kjLGVQg==}
+    engines: {node: '>=20'}
 
   reusify@1.1.0:
     resolution: {integrity: sha512-g6QUff04oZpHs0eG5p83rFLhHeV00ug/Yf9nZM6fLeUrPguBTkTQOdpAWWspMh55TZfVQDPaN3NQJfbVRAxdIw==}
@@ -2861,6 +2881,8 @@ snapshots:
   require-from-string@2.0.2: {}
 
   ret@0.5.1: {}
+
+  ret@0.7.0: {}
 
   reusify@1.1.0: {}
 

@@ -2,7 +2,7 @@ import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
   test: {
-    include: ['{packages,apps,scripts}/**/*.test.ts'],
+    include: ['{packages,apps,scripts,bench}/**/*.test.ts'],
     // Integration tests need Redis and Postgres; browser tests need Chromium (see their configs).
     exclude: [
       '**/node_modules/**',

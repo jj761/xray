@@ -1,0 +1,10 @@
+{
+  "name": "@xray/bench",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Detection benchmark: site list, signal capture, labels and scoring.",
+  "dependencies": {
+    "@xray/detect": "workspace:*"
+  }
+}
