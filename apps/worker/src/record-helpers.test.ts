@@ -3,7 +3,13 @@ import { FakeResolver } from '@xray/netguard/testing';
 import { describe, expect, it } from 'vitest';
 import { phoneUserAgent, scannerSuffix } from './browser/flags.js';
 import { checkBrowserUrl } from './browser/route-guard.js';
-import { failReasonForNetError, remoteIpFor, storeHeaders, usedBytesFromRanges } from './record.js';
+import {
+  failReasonForNetError,
+  remoteIpFor,
+  storeHeaders,
+  tunnelFailReason,
+  usedBytesFromRanges,
+} from './record.js';
 
 const ctx = (testAllow?: { address: string; port: number }) =>
   createNetContext({
@@ -137,5 +143,31 @@ describe('phoneUserAgent', () => {
     expect(phone).toContain('Android');
     expect(phone).toContain('HeadlessChrome/159.0.8154.6 Mobile');
     expect(phone).toMatch(/XRayScanner\/1\.0 \(\+https:\/\/xray\.test\/scanner\)$/);
+  });
+});
+
+describe('tunnelFailReason', () => {
+  const d = (allowed: boolean, reason?: string) => ({
+    at: 0,
+    kind: 'connect' as const,
+    host: 'site.example',
+    port: 443,
+    allowed,
+    ...(reason ? { reason } : {}),
+  });
+
+  it('reads the reason from the proxy decision for the failing connection', () => {
+    expect(tunnelFailReason([d(false, 'dns_failed')])).toBe('dns_error');
+    expect(tunnelFailReason([d(false, 'blocked_address')])).toBe('unsafe_target');
+    expect(tunnelFailReason([d(false, 'budget_requests')])).toBe('budget_exceeded');
+    expect(tunnelFailReason([d(false, 'denylisted')])).toBe('denylisted');
+  });
+
+  it('calls an admitted connection that failed a connection error', () => {
+    expect(tunnelFailReason([d(false, 'blocked_address'), d(true)])).toBe('connect_error');
+  });
+
+  it('stays unsafe_target when the proxy saw nothing', () => {
+    expect(tunnelFailReason([])).toBe('unsafe_target');
   });
 });

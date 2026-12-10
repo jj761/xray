@@ -1,7 +1,9 @@
 import {
   createEgressProxy,
   isIpLiteralHost,
+  type EgressDecision,
   type EgressProxy,
+  type GuardReason,
   type NetContext,
 } from '@xray/netguard';
 import {
@@ -24,6 +26,7 @@ import type {
   Response as PlaywrightResponse,
 } from 'playwright';
 import { phoneUserAgent } from './browser/flags.js';
+import { toFailReason } from './failures.js';
 import type { BrowserPool } from './browser/pool.js';
 import { installRouteGuard, type RouteGuardLog } from './browser/route-guard.js';
 import { READ_DOM_SOURCE } from './dom-probe.js';
@@ -90,6 +93,21 @@ const PHONE_BUDGET_MS = 10_000;
 const BROWSER_GONE =
   /Browser closed|has been closed|Target crashed|Page crashed|crashed|disconnected/i;
 const cut = (s: string, n: number): string => (s.length > n ? s.slice(0, n) : s);
+
+/**
+ * Chrome reports every failed CONNECT through the egress proxy as ERR_TUNNEL_CONNECTION_FAILED,
+ * whether the proxy refused the target or simply could not reach it. The proxy's own decision
+ * for the failing connection (the last one: at that point no subresource has been requested)
+ * says which. A refusal keeps its reason; an admitted connection that failed is connect_error.
+ */
+export function tunnelFailReason(decisions: readonly EgressDecision[]): FailReason {
+  const last = decisions.at(-1);
+  if (!last) return 'unsafe_target';
+  if (last.allowed) return 'connect_error';
+  const reason = last.reason ?? '';
+  if (reason.startsWith('budget_')) return 'budget_exceeded';
+  return toFailReason({ reason: reason as GuardReason, detail: reason });
+}
 
 /** Maps a Chrome network error for the main document to a reason the report can show. */
 export function failReasonForNetError(message: string): FailReason {
@@ -466,7 +484,10 @@ export async function recordPage(url: string, options: RecordOptions): Promise<R
           // The browser or the page died: that is the scanner's failure, not the site's. Let
           // the pool see it so the outcome is "crashed" and the browser is replaced.
           if (BROWSER_GONE.test(message)) throw error;
-          return { failed: failReasonForNetError(message) } as const;
+          const failed = /ERR_TUNNEL_CONNECTION_FAILED/i.test(message)
+            ? tunnelFailReason(proxy.decisions)
+            : failReasonForNetError(message);
+          return { failed } as const;
         }
         if (!response) return { failed: 'http_error' } as const;
         const doc: PlaywrightResponse = lastDocument ?? response;
