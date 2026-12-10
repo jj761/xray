@@ -86,6 +86,9 @@ importers:
       '@xray/analyzers':
         specifier: workspace:*
         version: link:../../packages/analyzers
+      '@xray/detect':
+        specifier: workspace:*
+        version: link:../../packages/detect
       '@xray/netguard':
         specifier: workspace:*
         version: link:../../packages/netguard

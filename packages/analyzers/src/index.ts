@@ -3,3 +3,4 @@ export * from './robots.js';
 export * from './overview.js';
 export * from './blocked.js';
 export * from './page.js';
+export * from './tech.js';

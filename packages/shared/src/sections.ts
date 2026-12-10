@@ -114,6 +114,13 @@ export const TechSectionSchema = z.object({
       }),
     )
     .max(300),
+  /**
+   * What the detection looked at: the recorded page (headers, scripts, requests, globals, DOM,
+   * DNS), or only the quick check's headers and DNS when the browser could not record the page.
+   */
+  basis: z.enum(['page', 'headers_only']),
+  /** Why page signals are missing (browser failure or bot challenge), else null. */
+  missingReason: z.string().max(60).nullable(),
   /** Version of the rules that produced this list (a hash of the rule files). */
   rulesetVersion: z.string().max(40),
   ruleCount: z.number().int().min(0),

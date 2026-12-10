@@ -1,17 +1,30 @@
 import {
   buildOverview,
+  buildTech,
   checkRobots,
+  siteOf,
+  snapshotFromCapture,
+  snapshotFromHeaders,
   type BrowserOutcome,
   type OverviewInput,
 } from '@xray/analyzers';
-import { guardedFetch, SMALL_BODY_CAP, tlsInfo, type NetContext } from '@xray/netguard';
+import type { RuleSet } from '@xray/detect';
+import {
+  guardedFetch,
+  SMALL_BODY_CAP,
+  tlsInfo,
+  type DnsRecordReader,
+  type NetContext,
+} from '@xray/netguard';
 import {
   SCREENSHOT_NAMES,
   screenshotPath,
+  type CapturedDnsRecord,
   type FailReason,
   type ScanEvent,
   type ScanJob,
   type ScreenshotName,
+  type TechSection,
 } from '@xray/shared';
 import { toFailReason } from './failures.js';
 import type { RecordResult } from './record.js';
@@ -32,6 +45,8 @@ export interface ScanDeps {
   record?: (url: string, ctx: NetContext) => Promise<RecordResult>;
   /** Hands a screenshot to the API (through Redis; the worker has no object storage access). */
   storeScreenshot?: (scanId: string, name: ScreenshotName, image: Buffer) => Promise<void>;
+  /** Technology detection. Without it no Tech section is sent. */
+  tech?: { rules: RuleSet & { version: string; count: number }; dns: DnsRecordReader };
   now?: () => number;
   log?: { warn: (obj: object, msg: string) => void };
 }
@@ -139,6 +154,8 @@ async function pipeline(
         recordStage(job, target.url, ctx, deps),
       )
     : Promise.resolve<BrowserOutcome>({ state: 'failed', reason: 'browser_not_run' });
+  // DNS records for the Tech rules (mail and DNS providers), read while the page loads.
+  const dnsRecords = deps.tech ? readDns(deps.tech.dns, target.url) : Promise.resolve([]);
   const browser = await recording.finally(() => {
     browserDone = true;
   });
@@ -153,6 +170,24 @@ async function pipeline(
     // site served a bot challenge). The reason is inside the section (page.missingReason).
     const status = overview.page.missingReason === null ? 'ok' : 'partial';
     await emit({ type: 'section', section: 'overview', status, data: overview });
+    if (deps.tech) {
+      const tech = techSection(
+        q.input,
+        browser,
+        overview.blockedBySite !== null,
+        await dnsRecords,
+        deps.tech.rules,
+      );
+      await emit({
+        type: 'section',
+        section: 'tech',
+        status: tech.basis === 'page' ? 'ok' : 'partial',
+        data: tech,
+      });
+    }
+  }
+  if (!q.ok && deps.tech) {
+    await emit({ type: 'section', section: 'tech', status: 'failed', reason: q.reason });
   }
   await emit({ type: 'done', reportId: job.scanId, durationMs: now() - started });
 }
@@ -244,4 +279,51 @@ async function recordStage(
     capture: result.capture,
     screenshots: { desktop: paths.desktop, phone: paths.phone, missingReason },
   };
+}
+
+async function readDns(reader: DnsRecordReader, url: string): Promise<CapturedDnsRecord[]> {
+  const host = new URL(url).hostname;
+  const domain = siteOf(url) ?? host;
+  return reader.read(host, domain).catch(() => []);
+}
+
+/**
+ * Tech from the recorded page when there is one. When the browser failed, or the page it got
+ * was a bot challenge (whose scripts belong to the challenge vendor, not the site), only the
+ * quick check's headers and DNS are used, and the section says so.
+ */
+function techSection(
+  quick: Omit<OverviewInput, 'browser'>,
+  browser: BrowserOutcome,
+  blocked: boolean,
+  dns: CapturedDnsRecord[],
+  rules: RuleSet & { version: string; count: number },
+): TechSection {
+  if (browser.state === 'ok' && !blocked) {
+    return buildTech(snapshotFromCapture(browser.capture, dns), rules);
+  }
+  const headers: Record<string, string> = {};
+  const setCookieNames: string[] = [];
+  for (const [name, value] of Object.entries(quick.fetch.headers)) {
+    if (value === undefined) continue;
+    const lower = name.toLowerCase();
+    const values = Array.isArray(value) ? value : [value];
+    if (lower === 'set-cookie') {
+      for (const v of values) {
+        const n = v.split('=', 1)[0]?.trim();
+        if (n) setCookieNames.push(n);
+      }
+    } else {
+      headers[lower] = values.join(', ').slice(0, 300);
+    }
+  }
+  const missingReason = blocked
+    ? 'blocked_by_site'
+    : browser.state === 'failed'
+      ? browser.reason
+      : 'browser_not_run';
+  return buildTech(snapshotFromHeaders(quick.fetch.finalUrl, headers, setCookieNames, dns), rules, {
+    kind: 'headers_only',
+    missingReason,
+  });
 }

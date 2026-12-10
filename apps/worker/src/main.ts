@@ -1,6 +1,8 @@
+import { loadRuleDir } from '@xray/detect';
 import {
   assertNoRelaxedPolicyInProduction,
   createNetContext,
+  SystemDnsRecordReader,
   SystemResolver,
 } from '@xray/netguard';
 import {
@@ -33,6 +35,9 @@ const log = pino({ level: config.LOG_LEVEL });
 const redis = new Redis(config.REDIS_URL, { maxRetriesPerRequest: null });
 const resolver = new SystemResolver();
 const userAgent = scannerSuffix(config.SCANNER_DOMAIN);
+// Rules are read once at start; a bad rule stops the worker here instead of failing scans.
+const rules = loadRuleDir();
+const dnsReader = new SystemDnsRecordReader();
 
 // One browser for this process, shared by SCAN_CONCURRENCY scans on separate contexts.
 const pool = new BrowserPool({
@@ -73,7 +78,9 @@ const worker = new Worker(
           ctx,
           userAgentSuffix: userAgent,
           budgetMs: config.RECORD_BUDGET_MS,
+          probe: { paths: rules.probePaths, selectors: rules.probeSelectors },
         }),
+      tech: { rules, dns: dnsReader },
       // Screenshots wait in Redis until the API moves them to object storage.
       storeScreenshot: async (scanId, name, image) => {
         await redis.set(screenshotKey(scanId, name), image, 'EX', STREAM_TTL_SECONDS);
@@ -98,7 +105,10 @@ worker.on('failed', (bullJob, error) => {
 });
 worker.on('error', (error) => log.error({ err: error }, 'worker error'));
 
-log.info({ concurrency: config.SCAN_CONCURRENCY }, 'worker started');
+log.info(
+  { concurrency: config.SCAN_CONCURRENCY, rules: rules.count, rulesetVersion: rules.version },
+  'worker started',
+);
 
 const shutdown = async () => {
   await worker.close();

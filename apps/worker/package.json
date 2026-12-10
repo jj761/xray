@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@xray/analyzers": "workspace:*",
+    "@xray/detect": "workspace:*",
     "@xray/netguard": "workspace:*",
     "@xray/shared": "workspace:*",
     "bullmq": "^6.7.13",

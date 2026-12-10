@@ -1,4 +1,5 @@
-import { createNetContext } from '@xray/netguard';
+import { loadRules } from '@xray/detect';
+import { createNetContext, FakeDnsRecordReader } from '@xray/netguard';
 import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
 import { decodeEvent, type ScanEvent, type ScanJob } from '@xray/shared';
 import { sampleCapture } from '@xray/shared/testing';
@@ -403,5 +404,100 @@ describe('runScan: quick checks and the recording pass in parallel', () => {
       }),
     );
     expect((seen as { pinned: Map<string, string> }).pinned.get('site.example')).toBe('127.0.0.1');
+  });
+});
+
+describe('runScan: the Tech section', () => {
+  const rules = {
+    ...loadRules([
+      {
+        id: 'testserver',
+        name: 'TestServer',
+        category: 'server',
+        website: 'https://testserver.example',
+        signals: { headers: [{ name: 'server', value: '^testserver' }] },
+      },
+      {
+        id: 'react',
+        name: 'React',
+        category: 'js-framework',
+        website: 'https://react.dev',
+        signals: { jsGlobals: [{ path: 'React.version', version: 'value' }] },
+      },
+      {
+        id: 'gworkspace',
+        name: 'Google Workspace',
+        category: 'email',
+        website: 'https://workspace.google.com',
+        signals: { dns: [{ type: 'MX', pattern: 'google\\.com' }] },
+      },
+    ]),
+    version: 'v1',
+    count: 3,
+  };
+  const dns = new FakeDnsRecordReader({
+    'site.example': [{ type: 'MX', value: '1 aspmx.l.google.com.' }],
+  });
+  const tech = () =>
+    events.find(
+      (e): e is Extract<ScanEvent, { type: 'section' }> =>
+        e.type === 'section' && e.section === 'tech',
+    );
+  const ids = () =>
+    ((tech()?.data as { technologies: Array<{ id: string }> }).technologies ?? []).map((t) => t.id);
+
+  it('detects from the recorded page and DNS', async () => {
+    const capture = sampleCapture();
+    capture.document = { ...capture.document, headers: { server: 'testserver' } };
+    capture.probe = { globals: { 'React.version': '18.3.1' }, selectors: {} };
+    await runScan(
+      job(),
+      deps({
+        record: async () => ({
+          ok: true,
+          capture,
+          screenshots: { desktop: null, phone: null, missingReason: 'x' },
+        }),
+        tech: { rules, dns },
+      }),
+    );
+    expect(tech()).toMatchObject({
+      status: 'ok',
+      data: { basis: 'page', missingReason: null, rulesetVersion: 'v1' },
+    });
+    expect(ids().sort()).toEqual(['gworkspace', 'react', 'testserver']);
+    expect(events.at(-1)?.type).toBe('done');
+    for (const e of events) expect(decodeEvent(JSON.stringify(e))?.problem).toBeUndefined();
+  });
+
+  it('falls back to headers and DNS, marked partial, when the browser fails', async () => {
+    await runScan(
+      job(),
+      deps({ record: async () => ({ ok: false, reason: 'timeout' }), tech: { rules, dns } }),
+    );
+    expect(tech()).toMatchObject({
+      status: 'partial',
+      data: { basis: 'headers_only', missingReason: 'timeout' },
+    });
+    expect(ids().sort()).toEqual(['gworkspace', 'testserver']);
+  });
+
+  it('fails the Tech section with the reason when the page could not be fetched', async () => {
+    origin.setHandler((req, res) => {
+      if (req.url === '/robots.txt') {
+        res.writeHead(404);
+        res.end();
+        return;
+      }
+      req.socket.destroy();
+    });
+    await runScan(job(), deps({ tech: { rules, dns } }));
+    expect(tech()).toMatchObject({ status: 'failed' });
+    expect(tech()?.reason).toBeDefined();
+  });
+
+  it('sends no Tech section without rules', async () => {
+    await runScan(job(), deps());
+    expect(tech()).toBeUndefined();
   });
 });
