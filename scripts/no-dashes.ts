@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { checkText, isCheckedFile, type Violation } from './text-rules.js';
 
 // Tracked files plus untracked files that are not ignored. Local-only files are listed in
@@ -8,7 +8,8 @@ const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclud
   encoding: 'utf8',
 })
   .split('\n')
-  .filter((f) => f !== '' && isCheckedFile(f));
+  // A tracked file deleted in the working tree (not yet committed) has nothing to check.
+  .filter((f) => f !== '' && isCheckedFile(f) && existsSync(f));
 
 const violations: Violation[] = [];
 for (const file of files) {

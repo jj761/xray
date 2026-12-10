@@ -139,6 +139,18 @@ describe('recycling', () => {
   });
 });
 
+describe('recycling counts scans, not loads', () => {
+  it('counts a recording (desktop and phone load) as one scan', async () => {
+    const pool = newPool({ maxScansPerBrowser: 2 });
+    const first = await pool.browserPid();
+    remember(pool);
+    expect((await record(pool, '/fine')).ok).toBe(true);
+    // Two loads so far, one scan: the browser is still the first one.
+    expect(pool.stats()).toMatchObject({ launches: 1, generations: 1 });
+    expect(await pool.browserPid()).toBe(first);
+  });
+});
+
 describe('watchdog', () => {
   it('closes a context no scan owns, on the second sweep that sees it, and counts it', async () => {
     let reported = 0;

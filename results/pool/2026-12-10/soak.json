@@ -1,0 +1,363 @@
+{
+  "summary": {
+    "scans": 50,
+    "failures": 0,
+    "peakTreeRssMb": 350.3,
+    "avgTreeRssMbFirst10": 340.9,
+    "avgTreeRssMbLast10": 348.2,
+    "medianScanMs": 1627,
+    "recycleLimit": 50
+  },
+  "rows": [
+    {
+      "scan": 1,
+      "ok": true,
+      "ms": 2349,
+      "treeRssMb": 336.3,
+      "processes": 6
+    },
+    {
+      "scan": 2,
+      "ok": true,
+      "ms": 1968,
+      "treeRssMb": 340.9,
+      "processes": 7
+    },
+    {
+      "scan": 3,
+      "ok": true,
+      "ms": 2143,
+      "treeRssMb": 341.3,
+      "processes": 7
+    },
+    {
+      "scan": 4,
+      "ok": true,
+      "ms": 1856,
+      "treeRssMb": 341.9,
+      "processes": 7
+    },
+    {
+      "scan": 5,
+      "ok": true,
+      "ms": 1711,
+      "treeRssMb": 341.7,
+      "processes": 7
+    },
+    {
+      "scan": 6,
+      "ok": true,
+      "ms": 1825,
+      "treeRssMb": 341.9,
+      "processes": 7
+    },
+    {
+      "scan": 7,
+      "ok": true,
+      "ms": 2065,
+      "treeRssMb": 338,
+      "processes": 7
+    },
+    {
+      "scan": 8,
+      "ok": true,
+      "ms": 2083,
+      "treeRssMb": 342.5,
+      "processes": 7
+    },
+    {
+      "scan": 9,
+      "ok": true,
+      "ms": 2271,
+      "treeRssMb": 342.1,
+      "processes": 7
+    },
+    {
+      "scan": 10,
+      "ok": true,
+      "ms": 1650,
+      "treeRssMb": 342.2,
+      "processes": 7
+    },
+    {
+      "scan": 11,
+      "ok": true,
+      "ms": 1579,
+      "treeRssMb": 343.1,
+      "processes": 7
+    },
+    {
+      "scan": 12,
+      "ok": true,
+      "ms": 1729,
+      "treeRssMb": 343.6,
+      "processes": 7
+    },
+    {
+      "scan": 13,
+      "ok": true,
+      "ms": 1910,
+      "treeRssMb": 343.9,
+      "processes": 7
+    },
+    {
+      "scan": 14,
+      "ok": true,
+      "ms": 1610,
+      "treeRssMb": 342.8,
+      "processes": 7
+    },
+    {
+      "scan": 15,
+      "ok": true,
+      "ms": 1525,
+      "treeRssMb": 344.4,
+      "processes": 7
+    },
+    {
+      "scan": 16,
+      "ok": true,
+      "ms": 1587,
+      "treeRssMb": 344.2,
+      "processes": 7
+    },
+    {
+      "scan": 17,
+      "ok": true,
+      "ms": 3214,
+      "treeRssMb": 344.6,
+      "processes": 7
+    },
+    {
+      "scan": 18,
+      "ok": true,
+      "ms": 2342,
+      "treeRssMb": 344.5,
+      "processes": 7
+    },
+    {
+      "scan": 19,
+      "ok": true,
+      "ms": 1873,
+      "treeRssMb": 344.7,
+      "processes": 7
+    },
+    {
+      "scan": 20,
+      "ok": true,
+      "ms": 1890,
+      "treeRssMb": 344.7,
+      "processes": 7
+    },
+    {
+      "scan": 21,
+      "ok": true,
+      "ms": 3508,
+      "treeRssMb": 342.8,
+      "processes": 7
+    },
+    {
+      "scan": 22,
+      "ok": true,
+      "ms": 2381,
+      "treeRssMb": 346.1,
+      "processes": 7
+    },
+    {
+      "scan": 23,
+      "ok": true,
+      "ms": 2386,
+      "treeRssMb": 345.4,
+      "processes": 7
+    },
+    {
+      "scan": 24,
+      "ok": true,
+      "ms": 2304,
+      "treeRssMb": 346.3,
+      "processes": 7
+    },
+    {
+      "scan": 25,
+      "ok": true,
+      "ms": 1922,
+      "treeRssMb": 346.3,
+      "processes": 7
+    },
+    {
+      "scan": 26,
+      "ok": true,
+      "ms": 1771,
+      "treeRssMb": 346.5,
+      "processes": 7
+    },
+    {
+      "scan": 27,
+      "ok": true,
+      "ms": 1727,
+      "treeRssMb": 346.5,
+      "processes": 7
+    },
+    {
+      "scan": 28,
+      "ok": true,
+      "ms": 1589,
+      "treeRssMb": 346.3,
+      "processes": 7
+    },
+    {
+      "scan": 29,
+      "ok": true,
+      "ms": 1573,
+      "treeRssMb": 346.6,
+      "processes": 7
+    },
+    {
+      "scan": 30,
+      "ok": true,
+      "ms": 1627,
+      "treeRssMb": 344.3,
+      "processes": 7
+    },
+    {
+      "scan": 31,
+      "ok": true,
+      "ms": 1472,
+      "treeRssMb": 346.7,
+      "processes": 7
+    },
+    {
+      "scan": 32,
+      "ok": true,
+      "ms": 1466,
+      "treeRssMb": 345.8,
+      "processes": 7
+    },
+    {
+      "scan": 33,
+      "ok": true,
+      "ms": 1485,
+      "treeRssMb": 346.1,
+      "processes": 7
+    },
+    {
+      "scan": 34,
+      "ok": true,
+      "ms": 1476,
+      "treeRssMb": 346.6,
+      "processes": 7
+    },
+    {
+      "scan": 35,
+      "ok": true,
+      "ms": 1502,
+      "treeRssMb": 346.3,
+      "processes": 7
+    },
+    {
+      "scan": 36,
+      "ok": true,
+      "ms": 1560,
+      "treeRssMb": 346.3,
+      "processes": 7
+    },
+    {
+      "scan": 37,
+      "ok": true,
+      "ms": 1667,
+      "treeRssMb": 346.3,
+      "processes": 7
+    },
+    {
+      "scan": 38,
+      "ok": true,
+      "ms": 1456,
+      "treeRssMb": 345.7,
+      "processes": 7
+    },
+    {
+      "scan": 39,
+      "ok": true,
+      "ms": 1532,
+      "treeRssMb": 346,
+      "processes": 7
+    },
+    {
+      "scan": 40,
+      "ok": true,
+      "ms": 1503,
+      "treeRssMb": 349.1,
+      "processes": 7
+    },
+    {
+      "scan": 41,
+      "ok": true,
+      "ms": 1510,
+      "treeRssMb": 345.8,
+      "processes": 7
+    },
+    {
+      "scan": 42,
+      "ok": true,
+      "ms": 1462,
+      "treeRssMb": 347,
+      "processes": 7
+    },
+    {
+      "scan": 43,
+      "ok": true,
+      "ms": 1503,
+      "treeRssMb": 346.4,
+      "processes": 7
+    },
+    {
+      "scan": 44,
+      "ok": true,
+      "ms": 1468,
+      "treeRssMb": 348.6,
+      "processes": 7
+    },
+    {
+      "scan": 45,
+      "ok": true,
+      "ms": 1586,
+      "treeRssMb": 348.4,
+      "processes": 7
+    },
+    {
+      "scan": 46,
+      "ok": true,
+      "ms": 1483,
+      "treeRssMb": 350.3,
+      "processes": 7
+    },
+    {
+      "scan": 47,
+      "ok": true,
+      "ms": 1476,
+      "treeRssMb": 348.8,
+      "processes": 7
+    },
+    {
+      "scan": 48,
+      "ok": true,
+      "ms": 1415,
+      "treeRssMb": 348.5,
+      "processes": 7
+    },
+    {
+      "scan": 49,
+      "ok": true,
+      "ms": 1432,
+      "treeRssMb": 348.8,
+      "processes": 7
+    },
+    {
+      "scan": 50,
+      "ok": true,
+      "ms": 1479,
+      "treeRssMb": 0,
+      "processes": 0
+    }
+  ]
+}

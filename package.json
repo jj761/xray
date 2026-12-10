@@ -22,7 +22,8 @@
     "dev:api": "tsx watch apps/api/src/main.ts",
     "dev:worker": "tsx watch apps/worker/src/main.ts",
     "test:browser": "vitest run --config vitest.browser.config.ts",
-    "test:browser:docker": "docker compose -f infra/docker-compose.yml --profile test run --rm --build worker-test"
+    "test:browser:docker": "docker compose -f infra/docker-compose.yml --profile test run --rm --build worker-test",
+    "test:browser:soak": "docker compose -f infra/docker-compose.yml --profile test run --rm --build -e XRAY_SOAK=1 worker-test"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

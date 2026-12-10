@@ -141,7 +141,8 @@ export class BrowserPool {
   }
 
   /**
-   * Runs fn on a fresh context with a time budget. When the budget runs out, the context is
+   * Runs fn on a fresh context with a time budget (one scan, or with sameScan a further load
+   * of the scan that ran before). When the budget runs out, the context is
    * closed (which makes every pending call in fn fail) and the outcome is `timeout`. If the
    * browser dies during fn, the outcome is `crashed`. The context is always closed afterwards.
    */
@@ -149,10 +150,13 @@ export class BrowserPool {
     contextOptions: BrowserContextOptions,
     budgetMs: number,
     fn: (context: BrowserContext, userAgent: string) => Promise<T>,
+    options: { sameScan?: boolean; moreLoads?: boolean } = {},
   ): Promise<RunOutcome<T>> {
     if (this.closed) throw new Error('browser pool is closed');
     const gen = await this.generation();
-    gen.scans++;
+    // The recycle limit counts scans. A scan's second load (the phone screenshot) passes
+    // sameScan so one scan is counted once.
+    if (!options.sameScan) gen.scans++;
     let context: BrowserContext;
     try {
       context = await gen.browser.newContext(contextOptions);
@@ -194,7 +198,9 @@ export class BrowserPool {
     if (!outcome.ok && outcome.reason === 'crashed') this.retire(gen, !gen.browser.isConnected());
 
     await this.closeContext(gen, context);
-    await this.afterScan(gen);
+    // With moreLoads the scan is not over (its phone load comes next), so the browser must not
+    // be recycled under it yet; the next load or the next scan checks the limit again.
+    await this.afterScan(gen, options.moreLoads === true);
     return outcome;
   }
 
@@ -222,8 +228,10 @@ export class BrowserPool {
     }
   }
 
-  private async afterScan(gen: Generation): Promise<void> {
-    if (gen.scans >= this.maxScans || gen.rssBytes > this.maxRss) this.retire(gen);
+  private async afterScan(gen: Generation, scanContinues = false): Promise<void> {
+    if (!scanContinues && (gen.scans >= this.maxScans || gen.rssBytes > this.maxRss)) {
+      this.retire(gen);
+    }
     if (gen.retiring && gen.active.size === 0) await this.kill(gen);
   }
 

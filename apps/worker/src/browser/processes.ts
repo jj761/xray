@@ -34,9 +34,13 @@ export function listProcesses(): ProcInfo[] {
   return out;
 }
 
-/** The root and all of its descendants. Without /proc, only the root. */
+/**
+ * The root and all of its descendants that are still running; empty when the root has exited.
+ * Without /proc, only the root.
+ */
 export function processTree(rootPid: number, all: ProcInfo[] = listProcesses()): number[] {
   if (!HAS_PROC) return [rootPid];
+  if (!all.some((p) => p.pid === rootPid)) return [];
   const children = new Map<number, number[]>();
   for (const p of all) children.set(p.ppid, [...(children.get(p.ppid) ?? []), p.pid]);
   const tree: number[] = [];

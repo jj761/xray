@@ -537,6 +537,7 @@ export async function recordPage(url: string, options: RecordOptions): Promise<R
           },
         } as const;
       },
+      { moreLoads: true },
     );
 
     if (!desktop.ok)
@@ -565,6 +566,7 @@ export async function recordPage(url: string, options: RecordOptions): Promise<R
           const cdp = await context.newCDPSession(page);
           return screenshotWebp(cdp, 390, 844);
         },
+        { sameScan: true },
       );
       if (phone.ok) phoneShot = phone.value;
       else phoneMissing = phone.reason === 'timeout' ? 'timeout' : 'phone_load_failed';
