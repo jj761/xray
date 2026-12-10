@@ -89,12 +89,15 @@ const SIGNATURES: Signature[] = [
   {
     vendor: 'Akamai',
     match: (i, text) => {
+      // Akamai's edge says who it is in the server header, or only in akamai-* headers (seen on
+      // denial pages that carry no server header at all).
       const server = header(i.headers, 'server') ?? '';
-      if (!/akamai/i.test(server)) return undefined;
+      const akamaiHeader = Object.keys(i.headers).some((k) => /^(x-)?akamai-/i.test(k));
+      if (!/akamai/i.test(server) && !akamaiHeader) return undefined;
       if (/access denied/i.test(text) && /reference\s*(&#32;)?\s*(#|&#35;)/i.test(text)) {
         return 'Akamai access denied page';
       }
-      if (/errors\.edgesuite\.net/i.test(text)) return 'Akamai error reference';
+      if (/errors(\.|&#46;)edgesuite(\.|&#46;)net/i.test(text)) return 'Akamai error reference';
       return undefined;
     },
   },

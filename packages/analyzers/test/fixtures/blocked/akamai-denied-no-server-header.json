@@ -1,0 +1,11 @@
+{
+  "status": 403,
+  "headers": {
+    "content-type": "text/html",
+    "akamai-grn": "0.1a2b3c4d.1700000000.abcdef12",
+    "cache-control": "max-age=0"
+  },
+  "cookieNames": [],
+  "text": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;example-shop&#46;com&#47;\" on this server.<P>\nReference&#32;&#35;18&#46;0a0b0c0d&#46;1700000000&#46;11223344\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;0a0b0c0d&#46;1700000000&#46;11223344</P>\n</BODY>\n</HTML>\n",
+  "expect": "Akamai"
+}
