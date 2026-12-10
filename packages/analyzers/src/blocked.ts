@@ -21,6 +21,7 @@ export interface BlockVerdict {
 }
 
 const CHALLENGE_STATUSES = new Set([403, 429, 503]);
+const AWS_WAF_STATUSES = new Set([202, 405]);
 const TEXT_LIMIT = 16 * 1024;
 
 const header = (h: BlockInput['headers'], name: string): string | undefined => {
@@ -105,6 +106,14 @@ const SIGNATURES: Signature[] = [
 
 /** Returns the vendor and evidence when the response is a bot challenge, otherwise null. */
 export function detectBlockedBySite(input: BlockInput): BlockVerdict | null {
+  // AWS WAF answers its silent challenge with 202 and its CAPTCHA with 405, and says so in a
+  // header of its own, so those two statuses count only with that header.
+  if (AWS_WAF_STATUSES.has(input.status)) {
+    const action = header(input.headers, 'x-amzn-waf-action');
+    return action !== undefined && /^(challenge|captcha)$/i.test(action.trim())
+      ? { vendor: 'AWS WAF', evidence: `${input.status}, header x-amzn-waf-action: ${action}` }
+      : null;
+  }
   if (!CHALLENGE_STATUSES.has(input.status)) return null;
   const text = input.text.slice(0, TEXT_LIMIT);
   for (const sig of SIGNATURES) {

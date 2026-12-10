@@ -1,0 +1,8 @@
+{
+  "expect": null,
+  "status": 202,
+  "headers": { "server": "CloudFront" },
+  "cookieNames": [],
+  "text": "<html><body>Accepted</body></html>",
+  "note": "202 without the AWS WAF header is an ordinary answer"
+}

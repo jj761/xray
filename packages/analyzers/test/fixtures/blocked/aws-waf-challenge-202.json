@@ -1,0 +1,12 @@
+{
+  "expect": "AWS WAF",
+  "status": 202,
+  "headers": {
+    "x-amzn-waf-action": "challenge",
+    "server": "CloudFront",
+    "x-cache": "Error from cloudfront"
+  },
+  "cookieNames": ["aws-waf-token"],
+  "text": "<html><head><script src=\"https://example.token.awswaf.com/challenge.js\"></script></head><body></body></html>",
+  "note": "AWS WAF silent challenge, seen during the detection benchmark capture"
+}

@@ -1,0 +1,8 @@
+{
+  "expect": "AWS WAF",
+  "status": 405,
+  "headers": { "x-amzn-waf-action": "captcha" },
+  "cookieNames": [],
+  "text": "",
+  "note": "AWS WAF answers its CAPTCHA with 405 and marks it with x-amzn-waf-action"
+}
