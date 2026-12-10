@@ -64,9 +64,9 @@ Not enough on its own:
 
 - A host listed in a `content-security-policy` header. CSP lists what may load, not what did.
 - `dns-prefetch` or `preconnect` links with no request to that host.
-- A TXT verification record (`google-site-verification`, `facebook-domain-verification`). It
-  proves an account exists, not that the site uses the service. SPF `include:` hosts count for
-  email sending services only.
+- An SPF `include:` host on its own counts only for a mail sending service (Amazon SES,
+  SendGrid, Mailchimp), never for the inbox provider, which comes from MX. (TXT verification
+  records are not stored at all: they prove an account exists, not that the site uses it.)
 - A generic file name on the site's own host (`/js/app.js`, `bundle.js`).
 - A cookie whose name is shared by many products (`session`, `token`).
 

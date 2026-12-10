@@ -62,16 +62,16 @@ matched without regard to case.
 
 ### Signal types
 
-| Type          | Fields                                                                             | Matches when                                                                                     |
-| ------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `headers`     | `name` (lowercase header name), `value` (regex, optional)                          | The main document's response has this header, and its value matches `value` when given.          |
-| `cookies`     | `name` (regex)                                                                     | A cookie name matches. Cookie values are never read.                                             |
-| `scriptSrc`   | `pattern` (regex)                                                                  | The URL of a `<script src>` matches, query and fragment removed.                                 |
-| `meta`        | `name` (lowercase `name`, `property` or `http-equiv`), `content` (regex, optional) | The page has that meta tag, and its content matches `content` when given.                        |
-| `jsGlobals`   | `path` (dotted path from `window`, at most 6 parts), `value` (regex, optional)     | The path exists after the page loads, and its value matches `value` when given.                  |
-| `selectors`   | `css` (a CSS selector)                                                             | At least one element of the final DOM matches.                                                   |
-| `requestUrls` | `pattern` (regex)                                                                  | Any request the page made matches, query and fragment removed.                                   |
-| `dns`         | `type` (`MX`, `TXT`, `CNAME` or `NS`), `pattern` (regex)                           | A DNS record of that type matches. TXT records of the form `name=token` are kept as `name` only. |
+| Type          | Fields                                                                             | Matches when                                                                                                                         |
+| ------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `headers`     | `name` (lowercase header name), `value` (regex, optional)                          | The main document's response has this header, and its value matches `value` when given.                                              |
+| `cookies`     | `name` (regex)                                                                     | A cookie name matches. Cookie values are never read.                                                                                 |
+| `scriptSrc`   | `pattern` (regex)                                                                  | The URL of a `<script src>` matches, query and fragment removed.                                                                     |
+| `meta`        | `name` (lowercase `name`, `property` or `http-equiv`), `content` (regex, optional) | The page has that meta tag, and its content matches `content` when given.                                                            |
+| `jsGlobals`   | `path` (dotted path from `window`, at most 6 parts), `value` (regex, optional)     | The path exists after the page loads, and its value matches `value` when given.                                                      |
+| `selectors`   | `css` (a CSS selector)                                                             | At least one element of the final DOM matches.                                                                                       |
+| `requestUrls` | `pattern` (regex)                                                                  | Any request the page made matches, query and fragment removed.                                                                       |
+| `dns`         | `type` (`MX`, `TXT`, `CNAME` or `NS`), `pattern` (regex)                           | A DNS record of that type matches. Of the TXT records only SPF (`v=spf1 ...`) is kept; verification records are not evidence of use. |
 
 Examples of each:
 

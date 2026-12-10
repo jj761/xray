@@ -17,20 +17,16 @@ const absolute = (src: string, base: string): string => {
 };
 
 /**
- * DNS records as the rules need them. A TXT record of the form name=token (domain verification
- * for some service) keeps only its name: the service is the signal, the token is not needed.
- * SPF records stay whole, since their include: hosts name the mail providers.
+ * DNS records as the rules need them. Of the TXT records only SPF is kept: its include: hosts
+ * name the services that send the site's mail. Domain verification records only prove that an
+ * account exists somewhere (and carry tokens), so they are not evidence of use and are dropped.
  */
 export function dnsForSnapshot(records: CapturedDnsRecord[]): SignalSnapshot['dns'] {
   const out: SignalSnapshot['dns'] = [];
   const seen = new Set<string>();
   for (const r of records) {
-    let value = r.value;
-    if (r.type === 'TXT' && !/^v=spf1\b/i.test(value)) {
-      const m = /^([\w.-]+?)[=:]/.exec(value);
-      if (!m) continue;
-      value = m[1]!.toLowerCase();
-    }
+    const value = r.value;
+    if (r.type === 'TXT' && !/^v=spf1\b/i.test(value)) continue;
     const key = `${r.type} ${value}`;
     if (seen.has(key)) continue;
     seen.add(key);

@@ -76,7 +76,7 @@ describe('snapshotFromCapture', () => {
 });
 
 describe('dnsForSnapshot', () => {
-  it('keeps SPF and MX whole, cuts verification tokens to the name, and drops other TXT', () => {
+  it('keeps MX and SPF, and drops every other TXT record', () => {
     expect(
       dnsForSnapshot([
         { type: 'MX', value: '1 aspmx.l.google.com.' },
@@ -89,8 +89,6 @@ describe('dnsForSnapshot', () => {
     ).toEqual([
       { type: 'MX', value: '1 aspmx.l.google.com.' },
       { type: 'TXT', value: 'v=spf1 include:_spf.google.com ~all' },
-      { type: 'TXT', value: 'google-site-verification' },
-      { type: 'TXT', value: 'ms' },
     ]);
   });
 });
