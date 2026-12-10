@@ -10,6 +10,9 @@ import type { SignalSnapshot } from '@xray/detect';
 //    denial page, whether or not the blocked-by-site check recognized the vendor.
 // 3. The blocked-by-site check runs again on the stored headers and cookie names, so fixtures
 //    captured before a new challenge signature was added are reclassified.
+// 4. A 200 page that made no request beyond its own document and loaded no script is excluded
+//    as empty_page. That is what an unrecognized bot wall served with 200 looks like, and labels
+//    from it would describe the wall, not the site.
 
 const CLIENT_ECHO =
   /^(akamai-request-bc|akamai-x-get-client-ip|x-akamai-edgescape|true-client-ip|x-client-ip|x-real-ip|x-forwarded-for|cf-connecting-ip|x-visitor-ip|x-geo[\w-]*|x-country[\w-]*|x-client-geo[\w-]*)$/i;
@@ -72,6 +75,20 @@ export function cleanFixture<F extends CleanableFixture>(f: F): F {
         extra: null,
       };
     }
+  }
+  if (
+    f.status === 'ok' &&
+    f.snapshot &&
+    f.snapshot.requestUrls.length <= 1 &&
+    f.snapshot.scriptSrcs.length === 0
+  ) {
+    return {
+      ...f,
+      status: 'empty_page',
+      detail: f.snapshot.headers['content-type'] ?? null,
+      snapshot: null,
+      extra: null,
+    };
   }
   return f.snapshot ? { ...f, snapshot: cleanSnapshot(f.snapshot) } : f;
 }

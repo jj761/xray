@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { checkRobots, detectBlockedBySite, siteOf, snapshotFromCapture } from '@xray/analyzers';
 import { stripQuery, type SignalSnapshot } from '@xray/detect';
@@ -22,6 +22,10 @@ import { BENCH_DIR, readSites } from './sites.js';
 //
 //   pnpm bench:capture    capture the sites that have no snapshot yet
 //
+// Options (give the command to the compose service, as below): --retry captures again the
+// sites whose capture failed on a timeout or connection error; --budget <ms> sets the
+// recording budget (default 25000, the worker's); --force captures again whatever is named.
+//
 // To capture again, or only some sites, give the command to the same service:
 //   docker compose -f infra/docker-compose.yml --profile bench run --rm --build
 //     bench-capture pnpm exec tsx bench/detect/capture.ts --force amazon-in github
@@ -30,6 +34,14 @@ import { BENCH_DIR, readSites } from './sites.js';
 // rules for XRayScanner obeyed, and the scanner User-Agent on every request.
 
 const FIXTURES = join(BENCH_DIR, 'fixtures');
+/** The worker's default recording budget (RECORD_BUDGET_MS). */
+const RECORD_BUDGET_MS = 25_000;
+/** Failures worth one more try: slow pages and connections, not refusals or blocks. */
+const RETRYABLE = new Set(['timeout', 'connect_error', 'unsafe_target', 'internal_error']);
+const retryable = (file: string): boolean => {
+  const f = JSON.parse(readFileSync(file, 'utf8')) as Fixture;
+  return f.status === 'failed' && RETRYABLE.has(f.detail ?? '');
+};
 const PAUSE_MS = 3000;
 const POLICY_URL = 'https://github.com/jj761/xray/blob/main/docs/scanner-policy.md';
 const USER_AGENT_SUFFIX = `XRayScanner/1.0 (+${POLICY_URL})`;
@@ -41,13 +53,15 @@ export const PROBE_LIST_VERSION = createHash('sha256')
   .slice(0, 12);
 
 export type CaptureStatus =
-  'ok' | 'blocked_by_site' | 'http_error' | 'robots_disallowed' | 'failed';
+  'ok' | 'empty_page' | 'blocked_by_site' | 'http_error' | 'robots_disallowed' | 'failed';
 
 export interface Fixture {
   id: string;
   url: string;
   capturedAt: string;
   probeListVersion: string;
+  /** Recording budget of this capture; absent means the default 25000. */
+  budgetMs?: number;
   status: CaptureStatus;
   /** Failure reason, or the bot challenge vendor. */
   detail: string | null;
@@ -75,6 +89,7 @@ async function captureOne(
   site: { id: string; url: string },
   pool: BrowserPool,
   dns: SystemDnsRecordReader,
+  budgetMs: number,
 ): Promise<Fixture> {
   const base: Omit<
     Fixture,
@@ -84,6 +99,7 @@ async function captureOne(
     url: site.url,
     capturedAt: new Date().toISOString(),
     probeListVersion: PROBE_LIST_VERSION,
+    ...(budgetMs !== RECORD_BUDGET_MS ? { budgetMs } : {}),
   };
   const empty = { finalUrl: null, documentStatus: null, snapshot: null, extra: null };
   const ctx = createNetContext({
@@ -106,7 +122,7 @@ async function captureOne(
         pool,
         ctx,
         userAgentSuffix: USER_AGENT_SUFFIX,
-        budgetMs: 25_000,
+        budgetMs,
         probe: { paths: PROBE_PATHS, selectors: PROBE_SELECTORS },
       }),
       dns.read(host, siteOf(site.url) ?? host).catch(() => []),
@@ -154,7 +170,10 @@ async function captureOne(
 async function main(): Promise<void> {
   const args = process.argv.slice(2).filter((a) => a !== '--');
   const force = args.includes('--force');
-  const only = new Set(args.filter((a) => !a.startsWith('--')));
+  const retry = args.includes('--retry');
+  const budgetAt = args.indexOf('--budget');
+  const budgetMs = budgetAt >= 0 ? Number(args[budgetAt + 1]) : RECORD_BUDGET_MS;
+  const only = new Set(args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--budget'));
   const sites = readSites().filter((s) => only.size === 0 || only.has(s.id));
   mkdirSync(FIXTURES, { recursive: true });
 
@@ -164,9 +183,9 @@ async function main(): Promise<void> {
   try {
     for (const [i, site] of sites.entries()) {
       const file = join(FIXTURES, `${site.id}.json`);
-      if (!force && existsSync(file)) continue;
+      if (existsSync(file) && !force && !(retry && retryable(file))) continue;
       const started = Date.now();
-      const fixture = cleanFixture(await captureOne(site, pool, dns));
+      const fixture = cleanFixture(await captureOne(site, pool, dns, budgetMs));
       writeFileSync(file, `${JSON.stringify(fixture, null, 2)}\n`);
       counts[fixture.status] = (counts[fixture.status] ?? 0) + 1;
       console.log(

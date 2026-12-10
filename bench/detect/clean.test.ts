@@ -14,6 +14,11 @@ const snapshot = (over: Partial<SignalSnapshot> = {}): SignalSnapshot => ({
   dns: [],
   ...over,
 });
+/** A page that loaded something, so it is not excluded as empty. */
+const loaded = {
+  scriptSrcs: ['https://site.example/app.js'],
+  requestUrls: ['https://site.example/', 'https://site.example/app.js'],
+};
 
 describe('cleanFixture', () => {
   it('drops headers that echo the visitor and redacts addresses elsewhere', () => {
@@ -23,6 +28,7 @@ describe('cleanFixture', () => {
       documentStatus: 200,
       extra: null,
       snapshot: snapshot({
+        ...loaded,
         headers: {
           'akamai-request-bc': '[a=203.0.113.9,n=XX__CITY]',
           'x-forwarded-for': '203.0.113.9',
@@ -59,6 +65,20 @@ describe('cleanFixture', () => {
       snapshot: snapshot({ headers: { 'x-amzn-waf-action': 'challenge' } }),
     });
     expect(f).toMatchObject({ status: 'blocked_by_site', detail: 'AWS WAF', snapshot: null });
+  });
+
+  it('excludes a page that loaded nothing beyond its own document', () => {
+    const f = cleanFixture({
+      status: 'ok',
+      detail: null,
+      documentStatus: 200,
+      extra: null,
+      snapshot: snapshot({
+        headers: { 'content-type': 'text/plain' },
+        requestUrls: ['https://site.example/'],
+      }),
+    });
+    expect(f).toMatchObject({ status: 'empty_page', detail: 'text/plain', snapshot: null });
   });
 
   it('leaves three part versions alone', () => {
