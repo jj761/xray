@@ -78,7 +78,50 @@ export const OverviewSectionSchema = z.object({
 });
 export type OverviewSection = z.infer<typeof OverviewSectionSchema>;
 
+/**
+ * Tech section (PLAN.md section 11.2). Every technology lists the signals that matched, so the
+ * report can show why we think it is there (honesty rule H4).
+ */
+export const TechSectionSchema = z.object({
+  technologies: z
+    .array(
+      z.object({
+        id: z.string().max(64),
+        name: z.string().max(80),
+        category: z.string().max(40),
+        website: z.string().max(200),
+        version: z.string().max(40).nullable(),
+        confidence: z.number().int().min(0).max(100),
+        evidence: z
+          .array(
+            z.object({
+              type: z.enum([
+                'header',
+                'cookie',
+                'scriptSrc',
+                'meta',
+                'jsGlobal',
+                'selector',
+                'requestUrl',
+                'dns',
+                'implied',
+              ]),
+              detail: z.string().max(200),
+            }),
+          )
+          .min(1)
+          .max(50),
+      }),
+    )
+    .max(300),
+  /** Version of the rules that produced this list (a hash of the rule files). */
+  rulesetVersion: z.string().max(40),
+  ruleCount: z.number().int().min(0),
+});
+export type TechSection = z.infer<typeof TechSectionSchema>;
+
 /** Data schema for every section that exists. Sections not listed here cannot carry data yet. */
 export const SECTION_DATA_SCHEMAS: Partial<Record<SectionName, z.ZodType>> = {
   overview: OverviewSectionSchema,
+  tech: TechSectionSchema,
 };

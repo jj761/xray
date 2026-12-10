@@ -14,6 +14,7 @@ import {
   type FailReason,
   type LoadMilestones,
   type RawCapture,
+  type TechProbe,
 } from '@xray/shared';
 import type {
   BrowserContext,
@@ -26,6 +27,7 @@ import { phoneUserAgent } from './browser/flags.js';
 import type { BrowserPool } from './browser/pool.js';
 import { installRouteGuard, type RouteGuardLog } from './browser/route-guard.js';
 import { READ_DOM_SOURCE } from './dom-probe.js';
+import { EMPTY_PROBE, probeExpression, sanitizeProbe, type ProbeRequest } from './tech-probe.js';
 
 // Stage C, the recording pass (PLAN.md section 7.2): one desktop load with full capture, then
 // a phone load for the phone screenshot. Both loads use one egress proxy built on the scan's
@@ -35,6 +37,8 @@ import { READ_DOM_SOURCE } from './dom-probe.js';
 export interface RecordOptions {
   pool: BrowserPool;
   ctx: NetContext;
+  /** JS global paths and selectors the detection rules need (PLAN.md section 11.3). */
+  probe?: ProbeRequest;
   /** Appended to the stock browser User-Agent. */
   userAgentSuffix: string;
   /** Total time for both loads. */
@@ -482,6 +486,20 @@ export async function recordPage(url: string, options: RecordOptions): Promise<R
         } catch {
           // A page that breaks DOM reading still gets a report, without DOM facts.
         }
+        let probe: TechProbe = EMPTY_PROBE;
+        if (
+          options.probe &&
+          (options.probe.paths.length > 0 || options.probe.selectors.length > 0)
+        ) {
+          try {
+            probe = sanitizeProbe(
+              await page.evaluate(probeExpression(options.probe)),
+              options.probe,
+            );
+          } catch {
+            // Same: no probe results, the rest of the report stands.
+          }
+        }
         const headersArray = await doc.headersArray().catch(() => []);
         const headers: Record<string, string> = {};
         const setCookieNames: string[] = [];
@@ -547,6 +565,7 @@ export async function recordPage(url: string, options: RecordOptions): Promise<R
             console: { errors, pageErrors },
             cookies,
             dom: domFacts,
+            probe,
           },
         } as const;
       },

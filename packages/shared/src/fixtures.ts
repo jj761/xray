@@ -70,6 +70,7 @@ export function sampleCapture(over: Partial<RawCapture> = {}): RawCapture {
     console: { errors: { count: 0, first: [] }, pageErrors: { count: 0, first: [] } },
     cookies: [],
     dom: { title: 'Example Domain', meta: [], scriptSrcs: [], links: [], inlineScripts: 0 },
+    probe: { globals: {}, selectors: {} },
     egress: {
       requests: 5,
       blocked: 1,

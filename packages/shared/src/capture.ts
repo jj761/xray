@@ -108,6 +108,22 @@ export interface EgressSummary {
   blockedInBrowser: number;
 }
 
+/**
+ * Result of the technology probe (PLAN.md section 11.3): which of the requested JS global paths
+ * exist, with the value when it is a string under 100 characters or a finite number (else
+ * null), and which requested CSS selectors match. Paths that do not exist are absent.
+ */
+export interface TechProbe {
+  globals: Record<string, string | number | null>;
+  selectors: Record<string, boolean>;
+}
+
+/** A DNS record of the scanned site, for detection rules (mail and DNS providers). */
+export interface CapturedDnsRecord {
+  type: 'MX' | 'TXT' | 'CNAME' | 'NS';
+  value: string;
+}
+
 export interface RawCapture {
   finalUrl: string;
   document: MainDocument;
@@ -119,6 +135,7 @@ export interface RawCapture {
   console: { errors: MessageLog; pageErrors: MessageLog };
   cookies: CapturedCookie[];
   dom: DomFacts;
+  probe: TechProbe;
   egress: EgressSummary;
 }
 
@@ -135,4 +152,7 @@ export const CAPTURE_LIMITS = {
   links: 200,
   textSnippetChars: 16_384,
   coverageEntries: 200,
+  probePaths: 1000,
+  probeSelectors: 500,
+  probeValueChars: 100,
 } as const;

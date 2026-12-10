@@ -36,3 +36,46 @@ export const READ_DOM_SOURCE = `(limits) => {
     html: s(document.documentElement ? document.documentElement.outerHTML : '', limits.textSnippetChars),
   };
 }`;
+
+/**
+ * The technology probe (PLAN.md section 11.3). For each dotted path it walks from window with
+ * plain property access inside try/catch, and keeps the value only when it is a short string
+ * or a finite number. It never calls a function and never serializes an object. A getter the
+ * page defined does run during the walk; that is the page's own code in its own sandbox, and
+ * whatever it returns is type checked again in the worker (sanitizeProbe).
+ */
+export const TECH_PROBE_SOURCE = `(input) => {
+  const globals = {};
+  for (const path of input.paths) {
+    try {
+      let value = window;
+      let found = true;
+      for (const key of path.split('.')) {
+        if (value === null || (typeof value !== 'object' && typeof value !== 'function')) {
+          found = false;
+          break;
+        }
+        if (!(key in value)) {
+          found = false;
+          break;
+        }
+        value = value[key];
+      }
+      if (!found || value === undefined) continue;
+      if (typeof value === 'string' && value.length < input.maxChars) globals[path] = value;
+      else if (typeof value === 'number' && Number.isFinite(value)) globals[path] = value;
+      else globals[path] = null;
+    } catch {
+      // A getter that throws: treated as not found.
+    }
+  }
+  const selectors = {};
+  for (const css of input.selectors) {
+    try {
+      selectors[css] = document.querySelector(css) !== null;
+    } catch {
+      selectors[css] = false;
+    }
+  }
+  return { globals, selectors };
+}`;

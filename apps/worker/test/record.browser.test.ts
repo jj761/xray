@@ -15,7 +15,15 @@ const PAGE = `<!doctype html>
 <link rel="icon" href="/favicon.ico">
 <script src="/app.js"></script>
 <script>console.error('inline error'); setTimeout(() => { throw new Error('late failure'); }, 0);</script>
-</head><body><h1>Hi</h1><img src="/img.png"></body></html>`;
+<script>
+  // Things for the technology probe, some of them hostile.
+  window.Lib = { version: '2.5.0', long: 'x'.repeat(500), count: 7, nested: { deep: true } };
+  window.called = 0;
+  window.Fn = function () { window.called++; return 'ran'; };
+  Object.defineProperty(window, 'Trap', { get() { throw new Error('getter trap'); } });
+  window.Prox = new Proxy({}, { has() { throw new Error('proxy trap'); } });
+</script>
+</head><body><h1>Hi</h1><div id="app-root"></div><img src="/img.png"></body></html>`;
 
 const PNG = Buffer.from(
   'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==',
@@ -67,6 +75,24 @@ beforeAll(async () => {
     userAgentSuffix: SUFFIX,
     budgetMs: 25_000,
     idleCapMs: 3000,
+    probe: {
+      paths: [
+        'Lib.version',
+        'Lib.long',
+        'Lib.count',
+        'Lib.nested',
+        'Fn',
+        'Fn.name',
+        'Trap',
+        'Trap.x',
+        'Prox.a',
+        'Missing',
+        'Lib.missing.deep',
+        // Read last: still 0 proves the probe did not call Fn.
+        'called',
+      ],
+      selectors: ['#app-root', '.nothing', 'a[', 'h1'],
+    },
   });
 });
 
@@ -132,7 +158,8 @@ describe('recording pass', () => {
       ]),
     );
     expect(capture.dom.scriptSrcs).toEqual(['/app.js']);
-    expect(capture.dom.inlineScripts).toBe(1);
+    // The console script and the probe fixtures.
+    expect(capture.dom.inlineScripts).toBe(2);
     expect(capture.dom.links.map((l) => l.rel)).toEqual(['stylesheet', 'icon']);
     expect(capture.document.textSnippet).toContain('<title>Recorded page</title>');
   });
@@ -177,6 +204,25 @@ describe('recording pass', () => {
     expect(egress.requests).toBeGreaterThan(0);
     expect(egress.blocked).toBe(0);
     expect(egress.blockedInBrowser).toBe(0);
+  });
+
+  it('runs the technology probe without calling page functions, even on a hostile page', async () => {
+    const { probe } = ok().capture;
+    expect(probe.globals).toEqual({
+      'Lib.version': '2.5.0',
+      'Lib.long': null,
+      'Lib.count': 7,
+      'Lib.nested': null,
+      Fn: null,
+      'Fn.name': '',
+      called: 0,
+    });
+    expect(probe.selectors).toEqual({
+      '#app-root': true,
+      '.nothing': false,
+      'a[': false,
+      h1: true,
+    });
   });
 
   it('closed every context', () => {

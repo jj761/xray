@@ -1,0 +1,63 @@
+import { Resolver as DnsResolver } from 'node:dns/promises';
+
+// DNS records of the scanned site (MX, TXT, NS for the registrable domain; CNAME for the host),
+// used by detection rules for mail and DNS providers. These are questions to DNS servers about
+// the site, never a connection to the site, so they need no address policy. Answers are data
+// from the site's owner and are capped like everything else we store.
+
+export type DnsRecordType = 'MX' | 'TXT' | 'CNAME' | 'NS';
+
+export interface DnsRecordValue {
+  type: DnsRecordType;
+  value: string;
+}
+
+export interface DnsRecordReader {
+  /** Records for the page's host and its registrable domain. Never throws. */
+  read(host: string, domain: string): Promise<DnsRecordValue[]>;
+}
+
+export const DNS_RECORD_LIMITS = { perType: 20, valueChars: 300 } as const;
+
+const clip = (v: string) => v.slice(0, DNS_RECORD_LIMITS.valueChars);
+
+export class SystemDnsRecordReader implements DnsRecordReader {
+  private readonly dns: DnsResolver;
+
+  constructor(options: { servers?: string[]; timeoutMs?: number } = {}) {
+    this.dns = new DnsResolver({ timeout: options.timeoutMs ?? 2000, tries: 1 });
+    if (options.servers) this.dns.setServers(options.servers);
+  }
+
+  async read(host: string, domain: string): Promise<DnsRecordValue[]> {
+    // A missing record type is normal (no MX, no CNAME), so every failure is just "none".
+    const none = () => [] as never[];
+    const [mx, txt, ns, cname] = await Promise.all([
+      this.dns.resolveMx(domain).catch(none),
+      this.dns.resolveTxt(domain).catch(none),
+      this.dns.resolveNs(domain).catch(none),
+      host === domain ? Promise.resolve([] as string[]) : this.dns.resolveCname(host).catch(none),
+    ]);
+    const take = <T>(list: T[]) => list.slice(0, DNS_RECORD_LIMITS.perType);
+    return [
+      ...take([...mx].sort((a, b) => a.priority - b.priority)).map((r) => ({
+        type: 'MX' as const,
+        value: clip(`${r.priority} ${r.exchange}`),
+      })),
+      ...take(txt).map((chunks) => ({ type: 'TXT' as const, value: clip(chunks.join('')) })),
+      ...take(ns).map((v) => ({ type: 'NS' as const, value: clip(v) })),
+      ...take(cname).map((v) => ({ type: 'CNAME' as const, value: clip(v) })),
+    ];
+  }
+}
+
+/** For tests: fixed answers per name. */
+export class FakeDnsRecordReader implements DnsRecordReader {
+  constructor(private readonly records: Record<string, DnsRecordValue[]>) {}
+  async read(host: string, domain: string): Promise<DnsRecordValue[]> {
+    return [
+      ...(this.records[domain] ?? []),
+      ...(host === domain ? [] : (this.records[host] ?? [])),
+    ];
+  }
+}
