@@ -50,6 +50,17 @@ describe('cleanFixture', () => {
     expect(f).toMatchObject({ status: 'http_error', detail: '403', snapshot: null, extra: null });
   });
 
+  it('reclassifies a challenge the stored headers show', () => {
+    const f = cleanFixture({
+      status: 'ok',
+      detail: null,
+      documentStatus: 202,
+      extra: null,
+      snapshot: snapshot({ headers: { 'x-amzn-waf-action': 'challenge' } }),
+    });
+    expect(f).toMatchObject({ status: 'blocked_by_site', detail: 'AWS WAF', snapshot: null });
+  });
+
   it('leaves three part versions alone', () => {
     expect(redactAddresses('PHP/8.2.12')).toBe('PHP/8.2.12');
   });
