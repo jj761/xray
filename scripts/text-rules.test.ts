@@ -30,5 +30,6 @@ describe('text rules', () => {
     expect(isCheckedFile('pnpm-lock.yaml')).toBe(false);
     expect(isCheckedFile('src/a.ts')).toBe(true);
     expect(isCheckedFile('logo.png')).toBe(false);
+    expect(isCheckedFile('bench/detect/fixtures/site.json')).toBe(false);
   });
 });
