@@ -49,6 +49,25 @@ services:
     profiles: ['worker']
     init: true
     ipc: host
+    # Production CPU split (PLAN.md section 9.1): scans on cores 0 and 1, Lighthouse on 2 and 3.
+    cpuset: '0,1'
+    security_opt:
+      - seccomp=./seccomp/chrome.json
+    depends_on:
+      redis: { condition: service_healthy }
+
+  # Lighthouse runs, one at a time, on their own cores so they do not slow the scans or each
+  # other (PLAN.md section 9.1).
+  lighthouse-worker:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+      target: runtime
+    command: ['pnpm', 'exec', 'tsx', 'src/lighthouse-main.ts']
+    profiles: ['worker']
+    init: true
+    ipc: host
+    cpuset: '2,3'
     security_opt:
       - seccomp=./seccomp/chrome.json
     depends_on:

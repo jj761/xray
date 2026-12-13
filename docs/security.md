@@ -48,7 +48,7 @@ Only `packages/netguard` may open outbound connections. An ESLint rule bans `nod
 | D10 | The test policy cannot exist in production                                                         | `context.ts`                          | done            | `packages/netguard/test/ssrf.test.ts > SSRF: production refuses the test policy`                                                                     |
 | D11 | Chrome runs sandboxed as a non root user under a seccomp profile                                   | `apps/worker/Dockerfile`              | done (M0 check) | `pnpm worker:chrome` prints the sandbox status                                                                                                       |
 | D12 | Browser requests through the proxy, interception as a second layer, service workers off            | `record.ts`, `browser/route-guard.ts` | done            | `apps/worker/test/browser-egress.browser.test.ts > SSRF: browser egress`                                                                             |
-| D13 | Lighthouse through the proxy, no Node side network calls                                           | worker                                | planned M5      | `apps/worker/test/browser-egress.test.ts > SSRF: lighthouse egress`                                                                                  |
+| D13 | Lighthouse through the proxy, no Node side network calls                                           | `apps/worker/src/lighthouse/`         | code done       | `apps/worker/test/browser-egress.test.ts > SSRF: lighthouse egress`                                                                                  |
 | D14 | Worker network isolation and host firewall rules                                                   | infra                                 | planned M9      | production verification in `results/prod-check/`                                                                                                     |
 | D15 | Every scan ends within its budget and leaves no browser context or Chrome process behind (rule S2) | `browser/pool.ts`                     | done            | `apps/worker/test/pool.browser.test.ts > hang`, `apps/worker/test/pool.browser.test.ts > crash`, `apps/worker/test/pool.browser.test.ts > cleanup`   |
 | D16 | Watchdog closes orphaned contexts and kills leftover processes of its own launches only            | `browser/pool.ts`                     | done            | `apps/worker/test/pool.browser.test.ts > watchdog`                                                                                                   |
@@ -80,6 +80,30 @@ proxy Chrome sends hostnames to the proxy, which makes the proxy the single plac
 resolved and checked. Chrome also skips proxies for localhost unless told otherwise, so the
 launch flags include `--proxy-bypass-list=<-loopback>`. A browser test (M3) proves this instead
 of assuming it.
+
+**Lighthouse.** Lighthouse drives its own Chrome, launched per run with this run's egress
+proxy and the same network flags as the recording pass, so every page request goes through the
+proxy. Lighthouse itself runs in Node, so the installed version (13.8.0) was read for network
+calls made from Node rather than from Chrome:
+
+- Resource fetches (robots.txt, source maps, `llms.txt`) use the DevTools protocol
+  (`Network.loadNetworkResource`), which runs in Chrome and so uses its proxy. Lighthouse
+  switches to Node's `fetch` only when `global.isLightrider` is set, which is Google's hosted
+  runner. The worker refuses to run with it set.
+- Error reports go to Sentry from Node only when `enableErrorReporting` is on. The worker turns
+  it off explicitly.
+- `chrome-launcher` and Lighthouse's DevTools client connect to Chrome's debugging port on
+  loopback. That is the run's own Chrome, not the scanned site.
+- No other runtime dependency of Lighthouse opens connections from Node; the library detector's
+  `fetch` runs inside the page.
+
+Only the performance category runs. The code reading covers the version installed; the run of
+the hostile page with the worker's own network closed except Redis and the proxy (D13) checks
+it in practice, and repeats with every Lighthouse upgrade.
+
+**Chrome UX Report.** Real-user data comes from Google's API. The request goes through
+`guardedFetch` like every other outbound request, as a POST that never follows redirects, and
+the API key travels in a header rather than in the URL.
 
 ## Decisions and limits
 

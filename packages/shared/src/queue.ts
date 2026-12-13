@@ -38,3 +38,57 @@ export const ORPHANS_KEY = 'metrics:worker_orphans_total';
 
 /** Recent scan durations (milliseconds), newest first, used to estimate Retry-After. */
 export const DURATIONS_KEY = 'stats:durations';
+
+/** Lighthouse runs have their own queue and worker, one run at a time (PLAN.md section 9.1). */
+export const LIGHTHOUSE_QUEUE = 'lighthouse';
+
+export const LighthouseJobSchema = z.object({
+  scanId: z.string(),
+  /** Final URL of the recording pass, already checked by URL intake and the egress rules. */
+  url: z.string(),
+});
+export type LighthouseJob = z.infer<typeof LighthouseJobSchema>;
+
+/** Why a Lighthouse run produced no score. */
+export const LIGHTHOUSE_FAILURES = [
+  'timeout',
+  'chrome_failed',
+  'page_failed',
+  'internal_error',
+] as const;
+
+/** One Lighthouse run as the worker returns it: only what the Speed section uses. */
+export const LighthouseRunSchema = z.discriminatedUnion('ok', [
+  z.object({
+    ok: z.literal(true),
+    /** Performance score, 0 to 100. */
+    score: z.number().min(0).max(100),
+    metrics: z.object({
+      fcpMs: z.number().nonnegative().nullable(),
+      lcpMs: z.number().nonnegative().nullable(),
+      tbtMs: z.number().nonnegative().nullable(),
+      cls: z.number().nonnegative().nullable(),
+      speedIndexMs: z.number().nonnegative().nullable(),
+    }),
+    opportunities: z
+      .array(
+        z.object({
+          id: z.string().max(60),
+          title: z.string().max(120),
+          savingsMs: z.number().nonnegative().nullable(),
+          savingsBytes: z.number().int().nonnegative().nullable(),
+        }),
+      )
+      .max(20),
+    durationMs: z.number().nonnegative(),
+    lighthouseVersion: z.string().max(20),
+  }),
+  z.object({
+    ok: z.literal(false),
+    reason: z.enum(LIGHTHOUSE_FAILURES),
+    /** Lighthouse's error code or a short message, for logs and the section's reason. */
+    detail: z.string().max(200),
+    durationMs: z.number().nonnegative(),
+  }),
+]);
+export type LighthouseRun = z.infer<typeof LighthouseRunSchema>;
