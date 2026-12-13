@@ -5,3 +5,4 @@ export * from './blocked.js';
 export * from './page.js';
 export * from './tech.js';
 export * from './speed.js';
+export * from './crux.js';

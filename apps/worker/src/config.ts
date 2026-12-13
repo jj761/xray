@@ -20,6 +20,14 @@ const EnvSchema = z.object({
     .enum(['true', 'false', '1', '0'])
     .transform((v) => v === 'true' || v === '1')
     .default(true),
+  /**
+   * Chrome UX Report API key for real-user data. Optional: without it the Speed section says
+   * that real-user data is not available.
+   */
+  CRUX_API_KEY: z
+    .string()
+    .optional()
+    .transform((v) => (v ? v : undefined)),
   /** Shown in the scanner User-Agent so site owners can find the policy page. */
   SCANNER_DOMAIN: z.string().default('localhost'),
 });
