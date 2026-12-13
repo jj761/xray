@@ -21,12 +21,23 @@ export const DNS_RECORD_LIMITS = { perType: 20, valueChars: 300 } as const;
 
 const clip = (v: string) => v.slice(0, DNS_RECORD_LIMITS.valueChars);
 
-export class SystemDnsRecordReader implements DnsRecordReader {
-  private readonly dns: DnsResolver;
+/** The resolver calls the reader makes. Tests pass a stand-in; normally node:dns is used. */
+export type DnsLookups = Pick<
+  DnsResolver,
+  'resolveMx' | 'resolveTxt' | 'resolveNs' | 'resolveCname'
+>;
 
-  constructor(options: { servers?: string[]; timeoutMs?: number } = {}) {
-    this.dns = new DnsResolver({ timeout: options.timeoutMs ?? 2000, tries: 1 });
-    if (options.servers) this.dns.setServers(options.servers);
+export class SystemDnsRecordReader implements DnsRecordReader {
+  private readonly dns: DnsLookups;
+
+  constructor(options: { servers?: string[]; timeoutMs?: number; resolver?: DnsLookups } = {}) {
+    if (options.resolver) {
+      this.dns = options.resolver;
+      return;
+    }
+    const dns = new DnsResolver({ timeout: options.timeoutMs ?? 2000, tries: 1 });
+    if (options.servers) dns.setServers(options.servers);
+    this.dns = dns;
   }
 
   async read(host: string, domain: string): Promise<DnsRecordValue[]> {
