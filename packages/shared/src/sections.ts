@@ -127,8 +127,149 @@ export const TechSectionSchema = z.object({
 });
 export type TechSection = z.infer<typeof TechSectionSchema>;
 
+const ms = z.number().nonnegative();
+const bytes = z.number().int().nonnegative();
+const shortUrl = z.string().max(300);
+
+/** Resource buckets for page weight (PLAN.md section 9.3). */
+export const WEIGHT_TYPES = [
+  'document',
+  'script',
+  'style',
+  'image',
+  'font',
+  'media',
+  'other',
+] as const;
+export const WeightTypeSchema = z.enum(WEIGHT_TYPES);
+export type WeightType = z.infer<typeof WeightTypeSchema>;
+
+const LabMetricsSchema = z.object({
+  fcpMs: ms.nullable(),
+  lcpMs: ms.nullable(),
+  tbtMs: ms.nullable(),
+  cls: z.number().nonnegative().nullable(),
+  speedIndexMs: ms.nullable(),
+});
+
+const CruxMetricSchema = z.object({
+  p75: z.number().nonnegative(),
+  /** Share of page loads that were good, needs improvement and poor, 0 to 1. */
+  good: z.number().min(0).max(1),
+  needsImprovement: z.number().min(0).max(1),
+  poor: z.number().min(0).max(1),
+});
+
+const UnusedSchema = z.object({
+  totalBytes: bytes,
+  unusedBytes: bytes,
+  /** Top 10 files by unused bytes. */
+  files: z
+    .array(
+      z.object({
+        url: shortUrl,
+        totalBytes: bytes,
+        unusedBytes: bytes,
+        unusedPercent: z.number().min(0).max(100),
+      }),
+    )
+    .max(10),
+});
+
+/**
+ * Speed section (PLAN.md section 9.3). Lab numbers come from Lighthouse, real-user numbers from
+ * the Chrome UX Report, and the rest from the recording pass. Missing parts are null with a
+ * reason (H3).
+ */
+export const SpeedSectionSchema = z.object({
+  schemaVersion: z.literal(1),
+  lighthouse: z.object({
+    /** Runs that finished, and the runs a scan uses (1 or 3, from the variance study). */
+    runsCompleted: z.number().int().min(0),
+    runsPlanned: z.number().int().min(1),
+    /** Median performance score, 0 to 100. */
+    score: z.number().min(0).max(100).nullable(),
+    range: z.object({ min: z.number(), max: z.number() }).nullable(),
+    /** Medians of the lab metrics. */
+    metrics: LabMetricsSchema.nullable(),
+    /** Render-blocking resources and image savings as Lighthouse estimates them. */
+    opportunities: z
+      .array(
+        z.object({
+          id: z.string().max(60),
+          title: z.string().max(120),
+          savingsMs: ms.nullable(),
+          savingsBytes: bytes.nullable(),
+        }),
+      )
+      .max(20),
+    missingReason: z.string().max(120).nullable(),
+  }),
+  crux: z.object({
+    /** Which CrUX record was used: this URL, or the whole origin when the URL has none. */
+    level: z.enum(['url', 'origin']).nullable(),
+    lcp: CruxMetricSchema.nullable(),
+    inp: CruxMetricSchema.nullable(),
+    cls: CruxMetricSchema.nullable(),
+    fcp: CruxMetricSchema.nullable(),
+    ttfb: CruxMetricSchema.nullable(),
+    missingReason: z.string().max(120).nullable(),
+  }),
+  waterfall: z.object({
+    /** First requests by start time, each with its phases in milliseconds (-1: not part of it). */
+    rows: z
+      .array(
+        z.object({
+          url: shortUrl,
+          type: WeightTypeSchema,
+          status: z.number().int().nullable(),
+          thirdParty: z.boolean(),
+          startMs: ms,
+          dnsMs: z.number(),
+          connectMs: z.number(),
+          tlsMs: z.number(),
+          waitMs: z.number(),
+          downloadMs: z.number(),
+          transferBytes: bytes,
+          failed: z.boolean(),
+        }),
+      )
+      .max(150),
+    /** Requests after the first 150, summarized. */
+    rest: z.object({ count: z.number().int().nonnegative(), transferBytes: bytes }),
+  }),
+  weight: z.object({
+    totalBytes: bytes,
+    requests: z.number().int().nonnegative(),
+    byType: z.record(WeightTypeSchema, bytes),
+    byParty: z.object({ first: bytes, third: bytes }),
+  }),
+  heaviest: z
+    .array(z.object({ url: shortUrl, type: WeightTypeSchema, transferBytes: bytes }))
+    .max(10),
+  unused: z.object({ js: UnusedSchema, css: UnusedSchema }),
+  /** Third parties grouped by company (third-party-web entities), else by registrable domain. */
+  thirdParties: z
+    .array(
+      z.object({
+        name: z.string().max(80),
+        category: z.string().max(40).nullable(),
+        requests: z.number().int().nonnegative(),
+        transferBytes: bytes,
+      }),
+    )
+    .max(100),
+  grade: z.object({
+    grade: z.enum(['A', 'B', 'C', 'D', 'F']).nullable(),
+    explanation: z.string().max(300),
+    between: z.tuple([z.string(), z.string()]).nullable(),
+  }),
+});
+export type SpeedSection = z.infer<typeof SpeedSectionSchema>;
+
 /** Data schema for every section that exists. Sections not listed here cannot carry data yet. */
 export const SECTION_DATA_SCHEMAS: Partial<Record<SectionName, z.ZodType>> = {
   overview: OverviewSectionSchema,
   tech: TechSectionSchema,
+  speed: SpeedSectionSchema,
 };

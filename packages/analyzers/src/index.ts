@@ -4,3 +4,4 @@ export * from './overview.js';
 export * from './blocked.js';
 export * from './page.js';
 export * from './tech.js';
+export * from './speed.js';
