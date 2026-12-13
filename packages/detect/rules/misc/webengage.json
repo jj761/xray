@@ -1,0 +1,23 @@
+{
+  "id": "webengage",
+  "name": "WebEngage",
+  "category": "misc",
+  "website": "https://webengage.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.webengage\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "webengage"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.webengage\\.com/"
+      }
+    ]
+  }
+}

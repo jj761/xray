@@ -1,0 +1,17 @@
+{
+  "id": "envoy",
+  "name": "Envoy",
+  "category": "server",
+  "website": "https://www.envoyproxy.io",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^(?:istio-)?envoy$"
+      },
+      {
+        "name": "x-envoy-upstream-service-time"
+      }
+    ]
+  }
+}

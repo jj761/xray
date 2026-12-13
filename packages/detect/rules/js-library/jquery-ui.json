@@ -1,0 +1,34 @@
+{
+  "id": "jquery-ui",
+  "name": "jQuery UI",
+  "category": "js-library",
+  "website": "https://jqueryui.com",
+  "implies": ["jquery"],
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/jquery-ui(?:[.-][\\d.]+)?(?:\\.custom)?(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/ajax/libs/jqueryui/([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/jquery-ui[\\w.-]*\\.css$"
+      },
+      {
+        "pattern": "/jquery\\.ui/",
+        "confidence": 80
+      },
+      {
+        "pattern": "/jquery-ui(?:[.-][\\d.]+)?(?:\\.custom)?(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/ajax/libs/jqueryui/([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

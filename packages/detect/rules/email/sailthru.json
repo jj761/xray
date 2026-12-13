@@ -1,0 +1,24 @@
+{
+  "id": "sailthru",
+  "name": "Sailthru",
+  "category": "email",
+  "website": "https://www.sailthru.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//ak\\.sail-horizon\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//ak\\.sail-horizon\\.com/"
+      }
+    ],
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:aspmx\\.sailthru\\.com"
+      }
+    ]
+  }
+}

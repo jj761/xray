@@ -1,0 +1,17 @@
+{
+  "id": "unleash",
+  "name": "Unleash",
+  "category": "ab-testing",
+  "website": "https://www.getunleash.io",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "/api/frontend$",
+        "confidence": 60
+      },
+      {
+        "pattern": "//[\\w.-]*unleash[\\w.-]*/api/frontend"
+      }
+    ]
+  }
+}

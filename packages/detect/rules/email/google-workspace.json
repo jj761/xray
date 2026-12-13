@@ -1,0 +1,14 @@
+{
+  "id": "google-workspace",
+  "name": "Google Workspace",
+  "category": "email",
+  "website": "https://workspace.google.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.google(?:mail)?\\.com\\.?$"
+      }
+    ]
+  }
+}

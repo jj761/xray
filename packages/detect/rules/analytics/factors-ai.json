@@ -1,0 +1,22 @@
+{
+  "id": "factors-ai",
+  "name": "Factors.ai",
+  "category": "analytics",
+  "website": "https://www.factors.ai",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//app\\.factors\\.ai/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//api\\.factors\\.ai/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//app\\.factors\\.ai/"
+      }
+    ]
+  }
+}

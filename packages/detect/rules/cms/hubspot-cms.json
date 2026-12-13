@@ -1,0 +1,38 @@
+{
+  "id": "hubspot-cms",
+  "name": "HubSpot CMS",
+  "category": "cms",
+  "website": "https://www.hubspot.com/products/cms",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-hs-hub-id"
+      },
+      {
+        "name": "x-hs-content-id"
+      },
+      {
+        "name": "x-hs-cache-config",
+        "confidence": 80
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "/hs/hsstatic/",
+        "confidence": 90
+      }
+    ],
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^HubSpot"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/hs/hsstatic/",
+        "confidence": 90
+      }
+    ]
+  }
+}

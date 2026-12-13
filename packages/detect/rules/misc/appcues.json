@@ -1,0 +1,23 @@
+{
+  "id": "appcues",
+  "name": "Appcues",
+  "category": "misc",
+  "website": "https://www.appcues.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//fast\\.appcues\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Appcues"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//fast\\.appcues\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "lodash",
+  "name": "Lodash",
+  "category": "js-library",
+  "website": "https://lodash.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/lodash(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/lodash@([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "lodash"
+      },
+      {
+        "path": "_.VERSION",
+        "value": "^4\\.",
+        "version": "value"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/lodash(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/lodash@([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "adobe-experience-platform",
+  "name": "Adobe Experience Platform Web SDK",
+  "category": "analytics",
+  "website": "https://business.adobe.com/products/experience-platform/adobe-experience-platform.html",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^kndctr_\\w+_AdobeOrg_identity$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "alloy"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.adobedc\\.net/ee/"
+      }
+    ]
+  }
+}

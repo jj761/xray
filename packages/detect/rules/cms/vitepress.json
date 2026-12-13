@@ -1,0 +1,22 @@
+{
+  "id": "vitepress",
+  "name": "VitePress",
+  "category": "cms",
+  "website": "https://vitepress.dev",
+  "implies": ["vue"],
+  "signals": {
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^VitePress v?([\\w.-]+)",
+        "version": "$1"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/vp-icons\\.css$",
+        "confidence": 80
+      }
+    ]
+  }
+}

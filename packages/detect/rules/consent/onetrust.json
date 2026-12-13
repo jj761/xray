@@ -1,0 +1,45 @@
+{
+  "id": "onetrust",
+  "name": "OneTrust",
+  "category": "consent",
+  "website": "https://www.onetrust.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^OptanonConsent$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "OneTrust"
+      },
+      {
+        "path": "Optanon",
+        "confidence": 80
+      },
+      {
+        "path": "OptanonWrapper",
+        "confidence": 80
+      }
+    ],
+    "selectors": [
+      {
+        "css": "#onetrust-consent-sdk"
+      },
+      {
+        "css": "#onetrust-banner-sdk"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.cookielaw\\.org/"
+      },
+      {
+        "pattern": "/otSDKStub\\.js$"
+      },
+      {
+        "pattern": "/otBannerSdk\\.js$"
+      }
+    ]
+  }
+}

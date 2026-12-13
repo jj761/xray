@@ -1,0 +1,28 @@
+{
+  "id": "flickity",
+  "name": "Flickity",
+  "category": "js-library",
+  "website": "https://flickity.metafizzy.co",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/flickity[\\w.-]*\\.js$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Flickity"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".flickity-enabled"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/flickity[\\w.-]*\\.js$"
+      }
+    ]
+  }
+}

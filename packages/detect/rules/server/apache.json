@@ -1,0 +1,15 @@
+{
+  "id": "apache",
+  "name": "Apache HTTP Server",
+  "category": "server",
+  "website": "https://httpd.apache.org",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^Apache(?:/([\\d.]+))?(?: |$)",
+        "version": "$1"
+      }
+    ]
+  }
+}

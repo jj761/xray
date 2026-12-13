@@ -1,0 +1,23 @@
+{
+  "id": "material-ui",
+  "name": "Material UI",
+  "category": "ui-library",
+  "website": "https://mui.com",
+  "implies": ["react"],
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "MaterialUI"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[class*=\"MuiBox-root\"]"
+      },
+      {
+        "css": "[class*=\"Mui\"]",
+        "confidence": 80
+      }
+    ]
+  }
+}

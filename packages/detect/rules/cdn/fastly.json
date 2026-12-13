@@ -1,0 +1,30 @@
+{
+  "id": "fastly",
+  "name": "Fastly",
+  "category": "cdn",
+  "website": "https://www.fastly.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-served-by",
+        "value": "^cache-[a-z]{3}"
+      },
+      {
+        "name": "x-fastly-request-id"
+      },
+      {
+        "name": "fastly-debug-digest"
+      },
+      {
+        "name": "x-timer",
+        "value": "^S\\d+\\.\\d+,VS\\d+"
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.fastly(?:lb)?\\.net\\.?$"
+      }
+    ]
+  }
+}

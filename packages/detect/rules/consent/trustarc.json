@@ -1,0 +1,23 @@
+{
+  "id": "trustarc",
+  "name": "TrustArc",
+  "category": "consent",
+  "website": "https://trustarc.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//consent\\.trustarc\\.com/"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "#truste-consent-track"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//consent\\.trustarc\\.com/"
+      }
+    ]
+  }
+}

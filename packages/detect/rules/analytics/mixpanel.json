@@ -1,0 +1,36 @@
+{
+  "id": "mixpanel",
+  "name": "Mixpanel",
+  "category": "analytics",
+  "website": "https://mixpanel.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^mp_[0-9a-f]+_mixpanel$"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.mxpnl\\.com/libs/mixpanel"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "mixpanel.__loaded"
+      },
+      {
+        "path": "mixpanel",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//api(?:-js)?\\.mixpanel\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//cdn\\.mxpnl\\.com/libs/mixpanel"
+      }
+    ]
+  }
+}

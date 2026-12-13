@@ -1,0 +1,21 @@
+{
+  "id": "singular",
+  "name": "Singular",
+  "category": "analytics",
+  "website": "https://www.singular.net",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//web-sdk-cdn\\.singular\\.net/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//sdk-api-v\\d+\\.singular\\.net/"
+      },
+      {
+        "pattern": "//web-sdk-cdn\\.singular\\.net/"
+      }
+    ]
+  }
+}

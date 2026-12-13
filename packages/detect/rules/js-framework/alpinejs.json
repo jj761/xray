@@ -1,0 +1,23 @@
+{
+  "id": "alpinejs",
+  "name": "Alpine.js",
+  "category": "js-framework",
+  "website": "https://alpinejs.dev",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "Alpine.version",
+        "version": "value"
+      },
+      {
+        "path": "Alpine"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[x-data]",
+        "confidence": 40
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "drupal",
+  "name": "Drupal",
+  "category": "cms",
+  "website": "https://www.drupal.org",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-generator",
+        "value": "^Drupal ?(\\d+)?",
+        "version": "$1"
+      },
+      {
+        "name": "x-drupal-cache"
+      },
+      {
+        "name": "x-drupal-dynamic-cache"
+      }
+    ],
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^Drupal ?(\\d+)?",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Drupal"
+      },
+      {
+        "path": "drupalSettings"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[data-drupal-selector]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/sites/default/files/",
+        "confidence": 60
+      },
+      {
+        "pattern": "/core/misc/drupal\\.js"
+      }
+    ]
+  }
+}

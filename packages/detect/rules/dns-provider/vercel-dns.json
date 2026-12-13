@@ -1,0 +1,14 @@
+{
+  "id": "vercel-dns",
+  "name": "Vercel DNS",
+  "category": "dns-provider",
+  "website": "https://vercel.com/docs/projects/domains",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.vercel-dns\\.com\\.?$"
+      }
+    ]
+  }
+}

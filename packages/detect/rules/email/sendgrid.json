@@ -1,0 +1,14 @@
+{
+  "id": "sendgrid",
+  "name": "SendGrid",
+  "category": "email",
+  "website": "https://sendgrid.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:sendgrid\\.net"
+      }
+    ]
+  }
+}

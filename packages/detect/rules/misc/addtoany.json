@@ -1,0 +1,28 @@
+{
+  "id": "addtoany",
+  "name": "AddToAny",
+  "category": "misc",
+  "website": "https://www.addtoany.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//static\\.addtoany\\.com/menu/page\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "a2a"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".a2a_kit"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//static\\.addtoany\\.com/menu/page\\.js"
+      }
+    ]
+  }
+}

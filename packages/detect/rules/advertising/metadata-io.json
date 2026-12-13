@@ -1,0 +1,24 @@
+{
+  "id": "metadata-io",
+  "name": "Metadata.io",
+  "category": "advertising",
+  "website": "https://metadata.io",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^Metadata_(?:session|visitor)_id$",
+        "confidence": 80
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.metadata\\.io/site-insights\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.metadata\\.io/site-insights\\.js"
+      }
+    ]
+  }
+}

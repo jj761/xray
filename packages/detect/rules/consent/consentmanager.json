@@ -1,0 +1,13 @@
+{
+  "id": "consentmanager",
+  "name": "consentmanager",
+  "category": "consent",
+  "website": "https://www.consentmanager.net",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.consentmanager\\.net/"
+      }
+    ]
+  }
+}

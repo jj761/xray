@@ -1,0 +1,46 @@
+{
+  "id": "framer",
+  "name": "Framer",
+  "category": "site-builder",
+  "website": "https://www.framer.com",
+  "signals": {
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^Framer ?([\\w.]+)?",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "__framer_importFromPackage"
+      },
+      {
+        "path": "Framer",
+        "confidence": 60
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[data-framer-hydrate-v2]"
+      },
+      {
+        "css": "#framer-main"
+      },
+      {
+        "css": "[data-framer-name]",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//framerusercontent\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//events\\.framer\\.com/",
+        "confidence": 80
+      }
+    ]
+  }
+}

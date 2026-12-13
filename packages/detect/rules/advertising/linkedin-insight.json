@@ -1,0 +1,30 @@
+{
+  "id": "linkedin-insight",
+  "name": "LinkedIn Insight Tag",
+  "category": "advertising",
+  "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//snap\\.licdn\\.com/li\\.lms-analytics/insight(?:\\.min)?\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_linkedin_partner_id"
+      },
+      {
+        "path": "lintrk"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//px\\.ads\\.linkedin\\.com/collect",
+        "confidence": 80
+      },
+      {
+        "pattern": "//snap\\.licdn\\.com/li\\.lms-analytics/insight(?:\\.min)?\\.js"
+      }
+    ]
+  }
+}

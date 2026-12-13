@@ -1,0 +1,18 @@
+{
+  "id": "google-tag-manager",
+  "name": "Google Tag Manager",
+  "category": "tag-manager",
+  "website": "https://tagmanager.google.com",
+  "signals": {
+    "selectors": [
+      {
+        "css": "noscript iframe[src*=\"googletagmanager.com\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/gtm\\.js$"
+      }
+    ]
+  }
+}

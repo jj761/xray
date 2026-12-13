@@ -1,0 +1,23 @@
+{
+  "id": "fathom",
+  "name": "Fathom Analytics",
+  "category": "analytics",
+  "website": "https://usefathom.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.usefathom\\.com/script\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "fathom"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.usefathom\\.com/script\\.js"
+      }
+    ]
+  }
+}

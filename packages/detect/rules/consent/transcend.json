@@ -1,0 +1,18 @@
+{
+  "id": "transcend",
+  "name": "Transcend",
+  "category": "consent",
+  "website": "https://transcend.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//transcend-cdn\\.com/cm/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//transcend-cdn\\.com/cm/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "kissmetrics",
+  "name": "Kissmetrics",
+  "category": "analytics",
+  "website": "https://www.kissmetrics.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//(?:i|scripts)\\.kissmetrics\\.(?:com|io)/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_kmq"
+      },
+      {
+        "path": "KM",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//(?:i|scripts)\\.kissmetrics\\.(?:com|io)/"
+      }
+    ]
+  }
+}

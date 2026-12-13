@@ -1,0 +1,21 @@
+{
+  "id": "grafana-faro",
+  "name": "Grafana Faro",
+  "category": "monitoring",
+  "website": "https://grafana.com/oss/faro/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "faro-web-sdk"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//faro-collector-[\\w-]+\\.grafana\\.net/"
+      },
+      {
+        "pattern": "faro-web-sdk"
+      }
+    ]
+  }
+}

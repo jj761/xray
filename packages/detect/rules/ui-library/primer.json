@@ -1,0 +1,13 @@
+{
+  "id": "primer",
+  "name": "Primer",
+  "category": "ui-library",
+  "website": "https://primer.style",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "/primer-(?:primitives|react|css)[\\w.-]*\\.css$"
+      }
+    ]
+  }
+}

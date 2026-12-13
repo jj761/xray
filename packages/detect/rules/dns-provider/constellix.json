@@ -1,0 +1,14 @@
+{
+  "id": "constellix",
+  "name": "Constellix",
+  "category": "dns-provider",
+  "website": "https://constellix.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.constellix\\.(?:com|net)\\.?$"
+      }
+    ]
+  }
+}

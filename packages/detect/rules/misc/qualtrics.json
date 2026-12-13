@@ -1,0 +1,16 @@
+{
+  "id": "qualtrics",
+  "name": "Qualtrics",
+  "category": "misc",
+  "website": "https://www.qualtrics.com",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "\\.siteintercept\\.qualtrics\\.com/"
+      },
+      {
+        "pattern": "//[\\w.-]+\\.qualtrics\\.com/(?:WRSiteInterceptEngine|SIE)/"
+      }
+    ]
+  }
+}

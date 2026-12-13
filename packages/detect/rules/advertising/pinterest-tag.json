@@ -1,0 +1,26 @@
+{
+  "id": "pinterest-tag",
+  "name": "Pinterest Tag",
+  "category": "advertising",
+  "website": "https://help.pinterest.com/en/business/article/track-conversions-with-pinterest-tag",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//s\\.pinimg\\.com/ct/(?:core|lib/main)"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "pintrk"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//ct\\.pinterest\\.com/(?:v3|user)/"
+      },
+      {
+        "pattern": "//s\\.pinimg\\.com/ct/(?:core|lib/main)"
+      }
+    ]
+  }
+}

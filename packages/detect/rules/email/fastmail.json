@@ -1,0 +1,14 @@
+{
+  "id": "fastmail",
+  "name": "Fastmail",
+  "category": "email",
+  "website": "https://www.fastmail.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.messagingengine\\.com\\.?$"
+      }
+    ]
+  }
+}

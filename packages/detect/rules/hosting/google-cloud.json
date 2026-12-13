@@ -1,0 +1,25 @@
+{
+  "id": "google-cloud",
+  "name": "Google Cloud",
+  "category": "hosting",
+  "website": "https://cloud.google.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^Google Frontend$"
+      },
+      {
+        "name": "via",
+        "value": "^1\\.1 google"
+      },
+      {
+        "name": "x-goog-generation"
+      },
+      {
+        "name": "x-cloud-trace-context",
+        "confidence": 80
+      }
+    ]
+  }
+}

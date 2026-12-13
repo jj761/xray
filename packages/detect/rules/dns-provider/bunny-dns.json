@@ -1,0 +1,14 @@
+{
+  "id": "bunny-dns",
+  "name": "Bunny DNS",
+  "category": "dns-provider",
+  "website": "https://bunny.net/dns/",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.bunny\\.net\\.?$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "typesense",
+  "name": "Typesense",
+  "category": "search",
+  "website": "https://typesense.org",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "Typesense"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "typesense",
+        "confidence": 60
+      }
+    ]
+  }
+}

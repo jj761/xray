@@ -1,0 +1,18 @@
+{
+  "id": "google-ima",
+  "name": "Google IMA SDK",
+  "category": "video",
+  "website": "https://developers.google.com/interactive-media-ads",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//imasdk\\.googleapis\\.com/js/sdkloader/ima3(?:_dai)?\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//imasdk\\.googleapis\\.com/js/sdkloader/ima3(?:_dai)?\\.js"
+      }
+    ]
+  }
+}

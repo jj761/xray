@@ -1,0 +1,50 @@
+{
+  "id": "nuxt",
+  "name": "Nuxt",
+  "category": "js-framework",
+  "website": "https://nuxt.com",
+  "implies": ["vue"],
+  "signals": {
+    "headers": [
+      {
+        "name": "x-powered-by",
+        "value": "^Nuxt"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "/_nuxt/",
+        "confidence": 90
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "useNuxtApp"
+      },
+      {
+        "path": "__NUXT__"
+      },
+      {
+        "path": "$nuxt"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "#__nuxt"
+      },
+      {
+        "css": "script#__NUXT_DATA__"
+      },
+      {
+        "css": "script[src*=\"/_nuxt/\"]",
+        "confidence": 90
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/_nuxt/",
+        "confidence": 90
+      }
+    ]
+  }
+}

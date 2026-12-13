@@ -1,0 +1,46 @@
+{
+  "id": "google-analytics",
+  "name": "Google Analytics",
+  "category": "analytics",
+  "website": "https://marketingplatform.google.com/about/analytics/",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_ga$"
+      },
+      {
+        "name": "^_ga_[A-Z0-9]+$"
+      },
+      {
+        "name": "^_gid$"
+      },
+      {
+        "name": "^_gat",
+        "confidence": 80
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "GoogleAnalyticsObject"
+      },
+      {
+        "path": "_gaq"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//(?:www|ssl)\\.google-analytics\\.com/(?:analytics|ga)\\.js"
+      },
+      {
+        "pattern": "//(?:www|region\\d+)\\.google-analytics\\.com/(?:g/|j/|r/)?collect"
+      },
+      {
+        "pattern": "//analytics\\.google\\.com/g/(?:s/)?collect"
+      },
+      {
+        "pattern": "//stats\\.g\\.doubleclick\\.net/(?:g|j)/collect",
+        "confidence": 60
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "tailor",
+  "name": "Tailor",
+  "category": "advertising",
+  "website": "https://www.tailorhq.ai",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//app\\.tailorhq\\.ai/script/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//app\\.tailorhq\\.ai/script/"
+      }
+    ]
+  }
+}

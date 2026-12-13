@@ -1,0 +1,14 @@
+{
+  "id": "google-cloud-dns",
+  "name": "Google Cloud DNS",
+  "category": "dns-provider",
+  "website": "https://cloud.google.com/dns",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "^ns-cloud-[a-e]\\d\\.googledomains\\.com\\.?$"
+      }
+    ]
+  }
+}

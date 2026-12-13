@@ -1,0 +1,22 @@
+{
+  "id": "cloudflare-dns",
+  "name": "Cloudflare DNS",
+  "category": "dns-provider",
+  "website": "https://www.cloudflare.com/dns/",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.ns\\.cloudflare\\.com\\.?$"
+      },
+      {
+        "type": "NS",
+        "pattern": "^ns\\d+\\.cloudflare\\.com\\.?$"
+      },
+      {
+        "type": "NS",
+        "pattern": "\\.foundationdns\\.(?:com|net|org)\\.?$"
+      }
+    ]
+  }
+}

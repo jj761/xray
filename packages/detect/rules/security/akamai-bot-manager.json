@@ -1,0 +1,30 @@
+{
+  "id": "akamai-bot-manager",
+  "name": "Akamai Bot Manager",
+  "category": "security",
+  "website": "https://www.akamai.com/products/bot-manager",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_abck$"
+      },
+      {
+        "name": "^bm_sz$"
+      },
+      {
+        "name": "^bm_s$"
+      },
+      {
+        "name": "^bm_so$"
+      },
+      {
+        "name": "^ak_bmsc$",
+        "confidence": 80
+      },
+      {
+        "name": "^bm_sv$",
+        "confidence": 80
+      }
+    ]
+  }
+}

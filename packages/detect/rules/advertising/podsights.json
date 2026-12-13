@@ -1,0 +1,18 @@
+{
+  "id": "podsights",
+  "name": "Podsights",
+  "category": "advertising",
+  "website": "https://podsights.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.pdst\\.fm/ping(?:\\.min)?\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.pdst\\.fm/ping(?:\\.min)?\\.js"
+      }
+    ]
+  }
+}

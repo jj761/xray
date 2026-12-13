@@ -1,0 +1,18 @@
+{
+  "id": "redo",
+  "name": "Redo",
+  "category": "ecommerce",
+  "website": "https://www.getredo.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//shopify-extension\\.getredo\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//shopify-extension\\.getredo\\.com/"
+      }
+    ]
+  }
+}

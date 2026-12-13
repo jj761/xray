@@ -1,0 +1,31 @@
+{
+  "id": "comscore",
+  "name": "Comscore",
+  "category": "analytics",
+  "website": "https://www.comscore.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//sb\\.scorecardresearch\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "COMSCORE"
+      },
+      {
+        "path": "_comscore"
+      },
+      {
+        "path": "comscore",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//sb\\.scorecardresearch\\.com/",
+        "confidence": 80
+      }
+    ]
+  }
+}

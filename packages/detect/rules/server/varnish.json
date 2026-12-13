@@ -1,0 +1,18 @@
+{
+  "id": "varnish",
+  "name": "Varnish",
+  "category": "server",
+  "website": "https://varnish-cache.org",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-varnish"
+      },
+      {
+        "name": "via",
+        "value": "\\(Varnish/([\\d.]+)\\)",
+        "version": "$1"
+      }
+    ]
+  }
+}

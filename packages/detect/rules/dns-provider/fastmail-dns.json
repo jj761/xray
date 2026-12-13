@@ -1,0 +1,14 @@
+{
+  "id": "fastmail-dns",
+  "name": "Fastmail DNS",
+  "category": "dns-provider",
+  "website": "https://www.fastmail.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.messagingengine\\.com\\.?$"
+      }
+    ]
+  }
+}

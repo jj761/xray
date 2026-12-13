@@ -1,0 +1,28 @@
+{
+  "id": "splide",
+  "name": "Splide",
+  "category": "js-library",
+  "website": "https://splidejs.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/splide(?:\\.min)?\\.js$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Splide"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".splide"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/splide(?:\\.min)?\\.js$"
+      }
+    ]
+  }
+}

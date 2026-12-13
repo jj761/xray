@@ -1,0 +1,35 @@
+{
+  "id": "prebid",
+  "name": "Prebid.js",
+  "category": "advertising",
+  "website": "https://prebid.org",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "prebid[\\w.-]*\\.js$"
+      },
+      {
+        "pattern": "/prebid/[\\w.-]+\\.js$",
+        "confidence": 80
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "pbjs.version",
+        "version": "value"
+      },
+      {
+        "path": "pbjs"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "prebid[\\w.-]*\\.js$"
+      },
+      {
+        "pattern": "/prebid/[\\w.-]+\\.js$",
+        "confidence": 80
+      }
+    ]
+  }
+}

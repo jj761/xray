@@ -1,0 +1,24 @@
+{
+  "id": "new-relic",
+  "name": "New Relic",
+  "category": "monitoring",
+  "website": "https://newrelic.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "NREUM"
+      },
+      {
+        "path": "newrelic"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//js-agent\\.newrelic\\.com/"
+      },
+      {
+        "pattern": "//bam(?:-cell)?\\.nr-data\\.net/"
+      }
+    ]
+  }
+}

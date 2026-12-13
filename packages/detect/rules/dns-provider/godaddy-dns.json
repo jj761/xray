@@ -1,0 +1,14 @@
+{
+  "id": "godaddy-dns",
+  "name": "GoDaddy DNS",
+  "category": "dns-provider",
+  "website": "https://www.godaddy.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.domaincontrol\\.com\\.?$"
+      }
+    ]
+  }
+}

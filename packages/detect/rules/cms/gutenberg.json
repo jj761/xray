@@ -1,0 +1,20 @@
+{
+  "id": "gutenberg",
+  "name": "Gutenberg",
+  "category": "cms",
+  "website": "https://wordpress.org/gutenberg/",
+  "implies": ["wordpress"],
+  "signals": {
+    "selectors": [
+      {
+        "css": "[class*=\"wp-block-\"]",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/wp-content/plugins/gutenberg/"
+      }
+    ]
+  }
+}

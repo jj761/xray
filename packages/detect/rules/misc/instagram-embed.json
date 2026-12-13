@@ -1,0 +1,23 @@
+{
+  "id": "instagram-embed",
+  "name": "Instagram Embed",
+  "category": "misc",
+  "website": "https://www.instagram.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//www\\.instagram\\.com/embed\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "instgrm"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//www\\.instagram\\.com/embed\\.js"
+      }
+    ]
+  }
+}

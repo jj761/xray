@@ -1,0 +1,18 @@
+{
+  "id": "campaign-monitor",
+  "name": "Campaign Monitor",
+  "category": "email",
+  "website": "https://www.campaignmonitor.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:_?spf\\.createsend\\.com"
+      },
+      {
+        "type": "TXT",
+        "pattern": "include:cmail\\d*\\.com"
+      }
+    ]
+  }
+}

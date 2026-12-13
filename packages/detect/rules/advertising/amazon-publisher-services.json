@@ -1,0 +1,23 @@
+{
+  "id": "amazon-publisher-services",
+  "name": "Amazon Publisher Services",
+  "category": "advertising",
+  "website": "https://aps.amazon.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//c\\.amazon-adsystem\\.com/aax2/apstag\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "apstag"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//c\\.amazon-adsystem\\.com/aax2/apstag\\.js"
+      }
+    ]
+  }
+}

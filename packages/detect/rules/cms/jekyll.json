@@ -1,0 +1,19 @@
+{
+  "id": "jekyll",
+  "name": "Jekyll",
+  "category": "cms",
+  "website": "https://jekyllrb.com",
+  "signals": {
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^Jekyll v([\\d.]+)",
+        "version": "$1"
+      },
+      {
+        "name": "generator",
+        "content": "^Jekyll\\b"
+      }
+    ]
+  }
+}

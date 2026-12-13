@@ -1,0 +1,14 @@
+{
+  "id": "ns1",
+  "name": "NS1",
+  "category": "dns-provider",
+  "website": "https://www.ibm.com/products/ns1-connect",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.nsone\\.net\\.?$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "google-fonts",
+  "name": "Google Fonts",
+  "category": "fonts",
+  "website": "https://fonts.google.com",
+  "signals": {
+    "selectors": [
+      {
+        "css": "link[href*=\"fonts.googleapis.com\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//fonts\\.googleapis\\.com/"
+      },
+      {
+        "pattern": "//fonts\\.gstatic\\.com/s/(?!roboto/)",
+        "confidence": 80
+      },
+      {
+        "pattern": "//fonts\\.gstatic\\.com/",
+        "confidence": 30
+      }
+    ]
+  }
+}

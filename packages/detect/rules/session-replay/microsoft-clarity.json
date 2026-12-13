@@ -1,0 +1,32 @@
+{
+  "id": "microsoft-clarity",
+  "name": "Microsoft Clarity",
+  "category": "session-replay",
+  "website": "https://clarity.microsoft.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_clck$"
+      },
+      {
+        "name": "^_clsk$"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//scripts\\.clarity\\.ms/[\\d.]+(?:-beta)?/clarity\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "clarity",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//scripts\\.clarity\\.ms/[\\d.]+(?:-beta)?/clarity\\.js"
+      }
+    ]
+  }
+}

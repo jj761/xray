@@ -1,0 +1,13 @@
+{
+  "id": "google-campaign-manager",
+  "name": "Google Campaign Manager 360",
+  "category": "advertising",
+  "website": "https://marketingplatform.google.com/about/campaign-manager/",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "//\\d+\\.fls\\.doubleclick\\.net/activityi"
+      }
+    ]
+  }
+}

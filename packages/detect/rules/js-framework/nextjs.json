@@ -1,0 +1,69 @@
+{
+  "id": "nextjs",
+  "name": "Next.js",
+  "category": "js-framework",
+  "website": "https://nextjs.org",
+  "implies": ["react"],
+  "signals": {
+    "headers": [
+      {
+        "name": "x-powered-by",
+        "value": "^Next\\.js"
+      },
+      {
+        "name": "x-nextjs-cache"
+      },
+      {
+        "name": "x-nextjs-prerender"
+      },
+      {
+        "name": "x-nextjs-stale-time"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "/_next/static/",
+        "confidence": 90
+      }
+    ],
+    "meta": [
+      {
+        "name": "next-head-count"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "__NEXT_DATA__"
+      },
+      {
+        "path": "next.version",
+        "version": "value"
+      },
+      {
+        "path": "__next_f"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "#__next",
+        "confidence": 50
+      },
+      {
+        "css": "script#__NEXT_DATA__"
+      },
+      {
+        "css": "meta[name=\"next-head-count\"]"
+      },
+      {
+        "css": "img[src*=\"/_next/image\"]",
+        "confidence": 70
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/_next/static/",
+        "confidence": 90
+      }
+    ]
+  }
+}

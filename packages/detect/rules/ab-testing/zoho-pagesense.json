@@ -1,0 +1,28 @@
+{
+  "id": "zoho-pagesense",
+  "name": "Zoho PageSense",
+  "category": "ab-testing",
+  "website": "https://www.zoho.com/pagesense/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.pagesense\\.io/js/"
+      },
+      {
+        "pattern": "/pagesense/tracking/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//pagesense-collect\\.zoho\\.[a-z.]+/",
+        "confidence": 80
+      },
+      {
+        "pattern": "\\.pagesense\\.io/js/"
+      },
+      {
+        "pattern": "/pagesense/tracking/"
+      }
+    ]
+  }
+}

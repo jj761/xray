@@ -1,0 +1,18 @@
+{
+  "id": "symantec-email-security",
+  "name": "Symantec Email Security.cloud",
+  "category": "email",
+  "website": "https://www.broadcom.com/products/cybersecurity/email",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.messagelabs\\.com\\.?$"
+      },
+      {
+        "type": "TXT",
+        "pattern": "include:spf\\.messagelabs\\.com"
+      }
+    ]
+  }
+}

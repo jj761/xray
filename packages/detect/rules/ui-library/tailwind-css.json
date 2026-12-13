@@ -1,0 +1,25 @@
+{
+  "id": "tailwind-css",
+  "name": "Tailwind CSS",
+  "category": "ui-library",
+  "website": "https://tailwindcss.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "tailwind.config"
+      },
+      {
+        "path": "tailwind",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/tailwind[\\w.-]*\\.css$"
+      },
+      {
+        "pattern": "//cdn\\.tailwindcss\\.com"
+      }
+    ]
+  }
+}

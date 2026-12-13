@@ -1,0 +1,22 @@
+{
+  "id": "google-custom-search",
+  "name": "Google Programmable Search",
+  "category": "search",
+  "website": "https://programmablesearchengine.google.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cse\\.google\\.com/cse\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cse\\.google\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//cse\\.google\\.com/cse\\.js"
+      }
+    ]
+  }
+}

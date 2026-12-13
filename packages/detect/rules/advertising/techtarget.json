@@ -1,0 +1,18 @@
+{
+  "id": "techtarget",
+  "name": "TechTarget Priority Engine",
+  "category": "advertising",
+  "website": "https://www.techtarget.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//trk\\.techtarget\\.com/tracking\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//trk\\.techtarget\\.com/tracking\\.js"
+      }
+    ]
+  }
+}

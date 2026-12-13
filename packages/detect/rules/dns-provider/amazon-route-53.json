@@ -1,0 +1,14 @@
+{
+  "id": "amazon-route-53",
+  "name": "Amazon Route 53",
+  "category": "dns-provider",
+  "website": "https://aws.amazon.com/route53/",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.awsdns-\\d+\\.(?:com|net|org|co\\.uk)\\.?$"
+      }
+    ]
+  }
+}

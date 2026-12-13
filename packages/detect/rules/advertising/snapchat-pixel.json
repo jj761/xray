@@ -1,0 +1,27 @@
+{
+  "id": "snapchat-pixel",
+  "name": "Snap Pixel",
+  "category": "advertising",
+  "website": "https://businesshelp.snapchat.com/s/article/snap-pixel-about",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//sc-static\\.net/scevent\\.min\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "snaptr"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//tr\\.snapchat\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//sc-static\\.net/scevent\\.min\\.js"
+      }
+    ]
+  }
+}

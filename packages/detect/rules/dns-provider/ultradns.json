@@ -1,0 +1,14 @@
+{
+  "id": "ultradns",
+  "name": "UltraDNS",
+  "category": "dns-provider",
+  "website": "https://vercara.digicert.com/ultradns",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.ultradns\\.(?:com|net|org|biz|info|co\\.uk)\\.?$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "zoominfo",
+  "name": "ZoomInfo",
+  "category": "analytics",
+  "website": "https://www.zoominfo.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//js\\.zi-scripts\\.com/zi-tag\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//ws\\.zoominfo\\.com/pixel/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//js\\.zi-scripts\\.com/zi-tag\\.js"
+      }
+    ]
+  }
+}

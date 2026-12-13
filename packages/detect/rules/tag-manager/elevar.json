@@ -1,0 +1,13 @@
+{
+  "id": "elevar",
+  "name": "Elevar",
+  "category": "tag-manager",
+  "website": "https://www.getelevar.com",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "//shopify-gtm-suite\\.getelevar\\.com/"
+      }
+    ]
+  }
+}

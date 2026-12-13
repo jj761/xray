@@ -1,0 +1,38 @@
+{
+  "id": "hotjar",
+  "name": "Hotjar",
+  "category": "session-replay",
+  "website": "https://www.hotjar.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_hjSessionUser_\\d+$"
+      },
+      {
+        "name": "^_hjSession_\\d+$"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//static\\.hotjar\\.com/c/hotjar-"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_hjSettings"
+      },
+      {
+        "path": "hjSiteSettings"
+      },
+      {
+        "path": "hj",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//static\\.hotjar\\.com/c/hotjar-"
+      }
+    ]
+  }
+}

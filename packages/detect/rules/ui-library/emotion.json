@@ -1,0 +1,20 @@
+{
+  "id": "emotion",
+  "name": "Emotion",
+  "category": "ui-library",
+  "website": "https://emotion.sh",
+  "signals": {
+    "selectors": [
+      {
+        "css": "[data-emotion]"
+      },
+      {
+        "css": "style[data-emotion]"
+      },
+      {
+        "css": "[class*=\"css-\"]",
+        "confidence": 30
+      }
+    ]
+  }
+}

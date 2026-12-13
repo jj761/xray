@@ -1,0 +1,46 @@
+{
+  "id": "sentry",
+  "name": "Sentry",
+  "category": "monitoring",
+  "website": "https://sentry.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//browser\\.sentry-cdn\\.com/([\\d.]+)/",
+        "version": "$1"
+      },
+      {
+        "pattern": "//js\\.sentry-cdn\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Sentry.SDK_VERSION",
+        "version": "value"
+      },
+      {
+        "path": "__SENTRY__"
+      },
+      {
+        "path": "Sentry",
+        "confidence": 80
+      },
+      {
+        "path": "Raven",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.ingest\\.(?:[a-z]+\\.)?sentry\\.io/"
+      },
+      {
+        "pattern": "//browser\\.sentry-cdn\\.com/([\\d.]+)/",
+        "version": "$1"
+      },
+      {
+        "pattern": "//js\\.sentry-cdn\\.com/"
+      }
+    ]
+  }
+}

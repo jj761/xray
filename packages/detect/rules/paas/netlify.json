@@ -1,0 +1,37 @@
+{
+  "id": "netlify",
+  "name": "Netlify",
+  "category": "paas",
+  "website": "https://www.netlify.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^Netlify$"
+      },
+      {
+        "name": "x-nf-request-id"
+      },
+      {
+        "name": "cache-status",
+        "value": "Netlify Edge"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "/\\.netlify/scripts/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/\\.netlify/scripts/"
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.netlify(?:globalcdn)?\\.(?:com|app)\\.?$"
+      }
+    ]
+  }
+}

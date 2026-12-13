@@ -1,0 +1,39 @@
+{
+  "id": "wix",
+  "name": "Wix",
+  "category": "site-builder",
+  "website": "https://www.wix.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-wix-request-id"
+      },
+      {
+        "name": "x-meta-site-is-wix-site",
+        "confidence": 80
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//static\\.parastorage\\.com/services/wix-thunderbolt/"
+      }
+    ],
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^Wix\\.com Website Builder"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "wixDevelopersAnalytics",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//static\\.parastorage\\.com/services/wix-thunderbolt/"
+      }
+    ]
+  }
+}

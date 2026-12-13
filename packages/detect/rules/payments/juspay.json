@@ -1,0 +1,23 @@
+{
+  "id": "juspay",
+  "name": "Juspay",
+  "category": "payments",
+  "website": "https://juspay.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.juspay\\.in/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Juspay"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.juspay\\.in/"
+      }
+    ]
+  }
+}

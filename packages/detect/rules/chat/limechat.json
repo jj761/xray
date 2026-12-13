@@ -1,0 +1,22 @@
+{
+  "id": "limechat",
+  "name": "LimeChat",
+  "category": "chat",
+  "website": "https://www.limechat.ai",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "cdn\\.limechat\\.ai/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//app\\.limechat\\.ai/",
+        "confidence": 80
+      },
+      {
+        "pattern": "cdn\\.limechat\\.ai/"
+      }
+    ]
+  }
+}

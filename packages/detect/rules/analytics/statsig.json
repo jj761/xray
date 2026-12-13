@@ -1,0 +1,26 @@
+{
+  "id": "statsig",
+  "name": "Statsig",
+  "category": "analytics",
+  "website": "https://www.statsig.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "Statsig"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//api\\.statsig\\.com/"
+      },
+      {
+        "pattern": "//featureassets\\.org/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//prodregistryv2\\.org/",
+        "confidence": 80
+      }
+    ]
+  }
+}

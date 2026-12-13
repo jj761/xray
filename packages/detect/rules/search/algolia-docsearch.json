@@ -1,0 +1,24 @@
+{
+  "id": "algolia-docsearch",
+  "name": "Algolia DocSearch",
+  "category": "search",
+  "website": "https://docsearch.algolia.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "docsearch"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".DocSearch"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "@docsearch/",
+        "confidence": 80
+      }
+    ]
+  }
+}

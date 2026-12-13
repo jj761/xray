@@ -1,0 +1,32 @@
+{
+  "id": "vercel",
+  "name": "Vercel",
+  "category": "paas",
+  "website": "https://vercel.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^Vercel$"
+      },
+      {
+        "name": "x-vercel-id"
+      },
+      {
+        "name": "x-vercel-cache"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^__vdpl$",
+        "confidence": 80
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.vercel-dns\\.com\\.?$"
+      }
+    ]
+  }
+}

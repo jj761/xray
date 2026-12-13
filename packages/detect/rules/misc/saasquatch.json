@@ -1,0 +1,18 @@
+{
+  "id": "saasquatch",
+  "name": "SaaSquatch",
+  "category": "misc",
+  "website": "https://www.saasquatch.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//fast\\.ssqt\\.io/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//fast\\.ssqt\\.io/"
+      }
+    ]
+  }
+}

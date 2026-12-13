@@ -1,0 +1,27 @@
+{
+  "id": "microsoft-advertising",
+  "name": "Microsoft Advertising",
+  "category": "advertising",
+  "website": "https://ads.microsoft.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//bat\\.bing\\.com/bat\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "UET"
+      },
+      {
+        "path": "uetq",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//bat\\.bing\\.com/bat\\.js"
+      }
+    ]
+  }
+}

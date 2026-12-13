@@ -1,0 +1,18 @@
+{
+  "id": "google-funding-choices",
+  "name": "Google Funding Choices",
+  "category": "consent",
+  "website": "https://developers.google.com/funding-choices",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//fundingchoicesmessages\\.google\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//fundingchoicesmessages\\.google\\.com/"
+      }
+    ]
+  }
+}

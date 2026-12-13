@@ -1,0 +1,18 @@
+{
+  "id": "dap",
+  "name": "Digital Analytics Program",
+  "category": "analytics",
+  "website": "https://digital.gov/guides/dap",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//dap\\.digitalgov\\.gov/Universal-Federated-Analytics"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//dap\\.digitalgov\\.gov/Universal-Federated-Analytics"
+      }
+    ]
+  }
+}

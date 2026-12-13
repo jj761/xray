@@ -1,0 +1,27 @@
+{
+  "id": "modernizr",
+  "name": "Modernizr",
+  "category": "js-library",
+  "website": "https://modernizr.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/modernizr[\\w.-]*\\.js$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Modernizr._version",
+        "version": "value"
+      },
+      {
+        "path": "Modernizr"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/modernizr[\\w.-]*\\.js$"
+      }
+    ]
+  }
+}

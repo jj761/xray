@@ -1,0 +1,26 @@
+{
+  "id": "highlightjs",
+  "name": "highlight.js",
+  "category": "js-library",
+  "website": "https://highlightjs.org",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/highlight(?:\\.pack)?(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/highlight\\.js/([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/highlight(?:\\.pack)?(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/highlight\\.js/([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

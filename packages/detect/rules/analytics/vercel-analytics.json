@@ -1,0 +1,35 @@
+{
+  "id": "vercel-analytics",
+  "name": "Vercel Web Analytics",
+  "category": "analytics",
+  "website": "https://vercel.com/analytics",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/_vercel/insights/script\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "__VERCEL_INSIGHTS__"
+      },
+      {
+        "path": "va",
+        "confidence": 40
+      },
+      {
+        "path": "vaq",
+        "confidence": 30
+      },
+      {
+        "path": "si",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/_vercel/insights/script\\.js"
+      }
+    ]
+  }
+}

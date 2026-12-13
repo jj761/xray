@@ -1,0 +1,44 @@
+{
+  "id": "piano",
+  "name": "Piano",
+  "category": "misc",
+  "website": "https://piano.io",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_pcid$",
+        "confidence": 50
+      },
+      {
+        "name": "^_pctx$",
+        "confidence": 50
+      },
+      {
+        "name": "^__tbc$",
+        "confidence": 50
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.tinypass\\.com/"
+      },
+      {
+        "pattern": "//(?:[\\w-]+\\.)?piano\\.io/"
+      },
+      {
+        "pattern": "//cdn\\.cxense\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.tinypass\\.com/"
+      },
+      {
+        "pattern": "//(?:[\\w-]+\\.)?piano\\.io/"
+      },
+      {
+        "pattern": "//cdn\\.cxense\\.com/"
+      }
+    ]
+  }
+}

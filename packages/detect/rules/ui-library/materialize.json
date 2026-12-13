@@ -1,0 +1,21 @@
+{
+  "id": "materialize",
+  "name": "Materialize",
+  "category": "ui-library",
+  "website": "https://materializecss.github.io/materialize/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/materialize(?:\\.min)?\\.js$"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/materialize(?:\\.min)?\\.css$"
+      },
+      {
+        "pattern": "/materialize(?:\\.min)?\\.js$"
+      }
+    ]
+  }
+}

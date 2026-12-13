@@ -1,0 +1,15 @@
+{
+  "id": "apache-traffic-server",
+  "name": "Apache Traffic Server",
+  "category": "server",
+  "website": "https://trafficserver.apache.org",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^ATS(?:/([\\d.]+))?",
+        "version": "$1"
+      }
+    ]
+  }
+}

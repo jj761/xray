@@ -1,0 +1,24 @@
+{
+  "id": "google-adsense",
+  "name": "Google AdSense",
+  "category": "advertising",
+  "website": "https://adsense.google.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//pagead2\\.googlesyndication\\.com/pagead/js/adsbygoogle\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "adsbygoogle",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//pagead2\\.googlesyndication\\.com/pagead/js/adsbygoogle\\.js"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "akamai",
+  "name": "Akamai",
+  "category": "cdn",
+  "website": "https://www.akamai.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-akamai-transformed"
+      },
+      {
+        "name": "akamai-grn"
+      },
+      {
+        "name": "ak-grn"
+      },
+      {
+        "name": "akamai-cache-status"
+      },
+      {
+        "name": "server",
+        "value": "^AkamaiGHost"
+      },
+      {
+        "name": "x-akamai-request-id"
+      },
+      {
+        "name": "server-timing",
+        "value": "\\bak_p\\b",
+        "confidence": 80
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.(?:edgekey|edgesuite|akamaiedge|akamaized)\\.net\\.?$"
+      }
+    ]
+  }
+}

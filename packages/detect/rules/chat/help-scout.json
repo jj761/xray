@@ -1,0 +1,29 @@
+{
+  "id": "help-scout",
+  "name": "Help Scout",
+  "category": "chat",
+  "website": "https://www.helpscout.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//beacon-v2\\.helpscout\\.net"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "HelpScout"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//beacon-v2\\.helpscout\\.net"
+      }
+    ],
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:helpscoutemail\\.com"
+      }
+    ]
+  }
+}

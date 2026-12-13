@@ -1,0 +1,35 @@
+{
+  "id": "matomo",
+  "name": "Matomo",
+  "category": "analytics",
+  "website": "https://matomo.org",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_pk_(?:id|ses)\\."
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "/(?:matomo|piwik)\\.js$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Matomo"
+      },
+      {
+        "path": "Piwik"
+      },
+      {
+        "path": "_paq",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/(?:matomo|piwik)\\.js$"
+      }
+    ]
+  }
+}

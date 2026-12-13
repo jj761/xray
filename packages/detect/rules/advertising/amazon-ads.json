@@ -1,0 +1,18 @@
+{
+  "id": "amazon-ads",
+  "name": "Amazon Ads",
+  "category": "advertising",
+  "website": "https://advertising.amazon.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//c\\.amazon-adsystem\\.com/aat/amzn\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//c\\.amazon-adsystem\\.com/aat/amzn\\.js"
+      }
+    ]
+  }
+}

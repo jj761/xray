@@ -1,0 +1,18 @@
+{
+  "id": "yahoo-dot",
+  "name": "Yahoo DOT",
+  "category": "advertising",
+  "website": "https://www.advertising.yahooinc.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//s\\.yimg\\.com/wi/ytc\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//s\\.yimg\\.com/wi/ytc\\.js"
+      }
+    ]
+  }
+}

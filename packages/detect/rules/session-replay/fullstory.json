@@ -1,0 +1,31 @@
+{
+  "id": "fullstory",
+  "name": "FullStory",
+  "category": "session-replay",
+  "website": "https://www.fullstory.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//(?:edge\\.)?fullstory\\.com/s/fs\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_fs_namespace"
+      },
+      {
+        "path": "FS",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//rs\\.fullstory\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//(?:edge\\.)?fullstory\\.com/s/fs\\.js"
+      }
+    ]
+  }
+}

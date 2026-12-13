@@ -1,0 +1,18 @@
+{
+  "id": "tvsquared",
+  "name": "TVSquared",
+  "category": "advertising",
+  "website": "https://www.tvsquared.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.tvsquared\\.com/tv2track\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.tvsquared\\.com/tv2track\\.js"
+      }
+    ]
+  }
+}

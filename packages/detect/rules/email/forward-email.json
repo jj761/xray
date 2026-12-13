@@ -1,0 +1,14 @@
+{
+  "id": "forward-email",
+  "name": "Forward Email",
+  "category": "email",
+  "website": "https://forwardemail.net",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.forwardemail\\.net\\.?$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "contentsquare",
+  "name": "Contentsquare",
+  "category": "session-replay",
+  "website": "https://contentsquare.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_cs_id$",
+        "confidence": 50
+      },
+      {
+        "name": "^_cs_s$",
+        "confidence": 50
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//t\\.contentsquare\\.net/uxa/"
+      },
+      {
+        "pattern": "//cdnssl\\.clicktale\\.net/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//t\\.contentsquare\\.net/uxa/"
+      },
+      {
+        "pattern": "//cdnssl\\.clicktale\\.net/"
+      }
+    ]
+  }
+}

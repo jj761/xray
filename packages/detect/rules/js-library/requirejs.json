@@ -1,0 +1,29 @@
+{
+  "id": "requirejs",
+  "name": "RequireJS",
+  "category": "js-library",
+  "website": "https://requirejs.org",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/require(?:\\.min)?\\.js$",
+        "confidence": 80
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "requirejs"
+      },
+      {
+        "path": "require.version",
+        "version": "value"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/require(?:\\.min)?\\.js$",
+        "confidence": 80
+      }
+    ]
+  }
+}

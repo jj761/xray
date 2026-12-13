@@ -1,0 +1,29 @@
+{
+  "id": "adobe-analytics",
+  "name": "Adobe Analytics",
+  "category": "analytics",
+  "website": "https://business.adobe.com/products/analytics/adobe-analytics.html",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "AppMeasurement"
+      },
+      {
+        "path": "s_c_il",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.(?:sc\\.)?omtrdc\\.net/b/ss/"
+      },
+      {
+        "pattern": "/b/ss/[\\w,.-]+/\\d+/",
+        "confidence": 60
+      },
+      {
+        "pattern": "\\.2o7\\.net/b/ss/"
+      }
+    ]
+  }
+}

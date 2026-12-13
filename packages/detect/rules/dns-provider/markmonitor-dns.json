@@ -1,0 +1,14 @@
+{
+  "id": "markmonitor-dns",
+  "name": "MarkMonitor DNS",
+  "category": "dns-provider",
+  "website": "https://www.markmonitor.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.markmonitor\\.com\\.?$"
+      }
+    ]
+  }
+}

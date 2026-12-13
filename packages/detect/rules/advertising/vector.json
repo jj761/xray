@@ -1,0 +1,18 @@
+{
+  "id": "vector",
+  "name": "Vector",
+  "category": "advertising",
+  "website": "https://www.vector.co",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.vector\\.co/pixel\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.vector\\.co/pixel\\.js"
+      }
+    ]
+  }
+}

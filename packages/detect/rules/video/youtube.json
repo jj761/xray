@@ -1,0 +1,36 @@
+{
+  "id": "youtube",
+  "name": "YouTube",
+  "category": "video",
+  "website": "https://www.youtube.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//www\\.youtube\\.com/iframe_api"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "YT",
+        "confidence": 60
+      },
+      {
+        "path": "onYouTubeIframeAPIReady",
+        "confidence": 20
+      }
+    ],
+    "selectors": [
+      {
+        "css": "iframe[src*=\"youtube.com/embed\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//www\\.youtube(?:-nocookie)?\\.com/embed/"
+      },
+      {
+        "pattern": "//www\\.youtube\\.com/iframe_api"
+      }
+    ]
+  }
+}

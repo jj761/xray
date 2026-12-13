@@ -1,0 +1,18 @@
+{
+  "id": "common-room",
+  "name": "Common Room",
+  "category": "analytics",
+  "website": "https://www.commonroom.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.cr-relay\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.cr-relay\\.com/"
+      }
+    ]
+  }
+}

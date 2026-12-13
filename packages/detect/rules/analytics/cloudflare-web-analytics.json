@@ -1,0 +1,28 @@
+{
+  "id": "cloudflare-web-analytics",
+  "name": "Cloudflare Web Analytics",
+  "category": "analytics",
+  "website": "https://www.cloudflare.com/web-analytics/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//static\\.cloudflareinsights\\.com/beacon\\.min\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "__cfBeacon"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "script[data-cf-beacon]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//static\\.cloudflareinsights\\.com/beacon\\.min\\.js"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "amazon-s3",
+  "name": "Amazon S3",
+  "category": "hosting",
+  "website": "https://aws.amazon.com/s3/",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^AmazonS3$"
+      },
+      {
+        "name": "x-amz-bucket-region"
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.s3[\\w.-]*\\.amazonaws\\.com\\.?$"
+      }
+    ]
+  }
+}

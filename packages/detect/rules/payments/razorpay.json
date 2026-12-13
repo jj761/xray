@@ -1,0 +1,32 @@
+{
+  "id": "razorpay",
+  "name": "Razorpay",
+  "category": "payments",
+  "website": "https://razorpay.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//checkout\\.razorpay\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Razorpay"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".razorpay-payment-button"
+      },
+      {
+        "css": "iframe[src*=\"razorpay.com\"]",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//checkout\\.razorpay\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "zendesk",
+  "name": "Zendesk",
+  "category": "chat",
+  "website": "https://www.zendesk.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//static\\.zdassets\\.com/ekr/snippet\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "zE"
+      },
+      {
+        "path": "zESettings"
+      },
+      {
+        "path": "zEmbed"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//static\\.zdassets\\.com/ekr/snippet\\.js"
+      }
+    ],
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:mail\\.zendesk\\.com"
+      }
+    ]
+  }
+}

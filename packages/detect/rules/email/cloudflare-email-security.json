@@ -1,0 +1,18 @@
+{
+  "id": "cloudflare-email-security",
+  "name": "Cloudflare Email Security",
+  "category": "email",
+  "website": "https://www.cloudflare.com/zero-trust/products/email-security/",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.cf-emailsecurity\\.net\\.?$"
+      },
+      {
+        "type": "MX",
+        "pattern": "\\.mxrecord\\.(?:io|mx)\\.?$"
+      }
+    ]
+  }
+}

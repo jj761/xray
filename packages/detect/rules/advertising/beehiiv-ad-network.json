@@ -1,0 +1,18 @@
+{
+  "id": "beehiiv-ad-network",
+  "name": "beehiiv Ad Network",
+  "category": "advertising",
+  "website": "https://www.beehiiv.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/beehiiv-adnetwork-production/pixel"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/beehiiv-adnetwork-production/pixel"
+      }
+    ]
+  }
+}

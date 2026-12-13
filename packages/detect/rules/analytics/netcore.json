@@ -1,0 +1,32 @@
+{
+  "id": "netcore",
+  "name": "Netcore Smartech",
+  "category": "analytics",
+  "website": "https://netcorecloud.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.netcoresmartech\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "NetcoreSDK"
+      },
+      {
+        "path": "smartech"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.netcoresmartech\\.com/"
+      }
+    ],
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:ncapp\\d*\\.com"
+      }
+    ]
+  }
+}

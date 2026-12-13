@@ -1,0 +1,23 @@
+{
+  "id": "adobe-launch",
+  "name": "Adobe Experience Platform Tags (Launch)",
+  "category": "tag-manager",
+  "website": "https://business.adobe.com/products/experience-platform/adobe-experience-platform.html",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//assets\\.adobedtm\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_satellite"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//assets\\.adobedtm\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ant-design",
+  "name": "Ant Design",
+  "category": "ui-library",
+  "website": "https://ant.design",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "antd"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[class*=\"ant-\"]",
+        "confidence": 20
+      }
+    ]
+  }
+}

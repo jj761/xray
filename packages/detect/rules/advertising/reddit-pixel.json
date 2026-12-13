@@ -1,0 +1,27 @@
+{
+  "id": "reddit-pixel",
+  "name": "Reddit Pixel",
+  "category": "advertising",
+  "website": "https://business.reddithelp.com/s/article/reddit-pixel",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//www\\.redditstatic\\.com/ads/pixel\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "rdt"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//alb\\.reddit\\.com/rp",
+        "confidence": 60
+      },
+      {
+        "pattern": "//www\\.redditstatic\\.com/ads/pixel\\.js"
+      }
+    ]
+  }
+}

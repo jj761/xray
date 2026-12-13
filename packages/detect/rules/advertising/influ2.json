@@ -1,0 +1,18 @@
+{
+  "id": "influ2",
+  "name": "Influ2",
+  "category": "advertising",
+  "website": "https://www.influ2.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.influ2\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.influ2\\.com/"
+      }
+    ]
+  }
+}

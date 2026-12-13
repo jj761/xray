@@ -1,0 +1,22 @@
+{
+  "id": "redacto",
+  "name": "Redacto",
+  "category": "consent",
+  "website": "https://redacto.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.redacto\\.io/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//api\\.redacto\\.io/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//cdn\\.redacto\\.io/"
+      }
+    ]
+  }
+}

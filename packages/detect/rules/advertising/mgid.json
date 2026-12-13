@@ -1,0 +1,23 @@
+{
+  "id": "mgid",
+  "name": "MGID",
+  "category": "advertising",
+  "website": "https://www.mgid.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//[\\w-]+\\.mgid\\.com/[\\w./-]*\\.js$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "MGID"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//[\\w-]+\\.mgid\\.com/[\\w./-]*\\.js$"
+      }
+    ]
+  }
+}

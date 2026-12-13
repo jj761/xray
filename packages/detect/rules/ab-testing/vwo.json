@@ -1,0 +1,26 @@
+{
+  "id": "vwo",
+  "name": "VWO",
+  "category": "ab-testing",
+  "website": "https://vwo.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_vwo_uuid"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "VWO"
+      },
+      {
+        "path": "_vwo_code"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//dev\\.visualwebsiteoptimizer\\.com/"
+      }
+    ]
+  }
+}

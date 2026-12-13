@@ -1,0 +1,31 @@
+{
+  "id": "tiktok-pixel",
+  "name": "TikTok Pixel",
+  "category": "advertising",
+  "website": "https://ads.tiktok.com/help/article/tiktok-pixel",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_ttp$"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//analytics\\.tiktok\\.com/i18n/pixel/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "ttq"
+      },
+      {
+        "path": "TiktokAnalyticsObject"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//analytics\\.tiktok\\.com/i18n/pixel/"
+      }
+    ]
+  }
+}

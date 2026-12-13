@@ -1,0 +1,14 @@
+{
+  "id": "netlify-dns",
+  "name": "Netlify DNS",
+  "category": "dns-provider",
+  "website": "https://www.netlify.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.netlifydns\\.com\\.?$"
+      }
+    ]
+  }
+}

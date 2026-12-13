@@ -1,0 +1,23 @@
+{
+  "id": "cloudflare-zaraz",
+  "name": "Cloudflare Zaraz",
+  "category": "tag-manager",
+  "website": "https://www.cloudflare.com/application-services/products/zaraz/",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^cfz_"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "/cdn-cgi/zaraz/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/cdn-cgi/zaraz/"
+      }
+    ]
+  }
+}

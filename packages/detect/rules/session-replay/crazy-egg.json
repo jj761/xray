@@ -1,0 +1,23 @@
+{
+  "id": "crazy-egg",
+  "name": "Crazy Egg",
+  "category": "session-replay",
+  "website": "https://www.crazyegg.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//script\\.crazyegg\\.com/pages/scripts/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "CE2"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//script\\.crazyegg\\.com/pages/scripts/"
+      }
+    ]
+  }
+}

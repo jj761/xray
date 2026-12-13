@@ -1,0 +1,41 @@
+{
+  "id": "swiper",
+  "name": "Swiper",
+  "category": "js-library",
+  "website": "https://swiperjs.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/swiper(?:-bundle)?(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/swiper@([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Swiper"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".swiper",
+        "confidence": 60
+      },
+      {
+        "css": ".swiper-container",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/swiper(?:-bundle)?(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/swiper@([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

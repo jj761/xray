@@ -1,0 +1,29 @@
+{
+  "id": "attentive",
+  "name": "Attentive",
+  "category": "misc",
+  "website": "https://www.attentive.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^__attentive_id$",
+        "confidence": 60
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.attn\\.tv/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "__attentive"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.attn\\.tv/"
+      }
+    ]
+  }
+}

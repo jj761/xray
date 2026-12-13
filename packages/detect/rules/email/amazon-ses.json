@@ -1,0 +1,18 @@
+{
+  "id": "amazon-ses",
+  "name": "Amazon SES",
+  "category": "email",
+  "website": "https://aws.amazon.com/ses/",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "inbound-smtp\\.[\\w-]+\\.amazonaws\\.com\\.?$"
+      },
+      {
+        "type": "TXT",
+        "pattern": "include:amazonses\\.com"
+      }
+    ]
+  }
+}

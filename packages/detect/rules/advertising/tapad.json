@@ -1,0 +1,18 @@
+{
+  "id": "tapad",
+  "name": "Tapad",
+  "category": "advertising",
+  "website": "https://www.tapad.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.tapad\\.com/tapestry/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.tapad\\.com/tapestry/"
+      }
+    ]
+  }
+}

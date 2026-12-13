@@ -1,0 +1,18 @@
+{
+  "id": "spotify-pixel",
+  "name": "Spotify Pixel",
+  "category": "advertising",
+  "website": "https://ads.spotify.com/en-US/spotify-pixel/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//pixel\\.byspotify\\.com/ping(?:\\.min)?\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//pixel\\.byspotify\\.com/ping(?:\\.min)?\\.js"
+      }
+    ]
+  }
+}

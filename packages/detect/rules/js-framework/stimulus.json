@@ -1,0 +1,19 @@
+{
+  "id": "stimulus",
+  "name": "Stimulus",
+  "category": "js-framework",
+  "website": "https://stimulus.hotwired.dev",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "Stimulus"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[data-controller]",
+        "confidence": 30
+      }
+    ]
+  }
+}

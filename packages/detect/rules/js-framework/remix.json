@@ -1,0 +1,22 @@
+{
+  "id": "remix",
+  "name": "Remix",
+  "category": "js-framework",
+  "website": "https://remix.run",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "__remixContext"
+      },
+      {
+        "path": "__remixManifest"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "(?:@|%40)remix-run",
+        "confidence": 70
+      }
+    ]
+  }
+}

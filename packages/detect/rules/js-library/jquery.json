@@ -1,0 +1,43 @@
+{
+  "id": "jquery",
+  "name": "jQuery",
+  "category": "js-library",
+  "website": "https://jquery.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/jquery[.-]([\\d.]+)(?:\\.slim)?(?:\\.min)?\\.js$",
+        "version": "$1"
+      },
+      {
+        "pattern": "/jquery(?:\\.slim)?(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/ajax/libs/jquery/([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "jQuery.fn.jquery",
+        "version": "value"
+      },
+      {
+        "path": "jQuery"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/jquery[.-]([\\d.]+)(?:\\.slim)?(?:\\.min)?\\.js$",
+        "version": "$1"
+      },
+      {
+        "pattern": "/jquery(?:\\.slim)?(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/ajax/libs/jquery/([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

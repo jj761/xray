@@ -1,0 +1,23 @@
+{
+  "id": "facebook-sdk",
+  "name": "Facebook SDK for JavaScript",
+  "category": "misc",
+  "website": "https://developers.facebook.com/docs/javascript/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//connect\\.facebook\\.net/[\\w_]+/(?:sdk|all)(?:/debug)?\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "FB"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//connect\\.facebook\\.net/[\\w_]+/(?:sdk|all)(?:/debug)?\\.js"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "aos",
+  "name": "AOS",
+  "category": "js-library",
+  "website": "https://michalsnik.github.io/aos/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/aos(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/aos@([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/aos(?:\\.min)?\\.css$",
+        "confidence": 80
+      },
+      {
+        "pattern": "/aos(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/aos@([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

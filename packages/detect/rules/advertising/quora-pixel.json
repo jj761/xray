@@ -1,0 +1,28 @@
+{
+  "id": "quora-pixel",
+  "name": "Quora Pixel",
+  "category": "advertising",
+  "website": "https://www.quora.com/business/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//a\\.quora\\.com/qevents\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "qp",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//q\\.quora\\.com/_/ad/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//a\\.quora\\.com/qevents\\.js"
+      }
+    ]
+  }
+}

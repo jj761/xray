@@ -1,0 +1,15 @@
+{
+  "id": "hugo",
+  "name": "Hugo",
+  "category": "cms",
+  "website": "https://gohugo.io",
+  "signals": {
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^Hugo ([\\d.]+)",
+        "version": "$1"
+      }
+    ]
+  }
+}

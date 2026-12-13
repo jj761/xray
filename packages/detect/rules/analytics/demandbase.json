@@ -1,0 +1,22 @@
+{
+  "id": "demandbase",
+  "name": "Demandbase",
+  "category": "analytics",
+  "website": "https://www.demandbase.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//tag\\.demandbase\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//api\\.company-target\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//tag\\.demandbase\\.com/"
+      }
+    ]
+  }
+}

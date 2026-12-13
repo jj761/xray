@@ -1,0 +1,28 @@
+{
+  "id": "slick",
+  "name": "slick carousel",
+  "category": "js-library",
+  "website": "https://kenwheeler.github.io/slick/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/slick(?:\\.min)?\\.js$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Slick"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".slick-slider"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/slick(?:\\.min)?\\.js$"
+      }
+    ]
+  }
+}

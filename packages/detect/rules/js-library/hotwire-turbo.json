@@ -1,0 +1,19 @@
+{
+  "id": "hotwire-turbo",
+  "name": "Hotwire Turbo",
+  "category": "js-library",
+  "website": "https://turbo.hotwired.dev",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "Turbo"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[data-turbo]",
+        "confidence": 40
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "pantheon",
+  "name": "Pantheon",
+  "category": "paas",
+  "website": "https://pantheon.io",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-pantheon-styx-hostname"
+      },
+      {
+        "name": "x-styx-req-id"
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.pantheonsite\\.io\\.?$"
+      }
+    ]
+  }
+}

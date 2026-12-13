@@ -1,0 +1,38 @@
+{
+  "id": "amplitude",
+  "name": "Amplitude",
+  "category": "analytics",
+  "website": "https://amplitude.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.amplitude\\.com/"
+      },
+      {
+        "pattern": "/amplitude-([\\d.]+)[\\w.-]*\\.js$",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "amplitude"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//api2?\\.amplitude\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "/next-integrations/actions/amplitude-plugins/"
+      },
+      {
+        "pattern": "//cdn\\.amplitude\\.com/"
+      },
+      {
+        "pattern": "/amplitude-([\\d.]+)[\\w.-]*\\.js$",
+        "version": "$1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cloudflare-email-routing",
+  "name": "Cloudflare Email Routing",
+  "category": "email",
+  "website": "https://www.cloudflare.com/developer-platform/products/email-routing/",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.mx\\.cloudflare\\.net\\.?$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "heap",
+  "name": "Heap",
+  "category": "analytics",
+  "website": "https://www.heap.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.(?:us\\.)?heapanalytics\\.com/js/heap-\\d+\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "heap",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//heapanalytics\\.com/h\\?",
+        "confidence": 80
+      },
+      {
+        "pattern": "//cdn\\.(?:us\\.)?heapanalytics\\.com/js/heap-\\d+\\.js"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "intellimize",
+  "name": "Intellimize",
+  "category": "ab-testing",
+  "website": "https://www.intellimize.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.intellimize\\.co/snippet/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.intellimize\\.co/snippet/"
+      }
+    ]
+  }
+}

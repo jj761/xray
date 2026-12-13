@@ -1,0 +1,18 @@
+{
+  "id": "salesloft",
+  "name": "Salesloft",
+  "category": "misc",
+  "website": "https://www.salesloft.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//scout-cdn\\.salesloft\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//scout-cdn\\.salesloft\\.com/"
+      }
+    ]
+  }
+}

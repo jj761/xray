@@ -1,0 +1,24 @@
+{
+  "id": "core-js",
+  "name": "core-js",
+  "category": "js-library",
+  "website": "https://github.com/zloirock/core-js",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/core-js(?:-bundle)?(?:@[\\d.]+)?/"
+      },
+      {
+        "pattern": "/core-js[\\w.-]*\\.js$"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/core-js(?:-bundle)?(?:@[\\d.]+)?/"
+      },
+      {
+        "pattern": "/core-js[\\w.-]*\\.js$"
+      }
+    ]
+  }
+}

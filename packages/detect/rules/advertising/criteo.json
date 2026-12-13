@@ -1,0 +1,23 @@
+{
+  "id": "criteo",
+  "name": "Criteo",
+  "category": "advertising",
+  "website": "https://www.criteo.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//(?:static|dynamic)\\.criteo\\.(?:com|net)/js/ld/(?:ld|publishertag)\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "criteo_q"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//(?:static|dynamic)\\.criteo\\.(?:com|net)/js/ld/(?:ld|publishertag)\\.js"
+      }
+    ]
+  }
+}

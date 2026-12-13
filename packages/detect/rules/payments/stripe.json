@@ -1,0 +1,32 @@
+{
+  "id": "stripe",
+  "name": "Stripe",
+  "category": "payments",
+  "website": "https://stripe.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//js\\.stripe\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Stripe.version",
+        "version": "value"
+      },
+      {
+        "path": "Stripe"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "iframe[src*=\"js.stripe.com\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//js\\.stripe\\.com/"
+      }
+    ]
+  }
+}

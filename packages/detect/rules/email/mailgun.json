@@ -1,0 +1,18 @@
+{
+  "id": "mailgun",
+  "name": "Mailgun",
+  "category": "email",
+  "website": "https://www.mailgun.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.mailgun\\.org\\.?$"
+      },
+      {
+        "type": "TXT",
+        "pattern": "include:mailgun\\.org"
+      }
+    ]
+  }
+}

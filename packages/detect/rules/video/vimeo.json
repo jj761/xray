@@ -1,0 +1,24 @@
+{
+  "id": "vimeo",
+  "name": "Vimeo",
+  "category": "video",
+  "website": "https://vimeo.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "Vimeo",
+        "confidence": 80
+      }
+    ],
+    "selectors": [
+      {
+        "css": "iframe[src*=\"player.vimeo.com\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//player\\.vimeo\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "sixsense",
+  "name": "6sense",
+  "category": "advertising",
+  "website": "https://6sense.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//j\\.6sc\\.co/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//j\\.6sc\\.co/"
+      }
+    ]
+  }
+}

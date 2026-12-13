@@ -1,0 +1,31 @@
+{
+  "id": "partytown",
+  "name": "Partytown",
+  "category": "js-library",
+  "website": "https://partytown.qwik.dev",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/~partytown/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "partytown"
+      },
+      {
+        "path": "Partytown"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "script[type=\"text/partytown\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/~partytown/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "aspnet",
+  "name": "ASP.NET",
+  "category": "language",
+  "website": "https://dotnet.microsoft.com/apps/aspnet",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-powered-by",
+        "value": "^ASP\\.NET"
+      },
+      {
+        "name": "x-aspnet-version",
+        "value": "^([\\d.]+)",
+        "version": "$1"
+      },
+      {
+        "name": "x-aspnetmvc-version"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^ASP\\.NET_SessionId$"
+      },
+      {
+        "name": "^\\.AspNetCore\\."
+      }
+    ]
+  }
+}

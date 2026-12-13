@@ -1,0 +1,21 @@
+{
+  "id": "fly-io",
+  "name": "Fly.io",
+  "category": "paas",
+  "website": "https://fly.io",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^Fly/"
+      },
+      {
+        "name": "fly-request-id"
+      },
+      {
+        "name": "via",
+        "value": "\\bfly\\.io\\b"
+      }
+    ]
+  }
+}

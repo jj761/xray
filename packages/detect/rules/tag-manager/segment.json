@@ -1,0 +1,35 @@
+{
+  "id": "segment",
+  "name": "Segment",
+  "category": "tag-manager",
+  "website": "https://segment.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^ajs_anonymous_id$",
+        "confidence": 40
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.segment\\.com/analytics\\.js/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "analytics.VERSION",
+        "version": "value",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//api\\.segment\\.io/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//cdn\\.segment\\.com/analytics\\.js/"
+      }
+    ]
+  }
+}

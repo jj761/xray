@@ -1,0 +1,14 @@
+{
+  "id": "elastic-email",
+  "name": "Elastic Email",
+  "category": "email",
+  "website": "https://elasticemail.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:_spf\\.elasticemail\\.com"
+      }
+    ]
+  }
+}

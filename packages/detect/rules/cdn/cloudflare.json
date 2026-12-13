@@ -1,0 +1,26 @@
+{
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "category": "cdn",
+  "website": "https://www.cloudflare.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^cloudflare$"
+      },
+      {
+        "name": "cf-ray"
+      },
+      {
+        "name": "cf-cache-status"
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.cdn\\.cloudflare\\.net\\.?$"
+      }
+    ]
+  }
+}

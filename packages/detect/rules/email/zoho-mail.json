@@ -1,0 +1,14 @@
+{
+  "id": "zoho-mail",
+  "name": "Zoho Mail",
+  "category": "email",
+  "website": "https://www.zoho.com/mail/",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.zoho(?:mail)?\\.(?:com|in|eu|jp|com\\.au)\\.?$"
+      }
+    ]
+  }
+}

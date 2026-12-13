@@ -1,0 +1,18 @@
+{
+  "id": "proofpoint",
+  "name": "Proofpoint",
+  "category": "email",
+  "website": "https://www.proofpoint.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.pphosted\\.com\\.?$"
+      },
+      {
+        "type": "MX",
+        "pattern": "\\.ppe-hosted\\.com\\.?$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "partnerstack",
+  "name": "PartnerStack",
+  "category": "advertising",
+  "website": "https://partnerstack.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//snippet\\.growsumo\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//(?:partnerlinks\\.io|grsm\\.io)/pr/"
+      },
+      {
+        "pattern": "//snippet\\.growsumo\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "dub",
+  "name": "Dub",
+  "category": "analytics",
+  "website": "https://dub.co",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//www\\.dubcdn\\.com/analytics/script"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//www\\.dubcdn\\.com/analytics/script"
+      }
+    ]
+  }
+}

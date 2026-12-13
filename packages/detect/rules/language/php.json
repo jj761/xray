@@ -1,0 +1,20 @@
+{
+  "id": "php",
+  "name": "PHP",
+  "category": "language",
+  "website": "https://www.php.net",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-powered-by",
+        "value": "^PHP(?:/([\\d.]+))?",
+        "version": "$1"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^PHPSESSID$"
+      }
+    ]
+  }
+}

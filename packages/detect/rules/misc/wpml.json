@@ -1,0 +1,26 @@
+{
+  "id": "wpml",
+  "name": "WPML",
+  "category": "misc",
+  "website": "https://wpml.org",
+  "implies": ["wordpress"],
+  "signals": {
+    "cookies": [
+      {
+        "name": "^wp-wpml_current_language$"
+      }
+    ],
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^WPML ver:([\\d.]+)",
+        "version": "$1"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/wp-content/plugins/sitepress-multilingual-cms/"
+      }
+    ]
+  }
+}

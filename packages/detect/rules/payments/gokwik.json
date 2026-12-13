@@ -1,0 +1,26 @@
+{
+  "id": "gokwik",
+  "name": "GoKwik",
+  "category": "payments",
+  "website": "https://www.gokwik.co",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.gokwik\\.co/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "gokwikSdk"
+      },
+      {
+        "path": "GoKwik"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.gokwik\\.co/"
+      }
+    ]
+  }
+}

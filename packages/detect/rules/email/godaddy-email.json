@@ -1,0 +1,14 @@
+{
+  "id": "godaddy-email",
+  "name": "GoDaddy Email",
+  "category": "email",
+  "website": "https://www.godaddy.com/email",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.secureserver\\.net\\.?$"
+      }
+    ]
+  }
+}

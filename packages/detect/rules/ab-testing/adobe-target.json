@@ -1,0 +1,31 @@
+{
+  "id": "adobe-target",
+  "name": "Adobe Target",
+  "category": "ab-testing",
+  "website": "https://business.adobe.com/products/target/adobe-target.html",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^mbox$",
+        "confidence": 60
+      },
+      {
+        "name": "^at_check$",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.tt\\.omtrdc\\.net/"
+      },
+      {
+        "pattern": "/rest/v1/delivery\\b",
+        "confidence": 60
+      },
+      {
+        "pattern": "/m2/[\\w-]+/mbox/",
+        "confidence": 80
+      }
+    ]
+  }
+}

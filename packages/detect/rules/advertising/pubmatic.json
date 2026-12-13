@@ -1,0 +1,18 @@
+{
+  "id": "pubmatic",
+  "name": "PubMatic",
+  "category": "advertising",
+  "website": "https://pubmatic.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//ads\\.pubmatic\\.com/AdServer/js/[\\w./-]+\\.js$"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//ads\\.pubmatic\\.com/AdServer/js/[\\w./-]+\\.js$"
+      }
+    ]
+  }
+}

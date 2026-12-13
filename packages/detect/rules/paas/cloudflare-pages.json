@@ -1,0 +1,14 @@
+{
+  "id": "cloudflare-pages",
+  "name": "Cloudflare Pages",
+  "category": "paas",
+  "website": "https://pages.cloudflare.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.pages\\.dev\\.?$"
+      }
+    ]
+  }
+}

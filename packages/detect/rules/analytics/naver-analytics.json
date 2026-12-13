@@ -1,0 +1,18 @@
+{
+  "id": "naver-analytics",
+  "name": "Naver Analytics",
+  "category": "analytics",
+  "website": "https://analytics.naver.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//wcs\\.naver\\.net/wcslog\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//wcs\\.naver\\.net/wcslog\\.js"
+      }
+    ]
+  }
+}

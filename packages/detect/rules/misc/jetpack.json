@@ -1,0 +1,27 @@
+{
+  "id": "jetpack",
+  "name": "Jetpack",
+  "category": "misc",
+  "website": "https://jetpack.com",
+  "implies": ["wordpress"],
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//stats\\.wp\\.com/e-\\d+\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//pixel\\.wp\\.com/g\\.gif",
+        "confidence": 80
+      },
+      {
+        "pattern": "//i\\d\\.wp\\.com/",
+        "confidence": 60
+      },
+      {
+        "pattern": "//stats\\.wp\\.com/e-\\d+\\.js"
+      }
+    ]
+  }
+}

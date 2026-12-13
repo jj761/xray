@@ -1,0 +1,18 @@
+{
+  "id": "the-trade-desk",
+  "name": "The Trade Desk",
+  "category": "advertising",
+  "website": "https://www.thetradedesk.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//js\\.adsrvr\\.org/up_loader\\.[\\d.]+\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//js\\.adsrvr\\.org/up_loader\\.[\\d.]+\\.js"
+      }
+    ]
+  }
+}

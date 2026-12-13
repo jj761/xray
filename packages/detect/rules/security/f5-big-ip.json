@@ -1,0 +1,23 @@
+{
+  "id": "f5-big-ip",
+  "name": "F5 BIG-IP",
+  "category": "security",
+  "website": "https://www.f5.com/products/big-ip-services",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^BigIP"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^BIGipServer"
+      },
+      {
+        "name": "^TS01[0-9a-f]{6}",
+        "confidence": 80
+      }
+    ]
+  }
+}

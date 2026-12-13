@@ -1,0 +1,30 @@
+{
+  "id": "sourcepoint",
+  "name": "Sourcepoint",
+  "category": "consent",
+  "website": "https://sourcepoint.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^consentUUID$",
+        "confidence": 50
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.privacy-mgmt\\.com/"
+      },
+      {
+        "pattern": "/unified/(?:[\\d.]+/)?(?:wrapperMessagingWithoutDetection|gdpr-tcf\\.[\\w]+\\.bundle)\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.privacy-mgmt\\.com/"
+      },
+      {
+        "pattern": "/unified/(?:[\\d.]+/)?(?:wrapperMessagingWithoutDetection|gdpr-tcf\\.[\\w]+\\.bundle)\\.js"
+      }
+    ]
+  }
+}

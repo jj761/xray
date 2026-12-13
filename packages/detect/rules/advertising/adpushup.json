@@ -1,0 +1,18 @@
+{
+  "id": "adpushup",
+  "name": "AdPushup",
+  "category": "advertising",
+  "website": "https://www.adpushup.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.adpushup\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.adpushup\\.com/"
+      }
+    ]
+  }
+}

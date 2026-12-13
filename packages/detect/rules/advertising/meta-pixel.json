@@ -1,0 +1,42 @@
+{
+  "id": "meta-pixel",
+  "name": "Meta Pixel",
+  "category": "advertising",
+  "website": "https://www.facebook.com/business/tools/meta-pixel",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_fbp$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "fbq.version",
+        "version": "value"
+      },
+      {
+        "path": "fbq"
+      },
+      {
+        "path": "_fbq",
+        "confidence": 80
+      }
+    ],
+    "selectors": [
+      {
+        "css": "img[src*=\"facebook.com/tr\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//connect\\.facebook\\.net/[\\w_]+/fbevents\\.js"
+      },
+      {
+        "pattern": "//connect\\.facebook\\.net/signals/"
+      },
+      {
+        "pattern": "//www\\.facebook\\.com/tr"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "hubspot-chat",
+  "name": "HubSpot Chat",
+  "category": "chat",
+  "website": "https://www.hubspot.com/products/crm/live-chat",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//js\\.usemessages\\.com/conversations-embed\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "HubSpotConversations"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "#hubspot-messages-iframe-container"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//js\\.usemessages\\.com/conversations-embed\\.js"
+      }
+    ]
+  }
+}

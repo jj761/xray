@@ -1,0 +1,14 @@
+{
+  "id": "microsoft-365",
+  "name": "Microsoft 365",
+  "category": "email",
+  "website": "https://www.microsoft.com/microsoft-365",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.mail\\.protection\\.outlook\\.com\\.?$"
+      }
+    ]
+  }
+}

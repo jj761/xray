@@ -1,0 +1,19 @@
+{
+  "id": "snowplow",
+  "name": "Snowplow",
+  "category": "analytics",
+  "website": "https://snowplow.io",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_sp_(?:id|ses)\\.[0-9a-f]{4}$",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/com\\.snowplowanalytics\\.snowplow/tp2"
+      }
+    ]
+  }
+}

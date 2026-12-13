@@ -1,0 +1,30 @@
+{
+  "id": "amazon-cloudfront",
+  "name": "Amazon CloudFront",
+  "category": "cdn",
+  "website": "https://aws.amazon.com/cloudfront/",
+  "signals": {
+    "headers": [
+      {
+        "name": "via",
+        "value": "\\.cloudfront\\.net \\(CloudFront\\)"
+      },
+      {
+        "name": "x-amz-cf-id"
+      },
+      {
+        "name": "x-amz-cf-pop"
+      },
+      {
+        "name": "x-cache",
+        "value": "from cloudfront"
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.cloudfront\\.net\\.?$"
+      }
+    ]
+  }
+}

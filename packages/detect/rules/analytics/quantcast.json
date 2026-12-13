@@ -1,0 +1,26 @@
+{
+  "id": "quantcast",
+  "name": "Quantcast",
+  "category": "analytics",
+  "website": "https://www.quantcast.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//(?:secure|edge)\\.quantserve\\.com/quant\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_qevents"
+      },
+      {
+        "path": "quantserve"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//(?:secure|edge)\\.quantserve\\.com/quant\\.js"
+      }
+    ]
+  }
+}

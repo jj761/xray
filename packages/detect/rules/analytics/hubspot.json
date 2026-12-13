@@ -1,0 +1,40 @@
+{
+  "id": "hubspot",
+  "name": "HubSpot Analytics",
+  "category": "analytics",
+  "website": "https://www.hubspot.com/products/marketing/analytics",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^__hstc$"
+      },
+      {
+        "name": "^hubspotutk$"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//js\\.hs-analytics\\.net/analytics/"
+      },
+      {
+        "pattern": "//js\\.hs-scripts\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_hsq"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//track\\.hubspot\\.com/__pt"
+      },
+      {
+        "pattern": "//js\\.hs-analytics\\.net/analytics/"
+      },
+      {
+        "pattern": "//js\\.hs-scripts\\.com/"
+      }
+    ]
+  }
+}

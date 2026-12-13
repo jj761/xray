@@ -1,0 +1,18 @@
+{
+  "id": "magellan-ai",
+  "name": "Magellan AI",
+  "category": "advertising",
+  "website": "https://www.magellan.ai",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.mgln\\.ai/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.mgln\\.ai/"
+      }
+    ]
+  }
+}

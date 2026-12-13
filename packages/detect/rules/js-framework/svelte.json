@@ -1,0 +1,18 @@
+{
+  "id": "svelte",
+  "name": "Svelte",
+  "category": "js-framework",
+  "website": "https://svelte.dev",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "__svelte"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[data-svelte-h]"
+      }
+    ]
+  }
+}

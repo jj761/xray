@@ -1,0 +1,37 @@
+{
+  "id": "mailchimp",
+  "name": "Mailchimp",
+  "category": "email",
+  "website": "https://mailchimp.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//chimpstatic\\.com/mcjs-connected/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "mcjs"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "form[action*=\"list-manage.com\"]"
+      },
+      {
+        "css": "form[action*=\"mailchimp\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//chimpstatic\\.com/mcjs-connected/"
+      }
+    ],
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:(?:servers|spf\\d*)\\.mcsv\\.net"
+      }
+    ]
+  }
+}

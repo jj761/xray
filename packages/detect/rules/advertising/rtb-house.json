@@ -1,0 +1,13 @@
+{
+  "id": "rtb-house",
+  "name": "RTB House",
+  "category": "advertising",
+  "website": "https://www.rtbhouse.com",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "//(?:[\\w-]+\\.)?creativecdn\\.com/tags/"
+      }
+    ]
+  }
+}

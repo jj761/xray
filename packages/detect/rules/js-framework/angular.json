@@ -1,0 +1,30 @@
+{
+  "id": "angular",
+  "name": "Angular",
+  "category": "js-framework",
+  "website": "https://angular.dev",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "getAllAngularRootElements"
+      },
+      {
+        "path": "ng",
+        "confidence": 40
+      },
+      {
+        "path": "Zone",
+        "confidence": 30
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[ng-version]"
+      },
+      {
+        "css": "app-root",
+        "confidence": 30
+      }
+    ]
+  }
+}

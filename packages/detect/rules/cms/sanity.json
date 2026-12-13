@@ -1,0 +1,18 @@
+{
+  "id": "sanity",
+  "name": "Sanity",
+  "category": "cms",
+  "website": "https://www.sanity.io",
+  "signals": {
+    "selectors": [
+      {
+        "css": "img[src*=\"cdn.sanity.io\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.sanity\\.io/"
+      }
+    ]
+  }
+}

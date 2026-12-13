@@ -1,0 +1,14 @@
+{
+  "id": "express",
+  "name": "Express",
+  "category": "language",
+  "website": "https://expressjs.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-powered-by",
+        "value": "^Express$"
+      }
+    ]
+  }
+}

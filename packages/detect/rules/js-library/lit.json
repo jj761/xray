@@ -1,0 +1,19 @@
+{
+  "id": "lit",
+  "name": "Lit",
+  "category": "js-library",
+  "website": "https://lit.dev",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "litHtmlVersions"
+      },
+      {
+        "path": "litElementVersions"
+      },
+      {
+        "path": "Lit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "firstpromoter",
+  "name": "FirstPromoter",
+  "category": "misc",
+  "website": "https://firstpromoter.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.firstpromoter\\.com/fpr\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.firstpromoter\\.com/fpr\\.js"
+      }
+    ]
+  }
+}

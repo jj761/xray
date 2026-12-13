@@ -1,0 +1,51 @@
+{
+  "id": "font-awesome",
+  "name": "Font Awesome",
+  "category": "fonts",
+  "website": "https://fontawesome.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "FontAwesome"
+      },
+      {
+        "path": "FontAwesomeConfig"
+      },
+      {
+        "path": "___FONT_AWESOME___"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "link[href*=\"use.fontawesome.com\"]"
+      },
+      {
+        "css": ".fa",
+        "confidence": 30
+      },
+      {
+        "css": ".fas",
+        "confidence": 40
+      },
+      {
+        "css": ".fa-solid",
+        "confidence": 50
+      },
+      {
+        "css": ".fab",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "font-?awesome[\\w./-]*\\.(?:css|js)$"
+      },
+      {
+        "pattern": "//use\\.fontawesome\\.com/"
+      },
+      {
+        "pattern": "//kit\\.fontawesome\\.com/"
+      }
+    ]
+  }
+}

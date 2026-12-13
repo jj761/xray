@@ -1,0 +1,19 @@
+{
+  "id": "kinsta",
+  "name": "Kinsta",
+  "category": "hosting",
+  "website": "https://kinsta.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-kinsta-cache"
+      },
+      {
+        "name": "ki-cache-type"
+      },
+      {
+        "name": "ki-edge"
+      }
+    ]
+  }
+}

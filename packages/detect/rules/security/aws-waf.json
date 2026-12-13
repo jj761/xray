@@ -1,0 +1,28 @@
+{
+  "id": "aws-waf",
+  "name": "AWS WAF",
+  "category": "security",
+  "website": "https://aws.amazon.com/waf/",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-amzn-waf-action"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^aws-waf-token$"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "\\.awswaf\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.awswaf\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "marketo",
+  "name": "Marketo",
+  "category": "misc",
+  "website": "https://business.adobe.com/products/marketo/adobe-marketo.html",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//munchkin\\.marketo\\.net/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Munchkin"
+      },
+      {
+        "path": "Marketo"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.mktoresp\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "/js/forms2/js/forms2(?:\\.min)?\\.js$"
+      },
+      {
+        "pattern": "//munchkin\\.marketo\\.net/"
+      }
+    ],
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:mktomail\\.com"
+      }
+    ]
+  }
+}

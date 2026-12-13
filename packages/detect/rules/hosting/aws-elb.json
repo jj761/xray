@@ -1,0 +1,24 @@
+{
+  "id": "aws-elb",
+  "name": "AWS Elastic Load Balancing",
+  "category": "hosting",
+  "website": "https://aws.amazon.com/elasticloadbalancing/",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^awselb"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^AWSALB(?:TG)?(?:CORS)?$",
+        "confidence": 50
+      },
+      {
+        "name": "^AWSELB$",
+        "confidence": 50
+      }
+    ]
+  }
+}

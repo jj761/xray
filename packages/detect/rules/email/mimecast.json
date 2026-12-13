@@ -1,0 +1,18 @@
+{
+  "id": "mimecast",
+  "name": "Mimecast",
+  "category": "email",
+  "website": "https://www.mimecast.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.mimecast\\.com\\.?$"
+      },
+      {
+        "type": "TXT",
+        "pattern": "include:[\\w.-]*mimecast\\.com"
+      }
+    ]
+  }
+}

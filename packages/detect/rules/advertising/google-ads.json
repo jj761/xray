@@ -1,0 +1,28 @@
+{
+  "id": "google-ads",
+  "name": "Google Ads",
+  "category": "advertising",
+  "website": "https://ads.google.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_gcl_au$"
+      },
+      {
+        "name": "^_gcl_aw$"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//googleads\\.g\\.doubleclick\\.net/pagead/viewthroughconversion/"
+      },
+      {
+        "pattern": "//www\\.googleadservices\\.com/pagead/conversion"
+      },
+      {
+        "pattern": "//www\\.google\\.[a-z.]+/pagead/1p-(?:user-list|conversion)/",
+        "confidence": 80
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "firebase",
+  "name": "Firebase",
+  "category": "misc",
+  "website": "https://firebase.google.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//www\\.gstatic\\.com/firebasejs/([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "firebase.SDK_VERSION",
+        "version": "value"
+      },
+      {
+        "path": "__FIREBASE_DEFAULTS__"
+      },
+      {
+        "path": "firebase",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.firebaseio\\.com/"
+      },
+      {
+        "pattern": "//firestore\\.googleapis\\.com/"
+      },
+      {
+        "pattern": "//firebaseinstallations\\.googleapis\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//www\\.gstatic\\.com/firebasejs/([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

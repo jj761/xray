@@ -1,0 +1,18 @@
+{
+  "id": "trackier",
+  "name": "Trackier",
+  "category": "advertising",
+  "website": "https://trackier.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//static-cdn\\.trackier\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//static-cdn\\.trackier\\.com/"
+      }
+    ]
+  }
+}

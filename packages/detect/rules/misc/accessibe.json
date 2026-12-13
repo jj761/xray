@@ -1,0 +1,18 @@
+{
+  "id": "accessibe",
+  "name": "accessiBe",
+  "category": "misc",
+  "website": "https://accessibe.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//(?:[\\w-]+\\.)?acsbapp\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//(?:[\\w-]+\\.)?acsbapp\\.com/"
+      }
+    ]
+  }
+}

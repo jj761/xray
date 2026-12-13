@@ -1,0 +1,23 @@
+{
+  "id": "google-identity-services",
+  "name": "Sign in with Google",
+  "category": "auth",
+  "website": "https://developers.google.com/identity/gsi/web",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//accounts\\.google\\.com/gsi/client"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "google.accounts"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//accounts\\.google\\.com/gsi/client"
+      }
+    ]
+  }
+}

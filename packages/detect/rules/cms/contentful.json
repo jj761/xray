@@ -1,0 +1,24 @@
+{
+  "id": "contentful",
+  "name": "Contentful",
+  "category": "cms",
+  "website": "https://www.contentful.com",
+  "signals": {
+    "selectors": [
+      {
+        "css": "img[src*=\"images.ctfassets.net\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//images\\.ctfassets\\.net/"
+      },
+      {
+        "pattern": "//videos\\.ctfassets\\.net/"
+      },
+      {
+        "pattern": "//(?:cdn|preview)\\.contentful\\.com/"
+      }
+    ]
+  }
+}

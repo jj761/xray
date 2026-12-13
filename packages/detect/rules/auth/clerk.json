@@ -1,0 +1,18 @@
+{
+  "id": "clerk",
+  "name": "Clerk",
+  "category": "auth",
+  "website": "https://clerk.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "Clerk"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/npm/@clerk/clerk-js@"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "clevertap",
+  "name": "CleverTap",
+  "category": "analytics",
+  "website": "https://clevertap.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^WZRK_",
+        "confidence": 80
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "/clevertap(?:\\.min)?\\.js$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "clevertap"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.clevertap-prod\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//wzrkt\\.com/",
+        "confidence": 80
+      },
+      {
+        "pattern": "/clevertap(?:\\.min)?\\.js$"
+      }
+    ]
+  }
+}

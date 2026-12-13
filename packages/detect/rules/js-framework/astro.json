@@ -1,0 +1,45 @@
+{
+  "id": "astro",
+  "name": "Astro",
+  "category": "js-framework",
+  "website": "https://astro.build",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/_astro/",
+        "confidence": 80
+      }
+    ],
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^Astro(?: v?([\\d.]+))?",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Astro",
+        "confidence": 50
+      }
+    ],
+    "selectors": [
+      {
+        "css": "astro-island"
+      },
+      {
+        "css": "[data-astro-cid]"
+      },
+      {
+        "css": "script[src*=\"/_astro/\"]",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/_astro/",
+        "confidence": 80
+      }
+    ]
+  }
+}

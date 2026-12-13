@@ -1,0 +1,19 @@
+{
+  "id": "hey",
+  "name": "HEY",
+  "category": "email",
+  "website": "https://www.hey.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "MX",
+        "pattern": "\\.app\\.hey\\.com\\.?$"
+      },
+      {
+        "type": "TXT",
+        "pattern": "include:_spf\\.hey\\.com",
+        "confidence": 40
+      }
+    ]
+  }
+}

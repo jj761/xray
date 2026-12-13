@@ -1,0 +1,17 @@
+{
+  "id": "polymer",
+  "name": "Polymer",
+  "category": "js-framework",
+  "website": "https://polymer-library.polymer-project.org",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "Polymer.version",
+        "version": "value"
+      },
+      {
+        "path": "Polymer"
+      }
+    ]
+  }
+}

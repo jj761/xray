@@ -1,0 +1,29 @@
+{
+  "id": "webpack",
+  "name": "webpack",
+  "category": "build-tool",
+  "website": "https://webpack.js.org",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/webpack-[0-9a-f]+\\.js$",
+        "confidence": 80
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "webpackJsonp",
+        "confidence": 80
+      },
+      {
+        "path": "__webpack_require__"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/webpack-[0-9a-f]+\\.js$",
+        "confidence": 80
+      }
+    ]
+  }
+}

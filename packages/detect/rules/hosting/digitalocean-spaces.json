@@ -1,0 +1,13 @@
+{
+  "id": "digitalocean-spaces",
+  "name": "DigitalOcean Spaces",
+  "category": "hosting",
+  "website": "https://www.digitalocean.com/products/spaces",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "\\.digitaloceanspaces\\.com/"
+      }
+    ]
+  }
+}

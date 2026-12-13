@@ -1,0 +1,28 @@
+{
+  "id": "tealium",
+  "name": "Tealium iQ",
+  "category": "tag-manager",
+  "website": "https://tealium.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//tags\\.tiqcdn\\.com/utag/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "utag",
+        "confidence": 40
+      },
+      {
+        "path": "utag_data",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//tags\\.tiqcdn\\.com/utag/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bootstrap",
+  "name": "Bootstrap",
+  "category": "ui-library",
+  "website": "https://getbootstrap.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "bootstrap.Tooltip.VERSION",
+        "version": "value"
+      },
+      {
+        "path": "bootstrap",
+        "confidence": 80
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".row > [class*=\"col-\"]",
+        "confidence": 30
+      },
+      {
+        "css": ".navbar-expand-lg",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/bootstrap(?:\\.bundle)?\\.min\\.js$"
+      },
+      {
+        "pattern": "/bootstrap\\.bundle\\.js$"
+      },
+      {
+        "pattern": "/bootstrap(?:\\.min)?\\.css$"
+      },
+      {
+        "pattern": "/bootstrap@([\\d.]+)/",
+        "version": "$1"
+      },
+      {
+        "pattern": "/bootstrap/([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

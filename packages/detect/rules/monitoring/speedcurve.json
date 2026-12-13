@@ -1,0 +1,26 @@
+{
+  "id": "speedcurve",
+  "name": "SpeedCurve LUX",
+  "category": "monitoring",
+  "website": "https://www.speedcurve.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.speedcurve\\.com/"
+      },
+      {
+        "pattern": "/lux(?:-[\\w-]+)?(?:\\.min)?\\.js$",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.speedcurve\\.com/"
+      },
+      {
+        "pattern": "/lux(?:-[\\w-]+)?(?:\\.min)?\\.js$",
+        "confidence": 60
+      }
+    ]
+  }
+}

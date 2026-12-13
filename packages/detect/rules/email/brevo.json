@@ -1,0 +1,33 @@
+{
+  "id": "brevo",
+  "name": "Brevo",
+  "category": "email",
+  "website": "https://www.brevo.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//sibautomation\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Sendinblue"
+      },
+      {
+        "path": "brevo",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//sibautomation\\.com/"
+      }
+    ],
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:(?:spf\\.)?(?:sendinblue|brevo)\\.com"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "eleventy",
+  "name": "Eleventy",
+  "category": "cms",
+  "website": "https://www.11ty.dev",
+  "signals": {
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^Eleventy v?([\\d.]+)",
+        "version": "$1"
+      },
+      {
+        "name": "generator",
+        "content": "^Eleventy\\b"
+      },
+      {
+        "name": "eleventy:path",
+        "confidence": 80
+      }
+    ]
+  }
+}

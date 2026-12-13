@@ -1,0 +1,18 @@
+{
+  "id": "masonry",
+  "name": "Masonry",
+  "category": "js-library",
+  "website": "https://masonry.desandro.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/masonry(?:\\.pkgd)?(?:\\.min)?\\.js$"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/masonry(?:\\.pkgd)?(?:\\.min)?\\.js$"
+      }
+    ]
+  }
+}

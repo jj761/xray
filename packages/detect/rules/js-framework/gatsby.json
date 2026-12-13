@@ -1,0 +1,33 @@
+{
+  "id": "gatsby",
+  "name": "Gatsby",
+  "category": "js-framework",
+  "website": "https://www.gatsbyjs.com",
+  "implies": ["react"],
+  "signals": {
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^Gatsby(?: ([\\d.]+))?",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "___gatsby"
+      },
+      {
+        "path": "___loader",
+        "confidence": 80
+      },
+      {
+        "path": "__GATSBY"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "#___gatsby"
+      }
+    ]
+  }
+}

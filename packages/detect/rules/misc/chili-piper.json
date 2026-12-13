@@ -1,0 +1,18 @@
+{
+  "id": "chili-piper",
+  "name": "Chili Piper",
+  "category": "misc",
+  "website": "https://www.chilipiper.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.chilipiper\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.chilipiper\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "splunk",
+  "name": "Splunk",
+  "category": "monitoring",
+  "website": "https://www.splunk.com",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "\\.splunkcloud\\.com/services/collector"
+      },
+      {
+        "pattern": "//cdn\\.signalfx\\.com/o11y-gdi-rum/"
+      }
+    ]
+  }
+}

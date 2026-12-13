@@ -1,0 +1,14 @@
+{
+  "id": "mandrill",
+  "name": "Mailchimp Transactional (Mandrill)",
+  "category": "email",
+  "website": "https://mailchimp.com/features/transactional-email/",
+  "signals": {
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:spf\\.mandrillapp\\.com"
+      }
+    ]
+  }
+}

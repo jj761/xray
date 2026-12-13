@@ -1,0 +1,14 @@
+{
+  "id": "cloud-gov",
+  "name": "cloud.gov",
+  "category": "paas",
+  "website": "https://cloud.gov",
+  "signals": {
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.cloud\\.gov\\.?$"
+      }
+    ]
+  }
+}

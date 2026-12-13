@@ -1,0 +1,18 @@
+{
+  "id": "yahoo-japan-ads",
+  "name": "Yahoo! JAPAN Ads",
+  "category": "advertising",
+  "website": "https://marketing.yahoo.co.jp",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//s\\.yimg\\.jp/images/listing/tool/cv/ytag\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//s\\.yimg\\.jp/images/listing/tool/cv/ytag\\.js"
+      }
+    ]
+  }
+}

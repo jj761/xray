@@ -1,0 +1,15 @@
+{
+  "id": "nginx",
+  "name": "nginx",
+  "category": "server",
+  "website": "https://nginx.org",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^nginx(?:/([\\d.]+))?",
+        "version": "$1"
+      }
+    ]
+  }
+}

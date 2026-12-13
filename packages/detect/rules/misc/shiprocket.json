@@ -1,0 +1,32 @@
+{
+  "id": "shiprocket",
+  "name": "Shiprocket",
+  "category": "misc",
+  "website": "https://www.shiprocket.in",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.shiprocket\\.in/"
+      },
+      {
+        "pattern": "\\.pickrr\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "shiprocket"
+      },
+      {
+        "path": "Shiprocket"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.shiprocket\\.in/"
+      },
+      {
+        "pattern": "\\.pickrr\\.com/"
+      }
+    ]
+  }
+}

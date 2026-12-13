@@ -1,0 +1,31 @@
+{
+  "id": "zoho-salesiq",
+  "name": "Zoho SalesIQ",
+  "category": "chat",
+  "website": "https://www.zoho.com/salesiq/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//salesiq\\.zoho(?:public)?\\.[a-z.]+/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "$zoho.salesiq"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "#zsiq_float"
+      },
+      {
+        "css": ".zsiq_floatmain"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//salesiq\\.zoho(?:public)?\\.[a-z.]+/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "payload-cms",
+  "name": "Payload",
+  "category": "cms",
+  "website": "https://payloadcms.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-powered-by",
+        "value": "\\bPayload\\b"
+      }
+    ]
+  }
+}

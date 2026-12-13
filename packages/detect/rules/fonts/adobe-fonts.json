@@ -1,0 +1,30 @@
+{
+  "id": "adobe-fonts",
+  "name": "Adobe Fonts",
+  "category": "fonts",
+  "website": "https://fonts.adobe.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//use\\.typekit\\.net/"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "link[href*=\"use.typekit.net\"]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//use\\.typekit\\.net/[\\w-]+\\.css"
+      },
+      {
+        "pattern": "//p\\.typekit\\.net/p\\.css",
+        "confidence": 60
+      },
+      {
+        "pattern": "//use\\.typekit\\.net/"
+      }
+    ]
+  }
+}

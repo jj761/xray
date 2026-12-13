@@ -1,0 +1,31 @@
+{
+  "id": "datadog-rum",
+  "name": "Datadog RUM",
+  "category": "monitoring",
+  "website": "https://www.datadoghq.com/product/real-user-monitoring/",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^_dd_s$",
+        "confidence": 80
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "DD_RUM"
+      },
+      {
+        "path": "DD_LOGS",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//browser-intake-[\\w-]*datadoghq\\.(?:com|eu)/"
+      },
+      {
+        "pattern": "//www\\.datadoghq-browser-agent\\.com/"
+      }
+    ]
+  }
+}

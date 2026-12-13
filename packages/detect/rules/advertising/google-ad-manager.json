@@ -1,0 +1,30 @@
+{
+  "id": "google-ad-manager",
+  "name": "Google Ad Manager",
+  "category": "advertising",
+  "website": "https://admanager.google.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//securepubads\\.g\\.doubleclick\\.net/tag/js/gpt\\.js"
+      },
+      {
+        "pattern": "//www\\.googletagservices\\.com/tag/js/gpt\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "googletag",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//securepubads\\.g\\.doubleclick\\.net/tag/js/gpt\\.js"
+      },
+      {
+        "pattern": "//www\\.googletagservices\\.com/tag/js/gpt\\.js"
+      }
+    ]
+  }
+}

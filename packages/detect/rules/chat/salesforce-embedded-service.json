@@ -1,0 +1,30 @@
+{
+  "id": "salesforce-embedded-service",
+  "name": "Salesforce Embedded Service",
+  "category": "chat",
+  "website": "https://help.salesforce.com/s/articleView?id=sf.snapins_chat_overview.htm",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/ESW[\\w]+/assets/js/"
+      },
+      {
+        "pattern": "/embeddedservice/[\\d.]+/esw(?:\\.min)?\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.salesforce-scrt\\.com/embeddedservice/"
+      },
+      {
+        "pattern": "\\.my\\.salesforce-scrt\\.com/"
+      },
+      {
+        "pattern": "/ESW[\\w]+/assets/js/"
+      },
+      {
+        "pattern": "/embeddedservice/[\\d.]+/esw(?:\\.min)?\\.js"
+      }
+    ]
+  }
+}

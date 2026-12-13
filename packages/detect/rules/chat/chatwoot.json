@@ -1,0 +1,28 @@
+{
+  "id": "chatwoot",
+  "name": "Chatwoot",
+  "category": "chat",
+  "website": "https://www.chatwoot.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/packs/js/sdk\\.js$",
+        "confidence": 80
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "chatwootSDK"
+      },
+      {
+        "path": "$chatwoot"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/packs/js/sdk\\.js$",
+        "confidence": 80
+      }
+    ]
+  }
+}

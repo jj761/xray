@@ -1,0 +1,33 @@
+{
+  "id": "posthog",
+  "name": "PostHog",
+  "category": "analytics",
+  "website": "https://posthog.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^ph_phc_\\w+_posthog$"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//(?:[\\w-]+\\.)?(?:i\\.)?posthog\\.com/static/array(?:\\.full)?\\.js"
+      },
+      {
+        "pattern": "/static/array(?:\\.full)?\\.js$",
+        "confidence": 30
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "posthog",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//(?:[\\w-]+\\.)?(?:i\\.)?posthog\\.com/static/array(?:\\.full)?\\.js"
+      }
+    ]
+  }
+}

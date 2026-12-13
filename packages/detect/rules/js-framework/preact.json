@@ -1,0 +1,16 @@
+{
+  "id": "preact",
+  "name": "Preact",
+  "category": "js-framework",
+  "website": "https://preactjs.com",
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "preact"
+      },
+      {
+        "path": "Preact"
+      }
+    ]
+  }
+}

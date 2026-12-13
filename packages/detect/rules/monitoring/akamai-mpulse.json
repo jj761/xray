@@ -1,0 +1,24 @@
+{
+  "id": "akamai-mpulse",
+  "name": "Akamai mPulse",
+  "category": "monitoring",
+  "website": "https://www.akamai.com/products/mpulse-real-user-monitoring",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.go-mpulse\\.net/boomerang/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "BOOMR",
+        "confidence": 30
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.go-mpulse\\.net/boomerang/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "videojs",
+  "name": "Video.js",
+  "category": "video",
+  "website": "https://videojs.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//vjs\\.zencdn\\.net/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "videojs.VERSION",
+        "version": "value"
+      },
+      {
+        "path": "videojs"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".video-js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//vjs\\.zencdn\\.net/"
+      }
+    ]
+  }
+}

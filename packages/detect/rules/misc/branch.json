@@ -1,0 +1,28 @@
+{
+  "id": "branch",
+  "name": "Branch",
+  "category": "misc",
+  "website": "https://www.branch.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.branch\\.io/branch-latest(?:\\.min)?\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "branch",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//api2?\\.branch\\.io/",
+        "confidence": 80
+      },
+      {
+        "pattern": "//cdn\\.branch\\.io/branch-latest(?:\\.min)?\\.js"
+      }
+    ]
+  }
+}

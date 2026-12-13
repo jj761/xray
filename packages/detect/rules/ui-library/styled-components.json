@@ -1,0 +1,16 @@
+{
+  "id": "styled-components",
+  "name": "styled-components",
+  "category": "ui-library",
+  "website": "https://styled-components.com",
+  "signals": {
+    "selectors": [
+      {
+        "css": "[data-styled]"
+      },
+      {
+        "css": "[data-styled-components]"
+      }
+    ]
+  }
+}

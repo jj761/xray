@@ -1,0 +1,18 @@
+{
+  "id": "gtranslate",
+  "name": "GTranslate",
+  "category": "misc",
+  "website": "https://gtranslate.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.gtranslate\\.net/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.gtranslate\\.net/"
+      }
+    ]
+  }
+}

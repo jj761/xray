@@ -1,0 +1,24 @@
+{
+  "id": "mntn",
+  "name": "MNTN",
+  "category": "advertising",
+  "website": "https://mountain.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//dx\\.mountain\\.com/spx"
+      },
+      {
+        "pattern": "//px\\.mountain\\.com/st"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//dx\\.mountain\\.com/spx"
+      },
+      {
+        "pattern": "//px\\.mountain\\.com/st"
+      }
+    ]
+  }
+}

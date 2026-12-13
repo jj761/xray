@@ -1,0 +1,18 @@
+{
+  "id": "carbon-ads",
+  "name": "Carbon Ads",
+  "category": "advertising",
+  "website": "https://www.carbonads.net",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.carbonads\\.com/carbon\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//cdn\\.carbonads\\.com/carbon\\.js"
+      }
+    ]
+  }
+}

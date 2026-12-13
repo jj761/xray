@@ -1,0 +1,22 @@
+{
+  "id": "atlassian-statuspage",
+  "name": "Atlassian Statuspage",
+  "category": "misc",
+  "website": "https://www.atlassian.com/software/statuspage",
+  "signals": {
+    "requestUrls": [
+      {
+        "pattern": "\\.statuspage\\.io/api/v2/"
+      },
+      {
+        "pattern": "//cdn\\.statuspage\\.io/se-v2\\.js"
+      }
+    ],
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:stspg-customer\\.com"
+      }
+    ]
+  }
+}

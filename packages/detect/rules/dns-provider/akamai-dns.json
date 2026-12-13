@@ -1,0 +1,18 @@
+{
+  "id": "akamai-dns",
+  "name": "Akamai Edge DNS",
+  "category": "dns-provider",
+  "website": "https://www.akamai.com/products/edge-dns",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.akam\\.net\\.?$"
+      },
+      {
+        "type": "NS",
+        "pattern": "\\.akamaiedge\\.net\\.?$"
+      }
+    ]
+  }
+}

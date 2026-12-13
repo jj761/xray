@@ -1,0 +1,50 @@
+{
+  "id": "vue",
+  "name": "Vue.js",
+  "category": "js-framework",
+  "website": "https://vuejs.org",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/vue(?:\\.runtime)?(?:\\.global)?(?:\\.prod)?(?:\\.min)?\\.js$",
+        "confidence": 90
+      },
+      {
+        "pattern": "/vue@([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "__VUE__"
+      },
+      {
+        "path": "Vue.version",
+        "version": "value"
+      },
+      {
+        "path": "Vue",
+        "confidence": 60
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[data-v-app]"
+      },
+      {
+        "css": "[data-server-rendered]",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/vue(?:\\.runtime)?(?:\\.global)?(?:\\.prod)?(?:\\.min)?\\.js$",
+        "confidence": 90
+      },
+      {
+        "pattern": "/vue@([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "owl-carousel",
+  "name": "Owl Carousel",
+  "category": "js-library",
+  "website": "https://owlcarousel2.github.io/OwlCarousel2/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/owl\\.carousel(?:\\.min)?\\.js$"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".owl-carousel"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/owl\\.carousel(?:\\.min)?\\.js$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "taboola",
+  "name": "Taboola",
+  "category": "advertising",
+  "website": "https://www.taboola.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.taboola\\.com/libtrc/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_tfa"
+      },
+      {
+        "path": "_taboola"
+      },
+      {
+        "path": "Taboola"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//trc\\.taboola\\.com/",
+        "confidence": 60
+      },
+      {
+        "pattern": "//cdn\\.taboola\\.com/libtrc/"
+      }
+    ]
+  }
+}

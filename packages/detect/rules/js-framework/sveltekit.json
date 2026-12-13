@@ -1,0 +1,32 @@
+{
+  "id": "sveltekit",
+  "name": "SvelteKit",
+  "category": "js-framework",
+  "website": "https://svelte.dev/docs/kit",
+  "implies": ["svelte"],
+  "signals": {
+    "jsGlobals": [
+      {
+        "path": "__sveltekit"
+      },
+      {
+        "path": "__SVELTEKIT_PAYLOAD__"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[data-sveltekit-preload-data]"
+      },
+      {
+        "css": "script[src*=\"/_app/immutable/\"]",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/_app/immutable/",
+        "confidence": 60
+      }
+    ]
+  }
+}

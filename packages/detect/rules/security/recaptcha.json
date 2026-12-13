@@ -1,0 +1,34 @@
+{
+  "id": "recaptcha",
+  "name": "reCAPTCHA",
+  "category": "security",
+  "website": "https://www.google.com/recaptcha/about/",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//www\\.(?:google|recaptcha)\\.(?:com|net)/recaptcha/(?:api|enterprise)\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "grecaptcha"
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".grecaptcha-badge"
+      },
+      {
+        "css": ".g-recaptcha"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//www\\.gstatic\\.com/recaptcha/"
+      },
+      {
+        "pattern": "//www\\.(?:google|recaptcha)\\.(?:com|net)/recaptcha/(?:api|enterprise)\\.js"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "contlo",
+  "name": "Contlo",
+  "category": "misc",
+  "website": "https://www.contlo.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.contlo\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.contlo\\.com/"
+      }
+    ]
+  }
+}

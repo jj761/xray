@@ -1,0 +1,28 @@
+{
+  "id": "moment",
+  "name": "Moment.js",
+  "category": "js-library",
+  "website": "https://momentjs.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/moment(?:-with-locales)?(?:\\.min)?\\.js$"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "moment.version",
+        "version": "value"
+      },
+      {
+        "path": "moment",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/moment(?:-with-locales)?(?:\\.min)?\\.js$"
+      }
+    ]
+  }
+}

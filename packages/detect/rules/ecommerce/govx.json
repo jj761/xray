@@ -1,0 +1,18 @@
+{
+  "id": "govx",
+  "name": "GovX ID",
+  "category": "ecommerce",
+  "website": "https://www.govx.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//id-shop\\.govx\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//id-shop\\.govx\\.com/"
+      }
+    ]
+  }
+}

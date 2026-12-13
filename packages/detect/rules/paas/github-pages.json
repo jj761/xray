@@ -1,0 +1,28 @@
+{
+  "id": "github-pages",
+  "name": "GitHub Pages",
+  "category": "paas",
+  "website": "https://pages.github.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-github-request-id",
+        "confidence": 50
+      },
+      {
+        "name": "x-fastly-request-id",
+        "confidence": 10
+      },
+      {
+        "name": "x-proxy-cache",
+        "confidence": 10
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.github\\.io\\.?$"
+      }
+    ]
+  }
+}

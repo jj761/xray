@@ -1,0 +1,30 @@
+{
+  "id": "twitter-widgets",
+  "name": "X (Twitter) embeds",
+  "category": "misc",
+  "website": "https://developer.x.com/en/docs/x-for-websites",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//platform\\.twitter\\.com/widgets\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "twttr",
+        "confidence": 20
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".twitter-tweet",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//platform\\.twitter\\.com/widgets\\.js"
+      }
+    ]
+  }
+}

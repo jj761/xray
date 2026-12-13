@@ -1,0 +1,82 @@
+{
+  "id": "shopify",
+  "name": "Shopify",
+  "category": "ecommerce",
+  "website": "https://www.shopify.com",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-shopid"
+      },
+      {
+        "name": "x-shopify-stage"
+      },
+      {
+        "name": "powered-by",
+        "value": "^Shopify"
+      },
+      {
+        "name": "x-sorting-hat-shopid"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^_shopify_(?:y|s|sa_t|sa_p)$"
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "//cdn\\.shopify\\.com/",
+        "confidence": 90
+      },
+      {
+        "pattern": "/cdn/shopifycloud/"
+      }
+    ],
+    "meta": [
+      {
+        "name": "shopify-digital-wallet"
+      },
+      {
+        "name": "shopify-checkout-api-token"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "Shopify.shop"
+      },
+      {
+        "path": "ShopifyAnalytics"
+      },
+      {
+        "path": "Shopify.theme",
+        "confidence": 80
+      }
+    ],
+    "selectors": [
+      {
+        "css": ".shopify-section"
+      },
+      {
+        "css": "#shopify-section-header"
+      },
+      {
+        "css": "[data-shopify]",
+        "confidence": 80
+      },
+      {
+        "css": "img[src*=\"cdn.shopify.com\"]",
+        "confidence": 80
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/cdn/shopifycloud/"
+      },
+      {
+        "pattern": "//cdn\\.shopify\\.com/",
+        "confidence": 90
+      }
+    ]
+  }
+}

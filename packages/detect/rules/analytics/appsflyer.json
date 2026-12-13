@@ -1,0 +1,28 @@
+{
+  "id": "appsflyer",
+  "name": "AppsFlyer",
+  "category": "analytics",
+  "website": "https://www.appsflyer.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//websdk\\.appsflyer\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "AF",
+        "confidence": 40
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.appsflyer\\.com/",
+        "confidence": 60
+      },
+      {
+        "pattern": "//websdk\\.appsflyer\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "azure-dns",
+  "name": "Azure DNS",
+  "category": "dns-provider",
+  "website": "https://azure.microsoft.com/products/dns",
+  "signals": {
+    "dns": [
+      {
+        "type": "NS",
+        "pattern": "\\.azure-dns\\.(?:com|net|org|info)\\.?$"
+      }
+    ]
+  }
+}

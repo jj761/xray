@@ -1,0 +1,51 @@
+{
+  "id": "react",
+  "name": "React",
+  "category": "js-framework",
+  "website": "https://react.dev",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/react(?:-dom)?(?:\\.production)?(?:\\.min)?\\.js$",
+        "confidence": 80
+      },
+      {
+        "pattern": "/react@([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "React.version",
+        "version": "value"
+      },
+      {
+        "path": "React"
+      },
+      {
+        "path": "ReactDOM"
+      },
+      {
+        "path": "__reactRouterContext"
+      }
+    ],
+    "selectors": [
+      {
+        "css": "[data-reactroot]"
+      },
+      {
+        "css": "[data-reactid]"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/react(?:-dom)?(?:\\.production)?(?:\\.min)?\\.js$",
+        "confidence": 80
+      },
+      {
+        "pattern": "/react@([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

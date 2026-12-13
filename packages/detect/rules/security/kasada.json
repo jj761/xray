@@ -1,0 +1,19 @@
+{
+  "id": "kasada",
+  "name": "Kasada",
+  "category": "security",
+  "website": "https://www.kasada.io",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-kpsdk-ct",
+        "confidence": 80
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^KP_UIDz(?:-ssn)?$"
+      }
+    ]
+  }
+}

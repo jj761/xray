@@ -1,0 +1,60 @@
+{
+  "id": "wordpress",
+  "name": "WordPress",
+  "category": "cms",
+  "website": "https://wordpress.org",
+  "signals": {
+    "headers": [
+      {
+        "name": "link",
+        "value": "rel=\"https://api\\.w\\.org/\""
+      }
+    ],
+    "meta": [
+      {
+        "name": "generator",
+        "content": "^WordPress ?([\\d.]+)?",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "wpApiSettings"
+      },
+      {
+        "path": "wp",
+        "confidence": 40
+      }
+    ],
+    "selectors": [
+      {
+        "css": "link[href*=\"wp-content\"]",
+        "confidence": 90
+      },
+      {
+        "css": "link[href*=\"wp-includes\"]"
+      },
+      {
+        "css": "#wpadminbar"
+      },
+      {
+        "css": "[class*=\"wp-block-\"]",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/wp-content/(?:themes|plugins|uploads)/",
+        "confidence": 90
+      },
+      {
+        "pattern": "/wp-content/",
+        "confidence": 40
+      },
+      {
+        "pattern": "/wp-includes/",
+        "confidence": 90
+      }
+    ]
+  }
+}

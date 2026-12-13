@@ -1,0 +1,23 @@
+{
+  "id": "plausible",
+  "name": "Plausible Analytics",
+  "category": "analytics",
+  "website": "https://plausible.io",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//plausible\\.io/js/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "plausible"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//plausible\\.io/js/"
+      }
+    ]
+  }
+}

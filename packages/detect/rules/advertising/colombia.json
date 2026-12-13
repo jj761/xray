@@ -1,0 +1,18 @@
+{
+  "id": "colombia",
+  "name": "Colombia",
+  "category": "advertising",
+  "website": "https://www.colombiaonline.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//static\\.clmbtech\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//static\\.clmbtech\\.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "otpless",
+  "name": "OTPless",
+  "category": "auth",
+  "website": "https://otpless.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//otpless\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//otpless\\.com/"
+      }
+    ]
+  }
+}

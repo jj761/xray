@@ -1,0 +1,27 @@
+{
+  "id": "twitter-ads",
+  "name": "X (Twitter) Ads",
+  "category": "advertising",
+  "website": "https://ads.x.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//static\\.ads-twitter\\.com/uwt\\.js"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "twq"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//analytics\\.twitter\\.com/i/adsct",
+        "confidence": 40
+      },
+      {
+        "pattern": "//static\\.ads-twitter\\.com/uwt\\.js"
+      }
+    ]
+  }
+}

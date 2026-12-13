@@ -1,0 +1,41 @@
+{
+  "id": "intercom",
+  "name": "Intercom",
+  "category": "chat",
+  "website": "https://www.intercom.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//widget\\.intercom\\.io/widget/"
+      },
+      {
+        "pattern": "//js\\.intercomcdn\\.com/"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "intercomSettings"
+      },
+      {
+        "path": "Intercom",
+        "confidence": 80
+      }
+    ],
+    "selectors": [
+      {
+        "css": "#intercom-container"
+      },
+      {
+        "css": ".intercom-lightweight-app"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//widget\\.intercom\\.io/widget/"
+      },
+      {
+        "pattern": "//js\\.intercomcdn\\.com/"
+      }
+    ]
+  }
+}

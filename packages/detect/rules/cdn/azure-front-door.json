@@ -1,0 +1,22 @@
+{
+  "id": "azure-front-door",
+  "name": "Azure Front Door",
+  "category": "cdn",
+  "website": "https://azure.microsoft.com/products/frontdoor",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-azure-ref"
+      },
+      {
+        "name": "x-fd-int-roxy-purgeid"
+      }
+    ],
+    "dns": [
+      {
+        "type": "CNAME",
+        "pattern": "\\.(?:azurefd|azureedge)\\.net\\.?$"
+      }
+    ]
+  }
+}

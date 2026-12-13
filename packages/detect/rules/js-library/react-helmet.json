@@ -1,0 +1,18 @@
+{
+  "id": "react-helmet",
+  "name": "React Helmet",
+  "category": "js-library",
+  "website": "https://github.com/nfl/react-helmet",
+  "implies": ["react"],
+  "signals": {
+    "selectors": [
+      {
+        "css": "[data-react-helmet]"
+      },
+      {
+        "css": "[data-rh]",
+        "confidence": 80
+      }
+    ]
+  }
+}

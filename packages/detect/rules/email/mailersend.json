@@ -1,0 +1,14 @@
+{
+  "id": "mailersend",
+  "name": "MailerSend",
+  "category": "email",
+  "website": "https://www.mailersend.com",
+  "signals": {
+    "dns": [
+      {
+        "type": "TXT",
+        "pattern": "include:_spf\\.mailersend\\.net"
+      }
+    ]
+  }
+}

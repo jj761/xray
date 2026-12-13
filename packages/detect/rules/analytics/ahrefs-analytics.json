@@ -1,0 +1,18 @@
+{
+  "id": "ahrefs-analytics",
+  "name": "Ahrefs Web Analytics",
+  "category": "analytics",
+  "website": "https://ahrefs.com/web-analytics",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "//analytics\\.ahrefs\\.com/analytics\\.js"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//analytics\\.ahrefs\\.com/analytics\\.js"
+      }
+    ]
+  }
+}

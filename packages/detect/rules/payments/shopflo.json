@@ -1,0 +1,22 @@
+{
+  "id": "shopflo",
+  "name": "Shopflo",
+  "category": "payments",
+  "website": "https://shopflo.com",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.shopflo\\.(?:com|co)/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "//checkout\\.shopflo\\.co/",
+        "confidence": 80
+      },
+      {
+        "pattern": "\\.shopflo\\.(?:com|co)/"
+      }
+    ]
+  }
+}

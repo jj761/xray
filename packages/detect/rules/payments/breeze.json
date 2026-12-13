@@ -1,0 +1,18 @@
+{
+  "id": "breeze",
+  "name": "Breeze",
+  "category": "payments",
+  "website": "https://www.breeze.in",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "\\.breeze\\.in/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.breeze\\.in/"
+      }
+    ]
+  }
+}

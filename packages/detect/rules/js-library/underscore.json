@@ -1,0 +1,33 @@
+{
+  "id": "underscore",
+  "name": "Underscore.js",
+  "category": "js-library",
+  "website": "https://underscorejs.org",
+  "signals": {
+    "scriptSrc": [
+      {
+        "pattern": "/underscore(?:-min|\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/underscore@([\\d.]+)/",
+        "version": "$1"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "_.VERSION",
+        "value": "^1\\.",
+        "version": "value"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/underscore(?:-min|\\.min)?\\.js$"
+      },
+      {
+        "pattern": "/underscore@([\\d.]+)/",
+        "version": "$1"
+      }
+    ]
+  }
+}

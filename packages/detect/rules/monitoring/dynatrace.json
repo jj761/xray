@@ -1,0 +1,36 @@
+{
+  "id": "dynatrace",
+  "name": "Dynatrace",
+  "category": "monitoring",
+  "website": "https://www.dynatrace.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^dtCookie$"
+      },
+      {
+        "name": "^rxVisitor$",
+        "confidence": 80
+      },
+      {
+        "name": "^dtPC$",
+        "confidence": 80
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "/ruxitagentjs_"
+      }
+    ],
+    "jsGlobals": [
+      {
+        "path": "dtrum"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "/ruxitagentjs_"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cms-made-simple",
+  "name": "CMS Made Simple",
+  "category": "cms",
+  "website": "https://www.cmsmadesimple.org",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^CMSSESSID"
+      }
+    ],
+    "meta": [
+      {
+        "name": "generator",
+        "content": "CMS Made Simple"
+      }
+    ]
+  }
+}

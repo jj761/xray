@@ -1,0 +1,28 @@
+{
+  "id": "ruby-on-rails",
+  "name": "Ruby on Rails",
+  "category": "language",
+  "website": "https://rubyonrails.org",
+  "signals": {
+    "headers": [
+      {
+        "name": "x-runtime",
+        "value": "^[\\d.]+$",
+        "confidence": 30
+      }
+    ],
+    "cookies": [
+      {
+        "name": "^_[\\w]+_session$",
+        "confidence": 30
+      }
+    ],
+    "meta": [
+      {
+        "name": "csrf-param",
+        "content": "^authenticity_token$",
+        "confidence": 60
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "bunnycdn",
+  "name": "BunnyCDN",
+  "category": "cdn",
+  "website": "https://bunny.net/cdn/",
+  "signals": {
+    "headers": [
+      {
+        "name": "server",
+        "value": "^BunnyCDN"
+      },
+      {
+        "name": "cdn-pullzone",
+        "confidence": 80
+      },
+      {
+        "name": "cdn-uid",
+        "confidence": 60
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.b-cdn\\.net/",
+        "confidence": 40
+      }
+    ]
+  }
+}

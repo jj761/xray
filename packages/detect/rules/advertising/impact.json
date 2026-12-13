@@ -1,0 +1,30 @@
+{
+  "id": "impact",
+  "name": "Impact",
+  "category": "advertising",
+  "website": "https://impact.com",
+  "signals": {
+    "cookies": [
+      {
+        "name": "^IR_\\d+$",
+        "confidence": 40
+      }
+    ],
+    "scriptSrc": [
+      {
+        "pattern": "\\.impactradius-event\\.com/"
+      },
+      {
+        "pattern": "//utt\\.impactcdn\\.com/"
+      }
+    ],
+    "requestUrls": [
+      {
+        "pattern": "\\.impactradius-event\\.com/"
+      },
+      {
+        "pattern": "//utt\\.impactcdn\\.com/"
+      }
+    ]
+  }
+}
