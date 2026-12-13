@@ -21,8 +21,11 @@ export interface Hop {
 }
 
 export interface FetchOptions {
-  method?: 'GET' | 'HEAD';
+  /** POST is for fixed API endpoints (the Chrome UX Report); it never follows redirects. */
+  method?: 'GET' | 'HEAD' | 'POST';
   headers?: Record<string, string>;
+  /** Request body, POST only. */
+  body?: string;
   maxBodyBytes?: number;
   maxRedirects?: number;
   timeoutMs?: number;
@@ -107,6 +110,7 @@ export async function guardedFetch(
     try {
       const res = await request(target.url, {
         method,
+        ...(method === 'POST' ? { body: options.body ?? '' } : {}),
         dispatcher: getDispatcher(ctx),
         signal: AbortSignal.timeout(timeoutMs),
         headersTimeout: timeoutMs,
@@ -125,7 +129,8 @@ export async function guardedFetch(
 
       const locationHeader = res.headers['location'];
       const location = Array.isArray(locationHeader) ? locationHeader[0] : locationHeader;
-      if (REDIRECT_STATUSES.has(res.statusCode) && location) {
+      // A POST is not repeated at another address: its redirect is returned as the answer.
+      if (REDIRECT_STATUSES.has(res.statusCode) && location && method !== 'POST') {
         hop.location = location;
         res.body.destroy();
         if (redirects >= maxRedirects) {

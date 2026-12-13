@@ -34,12 +34,21 @@ export default tseslint.config(
         'error',
         { name: 'fetch', message: 'Use guardedFetch from packages/netguard.' },
       ],
+      // The same global reached another way.
+      'no-restricted-properties': [
+        'error',
+        ...['globalThis', 'global', 'window', 'self'].map((object) => ({
+          object,
+          property: 'fetch',
+          message: 'Use guardedFetch from packages/netguard.',
+        })),
+      ],
     },
   },
   {
     // The web app runs in the browser and talks only to our own API.
     files: ['apps/web/**/*.ts', 'apps/web/**/*.tsx'],
-    rules: { 'no-restricted-globals': 'off' },
+    rules: { 'no-restricted-globals': 'off', 'no-restricted-properties': 'off' },
   },
   {
     // Test helpers start local servers (test origins and "victim" servers that must not be reached).
@@ -49,6 +58,10 @@ export default tseslint.config(
       'apps/worker/test/**/*.ts',
       'scripts/**/*.ts',
     ],
-    rules: { 'no-restricted-imports': 'off', 'no-restricted-globals': 'off' },
+    rules: {
+      'no-restricted-imports': 'off',
+      'no-restricted-globals': 'off',
+      'no-restricted-properties': 'off',
+    },
   },
 );

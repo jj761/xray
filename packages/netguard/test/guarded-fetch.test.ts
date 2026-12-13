@@ -76,6 +76,25 @@ describe('guardedFetch over HTTP', () => {
     expect(origin.requests[0]?.method).toBe('HEAD');
   });
 
+  it('sends a POST body and returns a redirect instead of following it', async () => {
+    let received = '';
+    origin.setHandler((req, res) => {
+      req.on('data', (c: Buffer) => (received += c.toString()));
+      req.on('end', () => {
+        res.writeHead(307, { location: '/elsewhere' });
+        res.end();
+      });
+    });
+    const r = await guardedFetch(url('/api'), ctx, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: '{"origin":"https://a.example"}',
+    });
+    expect(r.ok && r.value.status).toBe(307);
+    expect(received).toBe('{"origin":"https://a.example"}');
+    expect(origin.requests.map((q) => `${q.method} ${q.url}`)).toEqual(['POST /api']);
+  });
+
   it('reports a refused connection as connect_error', async () => {
     const closed = await startOrigin();
     const port = closed.port;
