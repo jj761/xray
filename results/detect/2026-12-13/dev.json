@@ -1,0 +1,2748 @@
+{
+  "split": "dev",
+  "rulesetVersion": "85ea0f3af6c1",
+  "ruleCount": 287,
+  "scored": [
+    "allbirds",
+    "astro",
+    "atlassian",
+    "basecamp",
+    "bbc",
+    "bewakoof",
+    "bluetokai",
+    "booking",
+    "byjus",
+    "canada-ca",
+    "chargebee",
+    "cloudflare",
+    "coursera",
+    "cred",
+    "docker",
+    "fastmail",
+    "figma",
+    "firstcry",
+    "flipkart",
+    "gatsby",
+    "getbootstrap",
+    "ghost",
+    "go-dev",
+    "gov-uk",
+    "groww",
+    "haldirams",
+    "iitb",
+    "iitm",
+    "incometax",
+    "intercom",
+    "isro",
+    "khanacademy",
+    "lenskart",
+    "microsoft",
+    "mit",
+    "mygov",
+    "netflix",
+    "netlify",
+    "nextjs",
+    "nike",
+    "nodejs",
+    "notion",
+    "nuxt",
+    "ola",
+    "phonepe",
+    "physicswallah",
+    "plausible",
+    "python",
+    "razorpay",
+    "react",
+    "remix",
+    "rust-lang",
+    "scroll",
+    "sleepyowl",
+    "substack",
+    "svelte",
+    "tailwindcss",
+    "theguardian",
+    "thewire",
+    "timesofindia",
+    "usa-gov",
+    "wikipedia",
+    "wix",
+    "zoho"
+  ],
+  "excluded": [
+    {
+      "site": "amazon-in",
+      "reason": "blocked_by_site (AWS WAF)"
+    },
+    {
+      "site": "hindustantimes",
+      "reason": "failed (timeout)"
+    },
+    {
+      "site": "indianexpress",
+      "reason": "failed (timeout)"
+    },
+    {
+      "site": "justdial",
+      "reason": "failed (http_error)"
+    },
+    {
+      "site": "makemytrip",
+      "reason": "failed (http_error)"
+    },
+    {
+      "site": "meesho",
+      "reason": "http_error (403)"
+    },
+    {
+      "site": "naturesbasket",
+      "reason": "http_error (403)"
+    },
+    {
+      "site": "naukri",
+      "reason": "blocked_by_site (Akamai)"
+    },
+    {
+      "site": "nykaa",
+      "reason": "failed (http_error)"
+    },
+    {
+      "site": "nytimes",
+      "reason": "blocked_by_site (DataDome)"
+    },
+    {
+      "site": "ox-ac",
+      "reason": "blocked_by_site (Cloudflare)"
+    },
+    {
+      "site": "paypal",
+      "reason": "blocked_by_site (DataDome)"
+    },
+    {
+      "site": "reuters",
+      "reason": "http_error (401)"
+    },
+    {
+      "site": "stackoverflow",
+      "reason": "blocked_by_site (Cloudflare)"
+    },
+    {
+      "site": "swiggy",
+      "reason": "http_error (403)"
+    },
+    {
+      "site": "tatacliq",
+      "reason": "blocked_by_site (Cloudflare)"
+    },
+    {
+      "site": "theslumberjack",
+      "reason": "blocked_by_site (Cloudflare)"
+    },
+    {
+      "site": "thesouledstore",
+      "reason": "http_error (403)"
+    },
+    {
+      "site": "uidai",
+      "reason": "http_error (500)"
+    },
+    {
+      "site": "un",
+      "reason": "http_error (403)"
+    },
+    {
+      "site": "yourstory",
+      "reason": "blocked_by_site (Cloudflare)"
+    },
+    {
+      "site": "zomato",
+      "reason": "failed (http_error)"
+    }
+  ],
+  "scores": {
+    "sites": 64,
+    "micro": {
+      "tp": 777,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "macro": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "technologies": 243
+    },
+    "byCategory": {
+      "ab-testing": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "advertising": {
+        "tp": 112,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "analytics": {
+        "tp": 76,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "auth": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "build-tool": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "cdn": {
+        "tp": 53,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "chat": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "cms": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "consent": {
+        "tp": 17,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "dns-provider": {
+        "tp": 53,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "ecommerce": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "email": {
+        "tp": 78,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "fonts": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "hosting": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "js-framework": {
+        "tp": 57,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "js-library": {
+        "tp": 57,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "language": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "misc": {
+        "tp": 23,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "monitoring": {
+        "tp": 26,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "paas": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "payments": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "search": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "security": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "server": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "session-replay": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "site-builder": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "tag-manager": {
+        "tp": 35,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "ui-library": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "video": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "macro": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      }
+    },
+    "byTechnology": {
+      "accessibe": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "addtoany": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adobe-analytics": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adobe-audience-manager": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adobe-experience-manager": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "cms",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adobe-experience-platform": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adobe-fonts": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "fonts",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adobe-launch": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "tag-manager",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adobe-target": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "ab-testing",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adpushup": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "ahrefs-analytics": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "akamai": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "category": "cdn",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "akamai-bot-manager": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "security",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "akamai-dns": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "akamai-mpulse": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "monitoring",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "alpinejs": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "amazon-ads": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "amazon-cloudfront": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "category": "cdn",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "amazon-publisher-services": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "amazon-route-53": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "amazon-s3": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "hosting",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "amazon-ses": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "amplitude": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "aos": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "apache": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "server",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "apache-traffic-server": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "server",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "aspnet": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "language",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "astro": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "atlassian-statuspage": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "attentive": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "aws-elb": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "hosting",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "aws-waf": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "security",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "azure-dns": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "azure-front-door": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "cdn",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "beehiiv-ad-network": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "bootstrap": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "ui-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "branch": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "brevo": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "bunny-dns": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "bunnycdn": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "cdn",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "campaign-monitor": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "carbon-ads": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "chatwoot": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "chat",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "chili-piper": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "clerk": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "auth",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "clevertap": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "cloud-gov": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "paas",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "cloudflare": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "category": "cdn",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "cloudflare-dns": {
+        "tp": 19,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "cloudflare-email-routing": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "cloudflare-email-security": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "cloudflare-pages": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "paas",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "cloudflare-web-analytics": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "cloudflare-zaraz": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "tag-manager",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "colombia": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "common-room": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "comscore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "consentmanager": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "consent",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "contentful": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "cms",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "contentsquare": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "session-replay",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "core-js": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "crazy-egg": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "session-replay",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "criteo": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dap": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "datadog-rum": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "monitoring",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "digitalocean-spaces": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "hosting",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "drupal": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "category": "cms",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dub": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dynatrace": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "monitoring",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "elastic-email": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "elevar": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "tag-manager",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "eleventy": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "cms",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "emotion": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "category": "ui-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "envoy": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "server",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "express": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "language",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "f5-big-ip": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "security",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "facebook-sdk": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "fastly": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "category": "cdn",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "fastmail": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "fastmail-dns": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "fathom": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "firebase": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "firstpromoter": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "flickity": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "fly-io": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "paas",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "font-awesome": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "fonts",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "framer": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "site-builder",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "fullstory": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "session-replay",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "gatsby": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "github-pages": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "paas",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "godaddy-dns": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "godaddy-email": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "gokwik": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "payments",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-ad-manager": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-ads": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-adsense": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-analytics": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-campaign-manager": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-cloud": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "hosting",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-cloud-dns": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-custom-search": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "search",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-fonts": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "category": "fonts",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-funding-choices": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "consent",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-identity-services": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "category": "auth",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-ima": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "video",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-tag-manager": {
+        "tp": 27,
+        "fp": 0,
+        "fn": 0,
+        "category": "tag-manager",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "google-workspace": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "govx": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "ecommerce",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "gtranslate": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "help-scout": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "chat",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "hey": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "highlightjs": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "hotjar": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "session-replay",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "hubspot": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "hugo": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "cms",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "impact": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "instagram-embed": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "intercom": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "chat",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "jekyll": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "cms",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "jquery": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "jquery-ui": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "kasada": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "security",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "kissmetrics": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "limechat": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "chat",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "linkedin-insight": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "lit": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "lodash": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "magellan-ai": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "magento": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "ecommerce",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "mailchimp": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "mailersend": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "mailgun": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "mandrill": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "marketo": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "markmonitor-dns": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "masonry": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "materialize": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "ui-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "matomo": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "meta-pixel": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "metadata-io": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "mgid": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "microsoft-365": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "microsoft-advertising": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "microsoft-clarity": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "category": "session-replay",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "mimecast": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "mixpanel": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "modernizr": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "moment": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "naver-analytics": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "netcore": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "netlify": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "paas",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "netlify-dns": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "new-relic": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "monitoring",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "nextjs": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "nginx": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "category": "server",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "ns1": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "nuxt": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "onetrust": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "category": "consent",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "otpless": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "auth",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "owl-carousel": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "pantheon": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "paas",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "partnerstack": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "php": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "language",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "piano": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "pinterest-tag": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "plausible": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "posthog": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "preact": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "prebid": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "proofpoint": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "pubmatic": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "qualtrics": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "quantcast": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "quora-pixel": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "razorpay": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "payments",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "react": {
+        "tp": 23,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "react-helmet": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "recaptcha": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "security",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "redacto": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "consent",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "reddit-pixel": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "redo": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "ecommerce",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "remix": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "requirejs": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "rtb-house": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "ruby-on-rails": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "language",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "sailthru": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "salesforce-embedded-service": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "chat",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "sanity": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "cms",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "segment": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "tag-manager",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "sendgrid": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "sentry": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "category": "monitoring",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "shiprocket": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "shopflo": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "payments",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "shopify": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "ecommerce",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "singular": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "siteimprove": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "sixsense": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "slick": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "snapchat-pixel": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "snowplow": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "sourcepoint": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "consent",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "speedcurve": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "monitoring",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "splunk": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "monitoring",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "statsig": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "stripe": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "payments",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "styled-components": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "category": "ui-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "svelte": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "sveltekit": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "swiper": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "symantec-email-security": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "taboola": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "tailor": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "tailwind-css": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "ui-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "techtarget": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "the-trade-desk": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "tiktok-pixel": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "trackier": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "transcend": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "consent",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "twitter-ads": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "twitter-widgets": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "misc",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "ultradns": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "underscore": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-library",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "unleash": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "ab-testing",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "varnish": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "server",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "vector": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "vercel": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "category": "paas",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "vercel-analytics": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "vercel-dns": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "dns-provider",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "videojs": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "video",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "vimeo": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "video",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "vue": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "js-framework",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "vwo": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "ab-testing",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "webpack": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "category": "build-tool",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "wix": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "site-builder",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "wordpress": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "cms",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "yahoo-dot": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "yahoo-japan-ads": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "advertising",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "youtube": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "category": "video",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "zendesk": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "category": "chat",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "zoho-mail": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "email",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "zoho-pagesense": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "ab-testing",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "zoho-salesiq": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "chat",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "zoominfo": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "category": "analytics",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    "falsePositives": [],
+    "falseNegatives": []
+  }
+}
