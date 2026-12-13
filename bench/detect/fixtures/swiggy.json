@@ -1,0 +1,12 @@
+{
+  "id": "swiggy",
+  "url": "https://www.swiggy.com/",
+  "capturedAt": "2026-12-10T03:46:42.897Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "403",
+  "finalUrl": "https://www.swiggy.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

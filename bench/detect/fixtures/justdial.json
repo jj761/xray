@@ -1,0 +1,12 @@
+{
+  "id": "justdial",
+  "url": "https://www.justdial.com/",
+  "capturedAt": "2026-12-10T03:49:17.743Z",
+  "probeListVersion": "529f92efc90d",
+  "finalUrl": null,
+  "documentStatus": null,
+  "snapshot": null,
+  "extra": null,
+  "status": "failed",
+  "detail": "http_error"
+}

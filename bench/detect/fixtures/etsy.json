@@ -1,0 +1,12 @@
+{
+  "id": "etsy",
+  "url": "https://www.etsy.com/",
+  "capturedAt": "2026-12-10T04:17:07.067Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "blocked_by_site",
+  "detail": "DataDome",
+  "finalUrl": "https://www.etsy.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

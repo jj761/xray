@@ -1,0 +1,1167 @@
+{
+  "id": "shopify",
+  "url": "https://www.shopify.com/",
+  "capturedAt": "2026-12-10T04:04:43.917Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.shopify.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.shopify.com/",
+    "headers": {
+      "age": "71909",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "max-age=900, stale-while-revalidate=86400",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a6795e0b88c11c35-XXX",
+      "content-encoding": "br",
+      "content-security-policy": "frame-ancestors 'self'",
+      "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://shopify-assets.shopifycdn.com https://cdn.shopify.com 'unsafe-inline' 'unsafe-eval' https://gtm.shopify.com https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://connect.facebook.net https://snap.li",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:04:46 GMT",
+      "last-modified": "Wed, 09 Dec 2026 08:06:16 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7hqcXxurIMrJeHqIUS5pUhDw0jbeZRI0P6750qr2asTGr4Oo6OUcjXbP40KgulvaI%2FFfUUjBnbToWYmJLkqiGP5jmKEJ4ljBeyvkaOo7RYIvdo%2FUMj01fzR9wo4aGRr6AA%3D%3D\"}]}",
+      "reporting-endpoints": "shopify-csp=\"https://security-reports.shopifysvc.com/reporting-api?source_app=brochure&policy_id=shopify-main-v2&environment=production\"",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=15552000; includeSubDomains; preload",
+      "vary": "accept-encoding",
+      "x-content-type-options": "nosniff",
+      "x-dc": "gcp-europe-west1,gcp-europe-west1",
+      "x-frame-options": "SAMEORIGIN",
+      "x-request-id": "38d48b8f-66ba-4ca6-8ea7-1a5626e9ee65-1796803576"
+    },
+    "cookies": [
+      "AnalyticsSyncHistory",
+      "FPAU",
+      "FPGSID",
+      "FPID",
+      "FPLC",
+      "IDE",
+      "MR",
+      "MUID",
+      "UserMatchHistory",
+      "__cf_bm",
+      "_fbp",
+      "_ga",
+      "_ga_W6NECZNE63",
+      "_gcl_au",
+      "_merchant_analytics",
+      "_merchant_essential",
+      "_tt_enable_cookie",
+      "_ttp",
+      "bcookie",
+      "bscookie",
+      "li_fat_id_s",
+      "li_sugr",
+      "lidc",
+      "mto_pvs",
+      "test_cookie",
+      "ttcsid",
+      "ttcsid_CH08GC3C77U7MJDSDLA0"
+    ],
+    "scriptSrcs": [
+      "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+      "https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js",
+      "https://analytics.tiktok.com/i18n/pixel/events.js",
+      "https://connect.facebook.net/signals/config/1904241839800487",
+      "https://connect.facebook.net/signals/config/1298671233649970",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://gtm.shopify.com/gtag/js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/entry.client-Rv1JejbA.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/dux/dux-portal-8.9.0.min.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/analytics.client-DI9JZ0fw.js",
+      "https://gtm.shopify.com/gtm.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "key": "fb:pages",
+        "content": "20409006880"
+      },
+      {
+        "key": "fb:app_id",
+        "content": "847460188612391"
+      },
+      {
+        "key": "ssr",
+        "content": "false"
+      }
+    ],
+    "requestUrls": [
+      "https://www.shopify.com/",
+      "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/",
+      "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/b2ba26f35a9189c443bbbd74242e6b0e.woff2",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/vnode-ChlJvaVl.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/analyticsConfig-DGAOPuyV.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/vdom-Do7eECTZ.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/entry.client-Rv1JejbA.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/chunk-XMDDHSPE-OOR-_ctz.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/preload-helper-BuFftew0.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/islandsReady-BU7YLeTs.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/duxPortalState-BH3b_N_I.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/startAnalytics-tFRA57wD.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/urlMetadata-C4vwAHpj.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/signupContext-CuM6CfOo.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/enrich-BfkiXz0D.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/mixin-BMNWFztd.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/dux/dux-portal-8.9.0.min.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/analytics.client-DI9JZ0fw.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/RightClickSaveLogo.island-hTpi9mu0.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/HeaderVideo.island-QO9RqRAz.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/HeaderBehavior.island-CoMYqaoF.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/HeroAgentCta.island-BFDnfB43.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/UnifiedCommerce.island-i9E1vaGH.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/HeroVideo.island-CJYAyDVj.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/HeroVideoModal.island-nesUb8oY.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/MerchantCarousel.island-HDNQJN5j.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/CommandCenter.island-Dulx9V59.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/LocalGlobalTimeline.island-BdBu7YSw.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/TestimonialVideo.island-BhKBwDo4.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/ForEveryoneCarousel.island-CGzTUkUb.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/Spotlight.island-Cxb8cvym.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/Videos.island-Bf-LNzE6.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/Globe.island-C-KiZuJh.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/LanguageSelectorPanel.island-BimBA6XY.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/EditionsSwitch.island-pYsjdMMI.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/InView.island-DukLXd8v.js",
+      "https://www.shopify.com/.well-known/dux",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/client-entries-DsAMzWuk.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/ref-mixin-D5RUdgTE.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/mediaQueryStrings-Bg1YKOdr.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/on-mixin-BRe5rWfL.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/getLogoSrc-BV-PEHfE.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/dist-QkFcJU16.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/constants-XEZv4gJ_.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/observeIntersection-DDrgKcCz.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/subscribeToMediaQuery-CaYdAmxc.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/Play-DmNpGcsF.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/startEach-jGpGcF9X.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/onScrollSettle-96O1oeiC.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/videoSource-rzDOgNWt.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/Image-0WQc1lWm.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/AutoResponsiveImage-CK5b--qm.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/hostAttributes-DpqiAjuK.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/Chevron-Dv4HW-o7.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/srtToVtt-1deOHLmK.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/startInView-Cen2Ggbx.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/heroVideo-D1V6QaN3.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/toSvgAttributes-BVqFxmGi.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/Close-DjbkIcS3.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/joinClassNames-CTrUY20e.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/createIcon-xqcnvr9R.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/Message-D-6KNq_-.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/mergeClassNames-Bu_Z-M_6.js",
+      "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/Information-CkTuvysF.js",
+      "https://gtm.shopify.com/gtm.js",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://connect.facebook.net/signals/config/1298671233649970",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://www.google.com/ccm/collect",
+      "https://gtm.shopify.com/gtag/js",
+      "https://analytics.tiktok.com/i18n/pixel/events.js",
+      "https://px.ads.linkedin.com/collect",
+      "https://connect.facebook.net/signals/config/1904241839800487",
+      "https://gtm3.shopify.com/logging",
+      "https://px.ads.linkedin.com/wa/",
+      "https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js",
+      "https://gtm.shopify.com/_/service_worker/6c10/sw_iframe.html",
+      "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+      "https://gtm.shopify.com/g/collect",
+      "https://www.linkedin.com/px/li_sync",
+      "https://www.google.com/rmkt/collect/974897256/",
+      "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+      "https://analytics.tiktok.com/api/v2/pixel",
+      "https://ad.doubleclick.net/activity;src=9321158;type=shopi0;cat=shopi0;ord=1229442992;gtm=45h91e6c82v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t54;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://c.bing.com/c.gif",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/974897256/",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://ad.doubleclick.net/activity;src=9321158;type=shopi0;cat=shopi0;ord=539511251;gtm=45h91e6c82v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~117215457~117215458~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t108;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://ad.doubleclick.net/activity;src=9321158;type=shopi0;cat=shopi0;ord=1132431138;gtm=45h91e6c82h1v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t5;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://analytics.tiktok.com/api/v2/pixel/act",
+      "https://ad.doubleclick.net/activity;src=9321158;type=shopi0;cat=shopi0;ord=205058341;gtm=45h91e6c82v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~119422170~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t219;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://www.google.com/pagead/1p-user-list/974897256/",
+      "https://ad.doubleclick.net/activity;src=9321158;type=shopi0;cat=shopi0;ord=382626389;gtm=45h91e6c82v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~117215455~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t179;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://www.google.com/gmp/conversion/_dc_unique_id=4967062099262283399;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd5avqrpNOIIjyTTbuLIi0BFe4cG2VEVdrMuVg;_dc_time=1796875492;src=9321158;type=shopi0;cat=shopi0;ord=1229442992;gtm=45h91e6c82v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t54;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://gtm.shopify.com/_/set_cookie",
+      "https://www.google.xx/pagead/1p-user-list/974897256/",
+      "https://www.google.com/gmp/conversion/_dc_unique_id=12868611485533306670;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd6XH2XMDRErc45nOdfBQo8L0o3SPD2AGhJ-Ow;_dc_time=1796875492;src=9321158;type=shopi0;cat=shopi0;ord=1132431138;gtm=45h91e6c82h1v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t5;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://www.google.com/gmp/conversion/_dc_unique_id=3922514477786113900;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd6B2UMF063ex75WIT-WN0A6SC0uIHda-XaiqA;_dc_time=1796875492;src=9321158;type=shopi0;cat=shopi0;ord=539511251;gtm=45h91e6c82v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~117215457~117215458~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t108;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://www.google.com/gmp/conversion/_dc_unique_id=16750494657179816979;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd4SuaAtpOWXAcV8bDz2bkWCtq8xy3PCRSCPXg;_dc_time=1796875492;src=9321158;type=shopi0;cat=shopi0;ord=205058341;gtm=45h91e6c82v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~119422170~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t219;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://analytics.google.com/g/s/collect",
+      "https://ad.doubleclick.net/activity;src=9321158;type=shopi0;cat=shopi0;ord=1189295931;gtm=45h91e6c82h2v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~117215457~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t141;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://www.google.com/gmp/conversion/_dc_unique_id=5200847940044625940;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd6IKrfHKTJpcvgjlkcNh8I5iRMGFYy4FFun1Q;_dc_time=1796875492;cid=CAQS4gEAogo4davWxcz6n3yH_Bzsayixb1wnPDmhT26uT514sx7xl__bUdirq6V--BSJa9GxsvKtKvhV1rAWrzlbUkZyhLfNXS4wQhevQGP9kWFkK9lgBpZ-iGo7iIWnUDtHTcrQn9XF8Lo6Bal-l_0ZhrFgoKKQHzpR6vdppp5GXNqSW4g4gyHDA0h7oE7c4hrfWadGz2ZDWZxQevJ47IJv5pOVeF93alhpS_kGVoX3ghX0yzcaAMxcmg76LNrWTLB-guS51rB9PKMs04NdDV4l_oP0PR4PCFcMhCzMUh2dPHn5PsyB;eps=AHas8cA_YUDK5TQsBCubRl7SwnycaHxwsX6fU80L8CRk92U8kAJI_rIWqsWFg-qXq6pGvG9Zco0ZVBMBUqZ2cSs_YlQCEPWQmS_q_P0-uFXOJMsvhw;src=9321158;type=shopi0;cat=shopi0;ord=382626389;gtm=45h91e6c82v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~117215455~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t179;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://www.google.com/gmp/conversion/_dc_unique_id=7669820721802802151;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd77BxYpKZALt9ZS6AVrytqJQY_1cvnAeQiWGQ;_dc_time=1796875493;src=9321158;type=shopi0;cat=shopi0;ord=1189295931;gtm=45h91e6c82h2v877474166z89102563954z9862613069za20kzb9102563954zd9102563954xf3xg4;dc_pre=1;u6=component_viewability;u7=main%7Chero;match_id=0a776239-2ee2-4d9f-b6a6-71cae13de230;rcb=11;dma=0;npa=0;gcs=G1--;gcd=13l3l3l3l5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=2025644915.1796875489;em=tv.1;tag_exp=115616986~115938466~115938468~117215457~120213116~120385422~121049589~123322201~124706729~124706737;_tu=JA;gap.sstd=5;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t141;~oref=https%3A%2F%2Fwww.shopify.com%2F",
+      "https://www.google.com/measurement/conversion/"
+    ],
+    "jsGlobals": {
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "ttq": null,
+      "TiktokAnalyticsObject": "ttq",
+      "lintrk": null,
+      "utag": null,
+      "onYouTubeIframeAPIReady": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": true,
+      "[class*=\"md:\"]": true,
+      "[class*=\"lg:\"]": true,
+      ".w-full": true,
+      ".flex.items-center": true,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.google.com include:mail.zendesk.com include:sendgrid.net ~all"
+      },
+      {
+        "type": "NS",
+        "value": "gold.foundationdns.net"
+      },
+      {
+        "type": "NS",
+        "value": "gold.foundationdns.com"
+      },
+      {
+        "type": "NS",
+        "value": "gold.foundationdns.org"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preconnect",
+        "href": "https://shopify-assets.shopifycdn.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://shopify-assets.shopifycdn.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://gtm.shopify.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://www.googletagmanager.com"
+      },
+      {
+        "rel": "preload",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/b2ba26f35a9189c443bbbd74242e6b0e.woff2"
+      },
+      {
+        "rel": "icon",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.shopify.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ar"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/au"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/at"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/bd"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/by"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/be"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/be-de"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/be-fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/br"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/bg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ca"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ca-fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/cl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/co"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/hr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/cz"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/dk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/eg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ee"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/fi"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ge"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/de"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/gr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/hk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/hk-en"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/hu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/in-hi"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/in"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/in-bn"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/in-gu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/in-mr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/in-ta"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/in-te"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/id-id"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/id"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ie"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/il"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/il-he"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/it"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/jp"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/kr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/lv"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/lt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/my"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/my-ms"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/mx"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/nl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/nz"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ng"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/no"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/no-en"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/pk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/pk-ur"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/pe"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ph"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/pl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/pt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ro"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/sa"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/rs"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/sg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/sk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/si"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/za"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/es-es"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/es-eu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/es-ca"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/es-gl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/se"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ch"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ch-fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ch-it"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/tw"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/th"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/tr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ae"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ae-ar"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/uk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/ua"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/es"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/zh"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.shopify.com/vn"
+      },
+      {
+        "rel": "preload",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/entry.client-Rv1JejbA.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/vnode-ChlJvaVl.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/vdom-Do7eECTZ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/mixin-BMNWFztd.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/preload-helper-BuFftew0.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/islandsReady-BU7YLeTs.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/analytics.client-DI9JZ0fw.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/analyticsConfig-DGAOPuyV.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/startAnalytics-tFRA57wD.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/urlMetadata-C4vwAHpj.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/chunk-XMDDHSPE-OOR-_ctz.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/duxPortalState-BH3b_N_I.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/enrich-BfkiXz0D.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://shopify-assets.shopifycdn.com/shopifycloud/world/brochure/shopify-dotcom-production/assets/remix3/chunks/signupContext-CuM6CfOo.js"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "_merchant_essential",
+        "domain": ".shopify.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_merchant_analytics",
+        "domain": ".shopify.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "mto_pvs",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "li_fat_id_s",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ttp",
+        "domain": ".tiktok.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "li_sugr",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bcookie",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "lidc",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga_W6NECZNE63",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "UserMatchHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "AnalyticsSyncHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_tt_enable_cookie",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ttp",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPID",
+        "domain": ".shopify.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPAU",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bscookie",
+        "domain": ".www.linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "FPLC",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "IDE",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "FPGSID",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "test_cookie",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ttcsid",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ttcsid_CH08GC3C77U7MJDSDLA0",
+        "domain": ".shopify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

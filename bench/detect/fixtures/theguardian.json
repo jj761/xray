@@ -1,0 +1,616 @@
+{
+  "id": "theguardian",
+  "url": "https://www.theguardian.com/",
+  "capturedAt": "2026-12-10T04:14:07.108Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.theguardian.com/international",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.theguardian.com/international",
+    "headers": {
+      "accept-ranges": "bytes",
+      "age": "0",
+      "alt-svc": "h3=\":443\";ma=86400,h3-29=\":443\";ma=86400,h3-27=\":443\";ma=86400",
+      "cache-control": "max-age=60, stale-while-revalidate=6, stale-if-error=864000, private",
+      "content-encoding": "gzip",
+      "content-length": "151077",
+      "content-security-policy": "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.g",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 10 Dec 2026 04:14:09 GMT",
+      "etag": "W/\"hash5683893740064790303\"",
+      "feature-policy": "camera 'none'; microphone 'none'; midi 'none'; geolocation 'none'",
+      "link": "<https://assets.guim.co.uk/polyfill.io/v3/polyfill.min.js?rum=0&features=es6%2Ces7%2Ces2017%2Ces2018%2Ces2019%2Cdefault-3.6%2CHTMLPictureElement%2CIntersectionObserver%2CIntersectionObserverEntry%2CURLSearchParams%2Cfetch%2CNodeList.prototype.forEach%2Cnavigator.sendBeacon%2Cperformance.now%2CPromis",
+      "onion-location": "https://www.guardian2zotagl6tmjucg3lrhxdk4dw3lhbqnkvvkywawy3oqfoprid.onion/international",
+      "permissions-policy": "camera=(), microphone=(), midi=(), geolocation=(), interest-cohort=(), clipboard-read=(), unload=()",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "vary": "Accept-Encoding,User-Agent",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-gu-dotcomponents": "true",
+      "x-gu-edition": "int",
+      "x-gu-frontend-git-commit-id": "608e627c38addb7ba371bd2e6fd4343acbd03709",
+      "x-gu-server-ab-tests": "fronts-and-curation-editorial-test:a",
+      "x-request-id": "f697377b-e0c4-4034-accc-8344fe14d3f6",
+      "x-robots-tag": "bingbot: noarchive",
+      "x-timer": "S1796876050.540513,VS0,VE2",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [
+      "GU_geo_country",
+      "GU_mvt_id",
+      "bwid",
+      "bwid_withoutSameSiteForIncompatibleClients",
+      "consentUUID",
+      "gu_client_ab_tests",
+      "gu_v3_mvt_id"
+    ],
+    "scriptSrcs": [
+      "https://assets.guim.co.uk/polyfill.io/v3/polyfill.min.js",
+      "https://assets.guim.co.uk/assets/frameworks.client.web.f8ef029e6be883402784.js",
+      "https://assets.guim.co.uk/assets/index.client.web.3131e67293c3e53678da.js",
+      "https://assets.guim.co.uk/commercial/22dc6eee5680a8483aad/graun.standalone.commercial.js",
+      "https://sourcepoint.theguardian.com/unified/4.42.0/gdpr-tcf.e7290277d588e0de9bb9.bundle.js",
+      "https://interactive.guim.co.uk/atoms/2026/11/2026-naza-doc/naza-launch-premiere/v/1796748229/app.js",
+      "https://sourcepoint.theguardian.com/unified/wrapperMessagingWithoutDetection.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width,minimum-scale=1,initial-scale=1"
+      },
+      {
+        "key": "theme-color",
+        "content": "#052962"
+      },
+      {
+        "key": "robots",
+        "content": "max-image-preview:large"
+      }
+    ],
+    "requestUrls": [
+      "https://www.theguardian.com/",
+      "https://www.theguardian.com/international",
+      "https://assets.guim.co.uk/static/frontend/fonts/guardian-headline/noalts-not-hinted/GHGuardianHeadline-Bold.woff2",
+      "https://assets.guim.co.uk/static/frontend/fonts/guardian-textegyptian/noalts-not-hinted/GuardianTextEgyptian-Regular.woff2",
+      "https://assets.guim.co.uk/static/frontend/css/print.css",
+      "https://i.guim.co.uk/img/media/0bc0de65f13922f3ae03cb8bd382264207c89ff3/429_0_3414_2730/master/",
+      "https://i.guim.co.uk/img/uploads/2017/10/06/",
+      "https://i.guim.co.uk/img/media/e91288a06d3dce3adcafb4372f89d2aa603bf9ab/0_0_5566_4453/master/",
+      "https://i.guim.co.uk/img/media/397f3fbd9a5eafda5dc75ddd47da2b28e750f7f0/540_0_5419_4335/master/",
+      "https://i.guim.co.uk/img/media/6cc806be89f9d7404070d60ec04c93473e3ce77c/1228_0_3385_3385/master/",
+      "https://i.guim.co.uk/img/media/24ed5bb6b3bfe913f08c9bb71b9188d32997b27b/0_0_3201_3200/master/",
+      "https://i.guim.co.uk/img/media/a1b43c836560f7d0f025e7e43e37d7472e9ef9bf/2547_1050_2861_2289/master/",
+      "https://i.guim.co.uk/img/media/755254d58ae1562f3923f7f23f8ae0660d9561b1/339_0_4284_3429/master/",
+      "https://i.guim.co.uk/img/media/f4ed0ae323853a27e5eb6819d8aa1a51b0b65ad4/0_0_3668_2935/master/",
+      "https://i.guim.co.uk/img/media/ce23b1559b7e3043aa818bbefaf06fccfbe89ada/779_55_3159_2526/master/",
+      "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/",
+      "https://i.guim.co.uk/img/media/94d7856fa401ad97ee38c3b43a900bfb01b2f396/581_0_3769_3016/master/",
+      "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/",
+      "https://i.guim.co.uk/img/uploads/2026/12/09/",
+      "https://interactive.guim.co.uk/atoms/2026/11/2026-naza-doc/assets/v/1796748229/shared/",
+      "https://interactive.guim.co.uk/atoms/2026/11/2026-naza-doc/assets/v/1796748229/launch-premiere/loop/",
+      "https://i.guim.co.uk/img/uploads/2019/02/13/",
+      "https://i.guim.co.uk/img/uploads/2022/03/19/",
+      "https://assets.guim.co.uk/static/frontend/fonts/guardian-textsans/noalts-not-hinted/GuardianTextSans-Bold.woff2",
+      "https://assets.guim.co.uk/static/frontend/fonts/guardian-textsans/noalts-not-hinted/GuardianTextSans-Regular.woff2",
+      "https://assets.guim.co.uk/static/frontend/fonts/guardian-headline/noalts-not-hinted/GHGuardianHeadline-Medium.woff2",
+      "https://i.guim.co.uk/img/media/5f645edd95c66098cc561b8068938206dfcbcf54/349_0_1649_1319/master/",
+      "https://i.guim.co.uk/img/media/ba4f4efc378ff6fd7354bd8d295fd49c598e41b2/916_0_4698_3761/master/",
+      "https://assets.guim.co.uk/assets/frameworks.client.web.f8ef029e6be883402784.js",
+      "https://assets.guim.co.uk/assets/index.client.web.3131e67293c3e53678da.js",
+      "https://assets.guim.co.uk/commercial/22dc6eee5680a8483aad/graun.standalone.commercial.js",
+      "https://interactive.guim.co.uk/atoms/2026/11/2026-naza-doc/naza-launch-premiere/v/1796748229/app.js",
+      "https://assets.guim.co.uk/polyfill.io/v3/polyfill.min.js",
+      "https://assets.guim.co.uk/assets/5979.client.web.4a375ecdc92e8be8b7cc.js",
+      "https://assets.guim.co.uk/assets/2045.client.web.f034f44014b08055d258.js",
+      "https://assets.guim.co.uk/assets/SetABTests-island.client.web.bc38b9d63c4e3fa15032.js",
+      "https://assets.guim.co.uk/assets/5392.client.web.cd2bf5cf569d1e1083d2.js",
+      "https://assets.guim.co.uk/assets/8282.client.web.4d67639b68dfb117aca0.js",
+      "https://assets.guim.co.uk/assets/Metrics-island.client.web.163ac500836323e9a645.js",
+      "https://assets.guim.co.uk/assets/TopBar-island.client.web.da1f609d9c35444a0866.js",
+      "https://assets.guim.co.uk/assets/5670.client.web.7e59792ac78e07831778.js",
+      "https://assets.guim.co.uk/assets/6972.client.web.20d4ce8e86207da43fa6.js",
+      "https://assets.guim.co.uk/assets/4958.client.web.b2d52af7243c5b44fcfc.js",
+      "https://assets.guim.co.uk/assets/SetAdTargeting-island.client.web.2b3beb6f6f52d3810734.js",
+      "https://assets.guim.co.uk/assets/1646.client.web.bcb2e77db73ab497896c.js",
+      "https://assets.guim.co.uk/assets/5076.client.web.7fc8ac7594537f634d1c.js",
+      "https://assets.guim.co.uk/assets/9540.client.web.7941f4b064ccd055a095.js",
+      "https://assets.guim.co.uk/assets/Titlepiece-island.client.web.9da71efb7674e79c0005.js",
+      "https://sourcepoint.theguardian.com/unified/wrapperMessagingWithoutDetection.js",
+      "https://ophan.theguardian.com/img/1",
+      "https://ophan.theguardian.com/img/2",
+      "https://assets.guim.co.uk/assets/768.client.web.95dc83b47aca0bfc8870.js",
+      "https://assets.guim.co.uk/assets/DirectoryPageNav-island.client.web.0b0486924a295908caed.js",
+      "https://assets.guim.co.uk/assets/ScrollableHighlights-island.client.web.b284a621ac6d37f4737a.js",
+      "https://assets.guim.co.uk/assets/9052.client.web.6dcbe772751772faf2c6.js",
+      "https://assets.guim.co.uk/assets/6091.client.web.20d65bf8ab4fe1db3cfd.js",
+      "https://assets.guim.co.uk/assets/604.client.web.75c106bf4899ef5a2b12.js",
+      "https://assets.guim.co.uk/assets/4907.client.web.c909e1a7cd35317fe4f2.js",
+      "https://assets.guim.co.uk/assets/6707.client.web.cdd8a2cbc8a1d0b2cf84.js",
+      "https://assets.guim.co.uk/assets/8160.client.web.8a1290a6f8b0c07abd39.js",
+      "https://assets.guim.co.uk/assets/5761.client.web.db112a4975064f11b27e.js",
+      "https://assets.guim.co.uk/assets/2667.client.web.646ddf4613a782f7a5f0.js",
+      "https://assets.guim.co.uk/assets/9320.client.web.b89b1a86d93662e4970f.js",
+      "https://assets.guim.co.uk/assets/3516.client.web.1d4f71630b367f600b35.js",
+      "https://sourcepoint.theguardian.com/unified/4.42.0/gdpr-tcf.e7290277d588e0de9bb9.bundle.js",
+      "https://assets.guim.co.uk/assets/AdmiralScript-island.client.web.c936753142f66099bae0.js",
+      "https://assets.guim.co.uk/assets/ShowHideContainers-island.client.web.a8bd1a15c9629234e945.js",
+      "https://assets.guim.co.uk/assets/FocusStyles-island.client.web.992e4892c395ed4bb1eb.js",
+      "https://assets.guim.co.uk/assets/BrazeMessaging-island.client.web.f88191724f8e08511ae7.js",
+      "https://assets.guim.co.uk/assets/AlreadyVisited-island.client.web.5821dbc54beffa33ed1e.js",
+      "https://assets.guim.co.uk/assets/StickyBottomBanner-island.client.web.b8600c7dd7ec578ad942.js",
+      "https://assets.guim.co.uk/assets/3183.client.web.03b19a7dcdc0a0899184.js",
+      "https://assets.guim.co.uk/assets/GoogleOneTap-island.client.web.1a898b96b18998779b32.js",
+      "https://assets.guim.co.uk/assets/7338.client.web.b63c0fabbd5e7a29430d.js",
+      "https://assets.guim.co.uk/assets/EditionSwitcherBanner-island.client.web.5d609908f5f6252a1d95.js",
+      "https://assets.guim.co.uk/assets/ReaderRevenueDev-island.client.web.9496e1ced366cc4d9d1a.js",
+      "https://assets.guim.co.uk/assets/7895.client.web.b73926f76c4b728403d4.js",
+      "https://assets.guim.co.uk/assets/4501.client.web.e0273f68dda4ee9050b8.js",
+      "https://sourcepoint.theguardian.com/wrapper/v2/meta-data",
+      "https://sourcepoint.theguardian.com/wrapper/v2/pv-data",
+      "https://sourcepoint.theguardian.com/wrapper/v2/messages",
+      "https://sourcepoint.theguardian.com/index.html",
+      "https://sourcepoint.theguardian.com/Notice.9cce2.css",
+      "https://sourcepoint.theguardian.com/polyfills.01516.js",
+      "https://sourcepoint.theguardian.com/Notice.4a464.js",
+      "https://sourcepoint.theguardian.com/consent/tcfv2/vendor-list/categories",
+      "https://interactive.guim.co.uk/fonts/garnett/GTGuardianTitlepiece-Bold.woff2",
+      "https://interactive.guim.co.uk/fonts/guss-webfonts/GuardianTextSansWeb/GuardianTextSansWeb-Bold.woff2",
+      "https://interactive.guim.co.uk/fonts/guss-webfonts/GuardianTextSansWeb/GuardianTextSansWeb-Regular.woff2"
+    ],
+    "jsGlobals": {
+      "__svelte": null,
+      "__tcfapi": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": true,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": true,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.google.com include:spf_c.oraclecloud.com include:_spf.salesforce.com include:_spf1.theguardian.com ip4:199.255.192.0/22 ip4:199.127.232.0/22 ip4:54.240.0.0/18 ip4:69.169.224.0/20 ip4:23.249.208.0/20 ip4:23.251.224.0/19 ip4:76.223.176.0/20 ip4:54.240.64.0/18 ip4:76.223.128.0/19 ip"
+      },
+      {
+        "type": "NS",
+        "value": "dns2.p04.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns04.theguardiandns.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns02.theguardiandns.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns03.theguardiandns.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns3.p04.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns01.theguardiandns.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns1.p04.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "dns4.p04.nsone.net"
+      },
+      {
+        "type": "CNAME",
+        "value": "dualstack.guardian.map.fastly.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "canonical",
+        "href": "https://www.theguardian.com"
+      },
+      {
+        "rel": "manifest",
+        "href": "https://assets.guim.co.uk/static/frontend/manifest.json"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://assets.guim.co.uk/static/frontend/icons/homescreen/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://assets.guim.co.uk/static/frontend/icons/homescreen/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://assets.guim.co.uk/static/frontend/icons/homescreen/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://assets.guim.co.uk/static/frontend/icons/homescreen/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://assets.guim.co.uk/static/frontend/icons/homescreen/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static.guim.co.uk/images/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://assets.guim.co.uk/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://i.guim.co.uk"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://j.ophan.co.uk"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://ophan.theguardian.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://sourcepoint.theguardian.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://assets.guim.co.uk/"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://i.guim.co.uk"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://j.ophan.co.uk"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://ophan.theguardian.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://api.nextgen.guardianapps.co.uk"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://hits-secure.theguardian.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://interactive.guim.co.uk"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://static.theguardian.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://support.theguardian.com"
+      },
+      {
+        "rel": "preload",
+        "href": "https://assets.guim.co.uk/static/frontend/fonts/guardian-headline/noalts-not-hinted/GHGuardianHeadline-Bold.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://assets.guim.co.uk/static/frontend/fonts/guardian-textegyptian/noalts-not-hinted/GuardianTextEgyptian-Regular.woff2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://assets.guim.co.uk/static/frontend/css/print.css"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.theguardian.com/international/rss"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "gu_client_ab_tests",
+        "domain": ".theguardian.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "gu_v3_mvt_id",
+        "domain": ".theguardian.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "GU_mvt_id",
+        "domain": ".theguardian.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "GU_geo_country",
+        "domain": "www.theguardian.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "bwid",
+        "domain": ".theguardian.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bwid_withoutSameSiteForIncompatibleClients",
+        "domain": ".theguardian.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "consentUUID",
+        "domain": ".theguardian.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

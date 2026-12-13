@@ -1,0 +1,1949 @@
+{
+  "id": "chaayos",
+  "url": "https://chaayos.com/",
+  "capturedAt": "2026-12-10T03:58:46.312Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://chaayos.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://chaayos.com/",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "private, max-age=0, must-revalidate",
+      "cdn-cache-control": "no-cache, no-store",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a6795552affe1c2d-XXX",
+      "content-encoding": "br",
+      "content-language": "en-IN",
+      "content-length": "48131",
+      "content-security-policy": "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 03:58:48 GMT",
+      "etag": "\"sfr:computation:v2:880fcff2240bfc34a8c5841c2be119f6fe4ae5e55c39785dff23912cc7e09f29:3bc3af51370891ab2999cad585e393ed\"",
+      "link": "<https://cdn.shopify.com>; rel=\"preconnect\", <https://cdn.shopify.com>; rel=\"preconnect\"; crossorigin, <https://option.ymq.cool>; rel=\"preconnect\", <https://cdn.shopify.com/s/files/1/0411/8639/4277/t/11/assets/ymq-option.css>; as=\"style\"; rel=\"preload\", <https://option.ymq.cool/option/bottom.css>; a",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+      "powered-by": "Shopify",
+      "product-filtering-backend": "bitset_roaring",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ZnqrojL%2BaOYUhIIPMmyojJzkp27SXpf5fG9fhkXK1i7%2BeaaHFg6gEZoPBY%2BSQdGlqmH3SX3ztXiOc%2FPnoSIyVz3KHmsgUx8qykPG8vxkigA8Sq6VPidlXBHyzeIY\"}]}",
+      "server": "cloudflare",
+      "server-timing": "processing;dur=81, db;dur=28, render;dur=33, theme;desc=\"155472330998\", pageType;desc=\"index\", servedBy;desc=\"hqrq\", requestID;desc=\"8ac45af5-4f53-4aba-bb55-59249bd692ed-1796875128\", _y;desc=\"04ceeb56-2455-4d8c-a7d5-cb2e76581fbb\", _s;desc=\"0b2681",
+      "shopify-complexity-score": "0",
+      "shopify-complexity-score-v2": "80",
+      "speculation-rules": "\"/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json\"",
+      "strict-transport-security": "max-age=7889238",
+      "vary": "accept-encoding",
+      "x-content-type-options": "nosniff",
+      "x-dc": "gcp-europe-west1,gcp-europe-west1,gcp-europe-west1",
+      "x-download-options": "noopen",
+      "x-frame-options": "DENY",
+      "x-permitted-cross-domain-policies": "none",
+      "x-request-id": "8ac45af5-4f53-4aba-bb55-59249bd692ed-1796875128",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [
+      "ANONCHK",
+      "CLID",
+      "MR",
+      "MUID",
+      "SM",
+      "SRM_B",
+      "_clck",
+      "_clsk",
+      "_cnt_cart_json",
+      "_cnt_current_visit_time",
+      "_cnt_event_user_id",
+      "_cnt_first_visit_time",
+      "_cnt_forms_status",
+      "_cnt_geo_country",
+      "_cnt_is_custom",
+      "_cnt_last_visit_time",
+      "_cnt_num_of_vists",
+      "_fbp",
+      "_ga",
+      "_ga_760V6GP9GP",
+      "_ga_FFLL7RJSHB",
+      "_gcl_au",
+      "_shop_app_essential",
+      "_shopify_analytics",
+      "_shopify_cmp",
+      "_shopify_essential",
+      "_shopify_marketing",
+      "_uc_dd_23a02cf0f12dd77899dbd1904383a560",
+      "charles-ldgaqplopq",
+      "localization",
+      "udid",
+      "ufid",
+      "utid"
+    ],
+    "scriptSrcs": [
+      "https://sr-cdn.shiprocket.in/sr-promise/static/uc.js",
+      "https://sr-cdn.shiprocket.in/sr-promise/static/uc.js",
+      "https://marketing.contlo.com/js/contlo_messaging_v3.js",
+      "https://cdn.jsdelivr.net/gh/yunmuqing/SmBdBWwTCrjyN3AE@latest/mw4M5Ya3iFNARE4t.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.googletagmanager.com/gtag/destination",
+      "https://www.googletagmanager.com/gtag/destination",
+      "https://connect.facebook.net/signals/config/3084496791828091",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://www.clarity.ms/tag/n108ylvixp",
+      "https://sdk.breezesdk.store/configs/bazaar-chaayos/crt.js",
+      "https://sdk.breezesdk.store/nexus/ctrl/shopify/mods/184.0.1/mod.js",
+      "https://chaayos.com/cdn/shop/t/153/assets/breezeUtmTracker.js",
+      "https://cdn.shopify.com/s/files/1/0411/8639/4277/t/11/assets/spotlight.js",
+      "https://chaayos.com/cdn/wpm/b1206c12aw818ec74ap25f9d6b8m89f52201m.js",
+      "https://chaayos.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+      "https://chaayos.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/app/web-pixel-520323318@a3321ca85cf5aaf6b57585fcd8d67b3a~2/pixel.modern.js",
+      "https://chaayos.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/app/web-pixel-139002102@7c462d7c43e27d81552f0952a7483978~2/pixel.modern.js",
+      "https://sdk.breezesdk.store/electron/221.0.0/index.js",
+      "https://chaayos.com/cdn/shopifycloud/consent-tracking-api/v0.1/consent-tracking-api.js",
+      "https://chaayos.com/cdn/shopifycloud/storefront/assets/storefront/webmcp-698053e7.js",
+      "https://unpkg.com/mqtt/dist/mqtt.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js",
+      "https://option.ymq.cool/option/ymq-option.js",
+      "https://chaayos.com/checkouts/internal/preloads.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+      "https://chaayos.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+      "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+      "https://chaayos.com/cdn/shop/t/153/assets/vendor-scripts-v2.js",
+      "https://chaayos.com/cdn/shop/t/153/assets/theme.js",
+      "https://charles.ldgaqplopq.com/benedict.js",
+      "https://files.slideruletools.com/eluredils-g.js",
+      "https://cdn.shopify.com/extensions/01a22c12-5cb1-74de-b36d-2a7283529935/wizrocketplugin-58/assets/clevertap-shopify.js",
+      "https://chaayos.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js",
+      "https://cdn.shopify.com/s/files/1/0591/9391/7612/files/otp-login.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://cdn.shopify.com/storefront/standard-actions.js",
+      "https://www.googletagmanager.com/gtag/js"
+    ],
+    "meta": [
+      {
+        "key": "origin-trial",
+        "content": "A1duO9QWZ/3h+eq5jQsvYqOTVq5h5q2AoGInpwNr4FT22/JUt3BxFERXHAo5iKhs6doOavi6G5hno0oBANPzSgIAAABxeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiUHJlcmVuZGVyVW50aWxTY3JpcHQiLCJleHBpcnkiOjE3ODg4MjU2MDAsImlzVGhpcmRQYXJ0eSI6dHJ1ZX0="
+      },
+      {
+        "key": "origin-trial",
+        "content": "AwnTE1hYg9Bsa5x0wEDsbG6tOdZ3j6ebKzXxbr/2TnTilsCRK9FwndlhAyFVnnBH1qQAqpOPJxVWiKGUqBnOmAYAAAB8eyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiTG9uZ0FuaW1hdGlvbkZyYW1lU3R5bGVEdXJhdGlvbiIsImV4cGlyeSI6MTc5MTI0NDgwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "origin-trial",
+        "content": "A+zTzlvtZfJJHLtFvewT2STwlvFJzNpjvUQja2PqM7NLVOsgTs028rLqz4it0JW3CbT6Shw1ud005fDC0MlSlAIAAABjeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViTUNQIiwiZXhwaXJ5IjoxODA2MzY0ODAwLCJpc1RoaXJkUGFydHkiOnRydWV9"
+      },
+      {
+        "key": "origin-trial",
+        "content": "A6e3LyLTRHYavDNl+0dFO6b26ACNuYrLK3hPibouO4vVdfl6NlmRaQl/I9Nwh5ww4hS/C3Wg/rDv+Xps89azjQcAAABzeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiU3BlY3VsYXRpb25NZWFzdXJlbWVudCIsImV4cGlyeSI6MTc5OTEwNzIwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "origin-trial",
+        "content": "Ax9yX6wXQN8G5IFmAMuROwlLDFBpw1CUnFgsIGNYqJJ4H6td1fqjIYkL02d7HpmOAFMFSi3/1kym00LEfYqOdwYAAACOeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiU3BlY3VsYXRpb25SdWxlc01vZGVyYXRlVmlld3BvcnRIZXVyaXN0aWNzQ29udHJvbCIsImV4cGlyeSI6MTc5NjY4ODAwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "IE=edge,chrome=1"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0"
+      },
+      {
+        "key": "theme-color",
+        "content": "#018c3a"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "ws8YpvT7iM912-4qFMec-ogxRTnoshTM4brQfcmQxtI"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "RoS_0wu8yueqd7jU0zXwPpxNZRJWysIpRp_F0PYt0-o"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "1s81bSauVjPcJnShC2ttjfGqkE6hZavvbIXXB3sjZWY"
+      },
+      {
+        "key": "facebook-domain-verification",
+        "content": "bqfg6dwiqch5g8z9t5q3t0nbfftsb9"
+      },
+      {
+        "key": "facebook-domain-verification",
+        "content": "9ejplx5w44q5a303c6nlfli8dozdy6"
+      },
+      {
+        "key": "shopify-digital-wallet",
+        "content": "/53711044798/digital_wallets/dialog"
+      },
+      {
+        "key": "shopify-y",
+        "content": "04ceeb56-2455-4d8c-a7d5-cb2e76581fbb"
+      },
+      {
+        "key": "shopify-s",
+        "content": "0b2681e5-a527-4251-9a4d-04bfaa6d15ab"
+      },
+      {
+        "key": "request-id",
+        "content": "8ac45af5-4f53-4aba-bb55-59249bd692ed-1796875128"
+      }
+    ],
+    "requestUrls": [
+      "https://chaayos.com/",
+      "https://chaayos.com/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json",
+      "https://chaayos.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+      "https://chaayos.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+      "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+      "https://cdn.shopify.com/storefront/standard-actions.js",
+      "https://cdn.shopify.com/extensions/01a21781-0b33-76fe-848b-87ae62167d83/simply-otp-login-113/assets/otp-login.css",
+      "https://option.ymq.cool/option/bottom.css",
+      "https://cdn.shopify.com/s/files/1/0411/8639/4277/t/11/assets/ymq-option.css",
+      "https://cdn.shopify.com/s/files/1/0411/8639/4277/t/11/assets/spotlight.js",
+      "https://cdn.shopify.com/extensions/01a22c12-5cb1-74de-b36d-2a7283529935/wizrocketplugin-58/assets/clevertap-shopify.js",
+      "https://cdn.shopify.com/s/files/1/0591/9391/7612/files/otp-login.js",
+      "https://chaayos.com/cdn/shop/files/",
+      "https://files.slideruletools.com/eluredils-g.js",
+      "https://chaayos.com/cdn/shop/t/153/assets/breezeUtmTracker.js",
+      "https://chaayos.com/cdn/shop/t/153/assets/theme.js",
+      "https://chaayos.com/cdn/shop/t/153/assets/vendor-scripts-v2.js",
+      "https://chaayos.com/cdn/shop/t/153/assets/theme.css",
+      "https://option.ymq.cool/option/ymq-option.js",
+      "https://sdk.breezesdk.store/configs/bazaar-chaayos/crt.js",
+      "https://sdk.breezesdk.store/nexus/ctrl/shopify/mods/184.0.1/mod.js",
+      "https://chaayos.com/checkouts/internal/preloads.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_UPsQUopj.en.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_CDxPKraB.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_B4_sSXUF.en.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DuqHBBBf.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_DutSSBUO.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_ByoCu61X.esm.js",
+      "https://chaayos.com/cdn/fonts/nunito/nunito_n3.c1d7c2242f5519d084eafc479d7cc132bcc8c480.woff2",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.storage_n5jjEbMM.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_llwQApgX.esm.js",
+      "https://chaayos.com/cdn/fonts/nunito/nunito_n6.1a6c50dce2e2b3b0d31e02dbd9146b5064bea503.woff2",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DINGMyE5.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CuzH5KV0.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
+      "https://chaayos.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+      "https://www.clarity.ms/tag/n108ylvixp",
+      "https://chaayos.com/.well-known/shopify/monorail/unstable/produce_batch",
+      "https://chaayos.com/cdn/wpm/b1206c12aw818ec74ap25f9d6b8m89f52201m.js",
+      "https://otlp-http-production.shopifysvc.com/v1/metrics",
+      "https://chaayos.com/cdn/shop/collections/",
+      "https://fonts.googleapis.com/css2",
+      "https://charles.ldgaqplopq.com/benedict.js",
+      "https://chaayos.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/app/web-pixel-520323318@a3321ca85cf5aaf6b57585fcd8d67b3a~2/pixel.modern.js",
+      "https://chaayos.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/app/web-pixel-139002102@7c462d7c43e27d81552f0952a7483978~2/pixel.modern.js",
+      "https://chaayos.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/custom/web-pixel-shopify-custom-pixel@0541/sandbox/modern/",
+      "https://cdn.shopify.com/s/files/1/0591/9391/7612/files/otp-login.css",
+      "https://cdn.shopify.com/s/files/1/0591/9391/7612/files/",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://sdk.breezesdk.store/electron/221.0.0/index.js",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://cdn.shopify.com/s/files/1/0537/1104/4798/files/",
+      "https://charles.ldgaqplopq.com/ftrees",
+      "https://chaayos.com/cdn/shopifycloud/consent-tracking-api/v0.1/consent-tracking-api.js",
+      "https://chaayos.com/api/collect",
+      "https://chaayos.com/cdn/shopifycloud/storefront/assets/storefront/webmcp-698053e7.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://sdk.breezesdk.store/gallery/logos/",
+      "https://chaayos.com/cart.js",
+      "https://shop.app/pay/hop",
+      "https://connect.facebook.net/signals/config/3084496791828091",
+      "https://sdk.breezesdk.store/configs/bazaar-chaayos/config.json",
+      "https://www.googletagmanager.com/td",
+      "https://chaayos.com/cart.json",
+      "https://chaayos.com/services/login_with_shop/buyer/callback",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://otlp-http-production.shopifysvc.com/v1/logs",
+      "https://analytics.google.com/g/collect",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://www.googletagmanager.com/gtag/destination",
+      "https://app.breezesdk.store/",
+      "https://www.google-analytics.com/g/collect",
+      "https://s.clarity.ms/collect",
+      "https://www.googleadservices.com/pagead/conversion/857135357/",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/Shimmer.hkQSz-zK.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/UserProfileForm.BfoU5u5N.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/VisaBranding.D2sKtpaa.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/OffersBanner.CM3lSUgV.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/3.BK6JydSj.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/DescriptiveCart.xOzTuhNN.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/CountrySelector.CTVrLKM1.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/GSTWidget.BPDLzQ-B.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/OffersList.ChQ0X64g.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/OfferInput.BjpKDDne.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/Offers.DKEMUe8V.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/KeyValueRow.AKSGhRn1.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/Loader.OG3wvWOO.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/entry/start.BTVIW9d7.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/index.7tkS-BD5.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/Shimmer.CYjuEL-H.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/each.Dx_2q-XB.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/globals.CW6ITl6F.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/tweened.BqJir9Du.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/Button.BMDW6xgT.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/Banner.BNozYEP1.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/CheckListItem.IA2vTpo8.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/UserProfileForm.svelte_svelte_type_style_lang.B0JoSa9s.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/index.DBtkCdQn.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/VisaBranding.DOVBliZg.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/helpers.BJw-F0m3.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/InputButton.C4A2qeFY.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/scheduler.DkKnOBed.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/CountrySelector.CLAeLalu.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/Offers.CyyR-fsq.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/Input.ChkP4JwQ.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/nodes/3.BnZpW5tD.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/AddressManage.O_v2ZXwS.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/AddressSelector.BRUjpeDF.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/ListItem.DCK3AYBt.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/AddressList.DSJMx3By.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/OfferInput.DSMBKnOj.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/UserProfileWidget.B5RWFLTx.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/DeliverToWidget.WhyE3pIV.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/OffersList.CvtOQ8M1.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/Modal.Bos_oCAE.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/OffersBanner.B-yxkj0f.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/KeyValueRow.BdorP930.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/UserProfileForm.OdsI_4WO.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/DeliverToWidget.ViKMU9fN.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/DescriptiveCart.DeukO7gI.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/entry.D0k5Fza-.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/GSTWidget.B54JCjfD.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/0.CY0PiSWS.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/commons.eVAYvzuG.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills.C0213e3O.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/app.Cpsu1RPH.js",
+      "https://sr-cdn.shiprocket.in/sr-promise/static/uc.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094.CbBQNwwm.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/DeliverToWidget.svelte_svelte_type_style_lang.Cua5Zt6T.js",
+      "https://cdn.jsdelivr.net/gh/yunmuqing/SmBdBWwTCrjyN3AE@latest/mw4M5Ya3iFNARE4t.js",
+      "https://c.clarity.ms/c.gif",
+      "https://sr-cdn.shiprocket.in/sr-promise/static/iframe.html",
+      "https://c.bing.com/c.gif",
+      "https://marketing.contlo.com/js/contlo_messaging_v3.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/nodes/0.By7Xvknm.js",
+      "https://form-ext.contlo.com/web_sdk/check_nitro_integration",
+      "https://events.contlo.com/update-urls",
+      "https://form-ext.contlo.com/web_sdk/fetch_is_custom_store",
+      "https://form-ext.contlo.com/form_view/form_behavior",
+      "https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js",
+      "https://unpkg.com/mqtt/dist/mqtt.min.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/entry/app.BPRFNYqk.js",
+      "https://unpkg.com/mqtt@5.17.0/dist/mqtt.min.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0.Cs45gGV8.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6.Cj3vyZ6B.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a.XKyaHtl9.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/commons.C0TbS_WH.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.kGXhoIZC.js",
+      "https://s3.amazonaws.com/contlo.in/new_message_left_panel.mp3",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.5EBtO8h9.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/918d9927.bDkBkKJX.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7bebfc62.5FtJXpMn.js",
+      "https://api.juspay.in/merchants/chaayos/paymentmethods",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d7e1a0c4.Cdp2_fuF.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e537bcbb.DCwwdK9v.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/061e3c3e.CuHNflxa.js",
+      "https://app.breezesdk.store/api/device/info",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e7b7b3c8.DVorlWda.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/c365963c.CsHOdHVW.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.B-Iq4YRe.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786.D1VLV4ZK.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/55432860.CECL7aiX.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/586c71dd.aJpilMnw.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/fed1e52e.DkJxWN7k.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6b3955c7.CK7UygEI.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4d1f87e8.eDGgfjjy.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7145afb9.BrGHQ0Kc.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4a7d7708.ChpKoLFD.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/07aa1900.BJYq0K_G.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/915cbc28.D6mMYJUD.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/73d07590.B8F5yRdE.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/3a3c5f30.DDhfVWA-.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/b46ac9a7.BGPVErjo.js",
+      "https://uc.shiprocket.in/v1/track/user",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a6c9c81d.BgKJPnSL.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/490c41db.CgdAweRU.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/842fe2e7.UrA-rpxd.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/01bc95fe.DWry9Gi2.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/88e607f9.Cz2HfEQP.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/363db79f.D3HMqxca.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/3ecede2a.8u56jm01.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/c1ce8725.DjI1WIaY.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/1fe7ac5c.lsoj7bqK.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/b3ce6b59.BZzO-KrV.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4d6edd3b.f1kw9sBL.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/182c4855.ByQGDxNC.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/2e5cc14a.C9kvkDlw.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7cff86a6.Zaeb0W6v.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/aa026cd4.Bt2mKVIS.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/97d62018.BsxVYGV1.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/12ae8bba.DVZDUbR0.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7.q5_Ccj7E.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67.CYnqFaXw.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3.kCmlIvrJ.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e2681aa3.3N8LSCkw.js",
+      "https://form-ext.contlo.com/form_view/webpush_settings",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7ab05b70.q1DgB44Z.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e.D43otX_R.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81.X03nF-_o.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/1.BzDgEXRM.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d8e10ddd.CVokhX5A.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/nodes/1.mw1i4cDy.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/3ac99be0.372My65X.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74.B7VhoiPY.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/BrandingMin.DLW0ZvYm.js",
+      "https://sdk.breezesdk.store/configs/bazaar-chaayos/checkout-style.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7.pQhMDCxq.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/AssurityWidget.Q8pO0UpG.css",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/BrandingMin.CybwLzMt.css",
+      "https://sdk.breezesdk.store/configs/global/config.json",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/assets/9.IXr_K5Li.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d.DjJCEcuS.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e17971ee.DUFyRB-j.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.C-QYkGBL.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/chunks/AssurityWidget.cwZMKGiP.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a575d099.DLo2xSc5.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a64c2725.CjdFxm_J.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/ed5f0b66.D_lmQzuy.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a250d38b.CqNdE9zB.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/f528c955.BGU4Mbu3.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/5b789191.CtZehY1S.js",
+      "https://sdk.breezesdk.store/nimble/release/0.2211.3/client/_app/immutable/nodes/9.DBrB5584.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e7a0145e.iBYKPMx6.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/f21744ee.CKfw_bmg.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/c6d88550.DEhFLlZw.js",
+      "https://sdk.breezesdk.store/gallery/logos/release/bazaar-chaayos/",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4e558fa9.aT2ITKWZ.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/2a806362.Dr1dY1f6.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/98c8981c.DYaHf-SI.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a79e3ecd.Ba6NUKlB.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/0bee5d40.CBBwuo3Q.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e7daa8b4.CZZ5wH8i.js",
+      "https://sdk.breeze.in/gallery/images/",
+      "https://sdk.breeze.in/gallery/icons/",
+      "https://sdk.breeze.in/gallery/fonts/EuclidCircularA-Regular.woff2",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6d436bae.DTAJ_WoN.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/9eae74e8.S0CuTeKm.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a.CKDowFTM.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/c50e6a56.DV8F48VL.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/249a53d0.BmJcOP1Q.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/0d2135f6.DlK-c-TE.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4b5957c0.bApCJcFt.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7d18ed55.rbU6bZwB.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/86db182a.DwaIeqee.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/8896652d.BOCjEZ_X.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/3e3e2997.RUThk4Ai.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6c8a0fad.D5-Cyn2r.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d6effa8d.CYNqdgV8.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d044a39a.BHHMgTmc.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/1a76187d.BP65-G_j.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6d4811f3.BhDYEXA3.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/c7be5a6b.DUMWUGL0.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d3a4df2e.B0Ksd8BR.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/1ceca16a.Dh5pu_sX.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/91c17e55.C3tYNG4J.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/25e11426.B2ji11HD.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/5ff3d22a.McY5KkAl.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958.B4Iu505v.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/2561c8ea.xhtUspZ1.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5.BIFEOg3J.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/3eedc7e7.BnHA6gJ0.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/40cde38a.bFHF6nMl.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/13790aaa.XhGDbTAm.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/be31ec15.BVl7xnXA.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e7f252cb.DfrzV02-.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71.BQn6_RCe.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291.BZKi2Riw.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/74ccacdb.5I__Y-xW.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e.CIXtWhAt.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6.kGsC8-_G.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4be53b26.CtMpCv-f.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e.HITch_Ye.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded.cHqGHpMz.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36.LJnPdTws.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5.BSSOJ9WF.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e1b93194.CH1G3doJ.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/0f4c31f4.C_Lv3c86.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7aefefff.Dvrno6mb.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/ddcccf92.-msRh12D.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/30a07f0a.CUcc6rdP.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/496f2aa8.DiY-mqqx.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/254e9edd.Bbu8ZIyz.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d6267e8e.BjyiDigt.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d4079a22.JU8eR18L.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/45edf88e.DA6wMDOO.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/fb17406e.CghOx4-a.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/0512e2bd.D1bcRtA5.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7512c8b0.DuQvlhEz.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/37fc10b1.DCD88fIU.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/87b7ed98.D4u71oa0.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/14709e78.CrWO_aeJ.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7061a6e6.Dvw-8gSk.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/074d27c1.ClcnVBvd.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a551890f.BcLR7O7j.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4e1c6983.DHtUxFiY.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/590e633d.Bqd71iCI.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/224e397c.Bpu1qz8A.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/26e51916.BSdg0mIG.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/fe498f88.PwwlpGBQ.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7127e4db.BHdJFPnR.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7edc8754.CISl3UnZ.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/85d3bf08.zzx2kq2J.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d089c142.DApyyRLs.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/54413ead.D9JlUtdo.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a2c8ca02.DqEcQXdj.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/82f905aa.74WVM5FU.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/c77c3960.BhfbCH4K.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/12d35d17.C9eGmdTS.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/de6d4883.CvwRncSr.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/2d25eac9.CBM1-y7V.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4c3a5c30.4TeLE8y-.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/49893b31.Rwas0ab2.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4aa74762.BLiMi8Rj.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/e5cf08af.CXFmJQ17.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/a7965ea0.qYvu-KU3.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/93d3a154.CFhmP5z7.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/10824713.C0ofRvMv.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/da69fe35._-rYi8bh.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/94613112.BVGTCztI.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d40a6c82.aQ5oJt2p.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/97f7c1f6.ChHS3wfd.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/6bd51c82.n_wlsa6P.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/367a7e5f.z-Pus_zw.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/028d9e2d.DbUd9wHT.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/3e956001.B34vrw6z.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7c6f474a.ZtxY7SSc.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/34ff974f.DSk3Pvz3.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/f7f2bfdf.DC4Oojor.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/9d92bc1d.DRNA8F9J.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/1051d037.BTpIZz9e.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7cfe93f1.D2838l6F.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d9f2907d.DgCNr0If.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/d6e3484e.Cfxg0ohE.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/7b7cb3dd.WrTGQ0-b.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/c1f7b20a.DYJSrzkJ.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/4b605bba.CdewblN8.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/fa65aabd.DwB3WXDR.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/02b7bfba.CH5k3NTn.js",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/app.F9m-YJVV.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/deferred-boot.0vft1D56.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/OnePage.DCqHNrVf.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/f2a87b867b.IlcHHkJ5.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/3ca6d11249.An2hrnXV.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/480ed6a686.yJ74SdcD.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/ace2d70140x995b8dc6.CJ2FG07X.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/0f26590637xccd7bc85.CW2HhXMu.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/2f63bf05de.DUuFvlux.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/aa0ced8047x995b8dc6.CZwDb_Yh.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91752a5c9bxbaeb52f9.DvPZalXI.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/4838ee0ef3x9f0ef4a6.BYbUWK9U.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/605b2a80c9xbaeb52f9.CVS3RUF6.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e07f74760dxbaeb52f9.Ce0OuwHi.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/621ec27e44.yuCvUIHv.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/8a5e9ea49ax0e0212c9.CVl0ppZP.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/3470bc2acd.CuRoM9zv.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/8a5e9ea49axb5f2b641.Du9dByaI.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/08200fc96c.Cohn_B9Q.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/2d44c07d2d.CiYh36Pk.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91752a5c9b.B_vs66ws.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/543c67a2f0.DD2VvIdX.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/1aa01f437fx0a32cf35.Ct0EWU7n.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91f9d982ddxb036935a.DIc3vsmn.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/af2a763020.kivijyjU.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/65db0eadda.Ct03cWNM.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/16ee4be9a3.BAP73SDC.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/4eaae6b81f.D3x6MsXu.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/6208d59fa8xc1eab701.CYBYqrW5.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e07f74760d.CxN7WMKV.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/6559bc5a39x1573b800.vTcdVGq4.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/23ada90416x1c1df7f2.DhY4Bcdp.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/2984b3994dxe1c30c9c.DoEofZLg.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e0e38a12d1xad6a7f0d.BOHFoaB6.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8xad6a7f0d.DkahmNUW.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8x5982611f.BbxB_6wt.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8xc11ab847.AgN5rmRd.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8x9ddc2042.D-hgAUTG.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/23ada90416xad6a7f0d.B8mg74dA.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/580f53b0edxad6a7f0d.FapYWhnE.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/9c4b7551a8x1c1df7f2.0W7azVt7.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/b82905dc6ax1c1df7f2.Cyis1Thm.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/b82905dc6ax8f925fb9.FI4cUMbq.css",
+      "https://chaayos.com/cdn/shopifycloud/checkout-web/assets/c1/assets/d60e9bbe60x1c1df7f2.btyKOfco.css",
+      "https://chaayos.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-989430006@8acc938b1a30dc7624e304493ca567d7/sandbox/worker.modern.js",
+      "https://chaayos.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-38306038@7aaae93c56736e9df275e05ad7cdcadf/sandbox/worker.modern.js",
+      "https://chaayos.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-shopify-app-pixel@0541/sandbox/worker.modern.js",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/857135357/"
+    ],
+    "jsGlobals": {
+      "__svelte": null,
+      "Shopify": null,
+      "Shopify.theme": null,
+      "Flickity": null,
+      "regeneratorRuntime": null,
+      "Shopify.shop": "bazaar-chaayos.myshopify.com",
+      "ShopifyAnalytics": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "clarity": null,
+      "clevertap": null,
+      "onYouTubeIframeAPIReady": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": true,
+      "#shopify-section-header": false,
+      "[data-shopify]": true,
+      "[data-section-type]": true,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": true,
+      "link[href*=\"fonts.googleapis.com\"]": true,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": true,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": true,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.google.com ~all"
+      },
+      {
+        "type": "NS",
+        "value": "lily.ns.cloudflare.com"
+      },
+      {
+        "type": "NS",
+        "value": "dilbert.ns.cloudflare.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "https://cdn.shopify.com/s/files/1/0411/8639/4277/t/11/assets/ymq-option.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://option.ymq.cool/option/bottom.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdn.shopify.com/s/files/1/0591/9391/7612/files/otp-login.css"
+      },
+      {
+        "rel": "dns-prefetch preconnect",
+        "href": "https://cdn.shopify.com"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/polyfills.C0213e3O.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/app.Cpsu1RPH.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/630ba094.CbBQNwwm.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://fonts.googleapis.com/css2"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4509beb0.Cs45gGV8.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6.Cj3vyZ6B.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/f025431a.XKyaHtl9.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.kGXhoIZC.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.5EBtO8h9.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/918d9927.bDkBkKJX.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7bebfc62.5FtJXpMn.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d7e1a0c4.Cdp2_fuF.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e537bcbb.DCwwdK9v.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/061e3c3e.CuHNflxa.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e7b7b3c8.DVorlWda.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c365963c.CsHOdHVW.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.B-Iq4YRe.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786.D1VLV4ZK.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/55432860.CECL7aiX.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/586c71dd.aJpilMnw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/fed1e52e.DkJxWN7k.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6b3955c7.CK7UygEI.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4d1f87e8.eDGgfjjy.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7145afb9.BrGHQ0Kc.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4a7d7708.ChpKoLFD.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/07aa1900.BJYq0K_G.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/915cbc28.D6mMYJUD.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/73d07590.B8F5yRdE.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3a3c5f30.DDhfVWA-.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/b46ac9a7.BGPVErjo.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a6c9c81d.BgKJPnSL.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/490c41db.CgdAweRU.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/842fe2e7.UrA-rpxd.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/01bc95fe.DWry9Gi2.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/88e607f9.Cz2HfEQP.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/363db79f.D3HMqxca.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3ecede2a.8u56jm01.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c1ce8725.DjI1WIaY.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/1fe7ac5c.lsoj7bqK.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/b3ce6b59.BZzO-KrV.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4d6edd3b.f1kw9sBL.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/182c4855.ByQGDxNC.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/2e5cc14a.C9kvkDlw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7cff86a6.Zaeb0W6v.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/aa026cd4.Bt2mKVIS.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/97d62018.BsxVYGV1.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/12ae8bba.DVZDUbR0.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7.q5_Ccj7E.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67.CYnqFaXw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3.kCmlIvrJ.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e2681aa3.3N8LSCkw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7ab05b70.q1DgB44Z.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e.D43otX_R.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a541bc81.X03nF-_o.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d8e10ddd.CVokhX5A.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3ac99be0.372My65X.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74.B7VhoiPY.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7.pQhMDCxq.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d.DjJCEcuS.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e17971ee.DUFyRB-j.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.C-QYkGBL.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a575d099.DLo2xSc5.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a64c2725.CjdFxm_J.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/ed5f0b66.D_lmQzuy.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a250d38b.CqNdE9zB.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/f528c955.BGU4Mbu3.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/5b789191.CtZehY1S.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e7a0145e.iBYKPMx6.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/f21744ee.CKfw_bmg.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c6d88550.DEhFLlZw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4e558fa9.aT2ITKWZ.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/2a806362.Dr1dY1f6.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/98c8981c.DYaHf-SI.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a79e3ecd.Ba6NUKlB.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/0bee5d40.CBBwuo3Q.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e7daa8b4.CZZ5wH8i.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6d436bae.DTAJ_WoN.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/9eae74e8.S0CuTeKm.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/5f07060a.CKDowFTM.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c50e6a56.DV8F48VL.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/249a53d0.BmJcOP1Q.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/0d2135f6.DlK-c-TE.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4b5957c0.bApCJcFt.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7d18ed55.rbU6bZwB.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/86db182a.DwaIeqee.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/8896652d.BOCjEZ_X.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3e3e2997.RUThk4Ai.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6c8a0fad.D5-Cyn2r.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d6effa8d.CYNqdgV8.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d044a39a.BHHMgTmc.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/1a76187d.BP65-G_j.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6d4811f3.BhDYEXA3.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c7be5a6b.DUMWUGL0.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d3a4df2e.B0Ksd8BR.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/1ceca16a.Dh5pu_sX.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/91c17e55.C3tYNG4J.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/25e11426.B2ji11HD.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/5ff3d22a.McY5KkAl.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/bbe16958.B4Iu505v.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/2561c8ea.xhtUspZ1.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5.BIFEOg3J.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3eedc7e7.BnHA6gJ0.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/40cde38a.bFHF6nMl.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/13790aaa.XhGDbTAm.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/be31ec15.BVl7xnXA.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e7f252cb.DfrzV02-.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/17db3e71.BQn6_RCe.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291.BZKi2Riw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/74ccacdb.5I__Y-xW.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a222330e.CIXtWhAt.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/91e796b6.kGsC8-_G.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4be53b26.CtMpCv-f.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/72fde58e.HITch_Ye.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded.cHqGHpMz.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36.LJnPdTws.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5.BSSOJ9WF.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e1b93194.CH1G3doJ.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/0f4c31f4.C_Lv3c86.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7aefefff.Dvrno6mb.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/ddcccf92.-msRh12D.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/30a07f0a.CUcc6rdP.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/496f2aa8.DiY-mqqx.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/254e9edd.Bbu8ZIyz.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d6267e8e.BjyiDigt.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d4079a22.JU8eR18L.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/45edf88e.DA6wMDOO.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/fb17406e.CghOx4-a.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/0512e2bd.D1bcRtA5.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7512c8b0.DuQvlhEz.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/37fc10b1.DCD88fIU.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/87b7ed98.D4u71oa0.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/14709e78.CrWO_aeJ.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7061a6e6.Dvw-8gSk.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/074d27c1.ClcnVBvd.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a551890f.BcLR7O7j.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4e1c6983.DHtUxFiY.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/590e633d.Bqd71iCI.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/224e397c.Bpu1qz8A.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/26e51916.BSdg0mIG.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/fe498f88.PwwlpGBQ.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7127e4db.BHdJFPnR.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7edc8754.CISl3UnZ.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/85d3bf08.zzx2kq2J.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d089c142.DApyyRLs.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/54413ead.D9JlUtdo.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a2c8ca02.DqEcQXdj.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/82f905aa.74WVM5FU.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c77c3960.BhfbCH4K.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/12d35d17.C9eGmdTS.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/de6d4883.CvwRncSr.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/2d25eac9.CBM1-y7V.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4c3a5c30.4TeLE8y-.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/49893b31.Rwas0ab2.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4aa74762.BLiMi8Rj.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e5cf08af.CXFmJQ17.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a7965ea0.qYvu-KU3.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/93d3a154.CFhmP5z7.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/10824713.C0ofRvMv.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/da69fe35._-rYi8bh.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/94613112.BVGTCztI.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d40a6c82.aQ5oJt2p.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/97f7c1f6.ChHS3wfd.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6bd51c82.n_wlsa6P.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/367a7e5f.z-Pus_zw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/028d9e2d.DbUd9wHT.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3e956001.B34vrw6z.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7c6f474a.ZtxY7SSc.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/34ff974f.DSk3Pvz3.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/f7f2bfdf.DC4Oojor.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/9d92bc1d.DRNA8F9J.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/1051d037.BTpIZz9e.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7cfe93f1.D2838l6F.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d9f2907d.DgCNr0If.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d6e3484e.Cfxg0ohE.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7b7cb3dd.WrTGQ0-b.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c1f7b20a.DYJSrzkJ.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4b605bba.CdewblN8.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/fa65aabd.DwB3WXDR.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/02b7bfba.CH5k3NTn.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/app.F9m-YJVV.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/deferred-boot.0vft1D56.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/OnePage.DCqHNrVf.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/f2a87b867b.IlcHHkJ5.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/3ca6d11249.An2hrnXV.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/480ed6a686.yJ74SdcD.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/ace2d70140x995b8dc6.CJ2FG07X.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/0f26590637xccd7bc85.CW2HhXMu.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/2f63bf05de.DUuFvlux.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/aa0ced8047x995b8dc6.CZwDb_Yh.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/91752a5c9bxbaeb52f9.DvPZalXI.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/4838ee0ef3x9f0ef4a6.BYbUWK9U.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/605b2a80c9xbaeb52f9.CVS3RUF6.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/e07f74760dxbaeb52f9.Ce0OuwHi.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/assets/621ec27e44.yuCvUIHv.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "_shopify_essential",
+        "domain": "chaayos.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_shopify_analytics",
+        "domain": "chaayos.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_shopify_marketing",
+        "domain": "chaayos.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "localization",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_shopify_cmp",
+        "domain": ".chaayos.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "CLID",
+        "domain": "www.clarity.ms",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "charles-ldgaqplopq",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga_FFLL7RJSHB",
+        "domain": ".chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_shop_app_essential",
+        "domain": ".shop.app",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_clck",
+        "domain": ".chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga_760V6GP9GP",
+        "domain": ".chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_clsk",
+        "domain": ".chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "udid",
+        "domain": ".sr-cdn.shiprocket.in",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SRM_B",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "utid",
+        "domain": ".sr-cdn.shiprocket.in",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cnt_first_visit_time",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cnt_last_visit_time",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cnt_current_visit_time",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cnt_num_of_vists",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cnt_event_user_id",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "SM",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "MUID",
+        "domain": ".clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ANONCHK",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cnt_geo_country",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cnt_forms_status",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cnt_cart_json",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ufid",
+        "domain": ".sr-cdn.shiprocket.in",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cnt_is_custom",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uc_dd_23a02cf0f12dd77899dbd1904383a560",
+        "domain": "chaayos.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

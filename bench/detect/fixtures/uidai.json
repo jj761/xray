@@ -1,0 +1,12 @@
+{
+  "id": "uidai",
+  "url": "https://uidai.gov.in/",
+  "capturedAt": "2026-12-10T03:53:37.170Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "500",
+  "finalUrl": "https://uidai.gov.in/",
+  "documentStatus": 500,
+  "snapshot": null,
+  "extra": null
+}

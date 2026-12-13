@@ -1,0 +1,901 @@
+{
+  "id": "netlify",
+  "url": "https://www.netlify.com/",
+  "capturedAt": "2026-12-10T04:33:54.582Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.netlify.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.netlify.com/",
+    "headers": {
+      "accept-ranges": "bytes",
+      "age": "20918",
+      "cache-control": "public,max-age=0,must-revalidate",
+      "cache-status": "\"Netlify Edge\"; hit; ttl=31515082",
+      "content-encoding": "br",
+      "content-length": "38996",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 10 Dec 2026 04:33:57 GMT",
+      "etag": "W/\"800d2c8dd891ad89f2cc9c6b128b99a0-ssl\"",
+      "link": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/ard.json>; rel=\"ard\"; type=\"application/ai-catalog+json\"",
+      "permissions-policy": "browsing-topics=()",
+      "server": "Netlify",
+      "server-timing": "cr;desc=\"hit-fresh\", ds;dur=0, cg;desc=\"global-production\", cl;dur=38996, dist;dur=2418, tls;desc=\"new\";dur=144",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "vary": "Accept-Encoding",
+      "x-nf-request-id": "01M9F3NES9RJE9WG1XEWBM36RM"
+    },
+    "cookies": [
+      "AnalyticsSyncHistory",
+      "OptanonConsent",
+      "UserMatchHistory",
+      "_GRECAPTCHA",
+      "__cf_bm",
+      "__hssc",
+      "__hssrc",
+      "__hstc",
+      "_dd_s",
+      "_ga",
+      "_ga_X2FMMZSSS9",
+      "_gcl_au",
+      "_rdt_uuid",
+      "ajs_anonymous_id",
+      "analytics_session_id",
+      "analytics_session_id.last_access",
+      "bcookie",
+      "bscookie",
+      "hubspotutk",
+      "li_sugr",
+      "lidc",
+      "pscd",
+      "rbu",
+      "test_cookie"
+    ],
+    "scriptSrcs": [
+      "https://cdn.segment.com/next-integrations/actions/amplitude-plugins/0d6911983fe714721984.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.redditstatic.com/ads/pixel.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://join.netlify.com/pr/js",
+      "https://cdn.segment.com/analytics.js/v1/7f8W9mAxost9lRWyMuVR8xaMv9kHxBsy/analytics.min.js",
+      "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+      "https://js.hs-banner.com/v2/7477936/banner.js",
+      "https://js.hubspot.com/web-interactives-embed.js",
+      "https://js.hs-analytics.net/analytics/1796877000000/7477936.js",
+      "https://js.hsadspixel.net/pixels.js",
+      "https://www.netlify.com/_astro/ClientRouter.astro_astro_type_script_index_0_lang.BDCjmQ8c.js",
+      "https://cdn.cookielaw.org/consent/5dec0507-5e89-4bb4-8f2d-0872be7dd9dd/OtAutoBlock.js",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://www.netlify.com/_astro/BaseDocument.astro_astro_type_script_index_0_lang.CkdqLF3B.js",
+      "https://cdn.cookielaw.org/scripttemplates/202311.1.0/otBannerSdk.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.netlify.com/rum.js",
+      "https://www.google.com/recaptcha/enterprise.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/957669464/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/957669464/",
+      "https://www.netlify.com/_astro/AnnouncementBar.astro_astro_type_script_index_0_lang.SwBrmfvB.js",
+      "https://www.netlify.com/_astro/RebrandHeader.astro_astro_type_script_index_0_lang.BtPJ6Otz.js",
+      "https://www.netlify.com/_astro/LogoBar.astro_astro_type_script_index_0_lang.BLFaAUdp.js",
+      "https://www.netlify.com/_astro/HomeHero.astro_astro_type_script_index_0_lang.D58noW-D.js",
+      "https://www.netlify.com/_astro/HomeProductScene.astro_astro_type_script_index_0_lang.BdoQa9xo.js",
+      "https://www.netlify.com/_astro/PixelIcon.astro_astro_type_script_index_0_lang.DyR-e9Rn.js",
+      "https://www.netlify.com/_astro/Quote.astro_astro_type_script_index_0_lang.B3VDhH4_.js",
+      "https://www.netlify.com/_astro/UseCaseCarousel.astro_astro_type_script_index_0_lang.DNdJT_gM.js",
+      "https://www.netlify.com/_astro/StatList.astro_astro_type_script_index_0_lang.CIX66f9V.js",
+      "https://www.netlify.com/_astro/PromptBox.astro_astro_type_script_index_0_lang.CWI_REe4.js",
+      "https://www.netlify.com/_astro/HomepageExperimentExposure.astro_astro_type_script_index_0_lang.C8PlKlLx.js",
+      "https://www.netlify.com/_astro/HomepageGoogleOneTap.astro_astro_type_script_index_0_lang.DMaxfEGS.js",
+      "https://www.netlify.com/_astro/FooterWordmark.astro_astro_type_script_index_0_lang.D3e9J40f.js",
+      "https://www.netlify.com/_astro/RebrandFooter.astro_astro_type_script_index_0_lang.DvwOU8a4.js",
+      "https://www.netlify.com/_astro/AskNetlifyButton.astro_astro_type_script_index_0_lang.CqBQgM-t.js",
+      "https://js.hsforms.net/forms/v2.js",
+      "https://js.hs-scripts.com/7477936.js"
+    ],
+    "meta": [
+      {
+        "key": "origin-trial",
+        "content": "A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "astro-view-transitions-enabled",
+        "content": "true"
+      },
+      {
+        "key": "astro-view-transitions-fallback",
+        "content": "animate"
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width"
+      },
+      {
+        "key": "generator",
+        "content": "Astro v7.3.8"
+      },
+      {
+        "key": "apple-mobile-web-app-title",
+        "content": "Netlify"
+      },
+      {
+        "key": "application-name",
+        "content": "Netlify"
+      },
+      {
+        "key": "theme-color",
+        "content": "#ffffff"
+      },
+      {
+        "key": "color-scheme",
+        "content": "light"
+      },
+      {
+        "key": "slack-app-id",
+        "content": "A05P27DR8C8"
+      }
+    ],
+    "requestUrls": [
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://cdn.cookielaw.org/consent/5dec0507-5e89-4bb4-8f2d-0872be7dd9dd/OtAutoBlock.js",
+      "https://www.netlify.com/_astro/social.DHsUBRnl.css",
+      "https://cdn.cookielaw.org/consent/5dec0507-5e89-4bb4-8f2d-0872be7dd9dd/5dec0507-5e89-4bb4-8f2d-0872be7dd9dd.json",
+      "https://www.netlify.com/_astro/ClientRouter.astro_astro_type_script_index_0_lang.BDCjmQ8c.js",
+      "https://www.netlify.com/",
+      "https://www.netlify.com/_astro/BaseDocument.astro_astro_type_script_index_0_lang.CkdqLF3B.js",
+      "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "https://cdn.cookielaw.org/scripttemplates/202311.1.0/otBannerSdk.js",
+      "https://js.hsforms.net/forms/v2.js",
+      "https://www.netlify.com/_astro/RebrandLayout.Dlm8VuNA.css",
+      "https://cdn.cookielaw.org/consent/5dec0507-5e89-4bb4-8f2d-0872be7dd9dd/019bfc47-5f5f-7f83-8e6f-f02330c49617/en.json",
+      "https://www.netlify.com/_astro/index.DWWTKOtN.css",
+      "https://www.netlify.com/_astro/RebrandHeader.Dcm0J2Ih.css",
+      "https://www.netlify.com/_astro/DropZone.D4fiw4v7.css",
+      "https://www.netlify.com/_astro/Quote.Ny-lF5WG.css",
+      "https://www.netlify.com/_astro/preact.d8OE9v4J.css",
+      "https://www.netlify.com/_astro/PromptSection.BhotMS4r.css",
+      "https://www.netlify.com/_astro/",
+      "https://www.netlify.com/_astro/SystemiaVF.CHmJUVxP.woff2",
+      "https://www.netlify.com/_astro/AnnouncementBar.astro_astro_type_script_index_0_lang.SwBrmfvB.js",
+      "https://www.netlify.com/rum.js",
+      "https://www.netlify.com/pagefind/pagefind.js",
+      "https://www.netlify.com/images/home/logos/",
+      "https://www.netlify.com/_astro/UseCaseCarousel.astro_astro_type_script_index_0_lang.DNdJT_gM.js",
+      "https://www.netlify.com/_astro/FooterWordmark.astro_astro_type_script_index_0_lang.D3e9J40f.js",
+      "https://www.netlify.com/_astro/HomeProductScene.astro_astro_type_script_index_0_lang.BdoQa9xo.js",
+      "https://www.netlify.com/_astro/StatList.astro_astro_type_script_index_0_lang.CIX66f9V.js",
+      "https://www.netlify.com/_astro/RebrandHeader.astro_astro_type_script_index_0_lang.BtPJ6Otz.js",
+      "https://www.netlify.com/_astro/HomepageExperimentExposure.astro_astro_type_script_index_0_lang.C8PlKlLx.js",
+      "https://www.netlify.com/_astro/PromptBox.astro_astro_type_script_index_0_lang.CWI_REe4.js",
+      "https://js.hs-scripts.com/7477936.js",
+      "https://www.netlify.com/_astro/RebrandFooter.astro_astro_type_script_index_0_lang.DvwOU8a4.js",
+      "https://www.netlify.com/_astro/AskNetlifyButton.astro_astro_type_script_index_0_lang.CqBQgM-t.js",
+      "https://cdn.cookielaw.org/scripttemplates/202311.1.0/assets/otFloatingRounded.json",
+      "https://cdn.cookielaw.org/scripttemplates/202311.1.0/assets/v2/otPcCenter.json",
+      "https://cdn.cookielaw.org/scripttemplates/202311.1.0/assets/otCommonStyles.css",
+      "https://www.netlify.com/_astro/HomeHero.astro_astro_type_script_index_0_lang.D58noW-D.js",
+      "https://www.netlify.com/_astro/HomepageGoogleOneTap.astro_astro_type_script_index_0_lang.DMaxfEGS.js",
+      "https://www.netlify.com/_astro/LogoBar.astro_astro_type_script_index_0_lang.BLFaAUdp.js",
+      "https://www.netlify.com/_astro/PixelIcon.astro_astro_type_script_index_0_lang.DyR-e9Rn.js",
+      "https://www.netlify.com/_astro/Quote.astro_astro_type_script_index_0_lang.B3VDhH4_.js",
+      "https://www.netlify.com/_astro/campaignTags.CrGs1iMM.js",
+      "https://www.netlify.com/_astro/AuthNav.CXWY4x4C.js",
+      "https://www.netlify.com/_astro/client.B_ks8yTP.js",
+      "https://www.netlify.com/_astro/page-lifecycle.Uk0MKvgb.js",
+      "https://www.netlify.com/_astro/index.isCEiX1z.js",
+      "https://www.netlify.com/_astro/element-state.BGsBrguX.js",
+      "https://www.netlify.com/_astro/IBMPlexMono-Regular.Du0PCiXT.woff2",
+      "https://www.netlify.com/_astro/HomepageDropZoneTracked.OLBDMeMh.js",
+      "https://www.netlify.com/_astro/auth.DXOV9Aa_.js",
+      "https://www.netlify.com/_astro/jsxRuntime.module.D1w6icRC.js",
+      "https://www.netlify.com/_astro/preact.module.U5m7Azr8.js",
+      "https://www.netlify.com/_astro/hooks.module.4zDtKG6W.js",
+      "https://www.netlify.com/_astro/handoff.BO9tkkaL.js",
+      "https://www.netlify.com/_astro/drop-target.BUTRFe9n.js",
+      "https://www.netlify.com/_astro/preload-helper.DHhhL8Zf.js",
+      "https://www.netlify.com/_astro/track.DcsRESk_.js",
+      "https://www.netlify.com/_astro/tracking.YOmLvYqP.js",
+      "https://www.netlify.com/_astro/siteFooter.D7jzjSHH.js",
+      "https://www.netlify.com/_astro/segment.Djk77YBZ.js",
+      "https://www.netlify.com/_astro/preact.CAmI0xht.js",
+      "https://cdn.cookielaw.org/logos/static/",
+      "https://js.hsadspixel.net/pixels.js",
+      "https://js.hs-analytics.net/analytics/1796877000000/7477936.js",
+      "https://js.hs-banner.com/v2/7477936/banner.js",
+      "https://www.google.com/recaptcha/enterprise.js",
+      "https://js.hubspot.com/web-interactives-embed.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://api.hubapi.com/hs-script-loader-public/v2/config/pixels-and-events/json",
+      "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+      "https://rum.browser-intake-datadoghq.com/api/v2/rum",
+      "https://cta-service-cms2.hubspot.com/web-interactives/public/v1/embed/combinedConfigs",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.redditstatic.com/ads/pixel.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://join.netlify.com/pr/js",
+      "https://www.google.com/ccm/collect",
+      "https://www.google.com/rmkt/collect/957669464/",
+      "https://perf-na1.hsforms.com/embed/v3/counters.gif",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/957669464/",
+      "https://join.netlify.com/pr/grc/pk_F7MBXU66eGsOfaL4aSFGnB5bV0RuxRDj",
+      "https://px.ads.linkedin.com/collect",
+      "https://www.google.com/pagead/1p-user-list/957669464/",
+      "https://partnerlinks.io/pr/grc/pk_F7MBXU66eGsOfaL4aSFGnB5bV0RuxRDj",
+      "https://www.google.xx/pagead/1p-user-list/957669464/",
+      "https://grsm.io/pr/grc/pk_F7MBXU66eGsOfaL4aSFGnB5bV0RuxRDj",
+      "https://cdn.segment.com/analytics.js/v1/7f8W9mAxost9lRWyMuVR8xaMv9kHxBsy/analytics.min.js",
+      "https://px.ads.linkedin.com/wa/",
+      "https://alb.reddit.com/rp",
+      "https://www.google.com/recaptcha/enterprise/anchor",
+      "https://cdn.segment.com/v1/projects/7f8W9mAxost9lRWyMuVR8xaMv9kHxBsy/settings",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://cdn.segment.com/analytics-next/bundles/ajs-destination.bundle.40628baed746e9904edc.js",
+      "https://cdn.segment.com/analytics-next/bundles/schemaFilter.bundle.a6a77355d52c20e3a83d.js",
+      "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/styles__ltr.css",
+      "https://analytics.google.com/g/collect",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://cdn.segment.com/next-integrations/actions/amplitude-plugins/0d6911983fe714721984.js",
+      "https://www.linkedin.com/px/li_sync",
+      "https://www.gstatic.com/recaptcha/api2/",
+      "https://cdn.segment.com/next-integrations/actions/4596/98c634b6302314f5278d.js",
+      "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+      "https://api.segment.io/v1/p",
+      "https://track.hubspot.com/__ptbe.gif",
+      "https://track.hubspot.com/__ptq.gif",
+      "https://www.netlify.com/_astro/IBMPlexMono-Medium.CiYsa3y2.woff2",
+      "https://www.netlify.com/pagefind/pagefind-worker.js",
+      "https://www.google.com/recaptcha/enterprise/webworker.js"
+    ],
+    "jsGlobals": {
+      "Astro": null,
+      "DD_RUM": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "lintrk": null,
+      "rdt": null,
+      "OneTrust": null,
+      "OptanonWrapper": null,
+      "Optanon": null,
+      "analytics": null,
+      "analytics.VERSION": "1.84.4",
+      "_hsq": null,
+      "_hsp": null,
+      "hbspt": null,
+      "onYouTubeIframeAPIReady": null,
+      "grecaptcha": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": true,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": true,
+      "#onetrust-consent-sdk": true,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": true,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": true,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx3.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx2.googlemail.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.google.com include:amazonses.com include:7477936.spf06.hubspotemail.net -all"
+      },
+      {
+        "type": "NS",
+        "value": "ns03.netlifydns.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns02.netlifydns.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns3.p04.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns01.netlifydns.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns1.p04.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "dns2.p04.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "dns4.p04.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns04.netlifydns.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preload",
+        "href": "/_astro/SystemiaVF.CHmJUVxP.woff2"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.netlify.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "/index.md"
+      },
+      {
+        "rel": "alternate",
+        "href": "/feed.xml"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicon/v2/"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicon/v2/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "/favicon/v2/"
+      },
+      {
+        "rel": "manifest",
+        "href": "/site.webmanifest"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.netlify.com/changelog/feed.xml"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.netlify.com/knowledge-base/feed.xml"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_astro/social.DHsUBRnl.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_astro/RebrandLayout.Dlm8VuNA.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_astro/index.DWWTKOtN.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_astro/RebrandHeader.Dcm0J2Ih.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_astro/DropZone.D4fiw4v7.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_astro/Quote.Ny-lF5WG.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_astro/PromptSection.BhotMS4r.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_astro/preact.d8OE9v4J.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "_GRECAPTCHA",
+        "domain": "www.google.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".hsforms.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".hs-scripts.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "OptanonConsent",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".hs-analytics.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".hsadspixel.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".hs-banner.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".join.netlify.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_rdt_uuid",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".hsforms.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "test_cookie",
+        "domain": ".doubleclick.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "pscd",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".partnerlinks.io",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "li_sugr",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "lidc",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bcookie",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "rbu",
+        "domain": ".reddit.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".grsm.io",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga_X2FMMZSSS9",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "UserMatchHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "AnalyticsSyncHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bscookie",
+        "domain": ".www.linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ajs_anonymous_id",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "analytics_session_id",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "analytics_session_id.last_access",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__hstc",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "hubspotutk",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__hssrc",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "__hssc",
+        "domain": ".netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".hubspot.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_dd_s",
+        "domain": "www.netlify.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Strict",
+        "session": false
+      }
+    ]
+  }
+}

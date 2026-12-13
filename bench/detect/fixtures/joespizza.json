@@ -1,0 +1,476 @@
+{
+  "id": "joespizza",
+  "url": "https://www.joespizzanyc.com/",
+  "capturedAt": "2026-12-10T04:23:03.795Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.joespizzanyc.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.joespizzanyc.com/",
+    "headers": {
+      "accept-ranges": "bytes",
+      "age": "106571",
+      "content-encoding": "gzip",
+      "content-length": "21613",
+      "content-type": "text/html;charset=utf-8",
+      "date": "Tue, 08 Dec 2026 22:46:54 GMT",
+      "etag": "W/\"72372497ef1e25e1b2ce5282240f3659\"",
+      "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+      "server": "Squarespace",
+      "strict-transport-security": "max-age=0",
+      "vary": "Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-contextid": "JHqOcAsU/4h5D4cAs"
+    },
+    "cookies": [
+      "crumb",
+      "ss_cvr",
+      "ss_cvt"
+    ],
+    "scriptSrcs": [
+      "https://use.typekit.net/ik/55ov5wGkYOpoENT-j9tEc6YgGNMD54Cfz1TpzvTBUyvfeGSgfFHN4UJLFRbh52jhWDmcjRwXw29DwQJa5QiRFcZRZ2SD5ejajsGMJ6NGjAUojW4qOAsTSagCjWq7f6R8R6JbMg62JMJ7f6R7R6JbMg6BJMJ7f6RCR6JbMg6eJMJ7f6RlR6JbMg6YJMJ7f6RcR6JbMg6FJMJ7f6R0R6JbMg6sJMHbMiEPhnIe.js",
+      "https://assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/visitor-site-error-reporter-fa200be92a25958d-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/extract-css-runtime-149ce234e48bd0e5-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/extract-css-moment-js-vendor-5b1fd9aed201e910-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/cldr-resource-pack-b990034f3f04f793-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-stable-2018f11bd7e3dd74-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-ad2e96ffc06a3062-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/common-cc3575729552fc9c-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/performance-22b68eddad266856-min.en-US.js",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/f061e849-9b76-414b-8072-9c594f514a68_331/website.components.imageLayout.visitor.js",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.visitor.js",
+      "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/scripts/site-bundle.7959109a5c6d3e0af0063b79c461e552.js"
+    ],
+    "meta": [
+      {
+        "key": "x-ua-compatible",
+        "content": "IE=edge,chrome=1"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "accept-ch",
+        "content": "Sec-CH-UA-Platform-Version, Sec-CH-UA-Model"
+      }
+    ],
+    "requestUrls": [
+      "https://www.joespizzanyc.com/",
+      "https://assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
+      "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/versioned-assets/1796314645933-P1LX388GC1EH9KYPH1IK/static.css",
+      "https://images.squarespace-cdn.com/content/v1/5fb3405312797c6fcd738f7a/1605584633387-AFV81DPX5AQ944QGOWZY/",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/f061e849-9b76-414b-8072-9c594f514a68_331/website.components.imageLayout.styles.css",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.styles.css",
+      "https://images.squarespace-cdn.com/content/v1/5fb3405312797c6fcd738f7a/538d1af1-55a1-4f48-8bc7-7b38c3509503/",
+      "https://static1.squarespace.com/static/custom-css/5fb3405312797c6fcd738f7a/5fb3405412797c6fcd738f94/0/custom.css",
+      "https://use.typekit.net/ik/55ov5wGkYOpoENT-j9tEc6YgGNMD54Cfz1TpzvTBUyvfeGSgfFHN4UJLFRbh52jhWDmcjRwXw29DwQJa5QiRFcZRZ2SD5ejajsGMJ6NGjAUojW4qOAsTSagCjWq7f6R8R6JbMg62JMJ7f6R7R6JbMg6BJMJ7f6RCR6JbMg6eJMJ7f6RlR6JbMg6YJMJ7f6RcR6JbMg6FJMJ7f6R0R6JbMg6sJMHbMiEPhnIe.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/visitor-site-error-reporter-fa200be92a25958d-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/extract-css-runtime-149ce234e48bd0e5-min.en-US.js",
+      "https://static1.squarespace.com/static/versioned-site-css/5fb3405312797c6fcd738f7a/70/5c5a519771c10ba3470d8101/5fb3405412797c6fcd738f94/1860/site.css",
+      "https://assets.squarespace.com/universal/scripts-compressed/extract-css-moment-js-vendor-5b1fd9aed201e910-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/cldr-resource-pack-b990034f3f04f793-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-stable-2018f11bd7e3dd74-min.en-US.js",
+      "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/scripts/site-bundle.7959109a5c6d3e0af0063b79c461e552.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-ad2e96ffc06a3062-min.en-US.js",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/f061e849-9b76-414b-8072-9c594f514a68_331/website.components.imageLayout.visitor.js",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.visitor.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/performance-22b68eddad266856-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/common-cc3575729552fc9c-min.en-US.js",
+      "https://use.typekit.net/af/d60781/00000000000000007763ce53/31/l",
+      "https://use.typekit.net/af/9a3dfb/00000000000000007763ce59/31/l",
+      "https://images.squarespace-cdn.com/content/v1/5fb3405312797c6fcd738f7a/1605587487720-J4O8O66GHI0XMEVKQ5L4/",
+      "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/scripts/floating-cart.7a42160a86f0c10b740c.js",
+      "https://use.typekit.net/af/1201bd/00000000000000007763ce4c/31/l",
+      "https://use.typekit.net/af/815466/00000000000000007763ce4d/31/l",
+      "https://use.typekit.net/af/5e685f/00000000000000007763ce52/31/l",
+      "https://assets.squarespace.com/universal/styles-compressed/5b8f4cabb3fb1481-min.en-US.css",
+      "https://assets.squarespace.com/universal/styles-compressed/d92bd0f161fc0505-min.en-US.css",
+      "https://assets.squarespace.com/universal/scripts-compressed/12347-e6f7c472d190b45c-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/16854-aef4e43395511c69-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/async-commerce-cart-utils-fca91dbe10af460d-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/54941-dd61b998c82f55cf-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/94374-3f5b5b2d3b690e9a-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/async-reserved-cart-bootstrap-0309ee1d23e19899-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/84210-3c81a99351d79cf0-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/87703-ce428c867774f0a3-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/98186-eec4efd7478ae9c3-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/3141-820081a433e9d136-min.en-US.js",
+      "https://www.joespizzanyc.com/api/census/render-batch",
+      "https://use.typekit.net/af/42a271/00000000000000007763ce5b/31/l",
+      "https://p.typekit.net/p.gif"
+    ],
+    "jsGlobals": {
+      "YUI": null,
+      "Modernizr": null,
+      "Modernizr._version": "2.8.3",
+      "core": null,
+      "Static": null,
+      "Static.SQUARESPACE_CONTEXT": null,
+      "Squarespace": null,
+      "Typekit": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": true,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": true,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": true,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": true,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": true,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns3.p01.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "dns4.p01.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "dns1.p01.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns01.squarespacedns.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns03.squarespacedns.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns02.squarespacedns.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns2.p01.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns04.squarespacedns.com"
+      },
+      {
+        "type": "CNAME",
+        "value": "ext-sq.squarespace.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "icon",
+        "href": "https://images.squarespace-cdn.com/content/v1/5fb3405312797c6fcd738f7a/1605584633387-AFV81DPX5AQ944QGOWZY/"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.joespizzanyc.com"
+      },
+      {
+        "rel": "image_src",
+        "href": "http://static1.squarespace.com/static/5fb3405312797c6fcd738f7a/t/5fb346f9a35dc208e8165dff/1605584635837/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://images.squarespace-cdn.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://use.typekit.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://p.typekit.net"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.styles.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/f061e849-9b76-414b-8072-9c594f514a68_331/website.components.imageLayout.styles.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static1.squarespace.com/static/versioned-site-css/5fb3405312797c6fcd738f7a/70/5c5a519771c10ba3470d8101/5fb3405412797c6fcd738f94/1860/site.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/versioned-assets/1796314645933-P1LX388GC1EH9KYPH1IK/static.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static1.squarespace.com/static/custom-css/5fb3405312797c6fcd738f7a/5fb3405412797c6fcd738f94/0/custom.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://assets.squarespace.com/universal/scripts-compressed/../styles-compressed/5b8f4cabb3fb1481-min.en-US.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://assets.squarespace.com/universal/scripts-compressed/../styles-compressed/d92bd0f161fc0505-min.en-US.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "crumb",
+        "domain": "www.joespizzanyc.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "ss_cvr",
+        "domain": "www.joespizzanyc.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ss_cvt",
+        "domain": "www.joespizzanyc.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

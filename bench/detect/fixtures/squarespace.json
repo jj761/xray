@@ -1,0 +1,1203 @@
+{
+  "id": "squarespace",
+  "url": "https://www.squarespace.com/",
+  "capturedAt": "2026-12-10T04:35:12.868Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.squarespace.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.squarespace.com/",
+    "headers": {
+      "accept-ranges": "bytes",
+      "age": "25878",
+      "content-encoding": "gzip",
+      "content-length": "90185",
+      "content-type": "text/html;charset=utf-8",
+      "date": "Wed, 09 Dec 2026 21:23:55 GMT",
+      "etag": "W/\"902d165c2e6eeeeaa3f55d80c0a2bd79--gzip\"",
+      "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+      "server": "Squarespace",
+      "strict-transport-security": "max-age=15552000",
+      "vary": "Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-contextid": "CHIoNWnL/CkiFwrin"
+    },
+    "cookies": [
+      "AWSALBCORS",
+      "IDE",
+      "IR_9084",
+      "KRTBCOOKIE_377",
+      "MUID",
+      "PugT",
+      "SS_ANALYTICS_ID",
+      "SS_MID",
+      "SS_SESSION_ID",
+      "TDCPM",
+      "TDID",
+      "TapAd_3WAY_SYNCS",
+      "TapAd_DID",
+      "TapAd_TS",
+      "__cf_bm",
+      "__obref",
+      "__ps_did",
+      "__ps_fva",
+      "__ps_lu",
+      "__ps_r",
+      "__ps_slu",
+      "__ps_sr",
+      "__spdt",
+      "_cfuvid",
+      "_fbp",
+      "_pin_unauth",
+      "_pinterest_ct_ua",
+      "_rdt_uuid",
+      "_uetsid",
+      "_uetvid",
+      "aatSession",
+      "ad-id",
+      "arc_id",
+      "audit",
+      "audit_p",
+      "c",
+      "crumb",
+      "khaos",
+      "khaos_p",
+      "notice_behavior",
+      "rbu",
+      "ss_i18n",
+      "tfpsi",
+      "tuuid",
+      "tuuid_lu"
+    ],
+    "scriptSrcs": [
+      "https://s.pinimg.com/ct/lib/main.5f86658a.js",
+      "https://bzrcdn.openai.com/sdk/oaiq.min.js",
+      "https://d34r8q7sht0t9k.cloudfront.net/tag.js",
+      "https://pixel.byspotify.com/ping.min.js",
+      "https://cdn.mgln.ai/pixel.min.js",
+      "https://c.hrzn-nxt.com/js/v2.12.0/connect.min.js",
+      "https://utt.impactcdn.com/A1325362-caba-4d3f-a83b-1ca7492ec0a51.js",
+      "https://connect.facebook.net/signals/config/1407587539516826",
+      "https://connect.facebook.net/signals/config/1210643745657267",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://s.pinimg.com/ct/core.js",
+      "https://c.amazon-adsystem.com/aat/amzn.js",
+      "https://p.teads.tv/teads-fellow.js",
+      "https://www.redditstatic.com/ads/pixel.js",
+      "https://bat.bing.com/bat.js",
+      "https://www.squarespace.com/metrics/Le3VRzj7FzkPZ-e6bfDxQQoC0PzjhkkdIbRuBGfp2E2nu3U",
+      "https://www.squarespace.com/metrics/Le3VRzj7Ei0PYeK3Z_DwSg0dleem2AxcMq0-DTa6jRauqbt1",
+      "https://www.squarespace.com/metrics/Le3VRzj7Ei0PYuWzZPbwQwsXleem2AxcMq0-DTa6jRauqbt1",
+      "https://www.squarespace.com/metrics/Le3VRzj7Ei0PZ-CzZ_D_QwoUhaK9nVIZc74nXT_r3kP1oNu7dQ",
+      "https://www.squarespace.com/metrics/Le3VRzj7FzkPb-a3bfTwRhlHy7m9wwgOOORnVTS8g0S7dQ",
+      "https://www.squarespace.com/metrics/Le3VRzj7FzkPbuGyZvX7RRlHy7m9wwgOOORnVTS8g0S7dQ",
+      "https://www.squarespace.com/metrics/Le3VRzj7FFcTGujBDZKGOHxjleem2AxcMq0-DTa6jRauqbt1",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.squarespace.com/metrics/",
+      "https://assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/visitor-site-error-reporter-fa200be92a25958d-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/extract-css-runtime-47eb8fe115b1fba2-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/extract-css-moment-js-vendor-5b1fd9aed201e910-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/user-account-core-f2f8b677bc1b6aa4-min.en-US.js",
+      "https://consent.trustarc.com/notice",
+      "https://bat.bing.com/p/action/5625326.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/4f5556ae.e360aedc.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/2f9aa2a7.f15224d0.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/cb84972f.12f1966f.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/2f83d886.6a596fef.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/52117e83.4a3f052a.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/7406ce8c.c32b97ff.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/628a349e.0f929169.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/daf1948a.d839a6f3.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/29290c68.c242ba89.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/0cca87db.4b04b903.js",
+      "https://assets.squarespace.com/www/scripts/pages/homepage/default/index.baa7c325.js",
+      "https://assets.squarespace.com/www/scripts/globals/performance.c31d8d14.js",
+      "https://js.adsrvr.org/up_loader.3.0.0.js",
+      "https://fast.ssqt.io/squatch-js@2"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "IE=edge,chrome=1"
+      },
+      {
+        "key": "content-type",
+        "content": "text/html; charset=UTF-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "accept-ch",
+        "content": "Sec-CH-UA-Platform-Version, Sec-CH-UA-Model"
+      },
+      {
+        "key": "msvalidate.01",
+        "content": "AA6BACD89CB17A2C64DA370EEF101381"
+      },
+      {
+        "key": "ahrefs-site-verification",
+        "content": "43ab8a26c73c715da3a59de5695c65a1526985ea3ff7458012df42d475e5bb30"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "ZeTun5E2se51DDnboeKq6mwzqdmwM3B7h5t1igI7oyE"
+      },
+      {
+        "key": "p:domain_verify",
+        "content": "720915aebda956de2e0ccbb501c2d472"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "e5NqRPnbzBVoZ2pq41QNDUIX5VFIvXRAR8_jXbgWbN0"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "XsKn8HF71BaPpu1fOfqpCCNu2tpozV_EFeejAZkJxR8"
+      },
+      {
+        "key": "google",
+        "content": "nositelinkssearchbox"
+      },
+      {
+        "key": "theme-color",
+        "content": "black"
+      },
+      {
+        "key": "msapplication-navbutton-color",
+        "content": "black"
+      },
+      {
+        "key": "apple-mobile-web-app-status-bar-style",
+        "content": "black"
+      },
+      {
+        "key": "apple-mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "apple-mobile-web-app-title",
+        "content": "Squarespace"
+      }
+    ],
+    "requestUrls": [
+      "https://assets.squarespace.com/universal/scripts-compressed/visitor-site-error-reporter-fa200be92a25958d-min.en-US.js",
+      "https://assets.squarespace.com/www/versioned-assets/styles/fonts.628e18e0.css",
+      "https://assets.squarespace.com/universal/scripts-compressed/extract-css-runtime-47eb8fe115b1fba2-min.en-US.js",
+      "https://assets.squarespace.com/universal/scripts-compressed/extract-css-moment-js-vendor-5b1fd9aed201e910-min.en-US.js",
+      "https://assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
+      "https://assets.squarespace.com/universal/styles-compressed/user-account-core-56c231ff096b675a-min.en-US.css",
+      "https://assets.squarespace.com/www/versioned-assets/styles/pages/homepage/default/index.4194acf3.css",
+      "https://assets.squarespace.com/www/versioned-assets/styles/defaults.04189a27.css",
+      "https://assets.squarespace.com/universal/scripts-compressed/user-account-core-f2f8b677bc1b6aa4-min.en-US.js",
+      "https://media-www.sqspcdn.com/images/pages/homepage-2025/hero/videos/sept-2026/",
+      "https://media-www.sqspcdn.com/fonts/clarkson-500.woff2",
+      "https://media-www.sqspcdn.com/fonts/clarkson-400.woff2",
+      "https://media-www.sqspcdn.com/images/auto/f1f95a06/",
+      "https://media-www.sqspcdn.com/images/auto/c7c32ead/",
+      "https://www.squarespace.com/",
+      "https://media-www.sqspcdn.com/images/auto/9e9d7f8d/",
+      "https://media-www.sqspcdn.com/images/auto/f2051f0f/",
+      "https://media-www.sqspcdn.com/images/auto/b37c49fb/",
+      "https://media-www.sqspcdn.com/fonts/clarkson-300.woff2",
+      "https://media-www.sqspcdn.com/fonts/clarkson-serif-400.woff2",
+      "https://media-www.sqspcdn.com/images/pages/homepage-2025/grow-your-business/",
+      "https://consent.trustarc.com/notice",
+      "https://media-www.sqspcdn.com/images/components/card-carousel/",
+      "https://media-www.sqspcdn.com/images/auto/1e3e42c2/",
+      "https://media-www.sqspcdn.com/images/pages/homepage-2025/get-started/",
+      "https://www.squarespace.com/metrics/",
+      "https://media-www.sqspcdn.com/images/pages/flagship/blueprint-ai/design-partner/",
+      "https://media-www.sqspcdn.com/fonts/clarkson-serif-300.woff2",
+      "https://assets.squarespace.com/www/versioned-assets/styles/external/trustarc.27dccdcd.css",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/cb84972f.12f1966f.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/2f83d886.6a596fef.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/52117e83.4a3f052a.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/628a349e.0f929169.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/daf1948a.d839a6f3.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/7406ce8c.c32b97ff.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/0cca87db.4b04b903.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/2f9aa2a7.f15224d0.js",
+      "https://assets.squarespace.com/www/scripts/pages/homepage/default/index.baa7c325.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/29290c68.c242ba89.js",
+      "https://assets.squarespace.com/www/scripts/globals/performance.c31d8d14.js",
+      "https://assets.squarespace.com/www/scripts/chunks/react-pages/4f5556ae.e360aedc.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://location.squarespace.com/api/1/location/ips/mine",
+      "https://assets.squarespace.com/www/scripts/chunks/71484.c007fbf3.js",
+      "https://www.squarespace.com/api/billing/accepted-currencies",
+      "https://www.squarespace.com/api/currencies/customer-inferred",
+      "https://featureassets.org/v1/initialize",
+      "https://events.squarespace.com/api/v1/events",
+      "https://clanker-events.squarespace.com/api/v1/clanker/events",
+      "https://prodregistryv2.org/v1/rgstr",
+      "https://cdn.mgln.ai/pixel.min.js",
+      "https://www.redditstatic.com/ads/pixel.js",
+      "https://pixel.pointmediatracker.com/kpi",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://p.teads.tv/teads-fellow.js",
+      "https://s.pinimg.com/ct/core.js",
+      "https://c.hrzn-nxt.com/js/v2.12.0/connect.min.js",
+      "https://bat.bing.com/bat.js",
+      "https://insight.adsrvr.org/track/conv/",
+      "https://www.squarespace.com/metrics/gs/ccm/collect",
+      "https://bzrcdn.openai.com/sdk/oaiq.min.js",
+      "https://pixel.byspotify.com/ping.min.js",
+      "https://d34r8q7sht0t9k.cloudfront.net/tag.js",
+      "https://www.squarespace.com/metrics/Le3VRzj7FzkPb-a3bfTwRhlHy7m9wwgOOORnVTS8g0S7dQ",
+      "https://mgln.ai/init",
+      "https://mgln.ai/view",
+      "https://www.squarespace.com/metrics/Le3VRzj7FzkPZ-e6bfDxQQoC0PzjhkkdIbRuBGfp2E2nu3U",
+      "https://www.squarespace.com/metrics/Le3VRzj7Ei0PZ-CzZ_D_QwoUhaK9nVIZc74nXT_r3kP1oNu7dQ",
+      "https://c.amazon-adsystem.com/aat/amzn.js",
+      "https://www.squarespace.com/metrics/Le3VRzj7Ei0PYuWzZPbwQwsXleem2AxcMq0-DTa6jRauqbt1",
+      "https://utt.impactcdn.com/A1325362-caba-4d3f-a83b-1ca7492ec0a51.js",
+      "https://www.squarespace.com/metrics/Le3VRzj7FzkPbuGyZvX7RRlHy7m9wwgOOORnVTS8g0S7dQ",
+      "https://pixel-config.reddit.com/pixels/t2_26tqy8l1/config",
+      "https://www.squarespace.com/metrics/Le3VRzj7Ei0PYeK3Z_DwSg0dleem2AxcMq0-DTa6jRauqbt1",
+      "https://js.adsrvr.org/up_loader.3.0.0.js",
+      "https://www.squarespace.com/metrics/Le3VRzj7FFcTGujBDZKGOHxjleem2AxcMq0-DTa6jRauqbt1",
+      "https://s.pinimg.com/ct/lib/main.5f86658a.js",
+      "https://pixel.rubiconproject.com/tap.php",
+      "https://mgln.ai/pixel/sync.gif",
+      "https://match.adsrvr.org/track/cmf/rubicon",
+      "https://l.hrzn-nxt.com/pxl",
+      "https://pixel.tapad.com/idsync/ex/receive",
+      "https://ib.adnxs.com/getuid",
+      "https://pixel.tapad.com/idsync/ex/receive/check",
+      "https://us.mgln.ai/pixel",
+      "https://alb.reddit.com/rp",
+      "https://pixels.spotify.com/v1/ingest",
+      "https://bat.bing.com/p/action/5625326.js",
+      "https://connect.facebook.net/signals/config/1210643745657267",
+      "https://fast.ssqt.io/squatch-js@2",
+      "https://bzrcdn.openai.com/pixel-config/v1/JwJSbx58d9GUuaZ2D6CoY5.json",
+      "https://bzrcdn.openai.com/pixel-config/v1/YKcfqKmQrRCX7BYYTpEUq4.json",
+      "https://bzrcdn.openai.com/pixel-config/v1/8Xt8h7C4eU6A1hqz3R3ApQ.json",
+      "https://cm.teads.tv/v2/advertiser",
+      "https://pixels.spotify.com/v1/config/d2706f94591d41daa63feebf826d676a",
+      "https://bat.bing.com/action/0",
+      "https://ipv4.pdscrb.com/",
+      "https://verifi.pdscrb.com/tag",
+      "https://ct.pinterest.com/user/",
+      "https://www.squarespace.com/metrics/ddm/activity/src=17880935;type=default;cat=allpa0;rcb=1;ord=2262233021616;npa=1;gdid=dNTIxZG;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=denied;frm=0;user_data_mode=a;_tu=KFA;gtb=3;gtm=45c92e6c81v9264754403z8545009za20kzb545009zd545009xeaxf4;gcs=G100;gcd=13p3p3p3p5l1;dma_cps=-;dma=0;dc_fmt=8;tag_exp=115938466~115938469~118012008~120213116~120385422~124706729~124706737;epver=2;gap.gtb=3;gap.gtbd=2;~oref=https%3A%2F%2Fwww.squarespace.com%2F",
+      "https://www.squarespace.com/metrics/ddm/activity/src=8103537;type=pagev0;cat=allpa0;rcb=9;ord=7548221316024;npa=1;u1=e258235c-a3d3-4988-ac97-237eb0a8c01c;u2=undefined;u3=undefined;gdid=dNTIxZG;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=denied;frm=0;user_data_mode=a;_tu=KFA;gtb=3;gtm=45c92e6c81v9178817715z8545009za20kzb545009zd545009xeaxf4;gcs=G100;gcd=13p3p3p3p5l1;dma_cps=-;dma=0;dc_fmt=8;tag_exp=115938466~115938469~119404697~120213116~120385423~124706729~124706737;epver=2;gap.gtb=3;gap.gtbd=2",
+      "https://www.squarespace.com/metrics/ddm/activity/src=8103537;type=pagev0;cat=track0;rcb=9;ord=6791784653655;npa=1;u1=e258235c-a3d3-4988-ac97-237eb0a8c01c;u2=undefined;u3=undefined;gdid=dNTIxZG;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=denied;frm=0;user_data_mode=a;_tu=CFA;gtb=3;gtm=45c92e6c81v9178817715z8545009za20kzb545009zd545009xeaxf4;gcs=G100;gcd=13p3p3p3p5l1;dma_cps=-;dma=0;dc_fmt=8;tag_exp=115938466~115938469~119404697~120213116~120385423~124706729~124706737;epver=2;gap.gtb=3;gap.gtbd=2",
+      "https://connect.facebook.net/signals/config/1407587539516826",
+      "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+      "https://insight.adsrvr.org/track/cei",
+      "https://bzr.openai.com/v1/sdk/events",
+      "https://ct.pinterest.com/v3/",
+      "https://insight.adsrvr.org/track/realtimeconversion",
+      "https://t.teads.tv/track",
+      "https://www.squarespace.com/metrics/ga/g/c",
+      "https://www.squarespace.com/metrics/gs/measurement/conversion",
+      "https://www.google-analytics.com/g/s/collect",
+      "https://js.adsrvr.org/universal_pixel.js",
+      "https://a6.pinterest.com/pcv/v1/",
+      "https://ct.pinterest.com/ct.html",
+      "https://www.squarespace.com/metrics/gs/pagead/conversion/1012071506/",
+      "https://squarespace.syuh.net/xc/1332152/533950/9084",
+      "https://cm.g.doubleclick.net/pixel",
+      "https://x.bidswitch.net/syncd",
+      "https://simage2.pubmatic.com/AdServer/Pug",
+      "https://match.adsrvr.org/track/cmf/google",
+      "https://x.bidswitch.net/ul_cb/syncd",
+      "https://match.adsrvr.org/track/cmf/generic",
+      "https://o109687.ingest.sentry.io/api/5219626/envelope/",
+      "https://www.squarespace.com/api/me",
+      "https://s.amazon-adsystem.com/iu3",
+      "https://aax-eu.amazon-adsystem.com/s/iu3"
+    ],
+    "jsGlobals": {
+      "regeneratorRuntime": null,
+      "__SENTRY__": null,
+      "Static": null,
+      "Static.SQUARESPACE_CONTEXT": null,
+      "Squarespace": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "pintrk": null,
+      "uetq": null,
+      "UET": null,
+      "rdt": null,
+      "onYouTubeIframeAPIReady": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": true,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 aspmx4.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 aspmx5.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 aspmx2.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 aspmx3.googlemail.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:squarespace-mail.com include:mail.zendesk.com include:_spf.google.com include:sendgrid-spf.email.squarespace.com include:registrarmail.net include:_spf.mailrelay.rrpproxy.net ip4:8.41.221.0/24 ip4:8.36.86.0/24 ip4:34.174.163.32/27 ip4:162.216.148.0/27 ~all"
+      },
+      {
+        "type": "NS",
+        "value": "dns3.p06.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns04.squarespacedns.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns1.p06.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "dns4.p06.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns03.squarespacedns.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns02.squarespacedns.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns01.squarespacedns.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns2.p06.nsone.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preconnect dns-prefetch",
+        "href": "https://static.squarespace.com"
+      },
+      {
+        "rel": "preconnect dns-prefetch",
+        "href": "https://static1.squarespace.com"
+      },
+      {
+        "rel": "preconnect dns-prefetch",
+        "href": "https://static3.squarespace.com"
+      },
+      {
+        "rel": "preconnect dns-prefetch",
+        "href": "https://s3media.squarespace.com"
+      },
+      {
+        "rel": "preconnect dns-prefetch",
+        "href": "https://location.squarespace.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://media-www.sqspcdn.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://media-www.sqspcdn.com"
+      },
+      {
+        "rel": "preload",
+        "href": "https://media-www.sqspcdn.com/fonts/clarkson-500.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://media-www.sqspcdn.com/fonts/clarkson-400.woff2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://assets.squarespace.com/www/versioned-assets/styles/fonts.628e18e0.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.squarespace.com/"
+      },
+      {
+        "rel": "image_src",
+        "href": "http://static1.squarespace.com/static/5134cbefe4b0c6fb04df8065/t/6a8c4a1bc1eded3ace8618c3/1787578907734/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://images.squarespace-cdn.com"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "//assets.squarespace.com/universal/styles-compressed/user-account-core-56c231ff096b675a-min.en-US.css"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://es.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://es.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://es.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://fr.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://fr.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://fr.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://de.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://de.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://pt.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://pt.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://pt.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://it.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://it.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://ja.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://ja.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://ko.squarespace.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://ko.squarespace.com/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media-www.sqspcdn.com/logos/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media-www.sqspcdn.com/logos/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media-www.sqspcdn.com/logos/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media-www.sqspcdn.com/logos/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://media-www.sqspcdn.com/logos/"
+      },
+      {
+        "rel": "dark-mode-icon",
+        "href": "https://media-www.sqspcdn.com/logos/"
+      },
+      {
+        "rel": "light-mode-icon",
+        "href": "https://media-www.sqspcdn.com/logos/"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "https://media-www.sqspcdn.com/logos/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://assets.squarespace.com/www/versioned-assets/styles/defaults.04189a27.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://assets.squarespace.com/www/versioned-assets/styles/pages/homepage/default/index.4194acf3.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://assets.squarespace.com/www/versioned-assets/styles/external/trustarc.27dccdcd.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "crumb",
+        "domain": "www.squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "SS_MID",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "SS_SESSION_ID",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "notice_behavior",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "SS_ANALYTICS_ID",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ss_i18n",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_rdt_uuid",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".bzrcdn.openai.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cfuvid",
+        "domain": ".bzrcdn.openai.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "TDID",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "arc_id",
+        "domain": ".mgln.ai",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "rbu",
+        "domain": ".reddit.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__obref",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "audit_p",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "khaos",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "khaos_p",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "audit",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_r",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_sr",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_lu",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_slu",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_did",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_fva",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_TS",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_DID",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_3WAY_SYNCS",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__spdt",
+        "domain": "www.squarespace.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "_uetsid",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetvid",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".bzr.openai.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cfuvid",
+        "domain": ".bzr.openai.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "ad-id",
+        "domain": ".amazon-adsystem.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "tfpsi",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "aatSession",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_pin_unauth",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_pinterest_ct_ua",
+        "domain": ".ct.pinterest.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "AWSALBCORS",
+        "domain": "squarespace.syuh.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "IR_9084",
+        "domain": ".squarespace.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "IDE",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "tuuid",
+        "domain": ".bidswitch.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "c",
+        "domain": ".bidswitch.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "tuuid_lu",
+        "domain": ".bidswitch.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "KRTBCOOKIE_377",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "PugT",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TDCPM",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

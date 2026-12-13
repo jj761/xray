@@ -1,0 +1,731 @@
+{
+  "id": "haldirams",
+  "url": "https://www.haldirams.com/",
+  "capturedAt": "2026-12-10T04:00:46.244Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.haldirams.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.haldirams.com/",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, s-maxage=1800, stale-while-revalidate=86400",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a67958416c681c35-XXX",
+      "content-encoding": "zstd",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.shopify.com https://*.shopify.com https://static.cloudflareinsights.com https://*.pickrr.com https://uptime2.fastrr.com https://maps.googleapis.com https://www.google.com https://www.gstatic.com https://www.recaptcha.net",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:00:49 GMT",
+      "link": "</_next/static/media/NeueMontreal_Regular-s.p.2gj78a0wfry_d.otf>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/otf\", </_next/static/media/ppneuemontreal_medium-s.p.1qsb75cfw4lmq.otf>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/otf\", </_next/static/chunks/14k7vj40o_vhq.css>; rel=preload",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), microphone=(), usb=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=b9nIoz85FVo%2BtBp1lgAuep7kVxLZfj%2B626NU7V34OMhY%2F%2BFM1OUCkCeTI%2F%2BgexBRAA4dz90f0rHiyE9bIwkIWX1TOyRRYON9SfK5BtwpfEetr2XF3Lv42UqzO755aZglDaJCgQ%3D%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfEdge;dur=36,cfOrigin;dur=1043",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-xss-protection": "0"
+    },
+    "cookies": [
+      "_GRECAPTCHA",
+      "__cf_bm",
+      "_shopify_s",
+      "_shopify_y",
+      "cf_clearance",
+      "fastrrPrefetchTriggered",
+      "fastrrTestCookie",
+      "fastrrUptimeCache",
+      "fastrrUserIdEventTriggered",
+      "fastrr_usid",
+      "fastrr_uuid",
+      "ret_sess",
+      "retuser_id_ct",
+      "udid",
+      "ufid",
+      "user_id_t",
+      "utid"
+    ],
+    "scriptSrcs": [
+      "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.haldirams.com/_next/static/chunks/3mvmzjjx0epii.js",
+      "https://www.haldirams.com/_next/static/chunks/3db71s076mqtj.js",
+      "https://www.haldirams.com/_next/static/chunks/2nu6ket0gci42.js",
+      "https://www.haldirams.com/_next/static/chunks/0rcu7708zcroo.js",
+      "https://www.haldirams.com/_next/static/chunks/turbopack-3cmk3bcb3wotc.js",
+      "https://www.haldirams.com/_next/static/chunks/0bk8g1uwv9yq_.js",
+      "https://www.haldirams.com/_next/static/chunks/20oi9cv6dchq8.js",
+      "https://www.haldirams.com/_next/static/chunks/1xs-pfaqn1kn7.js",
+      "https://www.haldirams.com/_next/static/chunks/3ufzawxffdq2n.js",
+      "https://www.haldirams.com/_next/static/chunks/2wxw6yjfx6c3a.js",
+      "https://www.haldirams.com/_next/static/chunks/2xjdocvmo3jjk.js",
+      "https://www.haldirams.com/_next/static/chunks/0m3q_7lve3z63.js",
+      "https://www.haldirams.com/_next/static/chunks/1dhsr-5hhyjta.js",
+      "https://www.haldirams.com/_next/static/chunks/3ha8dhilzskc4.js",
+      "https://www.haldirams.com/_next/static/chunks/0ibnx-p2p2lm-.js",
+      "https://www.haldirams.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "https://fastrr-boost-ui.pickrr.com/assets/js/channels/shopify.js",
+      "https://floatboolean.com/ret_wn.js",
+      "https://www.dripdealz.com/script2.js",
+      "https://www.haldirams.com/_next/static/chunks/28unev8kijfx7.js",
+      "https://www.haldirams.com/_next/static/chunks/33ptveahqvmi2.js",
+      "https://www.haldirams.com/_next/static/chunks/04anjtiabh_ve.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://otpless.com/v3/ancestorsCommunication.js",
+      "https://www.google.com/recaptcha/enterprise.js",
+      "https://sr-cdn.shiprocket.in/sr-promise/static/uc.js"
+    ],
+    "meta": [
+      {
+        "key": "origin-trial",
+        "content": "A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "next-size-adjust",
+        "content": ""
+      },
+      {
+        "key": "robots",
+        "content": "index, follow"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "iGBJQbYCDTxKF4qhxMwq7_eVMwkMPDq77Fnn6jBcpig"
+      }
+    ],
+    "requestUrls": [
+      "https://fastrr-boost-ui.pickrr.com/assets/js/channels/shopify.js",
+      "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/",
+      "https://www.haldirams.com/",
+      "https://static-cdn.trackier.com/rtg/6a672c418b287bc3fb00cd48.js",
+      "https://www.haldirams.com/_next/static/media/NeueMontreal_Regular-s.p.2gj78a0wfry_d.otf",
+      "https://static-cdn.trackier.com/rtg/6a59cd4a2d808c9866083cf7.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://www.google.com/recaptcha/enterprise.js",
+      "https://www.haldirams.com/Assets/",
+      "https://floatboolean.com/ret_wn.js",
+      "https://www.haldirams.com/_next/static/media/ppneuemontreal_medium-s.p.1qsb75cfw4lmq.otf",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.haldirams.com/_next/static/chunks/22r45i7cmhs_4.css",
+      "https://global.blutrk.click/global.js",
+      "https://www.haldirams.com/_next/static/chunks/14k7vj40o_vhq.css",
+      "https://www.haldirams.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "https://www.haldirams.com/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "https://www.dripdealz.com/script2.js",
+      "https://www.haldirams.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js",
+      "https://www.haldirams.com/_next/static/media/",
+      "https://www.haldirams.com/_next/static/chunks/04anjtiabh_ve.js",
+      "https://www.haldirams.com/_next/static/chunks/0rcu7708zcroo.js",
+      "https://cdn.shopify.com/s/files/1/0691/0948/1549/collections/",
+      "https://www.haldirams.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.6344876724777105:1796872527:T2xlGKXqnb3AywiEutO4qpZfWjA41f3CVwQ4WK1b-es/a67958416c681c35",
+      "https://www.haldirams.com/_next/image",
+      "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/80a6197de3ab9078aa56c62a051f51e3e0bcfea6.gif",
+      "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/45d0cca00c135b6f5655a4642566e77314fdc758.gif",
+      "https://www.haldirams.com/_next/static/chunks/3db71s076mqtj.js",
+      "https://www.haldirams.com/_next/static/chunks/2nu6ket0gci42.js",
+      "https://www.haldirams.com/_next/static/chunks/3ha8dhilzskc4.js",
+      "https://www.haldirams.com/_next/static/chunks/0ibnx-p2p2lm-.js",
+      "https://www.haldirams.com/_next/static/chunks/turbopack-3cmk3bcb3wotc.js",
+      "https://www.haldirams.com/_next/static/chunks/0bk8g1uwv9yq_.js",
+      "https://www.haldirams.com/_next/static/chunks/20oi9cv6dchq8.js",
+      "https://www.haldirams.com/_next/static/chunks/3ufzawxffdq2n.js",
+      "https://www.haldirams.com/_next/static/chunks/1dhsr-5hhyjta.js",
+      "https://www.haldirams.com/_next/static/chunks/1xs-pfaqn1kn7.js",
+      "https://www.haldirams.com/_next/static/chunks/2wxw6yjfx6c3a.js",
+      "https://www.haldirams.com/_next/static/chunks/3mvmzjjx0epii.js",
+      "https://uptime2.fastrr.com/fe2",
+      "https://www.haldirams.com/_next/static/chunks/2xjdocvmo3jjk.js",
+      "https://fastrr-boost-ui.pickrr.com/assets/styles/shopify.css",
+      "https://fastrr-boost-ui.pickrr.com/",
+      "https://otpless.com/v3/ancestorsCommunication.js",
+      "https://fastrr-boost-ui.pickrr.com/static/css/main.cb4ff98c.css",
+      "https://static.cloudflareinsights.com/beacon.min.js",
+      "https://www.haldirams.com/_next/static/chunks/0m3q_7lve3z63.js",
+      "https://fastrr-boost-ui.pickrr.com/static/js/nodeModules.9af0f7b78b0fdd8b7927.js",
+      "https://fastrr-boost-ui.pickrr.com/static/js/main.8689487e8dde5b60f776.js",
+      "https://fonts.googleapis.com/css2",
+      "https://haldiramsindia.myshopify.com/api/2026-01/graphql.json",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://fastrr-boost-ui.pickrr.com/static/js/416.e2270c0b.chunk.js",
+      "https://cloudflareinsights.com/cdn-cgi/rum",
+      "https://fastrr-boost-ui.pickrr.com/static/js/LoadingScreen.d6b95253.chunk.js",
+      "https://fastrr-boost-ui.pickrr.com/static/js/539.be18d33c.chunk.js",
+      "https://fastrr-boost-ui.pickrr.com/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "https://floatboolean.com/ret/",
+      "https://events.pickrr.com/collect",
+      "https://fastrr-boost-ui.pickrr.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js",
+      "https://fastrr-boost-ui.pickrr.com/static/css/416.73b4caae.chunk.css",
+      "https://fastrr-boost-ui.pickrr.com/static/css/LoadingScreen.3d6ade2a.chunk.css",
+      "https://fastrr-boost-ui.pickrr.com/static/css/paymentContainer.b5b14e9e.chunk.css",
+      "https://www.haldirams.com/api/auth/shopify/session",
+      "https://www.haldirams.com/_next/static/chunks/28unev8kijfx7.js",
+      "https://fastrr-boost-ui.pickrr.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.6344876724777105:1796872527:T2xlGKXqnb3AywiEutO4qpZfWjA41f3CVwQ4WK1b-es/a67958572b5f1c31",
+      "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+      "https://haldiramsindia.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch",
+      "https://www.haldirams.com/api/site-copy",
+      "https://www.google.com/recaptcha/enterprise/anchor",
+      "https://www.haldirams.com/collection/bestsellers",
+      "https://www.haldirams.com/collection/corporate-gifting",
+      "https://www.haldirams.com/collection/premium-sweets",
+      "https://www.haldirams.com/collection/bestselling-hampers",
+      "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/styles__ltr.css",
+      "https://www.gstatic.com/recaptcha/api2/",
+      "https://www.haldirams.com/collection/wedding-hampers",
+      "https://www.haldirams.com/collection/diwali-gifting",
+      "https://www.haldirams.com/api/checkout-url",
+      "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+      "https://www.haldirams.com/_next/static/chunks/33ptveahqvmi2.js",
+      "https://www.haldirams.com/cdn-cgi/rum",
+      "https://sr-cdn.shiprocket.in/sr-promise/static/uc.js",
+      "https://sr-cdn.shiprocket.in/sr-promise/static/iframe.html",
+      "https://www.google.com/recaptcha/enterprise/webworker.js"
+    ],
+    "jsGlobals": {
+      "next": null,
+      "next.version": "16.2.9",
+      "__next_f": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "grecaptcha": null,
+      "__cfBeacon": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": true,
+      "[class*=\"md:\"]": true,
+      "[class*=\"lg:\"]": true,
+      ".w-full": true,
+      ".flex.items-center": true,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": true,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": true,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": true,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": true,
+      "img[src*=\"cdn.shopify.com\"]": true,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 mail13.qlc.co.in"
+      },
+      {
+        "type": "MX",
+        "value": "20 mail11.qlc.co.in"
+      },
+      {
+        "type": "MX",
+        "value": "30 mail12.qlc.co.in"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:spf.qlc.co.in include:spf.protection.outlook.com include:spf.maildirect.co.in include:zcsend.in include:sendersrv.com include:zohomail.in -all"
+      },
+      {
+        "type": "NS",
+        "value": "liz.ns.cloudflare.com"
+      },
+      {
+        "type": "NS",
+        "value": "sage.ns.cloudflare.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preload",
+        "href": "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/80a6197de3ab9078aa56c62a051f51e3e0bcfea6.gif"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/45d0cca00c135b6f5655a4642566e77314fdc758.gif"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/chunks/14k7vj40o_vhq.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/chunks/22r45i7cmhs_4.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/chunks/04anjtiabh_ve.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://fastrr-boost-ui.pickrr.com/assets/js/channels/shopify.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://www.google.com/recaptcha/enterprise.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://floatboolean.com/ret_wn.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://www.dripdealz.com/script2.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-cdn.trackier.com/rtg/6a672c418b287bc3fb00cd48.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-cdn.trackier.com/rtg/6a59cd4a2d808c9866083cf7.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://global.blutrk.click/global.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://www.googletagmanager.com/gtag/js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/"
+      },
+      {
+        "rel": "preload",
+        "href": "/Assets/"
+      },
+      {
+        "rel": "preload",
+        "href": "/Assets/"
+      },
+      {
+        "rel": "preload",
+        "href": "/Assets/"
+      },
+      {
+        "rel": "preload",
+        "href": "/Assets/"
+      },
+      {
+        "rel": "preload",
+        "href": "/Assets/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://cdn.shopify.com/s/files/1/0691/0948/1549/files/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://cdn.shopify.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fastrr-boost-ui.pickrr.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://www.google.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://www.gstatic.com"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://fastrr-boost-ui.pickrr.com/assets/styles/shopify.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/NeueMontreal_Regular-s.p.2gj78a0wfry_d.otf"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/ppneuemontreal_medium-s.p.1qsb75cfw4lmq.otf"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "_GRECAPTCHA",
+        "domain": "www.google.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "cf_clearance",
+        "domain": ".haldirams.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "fastrr_uuid",
+        "domain": "www.haldirams.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "fastrr_usid",
+        "domain": "www.haldirams.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "fastrrPrefetchTriggered",
+        "domain": "www.haldirams.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "user_id_t",
+        "domain": "www.haldirams.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ret_sess",
+        "domain": "www.haldirams.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "retuser_id_ct",
+        "domain": "www.haldirams.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".fastrr-boost-ui.pickrr.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "fastrrTestCookie",
+        "domain": "fastrr-boost-ui.pickrr.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_shopify_y",
+        "domain": ".www.haldirams.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_shopify_s",
+        "domain": ".www.haldirams.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "fastrrUptimeCache",
+        "domain": "www.haldirams.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "fastrrUserIdEventTriggered",
+        "domain": "www.haldirams.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "cf_clearance",
+        "domain": ".pickrr.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".pickrr.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "udid",
+        "domain": ".sr-cdn.shiprocket.in",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "utid",
+        "domain": ".sr-cdn.shiprocket.in",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ufid",
+        "domain": ".sr-cdn.shiprocket.in",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

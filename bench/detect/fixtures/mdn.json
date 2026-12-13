@@ -1,0 +1,514 @@
+{
+  "id": "mdn",
+  "url": "https://developer.mozilla.org/",
+  "capturedAt": "2026-12-10T04:09:41.660Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://developer.mozilla.org/en-US/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://developer.mozilla.org/en-US/",
+    "headers": {
+      "accept-ranges": "bytes",
+      "age": "2657",
+      "cache-control": "public, max-age=3600",
+      "content-encoding": "br",
+      "content-length": "14157",
+      "content-security-policy": "default-src 'self'; script-src 'report-sample' 'self' 'wasm-unsafe-eval' assets.codepen.io production-assets.codepen.io https://js.stripe.com transcend-cdn.com 'sha256-XNBp89FG76amD8BqrJzyflxOF9PaWPqPqvJfKZPCv7M=' 'sha256-YCNoU9DNiinACbd8n6UPyB/8vj0kXvhkOni9/06SuYw=' 'sha256-PZjP7OR6mBEtnvXIZfCZ5PuO",
+      "content-type": "text/html",
+      "date": "Thu, 10 Dec 2026 04:09:43 GMT",
+      "etag": "\"d645ec18b1c0fb2b1b158d3f7a3ae05a\"",
+      "expires": "Thu, 10 Dec 2026 02:17:55 GMT",
+      "last-modified": "Thu, 10 Dec 2026 00:45:24 GMT",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Google Frontend",
+      "strict-transport-security": "max-age=63072000",
+      "vary": "Accept-Encoding",
+      "via": "1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish",
+      "x-cache": "MISS, HIT, HIT",
+      "x-cache-hits": "0, 19, 18",
+      "x-cloud-trace-context": "ecc398b4eb0d5196fe4f5053ea73b7a7",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY",
+      "x-goog-generation": "1796863524045030",
+      "x-goog-hash": "crc32c=UNbbCQ==, md5=1kXsGLHA+ysbFY0/ejrgWg==",
+      "x-goog-meta-goog-reserved-file-mtime": "1796862708",
+      "x-goog-metageneration": "1",
+      "x-goog-storage-class": "STANDARD",
+      "x-goog-stored-content-encoding": "identity",
+      "x-goog-stored-content-length": "122449",
+      "x-guploader-uploadid": "AEM5jnGNmLxcFN6SA_BtjqXdWARYw3FEc9TW1uRup81HQ_Jv9g7vxOTS2g9SqiSv5xQftqj5",
+      "x-served-by": "cache-xxx, cache-xxx, cache-xxx, cache-xxx",
+      "x-timer": "S1796875784.827368,VS0,VE0"
+    },
+    "cookies": [],
+    "scriptSrcs": [
+      "https://developer.mozilla.org/static/client/runtime.2582efe0e8cdf65d.js",
+      "https://developer.mozilla.org/static/client/5909.ac5ae88ac40238f0.js",
+      "https://developer.mozilla.org/static/client/4585.4c6fa4559c9414f8.js",
+      "https://developer.mozilla.org/static/client/1216.adee8e88502c83c4.js",
+      "https://developer.mozilla.org/static/client/index.eb2f8c9a68cd7f76.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "UTF-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "key": "position",
+        "content": "1"
+      }
+    ],
+    "requestUrls": [
+      "https://developer.mozilla.org/",
+      "https://developer.mozilla.org/en-US/",
+      "https://developer.mozilla.org/static/client/styles-global.545b9476ebe03110.css",
+      "https://developer.mozilla.org/static/client/styles-homepage.0980eec27925cc11.css",
+      "https://developer.mozilla.org/static/client/styles-homepage-header.da8a69fafe1cfb00.css",
+      "https://developer.mozilla.org/static/client/styles-page-layout.5a4354f33e894319.css",
+      "https://developer.mozilla.org/static/client/styles-homepage-hero.61cf31e2c2f1b72c.css",
+      "https://developer.mozilla.org/static/client/styles-featured-articles.770034368883a9ae.css",
+      "https://developer.mozilla.org/static/client/styles-homepage-body.22274e9a4a78b7ae.css",
+      "https://developer.mozilla.org/static/client/styles-mandala.8fbfeb0567dbde40.css",
+      "https://developer.mozilla.org/static/client/styles-latest-news.4e8f60fdbf19d588.css",
+      "https://developer.mozilla.org/static/client/styles-homepage-footer.5d6588cf8c9b4dc6.css",
+      "https://developer.mozilla.org/static/client/3391.b611fbe2dc694a57.css",
+      "https://developer.mozilla.org/static/client/styles-recent-contributions.ddcab7ad78446b98.css",
+      "https://developer.mozilla.org/static/client/styles-homepage-contributor-spotlight.9d9b306c201f94e2.css",
+      "https://developer.mozilla.org/static/client/styles-a11y-menu.5796ee87cb69f93f.css",
+      "https://developer.mozilla.org/static/client/styles-logo.aea5ff6edf1b9cfb.css",
+      "https://developer.mozilla.org/static/client/styles-menu.dda947eed04ea42d.css",
+      "https://developer.mozilla.org/static/client/styles-breadcrumbs-bar.2d1bed1ab424b6b3.css",
+      "https://developer.mozilla.org/static/client/styles-footer.66072dd619a4ef50.css",
+      "https://developer.mozilla.org/static/client/styles-breadcrumbs.87eb742f4e711dc3.css",
+      "https://developer.mozilla.org/static/client/styles-navigation.c3ebf384e65df345.css",
+      "https://developer.mozilla.org/static/client/5909.ac5ae88ac40238f0.js",
+      "https://developer.mozilla.org/static/client/1216.adee8e88502c83c4.js",
+      "https://developer.mozilla.org/static/client/index.eb2f8c9a68cd7f76.js",
+      "https://developer.mozilla.org/static/client/jetbrains-mono-latin.119994ed445212c7.woff2",
+      "https://developer.mozilla.org/static/client/4585.4c6fa4559c9414f8.js",
+      "https://developer.mozilla.org/static/client/runtime.2582efe0e8cdf65d.js",
+      "https://developer.mozilla.org/static/client/inter-latin.9a3b1bc220d426ef.woff2",
+      "https://developer.mozilla.org/static/client/9204.f52dfb590b6fad0a.js",
+      "https://developer.mozilla.org/static/client/3690.a2f0b0c759e12a81.js",
+      "https://developer.mozilla.org/static/client/2868.b632e12181b140f4.js",
+      "https://developer.mozilla.org/static/client/3708.c45faaa59ea2b8df.js",
+      "https://developer.mozilla.org/static/client/7489.1eec449212b87af9.js",
+      "https://developer.mozilla.org/static/client/3711.7c1bd920e843d14a.js",
+      "https://developer.mozilla.org/static/client/5542.c9e423d4fefcc1ea.js",
+      "https://developer.mozilla.org/static/client/4249.42aef9287ce5936f.js",
+      "https://developer.mozilla.org/static/client/8280.6502bdc0c135da50.js",
+      "https://developer.mozilla.org/static/client/1477.c6afa52b9d384778.js",
+      "https://developer.mozilla.org/static/client/8121.e3543d8dfc473b9c.js",
+      "https://developer.mozilla.org/static/client/4759.0285c106f298fbfb.js",
+      "https://developer.mozilla.org/static/client/4060.e0ab798a234b1e69.js",
+      "https://developer.mozilla.org/static/client/9099.add8caffbb196987.js",
+      "https://developer.mozilla.org/static/client/8926.14f50cc23e66c422.js",
+      "https://developer.mozilla.org/static/client/1996.64327beddec7418c.js",
+      "https://developer.mozilla.org/static/client/7678.66f1609959c77ff7.js",
+      "https://developer.mozilla.org/static/client/9647.d13ab8d865cfc6dc.js",
+      "https://developer.mozilla.org/static/client/inter-italic-latin.fd2627ec16333c05.woff2",
+      "https://developer.mozilla.org/static/client/",
+      "https://developer.mozilla.org/static/ssr/",
+      "https://developer.mozilla.org/api/v1/whoami",
+      "https://incoming.telemetry.mozilla.org/submit/mdn-fred/events/1/0dce6092-5612-478e-8f43-805296c759ff",
+      "https://developer.mozilla.org/pong/get",
+      "https://incoming.telemetry.mozilla.org/submit/mdn-fred/events/1/8cf5a0e7-70e5-421e-ac20-fe277bd12e6f",
+      "https://developer.mozilla.org/pimg/aHR0cHM6Ly9zdGF0aWM0LmJ1eXNlbGxhZHMubmV0L3V1LzIvMTgyODA3LzE3OTU0NzMyMDItRGVzY29wZV9NRE5fSG9tZXBhZ2VfVGFrZW92ZXJfRm9vdGVyXzE0NTZfMTgwXy5wbmc%3D.Rpmg16S8rjxMZBA0TpzBgR5k4q4XuAdMEdjdgSQZjVg%3D",
+      "https://developer.mozilla.org/pimg/aHR0cHM6Ly9zdGF0aWM0LmJ1eXNlbGxhZHMubmV0L3V1LzIvMTgyODA3LzE3OTU0NzMzNzQtZGVzY29wZS1sb2dvLTEyOC5wbmc%3D.C6McPdvh9BKFjfhBAd97yB35uueVbpXOMwsUAGJwz7E%3D",
+      "https://developer.mozilla.org/pimg/aHR0cHM6Ly9zdGF0aWM0LmJ1eXNlbGxhZHMubmV0L3V1LzIvMTgyODA3LzE3OTU0NzMwMzktRGVzY29wZV9NRE5fSG9tZXBhZ2VfVGFrZW92ZXJfMTk0MF81MDBfLnBuZw%3D%3D.PPdFF6b96lfax14l2wi8WNPQKXSreBLysUJoYY6lnQ0%3D",
+      "https://incoming.telemetry.mozilla.org/submit/mdn-fred/events/1/66ddfdaf-b79d-4364-9551-22af5747c88e",
+      "https://incoming.telemetry.mozilla.org/submit/mdn-fred/events/1/dfe46853-86e1-4283-9801-043890d7be3a",
+      "https://developer.mozilla.org/pong/viewed",
+      "https://incoming.telemetry.mozilla.org/submit/mdn-fred/events/1/a2a6ebf3-5f46-47d7-9f97-380b568dfd1f",
+      "https://incoming.telemetry.mozilla.org/submit/mdn-fred/events/1/e0fe09d0-1c8a-40ce-9341-70705e2b54c6"
+    ],
+    "jsGlobals": {
+      "litElementVersions": null,
+      "litHtmlVersions": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx3.googlemail.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email include:_spf.mozilla.com include:_spf.google.com include:spf.fundraiseup.com ~all"
+      },
+      {
+        "type": "NS",
+        "value": "ns1-240.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns7-66.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns4-64.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns5-65.akam.net"
+      },
+      {
+        "type": "CNAME",
+        "value": "mozilla.map.fastly.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-global.545b9476ebe03110.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-homepage.0980eec27925cc11.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-homepage-header.da8a69fafe1cfb00.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-homepage-hero.61cf31e2c2f1b72c.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-mandala.8fbfeb0567dbde40.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-homepage-body.22274e9a4a78b7ae.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-featured-articles.770034368883a9ae.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-latest-news.4e8f60fdbf19d588.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-recent-contributions.ddcab7ad78446b98.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-homepage-footer.5d6588cf8c9b4dc6.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/3391.b611fbe2dc694a57.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-homepage-contributor-spotlight.9d9b306c201f94e2.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-page-layout.5a4354f33e894319.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-a11y-menu.5796ee87cb69f93f.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-navigation.c3ebf384e65df345.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-logo.aea5ff6edf1b9cfb.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-menu.dda947eed04ea42d.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-breadcrumbs-bar.2d1bed1ab424b6b3.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-breadcrumbs.87eb742f4e711dc3.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/static/client/styles-footer.66072dd619a4ef50.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/static/client/jetbrains-mono-latin.119994ed445212c7.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/static/client/inter-latin.9a3b1bc220d426ef.woff2"
+      },
+      {
+        "rel": "icon",
+        "href": "https://developer.mozilla.org/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://developer.mozilla.org/"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://developer.mozilla.org/en-US/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "/"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.json"
+      },
+      {
+        "rel": "search",
+        "href": "/opensearch.xml"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://developer.mozilla.org/en-US/blog/rss.xml"
+      }
+    ],
+    "cookies": []
+  }
+}

@@ -1,0 +1,1981 @@
+{
+  "id": "allbirds",
+  "url": "https://www.allbirds.com/",
+  "capturedAt": "2026-12-10T04:39:23.661Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.allbirds.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.allbirds.com/",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "private, max-age=0, must-revalidate",
+      "cdn-cache-control": "no-cache, no-store",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a67990d12a181c29-XXX",
+      "content-encoding": "br",
+      "content-language": "en-US",
+      "content-security-policy": "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:39:25 GMT",
+      "link": "<https://cdn.shopify.com>; rel=\"preconnect\", <https://cdn.shopify.com>; rel=\"preconnect\"; crossorigin, </.well-known/ucp>; rel=\"ucp\"; version=\"2026-08-25\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+      "powered-by": "Shopify",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aF5jjGqEdpFZaPVnbMS%2BX86PIjadC5s%2Bm6OQDLKGDdg%2BRHH6cYAfa2PwarnigvlFnf5X%2BPZxzTYalsUhhdteSKT1wM3dJHA8GX4mLBoKaCurBVBMJcOlscrZ%2BUOQ7yrZqnI%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "processing;dur=44, streaming;dur=0, db;dur=36, theme;desc=\"130450260048\", pageType;desc=\"index\", servedBy;desc=\"gtwx\", requestID;desc=\"e6cf43d0-6040-48d8-91d4-7ee61ddf790e-1796877565\", _y;desc=\"00d7ae15-9e97-4808-909c-90ffd0ee8e98\", _s;desc=\"e19f",
+      "shopify-complexity-score": "0",
+      "shopify-complexity-score-v2": "43",
+      "speculation-rules": "\"/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json\"",
+      "strict-transport-security": "max-age=7889238",
+      "vary": "Accept-Encoding, Accept",
+      "x-content-type-options": "nosniff",
+      "x-dc": "gcp-europe-west1,gcp-europe-west1,gcp-europe-west1",
+      "x-download-options": "noopen",
+      "x-frame-options": "DENY",
+      "x-permitted-cross-domain-policies": "none",
+      "x-request-id": "e6cf43d0-6040-48d8-91d4-7ee61ddf790e-1796877565",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [
+      "CLID",
+      "IDE",
+      "__attentive_cco",
+      "__attentive_dv",
+      "__attentive_id",
+      "__attentive_pv",
+      "__attentive_session_id",
+      "__attentive_ss_referrer",
+      "__attn_eat_id",
+      "__attn_shp_cid",
+      "__cf_bm",
+      "_attn_",
+      "_attn_bopd_",
+      "_clck",
+      "_clsk",
+      "_fbp",
+      "_ga",
+      "_ga_KB1068K0E6",
+      "_gcl_au",
+      "_rdt_uuid",
+      "_shop_app_essential",
+      "_shopify_analytics",
+      "_shopify_cmp",
+      "_shopify_essential",
+      "_shopify_marketing",
+      "cart",
+      "cart_currency",
+      "localization",
+      "ugc_vid_cde8fb85-b7f7-4a97-9aac-23502d3771a3"
+    ],
+    "scriptSrcs": [
+      "https://utt.impactcdn.com/A2840043-f763-41d9-b989-637b09feea141.js",
+      "https://cdn.attn.tv/allbirds/dtag.js",
+      "https://id-shop.govx.com/app/weareallbirds.myshopify.com/govx.js",
+      "https://connect.facebook.net/signals/config/1689016458013442",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://cdn.cookielaw.org/consent/undefined/OtAutoBlock.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://scripts.clarity.ms/0.8.78/clarity-extended.js",
+      "https://www.clarity.ms/tag/yrlg0i3snv",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/frontendInjection.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/theme2.js",
+      "https://cdn.shopify.com/s/files/1/1104/4168/files/jsEncrypt.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-carousel-wheel.js",
+      "https://www.allbirds.com/checkouts/internal/preloads.js",
+      "https://shop.app/checkouts/internal/preloads.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js",
+      "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+      "https://www.allbirds.com/cdn/shopifycloud/privacy-banner/privacy-banner.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/remote_product_tracking-d2445be4.js",
+      "https://khmms.allbirds.com/allbirds/load",
+      "https://shopify-extension.getredo.com/v/2.321387/main.js",
+      "https://www.allbirds.com/cdn/wpm/b1206c12aw818ec74ap25f9d6b8m89f52201m.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+      "https://www.allbirds.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js",
+      "https://www.allbirds.com/cdn/shopifycloud/consent-tracking-api/v1.0/consent-tracking-api.js",
+      "https://khmms.allbirds.com/eat/core",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/webmcp-698053e7.js",
+      "https://cdn.attn.tv/growth-tag-assets/client-configs/SZj.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/786649265/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/736740096/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/935878905/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/935878905/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/935878905/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/935878905/",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/global-banner.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/header.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/cart-drawer-section.perf1.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/post-atc-modal-section.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/full-bleed-hero.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/category-row.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/standard-product-carousel.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/3x-promo-tiles.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/footer.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-quick-add.js",
+      "https://cdn.shopify.com/storefront/standard-actions.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/index-Dtw1gOXs.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "IE=edge"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "key": "theme-color",
+        "content": "#ece9e2"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "ZNR0Rl2hoA59yYC2Q_tdf2_eZbNlU8MbDxpucmURUTs"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "IodPVyDkZkebGb9wtFqpDrKX-cx8ajU4XJcNaEpF-8k"
+      },
+      {
+        "key": "shopify-digital-wallet",
+        "content": "/11044168/digital_wallets/dialog"
+      },
+      {
+        "key": "shopify-y",
+        "content": "00d7ae15-9e97-4808-909c-90ffd0ee8e98"
+      },
+      {
+        "key": "shopify-s",
+        "content": "e19f69d6-0e96-4d76-a7d4-84a4ecc7d091"
+      },
+      {
+        "key": "request-id",
+        "content": "e6cf43d0-6040-48d8-91d4-7ee61ddf790e-1796877565"
+      },
+      {
+        "key": "origin-trial",
+        "content": "A1duO9QWZ/3h+eq5jQsvYqOTVq5h5q2AoGInpwNr4FT22/JUt3BxFERXHAo5iKhs6doOavi6G5hno0oBANPzSgIAAABxeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiUHJlcmVuZGVyVW50aWxTY3JpcHQiLCJleHBpcnkiOjE3ODg4MjU2MDAsImlzVGhpcmRQYXJ0eSI6dHJ1ZX0="
+      },
+      {
+        "key": "origin-trial",
+        "content": "AwnTE1hYg9Bsa5x0wEDsbG6tOdZ3j6ebKzXxbr/2TnTilsCRK9FwndlhAyFVnnBH1qQAqpOPJxVWiKGUqBnOmAYAAAB8eyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiTG9uZ0FuaW1hdGlvbkZyYW1lU3R5bGVEdXJhdGlvbiIsImV4cGlyeSI6MTc5MTI0NDgwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "origin-trial",
+        "content": "A+zTzlvtZfJJHLtFvewT2STwlvFJzNpjvUQja2PqM7NLVOsgTs028rLqz4it0JW3CbT6Shw1ud005fDC0MlSlAIAAABjeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViTUNQIiwiZXhwaXJ5IjoxODA2MzY0ODAwLCJpc1RoaXJkUGFydHkiOnRydWV9"
+      },
+      {
+        "key": "origin-trial",
+        "content": "A6e3LyLTRHYavDNl+0dFO6b26ACNuYrLK3hPibouO4vVdfl6NlmRaQl/I9Nwh5ww4hS/C3Wg/rDv+Xps89azjQcAAABzeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiU3BlY3VsYXRpb25NZWFzdXJlbWVudCIsImV4cGlyeSI6MTc5OTEwNzIwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "origin-trial",
+        "content": "Ax9yX6wXQN8G5IFmAMuROwlLDFBpw1CUnFgsIGNYqJJ4H6td1fqjIYkL02d7HpmOAFMFSi3/1kym00LEfYqOdwYAAACOeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiU3BlY3VsYXRpb25SdWxlc01vZGVyYXRlVmlld3BvcnRIZXVyaXN0aWNzQ29udHJvbCIsImV4cGlyeSI6MTc5NjY4ODAwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      }
+    ],
+    "requestUrls": [
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/theme.css",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/ScrollTrigger.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-quick-add.css",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/analytics-data.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/validator.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-product-section-visibility.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/cookies.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/_commonjsHelpers.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/wunderkind-api.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/iterable.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-recently-viewed.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/theme2.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-amplitude-experiment.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/vue.esm-bundler.js",
+      "https://www.allbirds.com/",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/autoplay.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/global-banner.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/navigation.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/keyboard.js",
+      "https://www.allbirds.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-sticky-scroll-behavior.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/effect-fade.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/base-section.js",
+      "https://www.allbirds.com/cdn/shop/files/",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/cart-drawer-section.css",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/animations.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-scroll-lock.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-scroll-jack-section.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/create-element-if-not-defined.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/swiper.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/swiper-core.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-focus-management.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/pagination.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/cart-drawer-section.perf1.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-viewport-size.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/effect-virtual-transition-end.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-post-atc-modal.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/post-atc-modal-section.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/returns-insurance.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/scrollbar.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/classes-to-selector.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/currency.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/icon-svg.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/header.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-safe-navigation.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/item-cart-properties.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/full-bleed-hero.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/category-row.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/footer.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/standard-product-carousel.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing2.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/3x-promo-tiles.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-video.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-master-product-card.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/use-modal.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-quick-add.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/geograph-regular.woff2",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/geograph-medium.woff2",
+      "https://cdn.shopify.com/static/images/flags/",
+      "https://cdn.shopify.com/storefront/standard-actions.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-carousel-wheel.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+      "https://www.allbirds.com/checkouts/internal/preloads.js",
+      "https://www.allbirds.com/cdn/shopifycloud/privacy-banner/privacy-banner.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+      "https://www.allbirds.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/remote_product_tracking-d2445be4.js",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/akkurat-mono.woff2",
+      "https://cdn.shopify.com/s/files/1/1104/4168/files/jsEncrypt.js",
+      "https://www.allbirds.com/cdn/wpm/b1206c12aw818ec74ap25f9d6b8m89f52201m.js",
+      "https://www.clarity.ms/tag/yrlg0i3snv",
+      "https://otlp-http-production.shopifysvc.com/v1/metrics",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/geograph-bold.woff2",
+      "https://www.allbirds.com/cdn/shop/t/4159/assets/self-modern_regular_web.woff2",
+      "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+      "https://www.allbirds.com/.well-known/shopify/monorail/unstable/produce_batch",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_CDxPKraB.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_UPsQUopj.en.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
+      "https://www.allbirds.com/apps/load/v1/m",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_ByoCu61X.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_B4_sSXUF.en.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DuqHBBBf.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_DutSSBUO.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.storage_n5jjEbMM.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_llwQApgX.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DINGMyE5.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CuzH5KV0.esm.js",
+      "https://shop.app/checkouts/internal/preloads.js",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/app/web-pixel-690716752@7ae63d00911d5ee26809bf1e3232d852/sandbox/modern/",
+      "https://www.allbirds.com/apps/load/v1/r",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/custom/web-pixel-101548112@2/sandbox/modern/",
+      "https://www.allbirds.com/cdn/shopifycloud/consent-tracking-api/v1.0/consent-tracking-api.js",
+      "https://shopify-extension.getredo.com/v/2.321387/main.js",
+      "https://www.allbirds.com/cdn/wpm/s1206c12aw818ec74ap25f9d6b8m89f52201m.js",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/app/web-pixel-958529616@3eea496712de2301a73921c20e2e26bf/sandbox/modern/",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/custom/web-pixel-shopify-custom-pixel@0541/sandbox/modern/",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/custom/web-pixel-17367120@20/sandbox/modern/",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://shop.app/pay/hop",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/frontendInjection.js",
+      "https://shop.app/pay/session",
+      "https://shopify-cdn.getredo.com/widgets/autocheck/",
+      "https://shopify-gtm-suite.getelevar.com/configs/f36f1dd17dff728b044638bc4ad9f1579fa7cda1/config.js",
+      "https://scripts.clarity.ms/0.8.78/clarity-extended.js",
+      "https://shopify-cdn.getredo.com/widgets/fees/",
+      "https://khmms.allbirds.com/allbirds/load",
+      "https://www.allbirds.com/services/login_with_shop/buyer/callback",
+      "https://cdn.attn.tv/attentive/dtag.js",
+      "https://khmms.allbirds.com/eat/core",
+      "https://www.allbirds.com/a/elevar/static/configs/f36f1dd17dff728b044638bc4ad9f1579fa7cda1/config.js",
+      "https://shopify-extension.getredo.com/7586-58b20d4d.js",
+      "https://shopify-extension.getredo.com/4479-494ff6ad.js",
+      "https://shopify-extension.getredo.com/8107-167d95f8.js",
+      "https://shopify-extension.getredo.com/5273-424432c3.js",
+      "https://shopify-extension.getredo.com/4339-2a3eef5f.js",
+      "https://shopify-extension.getredo.com/6745-aff84942.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://shopify-extension.getredo.com/1902-f5fa116b.js",
+      "https://shopify-extension.getredo.com/5168-23142e20.js",
+      "https://otlp-http-production.shopifysvc.com/v1/logs",
+      "https://www.allbirds.com/shopify_pay/accelerated_checkout",
+      "https://www.allbirds.com/api/collect",
+      "https://shopify-gtm-suite.getelevar.com/getelevar/3.41.0/dl-web-pixel.js",
+      "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/webmcp-698053e7.js",
+      "https://www.allbirds.com/cart.js",
+      "https://shopify-extension.getredo.com/4157-3d6c9095.js",
+      "https://shopify-extension.getredo.com/8889-b489a7d8.js",
+      "https://www.allbirds.com/cart.json",
+      "https://shopify-extension.getredo.com/2225-ee2a2cf1.js",
+      "https://shopify-extension.getredo.com/1627-d0983893.js",
+      "https://shopify-extension.getredo.com/20-8a6b32dc.js",
+      "https://shopify-extension.getredo.com/5558-0bbfee6d.js",
+      "https://shopify-extension.getredo.com/8604-0b31b13f.js",
+      "https://www.allbirds.com/a/elevar/static/getelevar/3.41.0/dl-app-embed-block.js",
+      "https://shopify-extension.getredo.com/2948-c7940f8a.js",
+      "https://shopify-extension.getredo.com/9600-0ae11500.js",
+      "https://shopify-extension.getredo.com/2825-a6e42dd8.js",
+      "https://shopify-extension.getredo.com/9952-b17df329.js",
+      "https://shopify-extension.getredo.com/289-cbbad156.js",
+      "https://shopify-extension.getredo.com/343-76b4444c.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/manifest.json",
+      "https://weareallbirds.myshopify.com/api/2026-07/graphql.json",
+      "https://www.allbirds.com/cart/update.js",
+      "https://cdn.attn.tv/growth-tag-assets/client-configs/SZj.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/index-Dtw1gOXs.js",
+      "https://shopify-extension.getredo.com/8803-cfa3d3e6.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-preload-helper-C61NhrL_.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-merchant-entrypoint-C5soBIkC.js",
+      "https://shopify-extension.getredo.com/8803-a115bc9f.css",
+      "https://jointrybe.com/attribution/v1/events/batch",
+      "https://www.allbirds.com/products/free-returns-coverage.js",
+      "https://www.allbirds.com/products/free-unlimited-return-valid-in-us.js",
+      "https://j.clarity.ms/collect",
+      "https://www.allbirds.com/products/package-protection-valid-in-us.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-DKglMAG8.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-dom-B-pyP_Gb.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-App-BVcWAv9s.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-client-C9ltheis.js",
+      "https://allbirds.attn.tv/d",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-constants-DOwUWSqc.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-use-i18n-diagnostics-CXMVhLNJ.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-diagnostics-BcHyXMfp.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-sdWr7MNx.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-config-C5hsoScO.js",
+      "https://cdn.attn.tv/allbirds/dtag.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-locale-resolution-BR7FLoQv.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-cart-service-KBBm0App.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-wix-commerce-relay-BugQggOd.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-embed-navigation-DISUq9A1.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18next-Cb5Ptlmo.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-Consumer-DwbyskiZ.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-DbzOB7ss.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18nInstance-C7bBA1jU.js",
+      "https://fonts.googleapis.com/css2",
+      "https://khmms.allbirds.com/sst-ev",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://cdn.cookielaw.org/consent/undefined/OtAutoBlock.js",
+      "https://pagead2.googlesyndication.com/ccm/collect",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/styles-CViHzXOT.css",
+      "https://allbirds.attn.tv/unrenderedCreative",
+      "https://shopify-cdn.getredo.com/widgets/l3cmm7m70dmwcb2/coverage-loaded-event",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-overlay-Cpmr4E-Z.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-regex-gPMH8iHK.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-connection-factories-D8Nt1IJP.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-content-CazkzO6M.js",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-Q0DXVQlq.js",
+      "https://www.allbirds.com/a/elevar/browser/bulk",
+      "https://www.allbirds.com/a/msba/api/config/read",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://analytics.google.com/g/collect",
+      "https://www.google.com/ccm/collect",
+      "https://www.google.com/rmkt/collect/736740096/",
+      "https://www.google.com/rmkt/collect/786649265/",
+      "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-chat-DlAV6yxD.js",
+      "https://www.google.com/rmkt/collect/935878905/",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://connect.facebook.net/signals/config/1689016458013442",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/736740096/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/786649265/",
+      "https://www.allbirds.com/a/msba/api/v1/init",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/935878905/",
+      "https://shopify-server.getredo.com/widgets/l3cmm7m70dmwcb2/customer-event",
+      "https://www.google.com/pagead/1p-user-list/736740096/",
+      "https://www.google.com/pagead/1p-user-list/786649265/",
+      "https://www.google.xx/pagead/1p-user-list/736740096/",
+      "https://www.google.xx/pagead/1p-user-list/786649265/",
+      "https://www.google.com/pagead/1p-user-list/935878905/",
+      "https://www.google.xx/pagead/1p-user-list/935878905/",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills.C0213e3O.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/app.Cpsu1RPH.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094.CbBQNwwm.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0.Cs45gGV8.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6.Cj3vyZ6B.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a.XKyaHtl9.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.kGXhoIZC.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.5EBtO8h9.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/918d9927.bDkBkKJX.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7bebfc62.5FtJXpMn.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d7e1a0c4.Cdp2_fuF.js",
+      "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_DMs5.woff2",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e537bcbb.DCwwdK9v.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/061e3c3e.CuHNflxa.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e7b7b3c8.DVorlWda.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/c365963c.CsHOdHVW.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.B-Iq4YRe.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786.D1VLV4ZK.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/55432860.CECL7aiX.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/586c71dd.aJpilMnw.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/fed1e52e.DkJxWN7k.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6b3955c7.CK7UygEI.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4d1f87e8.eDGgfjjy.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7145afb9.BrGHQ0Kc.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4a7d7708.ChpKoLFD.js",
+      "https://adsagentserverprod-ekd5fygyhpbvh9bd.b01.azurefd.net/sessiondata/setSessionData",
+      "https://adsagentserverprod-ekd5fygyhpbvh9bd.b01.azurefd.net/api/v1/telemetry",
+      "https://adsagentserverprod-ekd5fygyhpbvh9bd.b01.azurefd.net/api/v1/action",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/07aa1900.BJYq0K_G.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/915cbc28.D6mMYJUD.js",
+      "https://c.clarity.ms/c.gif",
+      "https://id-shop.govx.com/app/weareallbirds.myshopify.com/govx.js",
+      "https://utt.impactcdn.com/A2840043-f763-41d9-b989-637b09feea141.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/73d07590.B8F5yRdE.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/3a3c5f30.DDhfVWA-.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/b46ac9a7.BGPVErjo.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a6c9c81d.BgKJPnSL.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/490c41db.CgdAweRU.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/842fe2e7.UrA-rpxd.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/01bc95fe.DWry9Gi2.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/88e607f9.Cz2HfEQP.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/363db79f.D3HMqxca.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/3ecede2a.8u56jm01.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/c1ce8725.DjI1WIaY.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/1fe7ac5c.lsoj7bqK.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/b3ce6b59.BZzO-KrV.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4d6edd3b.f1kw9sBL.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/182c4855.ByQGDxNC.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/2e5cc14a.C9kvkDlw.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7cff86a6.Zaeb0W6v.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/aa026cd4.Bt2mKVIS.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/97d62018.BsxVYGV1.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/12ae8bba.DVZDUbR0.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7.q5_Ccj7E.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67.CYnqFaXw.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3.kCmlIvrJ.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e2681aa3.3N8LSCkw.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7ab05b70.q1DgB44Z.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e.D43otX_R.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81.X03nF-_o.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d8e10ddd.CVokhX5A.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/3ac99be0.372My65X.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74.B7VhoiPY.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7.pQhMDCxq.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d.DjJCEcuS.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e17971ee.DUFyRB-j.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.C-QYkGBL.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a575d099.DLo2xSc5.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a64c2725.CjdFxm_J.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/ed5f0b66.D_lmQzuy.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a250d38b.CqNdE9zB.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/f528c955.BGU4Mbu3.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/5b789191.CtZehY1S.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e7a0145e.iBYKPMx6.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/f21744ee.CKfw_bmg.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/c6d88550.DEhFLlZw.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4e558fa9.aT2ITKWZ.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/2a806362.Dr1dY1f6.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/98c8981c.DYaHf-SI.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a79e3ecd.Ba6NUKlB.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/0bee5d40.CBBwuo3Q.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e7daa8b4.CZZ5wH8i.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6d436bae.DTAJ_WoN.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/9eae74e8.S0CuTeKm.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a.CKDowFTM.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/c50e6a56.DV8F48VL.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/249a53d0.BmJcOP1Q.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/0d2135f6.DlK-c-TE.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4b5957c0.bApCJcFt.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7d18ed55.rbU6bZwB.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/86db182a.DwaIeqee.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/8896652d.BOCjEZ_X.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/3e3e2997.RUThk4Ai.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6c8a0fad.D5-Cyn2r.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d6effa8d.CYNqdgV8.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d044a39a.BHHMgTmc.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/1a76187d.BP65-G_j.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6d4811f3.BhDYEXA3.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/c7be5a6b.DUMWUGL0.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d3a4df2e.B0Ksd8BR.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/1ceca16a.Dh5pu_sX.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/91c17e55.C3tYNG4J.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/25e11426.B2ji11HD.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/5ff3d22a.McY5KkAl.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958.B4Iu505v.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/2561c8ea.xhtUspZ1.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5.BIFEOg3J.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/3eedc7e7.BnHA6gJ0.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/40cde38a.bFHF6nMl.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/13790aaa.XhGDbTAm.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/be31ec15.BVl7xnXA.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e7f252cb.DfrzV02-.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71.BQn6_RCe.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291.BZKi2Riw.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/74ccacdb.5I__Y-xW.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e.CIXtWhAt.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6.kGsC8-_G.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4be53b26.CtMpCv-f.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e.HITch_Ye.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded.cHqGHpMz.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36.LJnPdTws.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5.BSSOJ9WF.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e1b93194.CH1G3doJ.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/0f4c31f4.C_Lv3c86.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7aefefff.Dvrno6mb.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/ddcccf92.-msRh12D.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/30a07f0a.CUcc6rdP.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/496f2aa8.DiY-mqqx.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/254e9edd.Bbu8ZIyz.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d6267e8e.BjyiDigt.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d4079a22.JU8eR18L.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/45edf88e.DA6wMDOO.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/fb17406e.CghOx4-a.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/0512e2bd.D1bcRtA5.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7512c8b0.DuQvlhEz.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/37fc10b1.DCD88fIU.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/87b7ed98.D4u71oa0.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/14709e78.CrWO_aeJ.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7061a6e6.Dvw-8gSk.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/074d27c1.ClcnVBvd.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a551890f.BcLR7O7j.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4e1c6983.DHtUxFiY.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/590e633d.Bqd71iCI.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/224e397c.Bpu1qz8A.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/26e51916.BSdg0mIG.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/fe498f88.PwwlpGBQ.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7127e4db.BHdJFPnR.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7edc8754.CISl3UnZ.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/85d3bf08.zzx2kq2J.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d089c142.DApyyRLs.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/54413ead.D9JlUtdo.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a2c8ca02.DqEcQXdj.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/82f905aa.74WVM5FU.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/c77c3960.BhfbCH4K.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/12d35d17.C9eGmdTS.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/de6d4883.CvwRncSr.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/2d25eac9.CBM1-y7V.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4c3a5c30.4TeLE8y-.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/49893b31.Rwas0ab2.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4aa74762.BLiMi8Rj.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/e5cf08af.CXFmJQ17.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a7965ea0.qYvu-KU3.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/93d3a154.CFhmP5z7.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/10824713.C0ofRvMv.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/da69fe35._-rYi8bh.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/94613112.BVGTCztI.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d40a6c82.aQ5oJt2p.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/97f7c1f6.ChHS3wfd.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6bd51c82.n_wlsa6P.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/367a7e5f.z-Pus_zw.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/028d9e2d.DbUd9wHT.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/3e956001.B34vrw6z.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7c6f474a.ZtxY7SSc.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/34ff974f.DSk3Pvz3.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/f7f2bfdf.DC4Oojor.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/9d92bc1d.DRNA8F9J.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/1051d037.BTpIZz9e.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7cfe93f1.D2838l6F.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d9f2907d.DgCNr0If.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/d6e3484e.Cfxg0ohE.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/7b7cb3dd.WrTGQ0-b.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/c1f7b20a.DYJSrzkJ.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4b605bba.CdewblN8.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/fa65aabd.DwB3WXDR.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/02b7bfba.CH5k3NTn.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4b77f49a.D8oajz1Z.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/41038fc5.Dmsezp8H.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/57e3d027.CRtcLf-O.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/c3d73973.DToNLQHA.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/0bdb43b1.DkgvqCX7.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/fd01fd5e.igAdGnij.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/4431ba3a.-oe4nNEn.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a61e9f4b.mTykwVrP.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6dfa50e9.D0swGqFH.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/94ff2037.BF3AbdWz.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/0ca10b31.DFha4T1f.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/695708a9.Cv-j5qRu.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/a8750b4e.BEQXB_kI.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/38c09b51.B4XzdZ28.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/3c7ea602.Du0VvHSk.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/8b1d1f25.D_rJwPoV.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/29f732fe.C9CEdcLL.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/426167c0.CL_VudSV.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/6997b77a.BL-wuIOl.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/49758c58.Blx7af2r.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/729daf6a.C8K9BsDo.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox-2025-07.CDOOyb92.worker.js",
+      "https://extensions.shopifycdn.com/shopifycloud/checkout-web/assets/c1/polyfills-entry-modern.7wrPjz6H.worker.js",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/app.F9m-YJVV.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/deferred-boot.0vft1D56.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/OnePage.DCqHNrVf.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/f2a87b867b.IlcHHkJ5.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/3ca6d11249.An2hrnXV.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/480ed6a686.yJ74SdcD.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/ace2d70140x995b8dc6.CJ2FG07X.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/0f26590637xccd7bc85.CW2HhXMu.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/2f63bf05de.DUuFvlux.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/aa0ced8047x995b8dc6.CZwDb_Yh.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91752a5c9bxbaeb52f9.DvPZalXI.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/4838ee0ef3x9f0ef4a6.BYbUWK9U.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/605b2a80c9xbaeb52f9.CVS3RUF6.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e07f74760dxbaeb52f9.Ce0OuwHi.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/621ec27e44.yuCvUIHv.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/8a5e9ea49ax0e0212c9.CVl0ppZP.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/3470bc2acd.CuRoM9zv.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/8a5e9ea49axb5f2b641.Du9dByaI.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/08200fc96c.Cohn_B9Q.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/2d44c07d2d.CiYh36Pk.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91752a5c9b.B_vs66ws.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/543c67a2f0.DD2VvIdX.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/1aa01f437fx0a32cf35.Ct0EWU7n.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91f9d982ddxb036935a.DIc3vsmn.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/af2a763020.kivijyjU.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/65db0eadda.Ct03cWNM.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/16ee4be9a3.BAP73SDC.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/4eaae6b81f.D3x6MsXu.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/6208d59fa8xc1eab701.CYBYqrW5.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e07f74760d.CxN7WMKV.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/6559bc5a39x1573b800.vTcdVGq4.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/23ada90416x1c1df7f2.DhY4Bcdp.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/2984b3994dxe1c30c9c.DoEofZLg.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e0e38a12d1xad6a7f0d.BOHFoaB6.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8xad6a7f0d.DkahmNUW.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8x5982611f.BbxB_6wt.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8xc11ab847.AgN5rmRd.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8x9ddc2042.D-hgAUTG.css",
+      "https://www.allbirds.com/cdn/shopifycloud/checkout-web/assets/c1/assets/23ada90416xad6a7f0d.B8mg74dA.css",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-1061847120@e249017dc994c6fa585c2f74e9dbeb0c/sandbox/worker.modern.js",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-1056473168@2066bff610c5c92c0538059190a8d779/sandbox/worker.modern.js",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-1039007824@563e0053ed5256caadf8f5b3d1a9fcec/sandbox/worker.modern.js",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-1006829648@91bddec8ebff813a840c53b77216cb26/sandbox/worker.modern.js",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-982777936@7a4b146e507fcdfa9610d134a4f51725/sandbox/worker.modern.js",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-855048272@1acdf0d97f9185a2c575e8798960f614/sandbox/worker.modern.js",
+      "https://www.allbirds.com/web-pixels@1206c12aw818ec74ap25f9d6b8m89f52201/web-pixel-shopify-app-pixel@0541/sandbox/worker.modern.js"
+    ],
+    "jsGlobals": {
+      "__VUE__": null,
+      "Shopify": null,
+      "Shopify.theme": null,
+      "core": null,
+      "DD_LOGS": null,
+      "Shopify.shop": "weareallbirds.myshopify.com",
+      "ShopifyAnalytics": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "OptanonWrapper": null,
+      "clarity": null,
+      "onYouTubeIframeAPIReady": null,
+      "__attentive": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": true,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": true,
+      "[class*=\"md:\"]": true,
+      "[class*=\"lg:\"]": true,
+      ".w-full": true,
+      ".flex.items-center": true,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": true,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": true,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": true,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": true,
+      "link[href*=\"fonts.googleapis.com\"]": true,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": true,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "0 allbirds-com.mail.protection.outlook.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:allbirds_com._es.easydmarc.com include:spf.protection.outlook.com ~all"
+      },
+      {
+        "type": "NS",
+        "value": "ns5.markmonitor.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns2.markmonitor.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns3.markmonitor.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns4.markmonitor.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns1.markmonitor.com"
+      },
+      {
+        "type": "CNAME",
+        "value": "shops.myshopify.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "canonical",
+        "href": "https://www.allbirds.com/"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "//www.allbirds.com/cdn/shop/files/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.co.nz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.com.au/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.co.uk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.goldwin.co.jp/store/brand/allbirds//"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.co.kr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.com.kw/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.ae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.sa/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.ph/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.my/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.sg/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.be/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.lu/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirdsbenelux.nl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.ie/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.ch/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.ch/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.li/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.li/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.de/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.de/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.de/it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.de/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.de/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.de/cs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.at/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.at/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.at/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.at/it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.at/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.at/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.at/cs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.fr/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.fr/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.fr/it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.fr/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.fr/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.fr/cs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.it/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.it/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.it/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.it/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.it/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.it/cs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.sm/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.sm/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.sm/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.sm/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.sm/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.sm/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.sm/cs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.mt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.mt/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.mt/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.mt/it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.mt/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.mt/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.mt/cs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.pl/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.pl/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.pl/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.pl/it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.pl/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.com.pl/cs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.cz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.cz/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.cz/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.cz/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.cz/it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.cz/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirds.cz/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirdsslovakia.sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirdsslovakia.sk/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirdsslovakia.sk/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirdsslovakia.sk/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirdsslovakia.sk/it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirdsslovakia.sk/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://allbirdsslovakia.sk/cs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.ca/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.allbirds.ca/fr/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/theme.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/ScrollTrigger.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/iterable.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/analytics-data.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/wunderkind-api.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/use-amplitude-experiment.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/validator.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/vue.esm-bundler.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/use-product-section-visibility.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/use-recently-viewed.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/cookies.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/_commonjsHelpers.js"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "//www.allbirds.com/cdn/shop/t/4159/assets/ab-quick-add.css"
+      },
+      {
+        "rel": "ucp",
+        "href": "/.well-known/ucp"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://shop.app"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://www.allbirds.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css"
+      },
+      {
+        "rel": "preconnect dns-prefetch",
+        "href": "https://api.config-security.com/"
+      },
+      {
+        "rel": "preconnect dns-prefetch",
+        "href": "https://conf.config-security.com/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://shopify-extension.getredo.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://monorail-edge.shopifysvc.com"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://shopify-extension.getredo.com/8803-a115bc9f.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-client-C9ltheis.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-preload-helper-C61NhrL_.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-DKglMAG8.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-dom-B-pyP_Gb.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-App-BVcWAv9s.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-sdWr7MNx.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-config-C5hsoScO.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-constants-DOwUWSqc.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-merchant-entrypoint-C5soBIkC.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-locale-resolution-BR7FLoQv.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-use-i18n-diagnostics-CXMVhLNJ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-diagnostics-BcHyXMfp.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-cart-service-KBBm0App.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-embed-navigation-DISUq9A1.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-wix-commerce-relay-BugQggOd.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-DbzOB7ss.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18next-Cb5Ptlmo.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18nInstance-C7bBA1jU.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-overlay-Cpmr4E-Z.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-Q0DXVQlq.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-connection-factories-D8Nt1IJP.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-regex-gPMH8iHK.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-content-CazkzO6M.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-chat-DlAV6yxD.js"
+      },
+      {
+        "rel": "dns-prefetch preconnect",
+        "href": "https://cdn.shopify.com"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/polyfills.C0213e3O.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/app.Cpsu1RPH.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/630ba094.CbBQNwwm.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4509beb0.Cs45gGV8.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6.Cj3vyZ6B.js"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://fonts.googleapis.com/css2"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/f025431a.XKyaHtl9.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.kGXhoIZC.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.5EBtO8h9.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/918d9927.bDkBkKJX.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7bebfc62.5FtJXpMn.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d7e1a0c4.Cdp2_fuF.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e537bcbb.DCwwdK9v.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/061e3c3e.CuHNflxa.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e7b7b3c8.DVorlWda.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c365963c.CsHOdHVW.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.B-Iq4YRe.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786.D1VLV4ZK.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/55432860.CECL7aiX.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/586c71dd.aJpilMnw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/fed1e52e.DkJxWN7k.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6b3955c7.CK7UygEI.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4d1f87e8.eDGgfjjy.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7145afb9.BrGHQ0Kc.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4a7d7708.ChpKoLFD.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/07aa1900.BJYq0K_G.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/915cbc28.D6mMYJUD.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/73d07590.B8F5yRdE.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3a3c5f30.DDhfVWA-.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/b46ac9a7.BGPVErjo.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a6c9c81d.BgKJPnSL.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/490c41db.CgdAweRU.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/842fe2e7.UrA-rpxd.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/01bc95fe.DWry9Gi2.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/88e607f9.Cz2HfEQP.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/363db79f.D3HMqxca.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3ecede2a.8u56jm01.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/c1ce8725.DjI1WIaY.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/1fe7ac5c.lsoj7bqK.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/b3ce6b59.BZzO-KrV.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4d6edd3b.f1kw9sBL.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/182c4855.ByQGDxNC.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/2e5cc14a.C9kvkDlw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7cff86a6.Zaeb0W6v.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/aa026cd4.Bt2mKVIS.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/97d62018.BsxVYGV1.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/12ae8bba.DVZDUbR0.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7.q5_Ccj7E.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67.CYnqFaXw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3.kCmlIvrJ.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e2681aa3.3N8LSCkw.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7ab05b70.q1DgB44Z.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e.D43otX_R.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a541bc81.X03nF-_o.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/d8e10ddd.CVokhX5A.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/3ac99be0.372My65X.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74.B7VhoiPY.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7.pQhMDCxq.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d.DjJCEcuS.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/e17971ee.DUFyRB-j.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.C-QYkGBL.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a575d099.DLo2xSc5.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/a64c2725.CjdFxm_J.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/cdn/shopifycloud/checkout-web/assets/c1/ed5f0b66.D_lmQzuy.js"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "_shopify_essential",
+        "domain": "www.allbirds.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_shopify_analytics",
+        "domain": "www.allbirds.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_shopify_marketing",
+        "domain": "www.allbirds.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "localization",
+        "domain": "www.allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cart_currency",
+        "domain": "www.allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_shopify_cmp",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "CLID",
+        "domain": "www.clarity.ms",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_shop_app_essential",
+        "domain": ".shop.app",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ugc_vid_cde8fb85-b7f7-4a97-9aac-23502d3771a3",
+        "domain": "www.allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_rdt_uuid",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "__attn_eat_id",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__attentive_id",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__attentive_session_id",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_attn_",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "__attentive_cco",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__attn_shp_cid",
+        "domain": "www.allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_clck",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cart",
+        "domain": "www.allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__attentive_pv",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__attentive_ss_referrer",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_clsk",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_attn_bopd_",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__attentive_dv",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga_KB1068K0E6",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".allbirds.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".www.allbirds.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "IDE",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

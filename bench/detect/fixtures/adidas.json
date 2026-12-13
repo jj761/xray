@@ -1,0 +1,12 @@
+{
+  "id": "adidas",
+  "url": "https://www.adidas.com/",
+  "capturedAt": "2026-12-10T04:18:20.483Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "403",
+  "finalUrl": "https://www.adidas.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

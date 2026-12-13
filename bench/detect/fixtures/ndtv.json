@@ -1,0 +1,12 @@
+{
+  "id": "ndtv",
+  "url": "https://www.ndtv.com/",
+  "capturedAt": "2026-12-10T03:49:33.522Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "403",
+  "finalUrl": "https://www.ndtv.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

@@ -1,0 +1,1647 @@
+{
+  "id": "airbnb",
+  "url": "https://www.airbnb.com/",
+  "capturedAt": "2026-12-10T04:16:01.107Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.airbnb.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.airbnb.com/",
+    "headers": {
+      "accept-ch": "Sec-CH-Device-Memory, Sec-CH-DPR, ECT, Sec-CH-UA-Platform-Version, Sec-CH-Viewport-Width",
+      "alt-svc": "h3=\":443\"; ma=93600",
+      "cache-control": "no-store, max-age=0, private, must-revalidate",
+      "cachestatus": "on",
+      "content-encoding": "br",
+      "content-security-policy": "child-src blob:; connect-src 'self' https: wss://ws.airbnb.com wss://ws.airbnb.com https://netverify.com https://*.netverify.com wss: *.amap.com https://*.mapbox.com; default-src 'self' https: blob:; font-src 'self' data: https://*.muscache.com fonts.gstatic.com https://use.typekit.net https:; frame",
+      "content-type": "text/html;charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:16:03 GMT",
+      "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+      "link": "<https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-spa/entrypoints/client.91aa41dbb5.css>;rel=preload;as=style;crossorigin=anonymous;media=print,<https://a0.muscache.com/airbnb/static/airbnb-dls-web/build/fonts/cereal-variable/AirbnbCerealVF_W_Wght.8816d9e5c3b6a860636193e",
+      "server": "envoy",
+      "server-timing": "cdn-cache; desc=MISS, origin; dur=53",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "vary": "Accept",
+      "x-airbnb-client-tls-version": "tls1.3",
+      "x-airbnb-everest-device-id": "1796876163.EAMDI5MjJkNWQ2YjE2Ym.AGYqvQzU7PWxVmwgbBBoqiFMIT8yUtNpBdHDM_NwzsU",
+      "x-airbnb-internal-trace-id": "IeizRXczG8qlw6vPiV6XEg==",
+      "x-airbnb-sureride": "c1a1o.0.ad97d817.1796876163.cc55f53e%%e1f1o.E2IHEUl1BAgKPB1GHSsDHwckSUYAMkJPFQ%%t1d1o.IeizRXczG8qlw6vPiV6XEg==%%h1",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-kraken-loop-name": "core-guest-loop",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [
+      "FPAU",
+      "FPGSID",
+      "FPID",
+      "FPLC",
+      "IDE",
+      "TDCPM",
+      "TDID",
+      "__obref",
+      "__ps_did",
+      "__ps_fva",
+      "__ps_lu",
+      "__ps_r",
+      "__ps_slu",
+      "__ps_sr",
+      "_cci",
+      "_ccv",
+      "_ga",
+      "_ga_2P6Q8PGG16",
+      "_gcl_au",
+      "_pinterest_ct_ua",
+      "_scid",
+      "_uetsid",
+      "_uetvid",
+      "_user_attributes",
+      "audit",
+      "audit_p",
+      "bev",
+      "country",
+      "datadome",
+      "everest_cookie",
+      "fr",
+      "frmfctr",
+      "jitney_client_session_created_at",
+      "jitney_client_session_id",
+      "jitney_client_session_updated_at",
+      "khaos",
+      "khaos_p",
+      "previousTab",
+      "sc_at"
+    ],
+    "scriptSrcs": [
+      "https://d34r8q7sht0t9k.cloudfront.net/tag.js",
+      "https://js.adsrvr.org/conversionEvents-v1.min.js",
+      "https://www.airbnb.com/gtg/gtm-46mk/k1-RPHeiJcOxrWHta7FxZUE6n9H5Lj7crr3d8V-0B06aQzEt",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.airbnb.com/gtg/gtm-46mk/gtm.js",
+      "https://d0a7e.airbnb.com/tags.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/metroRequire.4d12c87dca.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/shims_post_modules.741ba1a76c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/airmetro/browser/asyncRequire.d395a620a2.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/coreV2.d0610eb0ce.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/cee0.49281c8b3d.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/routing/routeHandler/genericRouteHandler.9613a5741c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/a665.b085ed389c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/35ea.c30b27db49.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/eb1f.8f8c8e6ab4.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/03cd.cee34dee70.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/dd22.48faba23a5.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/da5c.cce6e0914d.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-spa/entrypoints/initializer.d2bff6385d.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/0b8e.2f429e7583.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/fa5b.cdf133bdf3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/3638.ed6e507a86.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/3533.75387dd640.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/8508.ca66f60b55.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/homepage/routes/TabbedVerticalHomepageRoute/TabbedVerticalHomepageRoute.3a1fb78e32.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/7de4.6d78388fce.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/90f5.4f9e327725.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/16a0.736eb05492.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/69ad.52a1adc764.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/e349.e91dcc83cf.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/e979.ae852915ff.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/73ae.079364aac5.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/0967.f1f8f555ba.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/e9c8.887fc836c1.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/a5e0.6869f61bbd.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/2353.a0d8f5ef75.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/f17a.208ac207a7.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/0f9d.8e79851e87.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/b571.0a9e8ef7fb.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/335c.bf72421472.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/f7f6.853c4e16bd.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/6579.1328d6d522.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/f93f.12e260dbbd.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/core-guest-spa/entrypoints/client.61cf1854e3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/homepage/routes/TabbedVerticalHomepageRoute/TabbedVerticalHomepageRoute.prepare.810e0cfa3e.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/save-to-list/containers/SaveToListModalContainer.98967997e2.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/129d.80bdcb42dc.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/user-consent/components/CookiesBannerContainer.1d910f8923.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/homepage/sections/client/HomepageCarouselSection/HomepageCarouselSection.ab4a9e21f7.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/404d.58d45275e2.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/5d87.5e02c7c1f0.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/4933.9fb8e5c89c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/f218.884414810e.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/4944.0a54992691.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/84d5.7c49b238b9.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/search-header/variants/base/SearchHeaderHomepageWide.0cf8e5cf7d.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/487c.5f634092bf.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/1718.dc7a12bd8a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/0137.232fadf772.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/46c8.09f77c6916.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/79f2.eebfb82b85.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/ded3.0ac8627451.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/626b.62fb1f7488.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/c275.8b6af1c95a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/c2e9.45b49843d1.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/594b.100014e58b.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/f221.97d1c68bc7.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/homepage/sections/client/SeoLinkGrid/SeoLinkSection.ce7f2caab4.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/media-airlava/components/AirLava.1c64de1b1f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/media-lava/core/SharedLavaPlayer.464eb7f785.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/simple-footer/variants/base/FooterWithBottomSpacing.65089da6e4.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/6bb1.082524f591.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/0490.00a215e53f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/stays-search/routes/StaysSearchRoute/StaysSearchRoute.prepare.0f8d7400bf.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/7608.d6b184c1e8.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/search-header/variants/base/SearchHeaderP2sWide.5525f86aeb.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/search-header/variants/unified/UnifiedSearchHeaderP2Wide.945751dfc3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/064d.14fe083baf.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/1119.ae09630b31.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/search-filter-bar/sections/client/SearchFilterBarWideCenterLayout/SearchFilterBarWideCenterLayout.5f56c7aa45.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/20aa.67dc86f958.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/dc9b.1ba78829cc.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/c628.e2e7254977.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/9bf2.0de7ce3c1f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/71fa.438515db0a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/search-filter-bar/sections/client/UnifiedSearchFilterBar/UnifiedSearchFilterBar.d88012469f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/2498.4c7f1e8b0f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/signup-and-login/utils/modalRenderer.bc3811a656.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/6f46.79384e9034.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/1d94.9523e0ad6a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/search-location-sections/sections/StaysMap/StaysMap.0bc71e8ce5.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/a4cf.c7f6345eec.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/5977.fec5c3ffd9.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/8477.9c944b85ee.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/e633.fc1f4c4458.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/df5d.d771bc4520.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/a011.4f5591214b.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/4a16.5dc9bd75c7.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/6f84.bf5b01f9ec.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/c40b.40fc5e59d6.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/501f.abddc071f6.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/4dc0.0335aeb890.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/543c.92f39a5bdd.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/1152.9c5641ba98.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/2c7e.ea10d63690.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/cb3a.434f05629a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/stays-search/sections/client/StaysListingsGrid/StaysListingsGrid.82846a754f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/242d.9c8ed82cdb.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/530d.e4269fefb2.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/f278.56ec59df0b.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/fd79.7e1d43f5dc.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/stays-search/sections/client/StaysPageFooter/StaysPageFooter.10a1b6e0b3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/stays-search/routes/StaysSearchRoute/StaysSearchRoute.c5c8fb742c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/5e9d.0d9696f91c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/e3a9.ede0d222a3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/1231.ffb353e665.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/e738.9b5f029f86.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/service-workers/initialize.31457cf1a1.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "locale",
+        "content": "en"
+      },
+      {
+        "key": "google",
+        "content": "notranslate"
+      },
+      {
+        "key": "csrf-param",
+        "content": "authenticity_token"
+      },
+      {
+        "key": "csrf-token",
+        "content": ""
+      },
+      {
+        "key": "mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "apple-mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "application-name",
+        "content": "Airbnb"
+      },
+      {
+        "key": "apple-mobile-web-app-title",
+        "content": "Airbnb"
+      },
+      {
+        "key": "theme-color",
+        "content": "#ffffff"
+      },
+      {
+        "key": "msapplication-navbutton-color",
+        "content": "#ffffff"
+      },
+      {
+        "key": "apple-mobile-web-app-status-bar-style",
+        "content": "black-translucent"
+      },
+      {
+        "key": "msapplication-starturl",
+        "content": "/?utm_source=homescreen"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1, viewport-fit=cover"
+      },
+      {
+        "key": "fb:app_id",
+        "content": "138566025676"
+      }
+    ],
+    "requestUrls": [
+      "https://a0.muscache.com/airbnb/static/airbnb-dls-web/build/fonts/cereal-variable/AirbnbCerealVF_W_Wght.8816d9e5c3b6a860636193e36b6ac4e4.woff2",
+      "https://www.airbnb.com/",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/metroRequire.4d12c87dca.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/a665.b085ed389c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-spa/entrypoints/client.91aa41dbb5.css",
+      "https://a0.muscache.com/im/pictures/AirbnbPlatformAssets/AirbnbPlatformAssets-search-bar-icons/original/",
+      "https://a0.muscache.com/im/pictures/airbnb-platform-assets/AirbnbPlatformAssets-search-bar-icons/original/",
+      "https://a0.muscache.com/im/pictures/AirbnbPlatformAssets/AirbnbPlatformAssets-orthographic-images/original/",
+      "https://a0.muscache.com/im/pictures/airbnb-platform-assets/AirbnbPlatformAssets-UserProfile/original/",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/eb1f.8f8c8e6ab4.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/8508.ca66f60b55.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/3533.75387dd640.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/airmetro/browser/asyncRequire.d395a620a2.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-spa/entrypoints/initializer.d2bff6385d.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/03cd.cee34dee70.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/2353.a0d8f5ef75.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/f7f6.853c4e16bd.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/0967.f1f8f555ba.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/e979.ae852915ff.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/f17a.208ac207a7.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/core-guest-spa/entrypoints/client.61cf1854e3.js",
+      "https://d0a7e.airbnb.com/tags.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/a5e0.6869f61bbd.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/routing/routeHandler/genericRouteHandler.9613a5741c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/90f5.4f9e327725.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/3638.ed6e507a86.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/e9c8.887fc836c1.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/0f9d.8e79851e87.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/35ea.c30b27db49.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/335c.bf72421472.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/coreV2.d0610eb0ce.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/shims_post_modules.741ba1a76c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/f93f.12e260dbbd.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/cee0.49281c8b3d.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/6579.1328d6d522.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/fa5b.cdf133bdf3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/b571.0a9e8ef7fb.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/73ae.079364aac5.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/dd22.48faba23a5.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/da5c.cce6e0914d.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/homepage/routes/TabbedVerticalHomepageRoute/TabbedVerticalHomepageRoute.3a1fb78e32.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/e349.e91dcc83cf.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/69ad.52a1adc764.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/7de4.6d78388fce.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/16a0.736eb05492.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/0b8e.2f429e7583.js",
+      "https://www.airbnb.com/tracking/jitney/logging/messages",
+      "https://www.airbnb.com/api/v2/get-data-layer-variables",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/homepage/routes/TabbedVerticalHomepageRoute/TabbedVerticalHomepageRoute.prepare.810e0cfa3e.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/save-to-list/containers/SaveToListModalContainer.98967997e2.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/129d.80bdcb42dc.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/user-consent/components/CookiesBannerContainer.1d910f8923.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/404d.58d45275e2.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/4944.0a54992691.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/homepage/sections/client/HomepageCarouselSection/HomepageCarouselSection.ab4a9e21f7.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/4933.9fb8e5c89c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/c2e9.45b49843d1.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/5d87.5e02c7c1f0.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/f218.884414810e.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/84d5.7c49b238b9.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/0137.232fadf772.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/1718.dc7a12bd8a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/487c.5f634092bf.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/46c8.09f77c6916.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/ded3.0ac8627451.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/search-header/variants/base/SearchHeaderHomepageWide.0cf8e5cf7d.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/594b.100014e58b.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/79f2.eebfb82b85.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/626b.62fb1f7488.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/f221.97d1c68bc7.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/c275.8b6af1c95a.js",
+      "https://www.airbnb.com/api/v3/NaviServerAnnouncementsQuery/8b2c445223b0e7dd51309008c0b10a0a0de8e3c0ea9821c37061241be54efdd8",
+      "https://www.airbnb.com/api/v3/PromotionsByPlacementsQuery/0096005e4cc36a5dfb934e96ff1413f3e7fbeeb28563647888046a6d57324eae",
+      "https://www.airbnb.com/api/v2/client_configs",
+      "https://www.airbnb.com/api/v3/Header/d5399f75e20abc82552710cbe00c23d6db3b83b32120b3719564172f075971ba",
+      "https://d0a7e.airbnb.com/js/",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/homepage/sections/client/SeoLinkGrid/SeoLinkSection.ce7f2caab4.js",
+      "https://www.airbnb.com/api/v3/GetConsentForUserQuery/e59251b2a5dc11a81fee90586292cb43cd3798711ba993bed14a26b3e8470a4a",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/media-airlava/components/AirLava.1c64de1b1f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/media-lava/core/SharedLavaPlayer.464eb7f785.js",
+      "https://a0.muscache.com/videos/search-bar-icons/lava/HouseSelected.lava",
+      "https://a0.muscache.com/videos/search-bar-icons/unified/lava/Hotel_Selected_180px_03.lava",
+      "https://a0.muscache.com/videos/search-bar-icons/unified/lava/Globe_Selected_180px_02.lava",
+      "https://a0.muscache.com/videos/search-bar-icons/lava/ConsiergeSelected.lava",
+      "https://www.airbnb.com/api/v2/user_markets",
+      "https://www.airbnb.com/api/v3/AutoSuggestionsQuery/92ee62acf25c414675c89c8cb921cd9d96f01d98f6fe8af2c0f11f78f4927417",
+      "https://a0.muscache.com/videos/search-bar-icons/lava/BalloonSelected.lava",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/simple-footer/variants/base/FooterWithBottomSpacing.65089da6e4.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/6bb1.082524f591.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/0490.00a215e53f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/stays-search/routes/StaysSearchRoute/StaysSearchRoute.prepare.0f8d7400bf.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/search-filter-bar/sections/client/SearchFilterBarWideCenterLayout/SearchFilterBarWideCenterLayout.5f56c7aa45.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/064d.14fe083baf.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/search-header/variants/base/SearchHeaderP2sWide.5525f86aeb.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/7608.d6b184c1e8.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/1119.ae09630b31.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/search-header/variants/unified/UnifiedSearchHeaderP2Wide.945751dfc3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/20aa.67dc86f958.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/dc9b.1ba78829cc.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/9bf2.0de7ce3c1f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/2498.4c7f1e8b0f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/71fa.438515db0a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/c628.e2e7254977.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/search-filter-bar/sections/client/UnifiedSearchFilterBar/UnifiedSearchFilterBar.d88012469f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/1d94.9523e0ad6a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/6f46.79384e9034.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/signup-and-login/utils/modalRenderer.bc3811a656.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/5977.fec5c3ffd9.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/df5d.d771bc4520.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/543c.92f39a5bdd.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/cb3a.434f05629a.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/530d.e4269fefb2.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/f278.56ec59df0b.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/1231.ffb353e665.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/a011.4f5591214b.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/c40b.40fc5e59d6.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/a4cf.c7f6345eec.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/e633.fc1f4c4458.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/1152.9c5641ba98.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/4a16.5dc9bd75c7.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/4dc0.0335aeb890.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/2c7e.ea10d63690.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/501f.abddc071f6.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/stays-search/sections/client/StaysPageFooter/StaysPageFooter.10a1b6e0b3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/fd79.7e1d43f5dc.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/8477.9c944b85ee.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/5e9d.0d9696f91c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/stays-search/sections/client/StaysListingsGrid/StaysListingsGrid.82846a754f.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/6f84.bf5b01f9ec.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/242d.9c8ed82cdb.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/e738.9b5f029f86.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/e3a9.ede0d222a3.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/stays-search/routes/StaysSearchRoute/StaysSearchRoute.c5c8fb742c.js",
+      "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/search-location-sections/sections/StaysMap/StaysMap.0bc71e8ce5.js",
+      "https://www.airbnb.com/api/v2/marketing_event_tracking",
+      "https://www.airbnb.com/gtg/gtm-46mk/gtm.js",
+      "https://www.airbnb.com/tracking/airdog",
+      "https://www.google.com/ccm/geo",
+      "https://js.adsrvr.org/conversionEvents-v1.min.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.google.com/ccm/collect",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://www.facebook.com/tr",
+      "https://tr.snapchat.com/p",
+      "https://ct.pinterest.com/v3/",
+      "https://d34r8q7sht0t9k.cloudfront.net/tag.js",
+      "https://insight.adsrvr.org/track/cei",
+      "https://match.adsrvr.org/track/cei",
+      "https://ipv4.pdscrb.com/",
+      "https://www.airbnb.com/gtg/gtm-46mk/k1-RPHeiJcOxrWHta7FxZUE6n9H5Lj7crr3d8V-0B06aQzEt",
+      "https://cm.g.doubleclick.net/pixel",
+      "https://pixel.rubiconproject.com/tap.php",
+      "https://ib.adnxs.com/getuid",
+      "https://match.adsrvr.org/track/cmf/rubicon",
+      "https://www.airbnb.com/sgtm/_/service_worker/6c10/sw_iframe.html",
+      "https://verifi.pdscrb.com/tag",
+      "https://match.adsrvr.org/track/cmf/google",
+      "https://www.airbnb.com/sgtm/g/collect",
+      "https://www.google.com/rmkt/collect/788919195/",
+      "https://www.google.com/measurement/conversion/",
+      "https://www.google.com/rmkt/collect/1023009977/",
+      "https://www.airbnb.com/sgtm/_/set_cookie",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/788919195/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1023009977/",
+      "https://www.googleadservices.com/pagead/conversion/1023009977/",
+      "https://www.googleadservices.com/pagead/conversion/788919195/",
+      "https://analytics.google.com/g/s/collect",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://ad.doubleclick.net/activity;src=4620401;type=conve0;cat=airbn01i;ord=1;num=60583619;gtm=45g91e6c82h1v874143154z8551874z9894587894za20kzb551874zd551874xf4;dc_pre=1;rcb=17;dma=0;npa=0;gcs=G111;gcd=13n3n3n3n5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=1351651450.1796876169;em=tv.1;tag_exp=115616985~115938465~115938468~117215458~120213116~120385422~124706729~124706737~124896444;_tu=DA;gap.sstd=1;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t23;~oref=https%3A%2F%2Fwww.airbnb.com%2F",
+      "https://ad.doubleclick.net/activity;src=4620401;type=gen;cat=airbn0;ord=1;num=960136090;gtm=45g91e6c82h1v874143154z8551874z9894587894za20kzb551874zd551874xf4;dc_pre=1;u21=visitor;rcb=17;dma=0;npa=0;gcs=G111;gcd=13n3n3n3n5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=1351651450.1796876169;em=tv.1;tag_exp=115616985~115938465~115938468~117215458~120213116~120385422~124706729~124706737~124896444;_tu=DA;gap.sstd=1;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t23;~oref=https%3A%2F%2Fwww.airbnb.com%2F",
+      "https://www.google.com/pagead/1p-user-list/788919195/",
+      "https://www.google.com/pagead/1p-user-list/1023009977/",
+      "https://www.google.xx/pagead/1p-user-list/788919195/",
+      "https://www.google.xx/pagead/1p-user-list/1023009977/",
+      "https://www.google.com/gmp/conversion/_dc_unique_id=15468947173920522652;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd6GLfMGD0wqdXPFWKDhKRug_LnZgX4vpH92YQ;_dc_time=1796876173;cid=CAQS4gEAogo4dQP3mILcLuDi0wGxvkk8HqmY5Zx16krbYGfd2keACgPeopNFxfmGFms8vA5eVtHCADJks_jfbnW6LLIkRhRJhHgpoThEIDqt9Y-tk7vN5rh92c17JaP3_EIX0K8JXN00TypMhz-K9kLGCy7iTZ4nKc2z8CaGGP10yZrmgB-f6CAG5Qvq2bGXScgUMpSLSVUfMiU7FvRxMbCSVVrBQ0jAo7ZMjskl-WRIxkJspjoe66yBoqrV0eR_y4FSVLgaLjSHMrHb2WXsnEcsBIjGiOLITI3MF_VF-l6nJemZtu7S;eps=AHas8cBAAV01w9nGVudVAj2u-KOm6D_fD8NLg4_EGrxzagRc13urrugQQGuJk4yqQVn8YNHaw6_76RV9eTu5XO0zsAScXuMbjkiOO_Gs31U---nJMA;src=4620401;type=gen;cat=airbn0;ord=1;num=960136090;gtm=45g91e6c82h1v874143154z8551874z9894587894za20kzb551874zd551874xf4;dc_pre=1;u21=visitor;rcb=17;dma=0;npa=0;gcs=G111;gcd=13n3n3n3n5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=1351651450.1796876169;em=tv.1;tag_exp=115616985~115938465~115938468~117215458~120213116~120385422~124706729~124706737~124896444;_tu=DA;gap.sstd=1;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t23;~oref=https%3A%2F%2Fwww.airbnb.com%2F",
+      "https://www.google.com/gmp/conversion/_dc_unique_id=7410940800612870762;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd6WAJtrca7hZ5nqep6u79fGQnVrQoroTQt-Dg;_dc_time=1796876173;cid=CAQS4gEAogo4dTCBnfAjjI84W5HY0koybzk7ZaX0zRV8gdczsbaVwqXgl9ECm8IkZfrlykMk49UM5fMzG-p6Unc0-kJkZ8ob8sBrNn_F8nyhq0_08cD7BDvCdn0aJ-trl-MuK2s5ng4gWvV-RBE9aKtY1kZbGXwc7m1ehCvHD3dBqLn_pVV3HUAi3UIBHfw6I8GRJbY1YTtT8_LLk6BjrpbXsrIH6fJaPWMxJKuiof0q150DAAoY4rig7E18ojCddF88AGSDSNAWPioCfayTYTpGx9OOKT1H79DQ7q-YMW3gOzhAAvWb;eps=AHas8cB2TY3up0dmq75M2Dyo9Imx4sU0-Y7ooQxcQn7NQ3L-moO8VdjLyy5EC6GIMyD3A3YmAKMFszE0Wer4W4aZtxYvTjPofpyXrf70G-VkfBw1Nw;src=4620401;type=conve0;cat=airbn01i;ord=1;num=60583619;gtm=45g91e6c82h1v874143154z8551874z9894587894za20kzb551874zd551874xf4;dc_pre=1;rcb=17;dma=0;npa=0;gcs=G111;gcd=13n3n3n3n5l1;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;auiddc=1351651450.1796876169;em=tv.1;tag_exp=115616985~115938465~115938468~117215458~120213116~120385422~124706729~124706737~124896444;_tu=DA;gap.sstd=1;gap.gtb=2;gtb=2;s3p=1;_is_sw=f15s0t23;~oref=https%3A%2F%2Fwww.airbnb.com%2F",
+      "https://www.google.com/pagead/1p-conversion/788919195/",
+      "https://www.google.com/pagead/1p-conversion/1023009977/",
+      "https://insight.adsrvr.org/track/realtimeconversion",
+      "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/service-workers/initialize.31457cf1a1.js"
+    ],
+    "jsGlobals": {
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": false,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1453.awsdns-53.org"
+      },
+      {
+        "type": "NS",
+        "value": "ns-558.awsdns-05.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns-474.awsdns-59.com"
+      },
+      {
+        "type": "NS",
+        "value": "dns4.p08.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "dns1.p08.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "dns3.p08.nsone.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1932.awsdns-49.co.uk"
+      },
+      {
+        "type": "NS",
+        "value": "dns2.p08.nsone.net"
+      },
+      {
+        "type": "CNAME",
+        "value": "airbnb-web.production.global.product.origins.airbnb.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-spa/entrypoints/client.91aa41dbb5.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/metroRequire.4d12c87dca.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/shims_post_modules.741ba1a76c.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/airmetro/browser/asyncRequire.d395a620a2.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/hyperloop-browser/coreV2.d0610eb0ce.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/cee0.49281c8b3d.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/routing/routeHandler/genericRouteHandler.9613a5741c.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/a665.b085ed389c.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/35ea.c30b27db49.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/eb1f.8f8c8e6ab4.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/03cd.cee34dee70.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/dd22.48faba23a5.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/da5c.cce6e0914d.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-spa/entrypoints/initializer.d2bff6385d.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/0b8e.2f429e7583.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/fa5b.cdf133bdf3.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/3638.ed6e507a86.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/3533.75387dd640.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/8508.ca66f60b55.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/homepage/routes/TabbedVerticalHomepageRoute/TabbedVerticalHomepageRoute.3a1fb78e32.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/7de4.6d78388fce.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/90f5.4f9e327725.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/16a0.736eb05492.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/69ad.52a1adc764.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/e349.e91dcc83cf.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/e979.ae852915ff.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/73ae.079364aac5.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/0967.f1f8f555ba.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/e9c8.887fc836c1.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/a5e0.6869f61bbd.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/2353.a0d8f5ef75.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/f17a.208ac207a7.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/0f9d.8e79851e87.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/b571.0a9e8ef7fb.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/335c.bf72421472.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/f7f6.853c4e16bd.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/6579.1328d6d522.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/common/f93f.12e260dbbd.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/airbnb/static/packages/web/en/frontend/core-guest-spa/entrypoints/client.61cf1854e3.js"
+      },
+      {
+        "rel": "alternate",
+        "href": "android-app://com.airbnb.android/airbnb/home"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://es.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://zh.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.es/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.br/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.dk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.co.uk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.ru/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.co.kr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.cz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.hu/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.at/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.pt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.gr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.tr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.nl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.se/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.tw/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.hk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.sg/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.co.id/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.my/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.au/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.jp/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.is/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.no/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.ch/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://fr.airbnb.ch/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://it.airbnb.ch/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.co.nz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.ca/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://fr.airbnb.ca/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.be/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://fr.airbnb.be/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.fi/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.ie/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://ga.airbnb.ie/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.cat/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.co.in/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://hi.airbnb.co.in/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mr.airbnb.co.in/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://kn.airbnb.co.in/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.mx/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.cl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.co.cr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.co.ve/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.bo/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.bz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.co/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.ec/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.gt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.hn/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.ni/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.pa/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.pe/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.py/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.sv/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.mt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mt.airbnb.com.mt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.gy/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.ae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.ph/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.vn/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.co.za/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://xh.airbnb.co.za/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://zu.airbnb.co.za/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.lu/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://de.airbnb.lu/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.ua/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.am/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.az/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.ba/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.ee/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.com.ro/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.lt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.lv/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.me/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.rs/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.airbnb.si/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://ar.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://bg.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://es-l.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://he.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://hr.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://ka.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mk.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://sk.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://sq.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://sw.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://th.airbnb.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://zh.airbnb.com/"
+      },
+      {
+        "rel": "search",
+        "href": "/opensearch.xml"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://a0.muscache.com/airbnb/static/icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://a0.muscache.com/airbnb/static/icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://a0.muscache.com/airbnb/static/icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://a0.muscache.com/airbnb/static/icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://a0.muscache.com/airbnb/static/icons/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://a0.muscache.com/im/pictures/AirbnbPlatformAssets/AirbnbPlatformAssets-Favicons/original/"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "https://a0.muscache.com/im/pictures/AirbnbPlatformAssets/AirbnbPlatformAssets-Favicons/original/"
+      },
+      {
+        "rel": "mask-icon",
+        "href": "https://a0.muscache.com/pictures/airbnb-platform-assets/AirbnbPlatformAssets-Favicons/original/"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.json"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/videos/search-bar-icons/unified/lava/Globe_Selected_180px_02.lava"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/videos/search-bar-icons/lava/HouseSelected.lava"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/videos/search-bar-icons/unified/lava/Hotel_Selected_180px_03.lava"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/videos/search-bar-icons/lava/BalloonSelected.lava"
+      },
+      {
+        "rel": "preload",
+        "href": "https://a0.muscache.com/videos/search-bar-icons/lava/ConsiergeSelected.lava"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "_user_attributes",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bev",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "everest_cookie",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "country",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "previousTab",
+        "domain": ".www.airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "jitney_client_session_id",
+        "domain": ".www.airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "jitney_client_session_created_at",
+        "domain": ".www.airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "jitney_client_session_updated_at",
+        "domain": ".www.airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "frmfctr",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ccv",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cci",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "fr",
+        "domain": ".facebook.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "sc_at",
+        "domain": ".snapchat.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_pinterest_ct_ua",
+        "domain": ".ct.pinterest.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_r",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_sr",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_lu",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_slu",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_did",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__ps_fva",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TDID",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "audit_p",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "khaos",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "khaos_p",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "audit",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga_2P6Q8PGG16",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "IDE",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TDCPM",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "FPID",
+        "domain": ".airbnb.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPAU",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPLC",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_scid",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetsid",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetvid",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__obref",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPGSID",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "datadome",
+        "domain": ".airbnb.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

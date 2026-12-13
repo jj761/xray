@@ -1,0 +1,1168 @@
+{
+  "id": "gitlab",
+  "url": "https://about.gitlab.com/",
+  "capturedAt": "2026-12-10T04:33:37.255Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://about.gitlab.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://about.gitlab.com/",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a679885c9d6f1c31-XXX",
+      "content-encoding": "gzip",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.cookielaw.org https://geolocation.onetrust.com https://www.googletagmanager.com https://cdn.bizible.com https://munchkin.marketo.net https://page.gitlab.com https://static.cloudflareinsights.com https://www.youtube.com h",
+      "content-security-policy-report-only": "frame-ancestors 'self' https://marrow.gitlab-marketing.workers.dev https://learn.gitlab.com https://app.contentsquare.com; report-uri /csp-report/",
+      "content-type": "text/html",
+      "date": "Thu, 10 Dec 2026 04:33:39 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000"
+    },
+    "cookies": [
+      "OptanonConsent",
+      "_BUID",
+      "_biz_flagsA",
+      "_biz_nA",
+      "_biz_pendingA",
+      "_biz_uid"
+    ],
+    "scriptSrcs": [
+      "https://cdn.bizible.com/xdc.js",
+      "https://cdn.cookielaw.org/consent/7f944245-c5cd-4eed-a90e-dd955adfdd08/OtAutoBlock.js",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/geofeed",
+      "https://about.gitlab.com/_nuxt/DTRgNqhM.js",
+      "https://cdn.cookielaw.org/scripttemplates/202606.2.0/otBannerSdk.js",
+      "https://cdn.bizible.com/scripts/bizible.js",
+      "https://munchkin.marketo.net/munchkin.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "agent:instructions",
+        "content": "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+      },
+      {
+        "key": "agent:endpoint",
+        "content": "https://about.gitlab.com/.well-known/search?q={query}"
+      },
+      {
+        "key": "agent:method",
+        "content": "GET"
+      },
+      {
+        "key": "agent:documentation",
+        "content": "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+      },
+      {
+        "key": "format-detection",
+        "content": "telephone=no"
+      },
+      {
+        "key": "robots",
+        "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      }
+    ],
+    "requestUrls": [
+      "https://about.gitlab.com/",
+      "https://about.gitlab.com/_nuxt/Banner.DaJJi7t6.css",
+      "https://about.gitlab.com/_nuxt/entry.CFVsNAX7.css",
+      "https://about.gitlab.com/fonts/gitlab-mono/GitLabMono-latin.woff2",
+      "https://about.gitlab.com/_nuxt/Dkrj7O5n.js",
+      "https://about.gitlab.com/_nuxt/DPWl6Xyu.js",
+      "https://about.gitlab.com/fonts/gitlab-sans/GitLabSans-latin.woff2",
+      "https://about.gitlab.com/_nuxt/BtUqN8O3.js",
+      "https://about.gitlab.com/_nuxt/C8Ah7MPH.js",
+      "https://about.gitlab.com/_nuxt/DTRgNqhM.js",
+      "https://about.gitlab.com/_payload.json",
+      "https://about.gitlab.com/_nuxt/BJULg2P9.js",
+      "https://about.gitlab.com/_nuxt/Cbe7Jul6.js",
+      "https://about.gitlab.com/_nuxt/Btgu7DRD.js",
+      "https://about.gitlab.com/_nuxt/DT41FKp-.js",
+      "https://about.gitlab.com/_nuxt/CLiaEZ8F.js",
+      "https://about.gitlab.com/_nuxt/BMyR6M34.js",
+      "https://about.gitlab.com/_nuxt/d3LO55hk.js",
+      "https://about.gitlab.com/_nuxt/CRA9HQhj.js",
+      "https://about.gitlab.com/_nuxt/BqFFb_eK.js",
+      "https://about.gitlab.com/_nuxt/BThBcwiK.js",
+      "https://about.gitlab.com/_nuxt/BKjQs455.js",
+      "https://about.gitlab.com/_nuxt/BNOVBr-R.js",
+      "https://about.gitlab.com/_nuxt/XGlb7PSy.js",
+      "https://about.gitlab.com/_nuxt/B0VHbU3h.js",
+      "https://about.gitlab.com/_nuxt/CBOuVVw_.js",
+      "https://about.gitlab.com/_nuxt/Q5rubXC4.js",
+      "https://about.gitlab.com/_nuxt/e3PC43bh.js",
+      "https://about.gitlab.com/_nuxt/C7i8JVcR.js",
+      "https://about.gitlab.com/_nuxt/oYkRbtqk.js",
+      "https://about.gitlab.com/_nuxt/CFqVtbCB.js",
+      "https://about.gitlab.com/_nuxt/Y0FTVmEZ.js",
+      "https://about.gitlab.com/_nuxt/DVHIZA4n.js",
+      "https://about.gitlab.com/_nuxt/CtMcij5Q.js",
+      "https://about.gitlab.com/_nuxt/BTuNEOue.js",
+      "https://about.gitlab.com/_nuxt/Df5A5Q2V.js",
+      "https://about.gitlab.com/_nuxt/CJ-hnJZl.js",
+      "https://about.gitlab.com/_nuxt/-SOgpbLp.js",
+      "https://about.gitlab.com/_nuxt/CQk8e7gi.js",
+      "https://about.gitlab.com/_nuxt/CTyqScr0.js",
+      "https://about.gitlab.com/_nuxt/DN2ux9Jd.js",
+      "https://about.gitlab.com/_nuxt/JuvO3Rwh.js",
+      "https://about.gitlab.com/_nuxt/pHjadiuc.js",
+      "https://about.gitlab.com/_nuxt/BN16sQJk.js",
+      "https://about.gitlab.com/_nuxt/DpUqFj57.js",
+      "https://about.gitlab.com/_nuxt/B5f7QnlC.js",
+      "https://about.gitlab.com/_nuxt/BSmJjjby.js",
+      "https://about.gitlab.com/_nuxt/hLbOT7yg.js",
+      "https://about.gitlab.com/_nuxt/DrJ_iRow.js",
+      "https://about.gitlab.com/_nuxt/C55hTOUs.js",
+      "https://about.gitlab.com/_nuxt/Z2jcwKL0.js",
+      "https://about.gitlab.com/_nuxt/ClBOlmgd.js",
+      "https://about.gitlab.com/_nuxt/CZt7b_MH.js",
+      "https://about.gitlab.com/_nuxt/BU4JYsRR.js",
+      "https://about.gitlab.com/_nuxt/CjKA1kSc.js",
+      "https://about.gitlab.com/_nuxt/DCwTwVJl.js",
+      "https://about.gitlab.com/_nuxt/DicQ9XUj.js",
+      "https://about.gitlab.com/_nuxt/0Lq0SAR8.js",
+      "https://about.gitlab.com/_nuxt/lYSP9-TZ.js",
+      "https://about.gitlab.com/_nuxt/BrLA7pYy.js",
+      "https://about.gitlab.com/_nuxt/DXeFFFli.js",
+      "https://about.gitlab.com/_nuxt/CnK8CSkF.js",
+      "https://about.gitlab.com/_nuxt/mFh5hoDi.js",
+      "https://about.gitlab.com/_nuxt/FxflQNcn.js",
+      "https://about.gitlab.com/_nuxt/CtCcyhDr.js",
+      "https://about.gitlab.com/_nuxt/DzUO25_9.js",
+      "https://about.gitlab.com/_nuxt/sOf96wgs.js",
+      "https://about.gitlab.com/_nuxt/CqkleIqs.js",
+      "https://about.gitlab.com/_nuxt/UWeXLNKM.js",
+      "https://about.gitlab.com/_nuxt/Dm2b0or3.js",
+      "https://about.gitlab.com/_nuxt/D1VYeJqF.js",
+      "https://about.gitlab.com/_nuxt/DaaFsGWf.js",
+      "https://about.gitlab.com/_nuxt/Bgt13_Zm.js",
+      "https://about.gitlab.com/_nuxt/CploEMk1.js",
+      "https://about.gitlab.com/_nuxt/ClpDrMO_.js",
+      "https://about.gitlab.com/_nuxt/0VJ4XGyR.js",
+      "https://about.gitlab.com/_nuxt/Xe1-lNDQ.js",
+      "https://about.gitlab.com/_nuxt/COKbDerX.js",
+      "https://about.gitlab.com/_nuxt/CffpZ6dP.js",
+      "https://about.gitlab.com/_nuxt/A0GQRDlN.js",
+      "https://about.gitlab.com/_nuxt/BNb9I26L.js",
+      "https://about.gitlab.com/_nuxt/Bv0cwrJR.js",
+      "https://about.gitlab.com/_nuxt/BzGoi1X9.js",
+      "https://about.gitlab.com/_nuxt/9zfK0zW2.js",
+      "https://about.gitlab.com/_nuxt/B7Bmdah7.js",
+      "https://about.gitlab.com/_nuxt/Bva5mMjA.js",
+      "https://about.gitlab.com/_nuxt/CYpMym5C.js",
+      "https://cdn.cookielaw.org/consent/7f944245-c5cd-4eed-a90e-dd955adfdd08/OtAutoBlock.js",
+      "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/geofeed",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://about.gitlab.com/_nuxt/Dcg4CoCb.js",
+      "https://about.gitlab.com/_nuxt/0-Osp1aO.js",
+      "https://about.gitlab.com/_nuxt/ABZ-QLyd.js",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1770244587/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/f_avif,q_80,w_400/v1755887573/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1755887558/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1767819837/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1751317461/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1790185102/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1768588998/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/f_avif,q_80,w_400/v1755887509/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1789694768/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/v1789764696/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1789741910/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1789741911/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1794340393/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1789694767/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1794348333/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_80,w_1170/v1789741636/",
+      "https://res.cloudinary.com/about-gitlab-com/image/upload/v1789741607/",
+      "https://cdn.cookielaw.org/consent/7f944245-c5cd-4eed-a90e-dd955adfdd08/7f944245-c5cd-4eed-a90e-dd955adfdd08.json",
+      "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "https://cdn.cookielaw.org/scripttemplates/202606.2.0/otBannerSdk.js",
+      "https://about.gitlab.com/_nuxt/_...DvB2Xm2x.css",
+      "https://about.gitlab.com/_nuxt/NTu8hivN.js",
+      "https://about.gitlab.com/_nuxt/D_9Zxpqu.js",
+      "https://cdn.cookielaw.org/consent/7f944245-c5cd-4eed-a90e-dd955adfdd08/019bbab7-287d-7213-a65c-69c127f650d9/en.json",
+      "https://about.gitlab.com/_nuxt/BFLypIzx.js",
+      "https://about.gitlab.com/_nuxt/l-dH39h-.js",
+      "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otFlat.json",
+      "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/v2/otPcTab.json",
+      "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+      "https://about.gitlab.com/_nuxt/DKWO5MNH.js",
+      "https://cdn.cookielaw.org/logos/static/",
+      "https://cdn.cookielaw.org/logos/aa14a5c8-79e3-442a-8177-464ad850b19d/e46c1d0d-1f66-481f-bc06-5427671431da/253e6fee-c4c0-4b60-bc35-79cdae5dda32/",
+      "https://about.gitlab.com/_i18n/78ebf0a2/en-us/messages.json",
+      "https://cdn.bizible.com/scripts/bizible.js",
+      "https://about.gitlab.com/_nuxt/Breadcrumbs.CH_g-yuG.css",
+      "https://about.gitlab.com/_nuxt/ErrorBoundary.D_OD5Y5G.css",
+      "https://about.gitlab.com/_nuxt/Common.Dj6FUhS4.css",
+      "https://cdn.bizible.com/ipv",
+      "https://munchkin.marketo.net/munchkin.js",
+      "https://about.gitlab.com/_nuxt/SearchContent.CFrZso4s.css",
+      "https://about.gitlab.com/_nuxt/Search.dvJpet5r.css",
+      "https://about.gitlab.com/_nuxt/NavigationDesktopDropdownCards.CuEsQhub.css",
+      "https://about.gitlab.com/_nuxt/default.DYs287qM.css",
+      "https://about.gitlab.com/_nuxt/SearchSuggestions.DpM_HlGZ.css",
+      "https://about.gitlab.com/_nuxt/Navigation.eMnBagnA.css",
+      "https://about.gitlab.com/_nuxt/Footer.BTRFCwdj.css",
+      "https://about.gitlab.com/_nuxt/NavigationMobilePanel.B4gpmUkB.css",
+      "https://about.gitlab.com/_nuxt/NavigationFeatureSection.D_bjcEYc.css",
+      "https://about.gitlab.com/_nuxt/NavigationDesktopDropdownLists.CsMyHgT5.css",
+      "https://about.gitlab.com/_nuxt/Modal.D1N_cKX6.css",
+      "https://about.gitlab.com/_nuxt/SocialMediaLinks.YRzMxLIn.css",
+      "https://cdn.bizibly.com/u",
+      "https://about.gitlab.com/_nuxt/ProseA.DSCNzDrJ.css",
+      "https://about.gitlab.com/_nuxt/ProsePre.DndBIpBv.css",
+      "https://about.gitlab.com/_nuxt/Container.BcEBTKcf.css",
+      "https://about.gitlab.com/_nuxt/ProseCode.CUZfcZkg.css",
+      "https://about.gitlab.com/_nuxt/ExpandingCards.CHkk8wU4.css",
+      "https://about.gitlab.com/_nuxt/DitherField.DcfajVPJ.css",
+      "https://about.gitlab.com/_nuxt/ProseImg.DK-1X768.css",
+      "https://about.gitlab.com/_nuxt/ResourceCards.Dt0sKYfA.css",
+      "https://about.gitlab.com/_nuxt/Video.TS0WYEUI.css",
+      "https://about.gitlab.com/_nuxt/FeatureCards.rG4YZhhv.css",
+      "https://about.gitlab.com/_nuxt/MermaidRenderer.CaUo9o2o.css",
+      "https://about.gitlab.com/_nuxt/AsyncIcon.L8IEmEmw.css",
+      "https://about.gitlab.com/_nuxt/Hero.BfDE6R0B.css",
+      "https://about.gitlab.com/_nuxt/CustomerLogosMarquee.CpRfSqF3.css",
+      "https://about.gitlab.com/_nuxt/Eyebrow.-7Xwx0jB.css",
+      "https://about.gitlab.com/_nuxt/QuoteCarousel.C-lqZQu0.css",
+      "https://about.gitlab.com/_nuxt/WireframeSphere.Cd9YkcDm.css",
+      "https://about.gitlab.com/_nuxt/FinalCta.aKuuDbwS.css",
+      "https://about.gitlab.com/_nuxt/VideoModal.C7izjxb_.css",
+      "https://about.gitlab.com/_nuxt/NumberedCards.W8WNyP9v.css",
+      "https://about.gitlab.com/_nuxt/CV2QsCIb.js",
+      "https://cdn.bizible.com/xdc.js",
+      "https://about.gitlab.com/_nuxt/bNaE6FFb.js",
+      "https://www.googletagmanager.com/gtm.js"
+    ],
+    "jsGlobals": {
+      "useNuxtApp": null,
+      "__VUE__": null,
+      "__SENTRY__": null,
+      "ga": null,
+      "gtag": null,
+      "dataLayer": null,
+      "uetq": null,
+      "OneTrust": null,
+      "OptanonWrapper": null,
+      "Optanon": null,
+      "clarity": null,
+      "Munchkin": null,
+      "LC_API": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": true,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": true,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": true,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": true,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": true,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email ~all"
+      },
+      {
+        "type": "NS",
+        "value": "jermaine.ns.cloudflare.com"
+      },
+      {
+        "type": "NS",
+        "value": "diva.ns.cloudflare.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preconnect",
+        "href": "https://cdn.cookielaw.org"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://geolocation.onetrust.com"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_nuxt/entry.CFVsNAX7.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_nuxt/Banner.DaJJi7t6.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/fonts/gitlab-sans/GitLabSans-latin.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/fonts/gitlab-mono/GitLabMono-latin.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_payload.json"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DTRgNqhM.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/C8Ah7MPH.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DPWl6Xyu.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Dkrj7O5n.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BtUqN8O3.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CLiaEZ8F.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/B0VHbU3h.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Cbe7Jul6.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BMyR6M34.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BqFFb_eK.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BJULg2P9.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BKjQs455.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/XGlb7PSy.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CBOuVVw_.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/e3PC43bh.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DT41FKp-.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/oYkRbtqk.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BNOVBr-R.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Btgu7DRD.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CRA9HQhj.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/d3LO55hk.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CFqVtbCB.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Q5rubXC4.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BThBcwiK.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/C7i8JVcR.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DVHIZA4n.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Y0FTVmEZ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CJ-hnJZl.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CtMcij5Q.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BTuNEOue.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Df5A5Q2V.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/-SOgpbLp.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CQk8e7gi.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/JuvO3Rwh.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DN2ux9Jd.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/pHjadiuc.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BN16sQJk.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CTyqScr0.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BU4JYsRR.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DpUqFj57.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/C55hTOUs.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/B5f7QnlC.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CZt7b_MH.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DrJ_iRow.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BSmJjjby.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DCwTwVJl.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/hLbOT7yg.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CjKA1kSc.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Z2jcwKL0.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/ClBOlmgd.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DicQ9XUj.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BrLA7pYy.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DXeFFFli.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CnK8CSkF.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/lYSP9-TZ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/0Lq0SAR8.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/mFh5hoDi.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/FxflQNcn.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CploEMk1.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CtCcyhDr.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Xe1-lNDQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/0VJ4XGyR.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/sOf96wgs.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/A0GQRDlN.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/ABZ-QLyd.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CqkleIqs.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/0-Osp1aO.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Bv0cwrJR.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DzUO25_9.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Dm2b0or3.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/COKbDerX.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/D1VYeJqF.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/UWeXLNKM.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/DaaFsGWf.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Bgt13_Zm.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/B7Bmdah7.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BNb9I26L.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/ClpDrMO_.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CYpMym5C.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/BzGoi1X9.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Dcg4CoCb.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/CffpZ6dP.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/9zfK0zW2.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/_nuxt/Bva5mMjA.js"
+      },
+      {
+        "rel": "icon",
+        "href": "/images/ico/"
+      },
+      {
+        "rel": "icon",
+        "href": "/images/ico/"
+      },
+      {
+        "rel": "icon",
+        "href": "/images/ico/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "/images/ico/"
+      },
+      {
+        "rel": "alternate",
+        "href": "/releases.xml"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/de-de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/de-de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/es/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/fr-fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/fr-fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/it-it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/ja-jp/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://about.gitlab.com/pt-br/"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://about.gitlab.com/"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://about.gitlab.com/_nuxt/D_9Zxpqu.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://about.gitlab.com/_nuxt/NTu8hivN.js"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/_...DvB2Xm2x.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://about.gitlab.com/_nuxt/l-dH39h-.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://about.gitlab.com/_nuxt/BFLypIzx.js"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Breadcrumbs.CH_g-yuG.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/ErrorBoundary.D_OD5Y5G.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Common.Dj6FUhS4.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/SearchSuggestions.DpM_HlGZ.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/SearchContent.CFrZso4s.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Search.dvJpet5r.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/NavigationDesktopDropdownCards.CuEsQhub.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/NavigationDesktopDropdownLists.CsMyHgT5.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/NavigationFeatureSection.D_bjcEYc.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/NavigationMobilePanel.B4gpmUkB.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Navigation.eMnBagnA.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/SocialMediaLinks.YRzMxLIn.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Footer.BTRFCwdj.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Modal.D1N_cKX6.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/default.DYs287qM.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/DitherField.DcfajVPJ.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/ProseA.DSCNzDrJ.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/ProseCode.CUZfcZkg.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/ProseImg.DK-1X768.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/MermaidRenderer.CaUo9o2o.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/ProsePre.DndBIpBv.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/AsyncIcon.L8IEmEmw.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/CustomerLogosMarquee.CpRfSqF3.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Video.TS0WYEUI.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/VideoModal.C7izjxb_.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Hero.BfDE6R0B.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Container.BcEBTKcf.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/FeatureCards.rG4YZhhv.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/WireframeSphere.Cd9YkcDm.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/NumberedCards.W8WNyP9v.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/ExpandingCards.CHkk8wU4.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/QuoteCarousel.C-lqZQu0.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/Eyebrow.-7Xwx0jB.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/ResourceCards.Dt0sKYfA.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://about.gitlab.com/_nuxt/FinalCta.aKuuDbwS.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://about.gitlab.com/_nuxt/CV2QsCIb.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://www.googletagmanager.com/gtm.js"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "OptanonConsent",
+        "domain": ".gitlab.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_biz_uid",
+        "domain": ".gitlab.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_biz_nA",
+        "domain": ".gitlab.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_BUID",
+        "domain": ".bizible.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_biz_pendingA",
+        "domain": ".gitlab.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_biz_flagsA",
+        "domain": ".gitlab.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

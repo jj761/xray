@@ -1,0 +1,12 @@
+{
+  "id": "ajio",
+  "url": "https://www.ajio.com/",
+  "capturedAt": "2026-12-10T03:44:42.369Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "403",
+  "finalUrl": "https://www.ajio.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

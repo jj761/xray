@@ -1,0 +1,687 @@
+{
+  "id": "figma",
+  "url": "https://www.figma.com/",
+  "capturedAt": "2026-12-10T04:11:06.934Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.figma.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.figma.com/",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public,max-age=30,stale-if-error=172800",
+      "cache-status": "\"Netlify Edge\"; hit; ttl=31525392",
+      "content-encoding": "br",
+      "content-security-policy": "default-src 'self' https://accounts.google.com/gsi/ ; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://platform.twitter.com/js/ https://platform.twitter.com/widgets.js https://player.vimeo.com/api/player.js https://www.youtube.com/iframe_api https://www.youtube.com/s/player/ https://accounts.",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:11:11 GMT",
+      "etag": "W/\"ze0hh5eqdu19of6\"",
+      "netlify-vary": "query=__nextDataReq|_rsc, header=x-nextjs-data|x-next-debug-logging|next-router-prefetch|next-router-segment-prefetch|next-router-state-tree|next-url|rsc|accept-encoding, cookie=__prerender_bypass|__next_preview_data",
+      "server-timing": "cdn-upstream-layer;desc=\"REC\",cdn-upstream-dns;dur=0,cdn-upstream-connect;dur=0,cdn-upstream-fbl;dur=736,cdn-cache-miss,cdn-rid;desc=\"-tZntcnuO9wLePk6pPnJeJ-sqhopw1d0dY0u9yk0hGBDl092_wK-qQ==\",cdn-downstream-fbl;dur=773",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "vary": "rsc,Accept-Encoding",
+      "via": "1.1 4acc26a12370da24f8ed7400a33a9d20.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "-tZntcnuO9wLePk6pPnJeJ-sqhopw1d0dY0u9yk0hGBDl092_wK-qQ==",
+      "x-amz-cf-pop": "XXX",
+      "x-cache": "Miss from cloudfront",
+      "x-cf-cache-control": "public,max-age=30,stale-if-error=172800",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "x-nf-request-id": "01M9F2BS2TV8NKY20R0ZH0V71R"
+    },
+    "cookies": [
+      "ajs_anonymous_id"
+    ],
+    "scriptSrcs": [
+      "https://www.figma.com/_netlify/_next/static/chunks/4bd1b696-fb67203d6bed212d.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/3914-5eb24a767bd10b01.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/main-app-54f7ff9a30a0c2d5.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/bf76e631-047ac0aae52ca139.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/9104-5a18d21ea507af9e.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/1293-abfacf89ff71be57.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/829-dbbbfe9d89a509ef.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/5640-16f37ed96d007393.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/7217-1c63c38ee6c66b06.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/6416-5438a2f1b22175e5.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/7089-b5517cc4d45579bd.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/8146-b69daef121606429.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/2-f2a9bac3eefabab8.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/3990-a40d0cf63b35fdda.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/webpack-c5f89dc079ea7b11.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "next-size-adjust",
+        "content": ""
+      },
+      {
+        "key": "theme-color",
+        "content": "#ffffff"
+      }
+    ],
+    "requestUrls": [
+      "https://www.figma.com/_netlify/_next/static/css/617e0bc399c83bea.css",
+      "https://www.figma.com/api/user",
+      "https://www.figma.com/_netlify/_next/static/media/7c42ed55a7834032-s.p.woff2",
+      "https://cdn.sanity.io/images/599r6htc/regionalized/",
+      "https://www.figma.com/_netlify/_next/static/chunks/webpack-c5f89dc079ea7b11.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/main-app-54f7ff9a30a0c2d5.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/9104-5a18d21ea507af9e.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/4bd1b696-fb67203d6bed212d.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/6416-5438a2f1b22175e5.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/829-dbbbfe9d89a509ef.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/5640-16f37ed96d007393.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/7217-1c63c38ee6c66b06.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/bf76e631-047ac0aae52ca139.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/7089-b5517cc4d45579bd.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/8146-b69daef121606429.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/1293-abfacf89ff71be57.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/2-f2a9bac3eefabab8.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/3990-a40d0cf63b35fdda.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/3914-5eb24a767bd10b01.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/145-4c95031069cebcf2.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/4070-0d3152ebc293d9d1.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/377-5db9f94ab2f2d8d8.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/5277-bd08dd173f2aad79.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/3385-3f951d6f0feb324d.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/app/%5Blang%5D/(bespoke)/page-d8c2b581280ddfa3.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/1320-768923cdbd1c4014.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/app/%5Blang%5D/error-72c30da982598da4.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/app/%5Blang%5D/%5B...slug%5D/page-8ff76d64e5d7e25b.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/6169-e0cb2af57a963cc9.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/app/%5Blang%5D/not-found-3c7834b261a56f8a.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/4094-33ecf11202c64ff7.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/6986-096f061ed4aeb73f.js",
+      "https://www.figma.com/",
+      "https://www.figma.com/_netlify/_next/static/media/rive.ac4ff0e0.wasm",
+      "https://www.figma.com/_netlify/_next/static/chunks/8094.d1e992aa797097b2.js",
+      "https://www.figma.com/_netlify/_next/static/chunks/250.bcf2a6d27b5331e0.js",
+      "https://www.figma.com/api/geoip",
+      "https://www.figma.com/api/figment-proxy/page",
+      "https://featureassets.org/v1/initialize",
+      "https://prodregistryv2.org/v1/rgstr",
+      "https://www.figma.com/pricing/",
+      "https://www.figma.com/login",
+      "https://www.figma.com/contact/",
+      "https://www.figma.com/signup",
+      "https://player.vimeo.com/video/1106141794",
+      "https://player.vimeo.com/video/1106141156",
+      "https://player.vimeo.com/video/1103822384",
+      "https://player.vimeo.com/video/1103822749",
+      "https://player.vimeo.com/video/1103822703",
+      "https://player.vimeo.com/video/1103822125",
+      "https://player.vimeo.com/video/1103822624",
+      "https://player.vimeo.com/video/1103862294"
+    ],
+    "jsGlobals": {
+      "next": null,
+      "next.version": "15.5.24",
+      "__next_f": null,
+      "__SENTRY__": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": true,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": true,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": true,
+      "[class*=\"css-\"]": true,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": true,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx3.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx2.googlemail.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-326.awsdns-40.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-912.awsdns-50.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1239.awsdns-26.org"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1657.awsdns-15.co.uk"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preconnect",
+        "href": "https://player.vimeo.com"
+      },
+      {
+        "rel": "preload",
+        "href": "/_netlify/_next/static/media/7c42ed55a7834032-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_netlify/_next/static/css/617e0bc399c83bea.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/_netlify/_next/static/chunks/webpack-c5f89dc079ea7b11.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.sanity.io/images/599r6htc/regionalized/"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.json"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.figma.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/de-de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-es/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/fr-fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/hi-in/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/id-id/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/it-it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/ja-jp/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/ko-kr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/nl-nl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/pl-pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/pt-br/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/sv-se/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/th-th/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/tr-tr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/vi-vn/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/es-la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.figma.com/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static.figma.com/app/icon/2/"
+      },
+      {
+        "rel": "preload",
+        "href": "/api/user"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://cdn.sanity.io"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://static.figma.com"
+      },
+      {
+        "rel": "preload",
+        "href": "/_netlify/_next/static/media/rive.ac4ff0e0.wasm"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "ajs_anonymous_id",
+        "domain": ".figma.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

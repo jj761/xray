@@ -1,0 +1,673 @@
+{
+  "id": "basecamp",
+  "url": "https://basecamp.com/",
+  "capturedAt": "2026-12-10T04:23:18.011Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://basecamp.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://basecamp.com/",
+    "headers": {
+      "cf-cache-status": "BYPASS",
+      "cf-ray": "a679793e1dcf1c29-XXX",
+      "content-encoding": "gzip",
+      "content-type": "text/html",
+      "date": "Thu, 10 Dec 2026 04:23:20 GMT",
+      "etag": "W/\"6b0f507e-c6f4\"",
+      "last-modified": "Tue, 01 Dec 2026 22:55:58 GMT",
+      "server": "cloudflare",
+      "vary": "Accept-Encoding",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "cookies": [
+      "ph_phc_dlvhYQoPYmuzAKPNbO4fuj79Mhk1WXUFfQhNZNPzqRi_posthog",
+      "session_details"
+    ],
+    "scriptSrcs": [
+      "https://ph.basecamp.com/static/array.js",
+      "https://basecamp.com/assets/js/packages/cookie.js",
+      "https://basecamp.com/assets/js/application.js",
+      "https://basecamp.com/assets/js/script.js",
+      "https://basecamp.com/js/script.outbound-links.tagged-events.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "initial-scale=1, width=device-width"
+      },
+      {
+        "key": "robots",
+        "content": "index, follow"
+      },
+      {
+        "key": "msvalidate.01",
+        "content": "A5371071ED21978C32097632D5DA73B8"
+      }
+    ],
+    "requestUrls": [
+      "https://basecamp.com/",
+      "https://basecamp.com/assets/css/tracking.css",
+      "https://basecamp.com/assets/css/books.css",
+      "https://basecamp.com/assets/css/activity-map.css",
+      "https://basecamp.com/assets/css/footer.css",
+      "https://basecamp.com/assets/css/buttons.css",
+      "https://basecamp.com/assets/css/data-classes.css",
+      "https://basecamp.com/assets/css/cursor.css",
+      "https://basecamp.com/assets/css/fonts.css",
+      "https://basecamp.com/assets/css/hero.css",
+      "https://basecamp.com/assets/css/site.css",
+      "https://basecamp.com/assets/css/bootstrapped.css",
+      "https://basecamp.com/assets/css/headline.css",
+      "https://basecamp.com/assets/css/button.css",
+      "https://basecamp.com/assets/css/band.css",
+      "https://basecamp.com/assets/css/theme.css",
+      "https://basecamp.com/assets/css/reset.css",
+      "https://basecamp.com/assets/css/nav.css",
+      "https://basecamp.com/assets/css/data-display.css",
+      "https://basecamp.com/assets/css/modal.css",
+      "https://basecamp.com/assets/css/elements.css",
+      "https://basecamp.com/assets/css/root.css",
+      "https://basecamp.com/assets/css/signup.css",
+      "https://basecamp.com/assets/css/bubbles.css",
+      "https://basecamp.com/assets/css/main.css",
+      "https://basecamp.com/assets/css/cards.css",
+      "https://basecamp.com/assets/css/space.css",
+      "https://basecamp.com/assets/css/card.css",
+      "https://basecamp.com/assets/css/assistant.css",
+      "https://basecamp.com/assets/css/logo.css",
+      "https://basecamp.com/assets/css/field.css",
+      "https://basecamp.com/assets/css/letter.css",
+      "https://basecamp.com/assets/css/faqs.css",
+      "https://basecamp.com/assets/css/testimonials.css",
+      "https://basecamp.com/assets/css/table.css",
+      "https://basecamp.com/assets/css/hero-grid.css",
+      "https://basecamp.com/assets/css/visual.css",
+      "https://basecamp.com/assets/css/codeblock.css",
+      "https://basecamp.com/assets/css/help.css",
+      "https://basecamp.com/assets/css/integrations.css",
+      "https://basecamp.com/assets/css/paths.css",
+      "https://basecamp.com/assets/css/live.css",
+      "https://basecamp.com/assets/css/path.css",
+      "https://basecamp.com/assets/images/hero/",
+      "https://basecamp.com/assets/css/visual-cards.css",
+      "https://basecamp.com/assets/css/intro.css",
+      "https://basecamp.com/assets/css/list.css",
+      "https://basecamp.com/assets/js/script.js",
+      "https://basecamp.com/assets/css/menu.css",
+      "https://basecamp.com/assets/css/scroll-snap.css",
+      "https://basecamp.com/assets/css/text.css",
+      "https://basecamp.com/assets/css/stamp.css",
+      "https://basecamp.com/assets/css/watch.css",
+      "https://basecamp.com/assets/css/signature.css",
+      "https://basecamp.com/assets/css/paths-nav.css",
+      "https://basecamp.com/assets/css/reviews.css",
+      "https://basecamp.com/assets/css/packages.css",
+      "https://basecamp.com/assets/js/application.js",
+      "https://basecamp.com/assets/js/packages/cookie.js",
+      "https://basecamp.com/videos/5/",
+      "https://basecamp.com/assets/css/pricing.css",
+      "https://basecamp.com/assets/css/visual-card.css",
+      "https://basecamp.com/videos/breakfast/",
+      "https://basecamp.com/videos/meet/",
+      "https://basecamp.com/assets/images/general/",
+      "https://basecamp.com/js/script.outbound-links.tagged-events.js",
+      "https://basecamp.com/assets/js/controllers/player_controller.js",
+      "https://basecamp.com/assets/js/controllers/active_count_controller.js",
+      "https://basecamp.com/assets/js/controllers/activity_map_controller.js",
+      "https://basecamp.com/assets/js/modules/body.js",
+      "https://basecamp.com/assets/js/controllers/engaged_session_controller.js",
+      "https://basecamp.com/assets/js/controllers/signup_controller.js",
+      "https://basecamp.com/assets/js/controllers/tracking_controller.js",
+      "https://basecamp.com/assets/fonts/Graphik-Semibold-Cy-Gr-Web.woff2",
+      "https://basecamp.com/assets/fonts/Graphik-Medium-Cy-Gr-Web.woff2",
+      "https://basecamp.com/assets/fonts/Graphik-Regular-Cy-Gr-Web.woff2",
+      "https://basecamp.com/assets/fonts/MonaspaceRadon-Medium.woff2",
+      "https://basecamp.com/assets/js/modules/button.js",
+      "https://basecamp.com/assets/fonts/Graphik-RegularItalic-Cy-Gr-Web.woff2",
+      "https://basecamp.com/assets/js/modules/modal.js",
+      "https://basecamp.com/assets/js/modules/pricing.js",
+      "https://basecamp.com/assets/js/modules/signup.js",
+      "https://basecamp.com/assets/js/packages/stimulus.js",
+      "https://basecamp.com/assets/js/modules/cancel.js",
+      "https://basecamp.com/assets/js/modules/codeblock.js",
+      "https://basecamp.com/assets/js/modules/newsletter.js",
+      "https://basecamp.com/assets/js/modules/classes.js",
+      "https://basecamp.com/assets/js/modules/paths.js",
+      "https://basecamp.com/assets/js/modules/theme.js",
+      "https://basecamp.com/assets/js/modules/details.js",
+      "https://basecamp.com/assets/js/modules/menu.js",
+      "https://basecamp.com/assets/js/modules/projects.js",
+      "https://basecamp.com/assets/fonts/Graphik-Black-Cy-Gr-Web.woff2",
+      "https://basecamp.com/assets/js/modules/dataDisplay.js",
+      "https://basecamp.com/assets/js/modules/scrollSnap.js",
+      "https://basecamp.com/assets/js/modules/live_count_poll.js",
+      "https://basecamp.com/assets/js/modules/activity_map_simulation.js",
+      "https://basecamp.com/assets/fonts/Graphik-MediumItalic-Cy-Gr-Web.woff2",
+      "https://basecamp.com/assets/js/packages/number-flow.js",
+      "https://basecamp.com/assets/js/modules/announce.js",
+      "https://ph.basecamp.com/static/array.js",
+      "https://basecamp.com/assets/js/modules/world_land.js",
+      "https://ph.basecamp.com/array/phc_dlvhYQoPYmuzAKPNbO4fuj79Mhk1WXUFfQhNZNPzqRi/config",
+      "https://basecamp.com/live_usage_total.json",
+      "https://basecamp.com/classes.json",
+      "https://ph.basecamp.com/flags/"
+    ],
+    "jsGlobals": {
+      "posthog": null,
+      "plausible": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": true,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": false,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": true,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 mx2.basecamp.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 mx1.basecamp.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.basecamp.com include:servers.mcsv.net -all"
+      },
+      {
+        "type": "NS",
+        "value": "tina.ns.cloudflare.com"
+      },
+      {
+        "type": "NS",
+        "value": "seamus.ns.cloudflare.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "canonical",
+        "href": "https://basecamp.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "/updates/feed.xml"
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/general/"
+      },
+      {
+        "rel": "icon",
+        "href": "/"
+      },
+      {
+        "rel": "mask-icon",
+        "href": "/assets/images/general/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "/assets/images/general/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/reset.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/root.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/fonts.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/space.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/elements.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/footer.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/main.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/modal.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/nav.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/signup.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/site.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/theme.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/tracking.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/activity-map.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/assistant.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/band.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/books.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/bootstrapped.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/bubbles.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/button.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/buttons.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/card.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/cards.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/codeblock.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/cursor.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/data-classes.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/data-display.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/faqs.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/field.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/headline.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/hero.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/help.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/integrations.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/intro.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/letter.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/list.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/live.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/logo.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/menu.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/path.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/paths.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/paths-nav.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/pricing.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/packages.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/reviews.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/scroll-snap.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/signature.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/stamp.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/table.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/testimonials.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/text.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/visual.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/visual-card.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/visual-cards.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/watch.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/hero-grid.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "ph_phc_dlvhYQoPYmuzAKPNbO4fuj79Mhk1WXUFfQhNZNPzqRi_posthog",
+        "domain": "basecamp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "session_details",
+        "domain": "basecamp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

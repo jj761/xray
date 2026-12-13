@@ -1,0 +1,13 @@
+{
+  "id": "mamaearth",
+  "url": "https://mamaearth.in/",
+  "capturedAt": "2026-12-10T04:27:06.998Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "finalUrl": null,
+  "documentStatus": null,
+  "snapshot": null,
+  "extra": null,
+  "status": "failed",
+  "detail": "timeout"
+}

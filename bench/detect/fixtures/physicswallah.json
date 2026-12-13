@@ -1,0 +1,1079 @@
+{
+  "id": "physicswallah",
+  "url": "https://www.pw.live/",
+  "capturedAt": "2026-12-10T03:56:45.052Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.pw.live/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.pw.live/",
+    "headers": {
+      "age": "108",
+      "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "content-encoding": "gzip",
+      "content-security-policy": "img-src 'self' data: *.xylem.live *.google.co.in *.google.com static.pw.live *.googletagmanager.com *.ytimg.com blob: *.amazonaws.com *.cloudfront.net *.facebook.com *.moengage.com *.youtube.com *.googleusercontent.com *.physicswallah.live *.pw.live *.gravatar.com *.snapchat.com *.curiousjr.com *.zo",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 03:54:59 GMT",
+      "link": "</gcms-fe/_next/static/media/26af76d8cd74f478-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </gcms-fe/_next/static/media/75b78d9b6a0654e0-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </gcms-fe/_next/static/media/e54f8dcd35da1685-s.p.woff2>; rel=prel",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "nginx",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "RSC,Next-Router-State-Tree,Next-Router-Prefetch,Accept-Encoding",
+      "via": "1.1 2f83dfeb1a1636b50c323351c6fa829a.cloudfront.net (CloudFront), 1.1 e581d9391f576de73ab36d1e420dd430.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "dw5Wae2Ezrvx2rKR49W8LDjiaZ-V25MuE8y7tnxdDy2R-Q0VtVbAzA==",
+      "x-amz-cf-pop": "XXX",
+      "x-cache": "Hit from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-pathname": "/",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [
+      "ANONCHK",
+      "CLID",
+      "DEVICE_ID",
+      "IDE",
+      "MR",
+      "MUID",
+      "SM",
+      "SRM_B",
+      "TOKEN_CONTEXT",
+      "_clck",
+      "_clsk",
+      "_fbp",
+      "_ga",
+      "_ga_9RN512817V",
+      "_gcl_au",
+      "_uetsid",
+      "_uetvid",
+      "fr",
+      "gcms-client-side-unleash-id",
+      "hp_ab_enabled",
+      "hp_ab_variant",
+      "hp_ab_ver",
+      "pseudo_userid",
+      "x-current-application-id",
+      "x-current-category-id",
+      "x-current-group-id",
+      "x-current-page-category",
+      "x-current-page-cohorts",
+      "x-current-page-destination",
+      "x-current-page-id"
+    ],
+    "scriptSrcs": [
+      "https://bat.bing.com/p/conversions/s/0.8.78",
+      "https://bat.bing.com/p/conversions/t/97212404",
+      "https://bat.bing.com/bat.js",
+      "https://connect.facebook.net/signals/config/332840906297564",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/788f144d-d205a22e6834469f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/80624-99e02e70a67fb151.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/main-app-5940547af75efb62.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/83627-600e11089ffb3c19.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/88377-9b52d7aee0452480.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/38952-441ef41c8b07c9fa.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/91229-5c41dce13b6e0b4c.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/app/layout-38e7fb8ca3da50f5.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/45939-3b52b11b25de98ea.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/95490-e8ea4de31938c672.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/app/error-a3e66b15bf09bd0f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/41758-841c7182d382216f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/11554-ed3561719f2084d0.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/5797-fc0fad35bad2ba4e.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/45914-7c44400fb2212189.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/91924-c946efbb3c4f4d68.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/88408-08e80c5d597a6894.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/84161-971842c7610ae690.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/61943-bc4bb0e38dbcb45e.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/12605-64282f8afb5c4d2f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/7862-9689f5526e7c199c.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/35997-6c557f5fe66be4fc.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/app/page-343344afc51cfddb.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/app/global-error-539a27760960fb04.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/12111-4b0192328c068557.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/25235-a01b110f46f371b1.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/12407-c1de42dca9c15ee4.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/23850-40819246b6d6c1bb.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/44929-f06108ca3f803e00.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/83540-fda35aeac270254a.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/27886-6351e84fcc7a365c.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/41620-0d212014167c6ad2.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/40778-b40751ab0617a2bf.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/12263.430a9166dbcc7333.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/26002-d67b150f335de0ea.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/13801.2ddb0b4450e8d136.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/11591.172f4f28acf6ae27.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/40387-6b02468cfe995e38.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/20399.0b2c9e88ec0a2e49.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/66907.a38db6ff02b0ba9f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/39324.9652138c919bb912.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/106.39266b7b0a9e6186.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/44459.cef1ec553fe57c49.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/29703-ea065935c43fceaf.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/63581.0f4020233dbe893f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/98860.d78dad0ab706af11.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://static.pw.live/web/sdk/auth-new/prod/v1.7.141/pw-auth-web-sdk.min.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/629144942/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16558379662/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/18313843334/",
+      "https://www.clarity.ms/tag/pydpgf4cyi",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/629144942/",
+      "https://bat.bing.com/p/action/97212404.js",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16558367635/",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/webpack-8f0f5bbddb354930.js",
+      "https://static.pw.live/files/firebase-script_20250204092852.js",
+      "https://connect.facebook.net/signals/config/528112298285278",
+      "https://connect.facebook.net/signals/config/528112298285279",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://static.pw.live/web/sdk/auth-new/prod/pw-auth-sdk-loader.js",
+      "https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/7ac9c462-b4c2-4620-a760-3c171e30c4f8.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "robots",
+        "content": "index,follow, max-image-preview:large"
+      },
+      {
+        "key": "next-size-adjust",
+        "content": ""
+      }
+    ],
+    "requestUrls": [
+      "https://www.pw.live/",
+      "https://www.pw.live/gcms-fe/_next/image",
+      "https://www.pw.live/gcms-fe/_next/static/css/20782d9a1c3c3677.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/7403c82e98bf5b9a.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/a99f577b2048e279.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/168627e3952f1887.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/68a85eb3bd289701.css",
+      "https://www.pw.live/gcms-fe/_next/static/media/75b78d9b6a0654e0-s.p.woff2",
+      "https://www.pw.live/gcms-fe/_next/static/css/a60d168a232ff618.css",
+      "https://www.pw.live/gcms-fe/_next/static/media/e54f8dcd35da1685-s.p.woff2",
+      "https://www.pw.live/gcms-fe/_next/static/media/26af76d8cd74f478-s.p.woff2",
+      "https://www.pw.live/gcms-fe/_next/static/css/221bb18386b609fd.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/bc69a84c85aa508e.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/5a26a0304db81cff.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/ffb99825ae9a5078.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/8744138dab92383e.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/ea557bfbcab5ae61.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/950a78c63494e221.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/7a183dcb4349a26f.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/993c92e9ec9f2df2.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/6becaeabbeffaa62.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/15036723c858d511.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/2c6383cb28202a68.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/487ae6df74434816.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/da8e88d2ee718758.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/067c5005884e794f.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/bd7718560695044a.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/c13a636bb048145b.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/b39e18c92c3fc8f2.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/513dbd714cfb25d3.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/b1ac3dbd093ba2f6.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/a5e18b1029482a88.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/24f9a78b9e85dd12.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/ba013d268abf7362.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/90a43ecdece1c69a.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/6fd4efce201c5582.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/addc09b1a36135f1.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/ba08745fd6df50ff.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/342b47aa7081b78b.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/da04cc0ea74935f1.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/1b7eca32b89d8964.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/c61152ddc06444a1.css",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/main-app-5940547af75efb62.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/webpack-8f0f5bbddb354930.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/788f144d-d205a22e6834469f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/38952-441ef41c8b07c9fa.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/80624-99e02e70a67fb151.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/83627-600e11089ffb3c19.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/45939-3b52b11b25de98ea.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/app/error-a3e66b15bf09bd0f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/95490-e8ea4de31938c672.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/41758-841c7182d382216f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/45914-7c44400fb2212189.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/app/layout-38e7fb8ca3da50f5.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/5797-fc0fad35bad2ba4e.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/88377-9b52d7aee0452480.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/91229-5c41dce13b6e0b4c.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/61943-bc4bb0e38dbcb45e.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/app/page-343344afc51cfddb.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/84161-971842c7610ae690.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/25235-a01b110f46f371b1.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/7862-9689f5526e7c199c.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/app/global-error-539a27760960fb04.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/88408-08e80c5d597a6894.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/12111-4b0192328c068557.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/11554-ed3561719f2084d0.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/12605-64282f8afb5c4d2f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/91924-c946efbb3c4f4d68.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/27886-6351e84fcc7a365c.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/12407-c1de42dca9c15ee4.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/23850-40819246b6d6c1bb.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/12263.430a9166dbcc7333.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/26002-d67b150f335de0ea.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/41620-0d212014167c6ad2.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/35997-6c557f5fe66be4fc.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/11591.172f4f28acf6ae27.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/39324.9652138c919bb912.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/66907.a38db6ff02b0ba9f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/20399.0b2c9e88ec0a2e49.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/13801.2ddb0b4450e8d136.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/106.39266b7b0a9e6186.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/83540-fda35aeac270254a.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/44929-f06108ca3f803e00.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/40387-6b02468cfe995e38.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/44459.cef1ec553fe57c49.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/63581.0f4020233dbe893f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/40778-b40751ab0617a2bf.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/98860.d78dad0ab706af11.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/29703-ea065935c43fceaf.js",
+      "https://static.pw.live/web/sdk/auth-new/prod/pw-auth-sdk-loader.js",
+      "https://static.pw.live/5eb393ee95fab7468a79d189/",
+      "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/",
+      "https://analytics-api.penpencil.co/core-analytics/universal/experiments/record",
+      "https://unleash-edge-prod.penpencil.co/api/frontend",
+      "https://static.pw.live/files/firebase-script_20250204092852.js",
+      "https://firebaseinstallations.googleapis.com/v1/projects/physics-wallah-65ada/installations",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://www.pw.live/gcms-fe/_next/static/css/b17c193e0e9e7abe.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/33aae40be0b4cdf2.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/00462383aca7460b.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/67a73cf23a6ce813.css",
+      "https://www.pw.live/gcms-fe/_next/static/css/5ddfab994c785be6.css",
+      "https://static.pw.live/web/sdk/auth-new/prod/v1.7.141/pw-auth-web-sdk.style.css",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/32718.7cc392b928331778.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/90885.91d1239814f5ffc8.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/14808-c0e7e89cc669b879.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/80488-2638f49339717550.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/83957.091fb996a05684b2.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/85329.6ffd3c831e643efe.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/98627.07a4b04f662aa37f.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/87721.3fdc4ba63d9071dd.js",
+      "https://static.pw.live/web/sdk/auth-new/prod/v1.7.141/pw-auth-web-sdk.min.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/53647.4feada730e91a0f1.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/40745.6842c53f3799d077.js",
+      "https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/7ac9c462-b4c2-4620-a760-3c171e30c4f8.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/54874.6313db0092ca5dcb.js",
+      "https://connect.facebook.net/signals/config/528112298285279",
+      "https://www.gstatic.com/firebasejs/10.13.1/firebase-remote-config.js",
+      "https://www.gstatic.com/firebasejs/10.13.1/firebase-analytics.js",
+      "https://www.gstatic.com/firebasejs/10.13.1/firebase-app.js",
+      "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:252537344732:web:59fbcdbca9e85979c4da19/webConfig",
+      "https://static.pw.live/web/sdk/auth-new/prod/v1.7.141/pw-auth-web-sdk.main.5u4llIxY.js",
+      "https://www.pw.live/gcms-fe/_next/static/chunks/29815.cd5f5e261f023faa.js",
+      "https://faro-platform.penpencil.co/collect",
+      "https://www.facebook.com/tr/",
+      "https://firebaseremoteconfig.googleapis.com/v1/projects/physics-wallah-65ada/namespaces/firebase:fetch",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://unleash-edge-prod.penpencil.co/api/frontend/client/metrics",
+      "https://www.google.com/ccm/collect",
+      "https://www.google.com/rmkt/collect/18313843334/",
+      "https://www.google.com/measurement/conversion",
+      "https://www.google.com/rmkt/collect/629144942/",
+      "https://analytics.google.com/g/collect",
+      "https://www.google.com/rmkt/collect/16558379662/",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/18313843334/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16558379662/",
+      "https://www.google.xx/pagead/1p-user-list/18313843334/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/629144942/",
+      "https://www.google.xx/pagead/1p-user-list/16558379662/",
+      "https://www.google.xx/pagead/1p-user-list/629144942/",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://www.google.com/pagead/1p-user-list/629144942/",
+      "https://www.google.com/pagead/1p-user-list/18313843334/",
+      "https://www.google.com/pagead/1p-user-list/16558379662/",
+      "https://www.clarity.ms/tag/pydpgf4cyi",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://c.clarity.ms/c.gif",
+      "https://c.bing.com/c.gif",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://connect.facebook.net/signals/config/528112298285278",
+      "https://n.clarity.ms/collect",
+      "https://connect.facebook.net/signals/config/332840906297564",
+      "https://bat.bing.com/bat.js",
+      "https://bat.bing.com/p/action/97212404.js",
+      "https://bat.bing.com/action/0",
+      "https://bat.bing.com/p/conversions/t/97212404",
+      "https://bat.bing.com/p/conversions/s/0.8.78",
+      "https://www.google.com/rmkt/collect/16558367635/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16558367635/",
+      "https://www.google.xx/pagead/1p-user-list/16558367635/",
+      "https://www.google.com/pagead/1p-user-list/16558367635/",
+      "https://bat.bing.com/p/conversions/c/g"
+    ],
+    "jsGlobals": {
+      "next": null,
+      "next.version": "14.2.35",
+      "__next_f": null,
+      "litElementVersions": null,
+      "litHtmlVersions": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "uetq": null,
+      "UET": null,
+      "clarity": null,
+      "onYouTubeIframeAPIReady": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": true,
+      "[class*=\"md:\"]": true,
+      "[class*=\"lg:\"]": true,
+      ".w-full": true,
+      ".flex.items-center": true,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": true,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 inbound.mailersend.net"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.mailersend.net include:sender.zoho-books.in include:_spf.google.com include:1726991a3.spf2.netcorecloud.net -all"
+      },
+      {
+        "type": "NS",
+        "value": "tani.ns.cloudflare.com"
+      },
+      {
+        "type": "NS",
+        "value": "hugh.ns.cloudflare.com"
+      },
+      {
+        "type": "CNAME",
+        "value": "ds3ca99dpdke2.cloudfront.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/a99f577b2048e279.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/168627e3952f1887.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/68a85eb3bd289701.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/20782d9a1c3c3677.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/a60d168a232ff618.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/7403c82e98bf5b9a.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/221bb18386b609fd.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/bc69a84c85aa508e.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/5a26a0304db81cff.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/8744138dab92383e.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/ea557bfbcab5ae61.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/ffb99825ae9a5078.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/da8e88d2ee718758.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/950a78c63494e221.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/6becaeabbeffaa62.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/993c92e9ec9f2df2.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/15036723c858d511.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/ba08745fd6df50ff.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/2c6383cb28202a68.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/487ae6df74434816.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/a5e18b1029482a88.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/7a183dcb4349a26f.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/067c5005884e794f.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/bd7718560695044a.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/addc09b1a36135f1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/c13a636bb048145b.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/b1ac3dbd093ba2f6.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/ba013d268abf7362.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/c61152ddc06444a1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/342b47aa7081b78b.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/6fd4efce201c5582.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/513dbd714cfb25d3.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/1b7eca32b89d8964.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/b39e18c92c3fc8f2.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/da04cc0ea74935f1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/90a43ecdece1c69a.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/24f9a78b9e85dd12.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/gcms-fe/_next/static/chunks/webpack-8f0f5bbddb354930.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static.pw.live/web/sdk/auth-new/prod/pw-auth-sdk-loader.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://www.googletagmanager.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://connect.facebook.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://www.clarity.ms"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://static.pw.live"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.pw.live"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS/"
+      },
+      {
+        "rel": "preload",
+        "href": "/gcms-fe/_next/static/media/26af76d8cd74f478-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/gcms-fe/_next/static/media/75b78d9b6a0654e0-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/gcms-fe/_next/static/media/e54f8dcd35da1685-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/gcms-fe/_next/image"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static.pw.live/web/sdk/auth-new/prod/v1.7.141/pw-auth-web-sdk.style.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/b17c193e0e9e7abe.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/67a73cf23a6ce813.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/33aae40be0b4cdf2.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/00462383aca7460b.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/gcms-fe/_next/static/css/5ddfab994c785be6.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "pseudo_userid",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "hp_ab_variant",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "hp_ab_ver",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "hp_ab_enabled",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "gcms-client-side-unleash-id",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "x-current-page-category",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "x-current-page-destination",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "x-current-page-id",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "x-current-group-id",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "x-current-category-id",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "x-current-application-id",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "x-current-page-cohorts",
+        "domain": "www.pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "DEVICE_ID",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "TOKEN_CONTEXT",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "fr",
+        "domain": ".facebook.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "CLID",
+        "domain": "www.clarity.ms",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_clck",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SRM_B",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SM",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "MUID",
+        "domain": ".clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ANONCHK",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga_9RN512817V",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "IDE",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_clsk",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetsid",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetvid",
+        "domain": ".pw.live",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

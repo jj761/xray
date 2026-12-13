@@ -1,0 +1,582 @@
+{
+  "id": "cred",
+  "url": "https://cred.club/",
+  "capturedAt": "2026-12-10T03:48:25.170Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://cred.club/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://cred.club/",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=3600",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 03:48:27 GMT",
+      "strict-transport-security": "max-age=31536000 ; includeSubDomains",
+      "vary": "Accept-Encoding",
+      "via": "1.1 99593f4af61be34fdb409aabe600d200.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "3OMQ5H0uIKuuDe_erFPPXqJCBFSC6V_dCR-CnKUi8Tly9T0NJJO1EQ==",
+      "x-amz-cf-pop": "XXX",
+      "x-cache": "Miss from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY"
+    },
+    "cookies": [
+      "_fbp",
+      "_ga",
+      "_ga_2H1BPYXWDE",
+      "_ga_YP5MBE9VWK",
+      "_gat_UA-129696717-1",
+      "_gcl_au",
+      "_gid",
+      "mp_7ded3e25fcffe328da9bb4fc96ab2d5c_mixpanel",
+      "mp_7f21b0f2fb608279feacb54986fd1354_mixpanel"
+    ],
+    "scriptSrcs": [
+      "https://www.googletagmanager.com/gtag/js",
+      "https://connect.facebook.net/signals/config/810478059297703",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://www.google-analytics.com/analytics.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/94726e6d-f5320de901b4c44f.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/990-61e76fc60e1781a9.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/6450.8f19628b4bdbe9f3.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/1852-66112451cd728ff7.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/6546-67bba5dddeee5533.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/855.b632872ba364b644.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/2302.111461a18a9be00c.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/4463.173528fd19ff809d.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/7720.a1656341a803c2e2.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/2571.b9c6ad97f68757f1.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/8502-9844dad8f6cee586.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/1018-8486989d4c36a349.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/1776-1e9af450119d7adb.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/3365.ae03772384fc3c3d.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/webpack-b40a86e873e69636.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/framework-4ed89e9640adfb9e.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/main-3a20d617953f92db.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/pages/_app-1e316a020d49f3fd.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/c0d53ec4-47f2ad0bed81ca8d.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/3368-2d5c17fe54d8e425.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/pages/index-883789393645b51f.js",
+      "https://web-assets.cred.club/v2/_next/static/GYaXpKuKe8IuFxei2Y6yG/_buildManifest.js",
+      "https://web-assets.cred.club/v2/_next/static/GYaXpKuKe8IuFxei2Y6yG/_ssgManifest.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "theme-color",
+        "content": "#000000"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+      },
+      {
+        "key": "next-head-count",
+        "content": "40"
+      }
+    ],
+    "requestUrls": [
+      "https://cred.club/",
+      "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/",
+      "https://web-assets.cred.club/v2/_next/static/css/eacb8193bb5962f6.css",
+      "https://web-assets.cred.club/v2/_next/static/chunks/94726e6d-f5320de901b4c44f.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/1852-66112451cd728ff7.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/6450.8f19628b4bdbe9f3.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/990-61e76fc60e1781a9.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/855.b632872ba364b644.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/4463.173528fd19ff809d.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/2302.111461a18a9be00c.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/7720.a1656341a803c2e2.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/2571.b9c6ad97f68757f1.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/6546-67bba5dddeee5533.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/3365.ae03772384fc3c3d.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/1776-1e9af450119d7adb.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/webpack-b40a86e873e69636.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/main-3a20d617953f92db.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/8502-9844dad8f6cee586.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/c0d53ec4-47f2ad0bed81ca8d.js",
+      "https://web-assets.cred.club/v2/_next/static/GYaXpKuKe8IuFxei2Y6yG/_buildManifest.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/3368-2d5c17fe54d8e425.js",
+      "https://web-assets.cred.club/v2/_next/static/GYaXpKuKe8IuFxei2Y6yG/_ssgManifest.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/pages/index-883789393645b51f.js",
+      "https://web-assets.cred.club/v2/_next/static/chunks/1018-8486989d4c36a349.js",
+      "https://web-images.credcdn.in/v2/_next/assets/images/landing/",
+      "https://web-assets.cred.club/v2/_next/static/chunks/framework-4ed89e9640adfb9e.js",
+      "https://web-images.credcdn.in/v2/_next/assets/images/launch-banners/cred-card/",
+      "https://web-assets.cred.club/v2/_next/static/chunks/pages/_app-1e316a020d49f3fd.js",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Overpass-SemiBold.woff2",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Gilroy-Medium.woff2",
+      "https://api-web.dpspl.co.in/analytics/v1/mp-events/track/",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Gilroy-SemiBold.woff2",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Gilroy-Regular.woff2",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Gilroy-Bold.woff2",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Denton-Light.woff2",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Denton-Bold.woff2",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Gilroy-Medium.woff",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Overpass-SemiBold.woff",
+      "https://web-assets.cred.club/v2/_next/assets/fonts/Denton-Bold.woff",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://web-images.credcdn.in/v2/_next/assets/videos/landing/desktop/",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://www.google-analytics.com/analytics.js",
+      "https://www.google.com/ccm/collect",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.google-analytics.com/j/collect",
+      "https://connect.facebook.net/signals/config/810478059297703",
+      "https://www.google.com/measurement/conversion",
+      "https://analytics.google.com/g/collect",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://stats.g.doubleclick.net/g/collect"
+    ],
+    "jsGlobals": {
+      "__NEXT_DATA__": null,
+      "__NEXT_DATA__.buildId": "GYaXpKuKe8IuFxei2Y6yG",
+      "next": null,
+      "next.version": "12.3.1",
+      "regeneratorRuntime": null,
+      "ga": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "GoogleAnalyticsObject": "ga",
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "onYouTubeIframeAPIReady": null
+    },
+    "selectors": {
+      "#__next": true,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": true,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": true,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": true,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": false,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 smtp.google.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-467.awsdns-58.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1813.awsdns-34.co.uk"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1447.awsdns-52.org"
+      },
+      {
+        "type": "NS",
+        "value": "ns-960.awsdns-56.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "shortcut icon",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/icons/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://web-assets.cred.club/v2/_next/static/css/eacb8193bb5962f6.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://web-assets.cred.club/v2/_next/static/css/eacb8193bb5962f6.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "mp_7f21b0f2fb608279feacb54986fd1354_mixpanel",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "mp_7ded3e25fcffe328da9bb4fc96ab2d5c_mixpanel",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gid",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gat_UA-129696717-1",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga_2H1BPYXWDE",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga_YP5MBE9VWK",
+        "domain": ".cred.club",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

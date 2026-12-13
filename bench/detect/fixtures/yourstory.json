@@ -1,0 +1,13 @@
+{
+  "id": "yourstory",
+  "url": "https://yourstory.com/",
+  "capturedAt": "2026-12-10T04:31:55.160Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "blocked_by_site",
+  "detail": "Cloudflare",
+  "finalUrl": "https://yourstory.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

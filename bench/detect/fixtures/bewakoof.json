@@ -1,0 +1,1120 @@
+{
+  "id": "bewakoof",
+  "url": "https://www.bewakoof.com/",
+  "capturedAt": "2026-12-10T03:46:06.879Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.bewakoof.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.bewakoof.com/",
+    "headers": {
+      "cache-control": "max-age=0, no-cache, no-store",
+      "content-encoding": "gzip",
+      "content-length": "25890",
+      "content-security-policy": "default-src none;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.bewakoof.com https://www.googletagmanager.com https://*.facebook.com *.newrelic.com *.nr-data.net *.google.co.in *.branch.io app.link *.facebook.net *.gstatic.com https://d2r1yp2w7bby2u.cloudfront.net *.googleapis.com https://eu1.cle",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 03:46:09 GMT",
+      "etag": "\"97wjvrmzc43spd\"",
+      "expires": "Thu, 10 Dec 2026 03:46:09 GMT",
+      "origin": "EKS",
+      "permissions-policy": "camera=(), geolocation=(), microphone=()",
+      "pragma": "no-cache",
+      "referrer-policy": "origin-when-cross-origin",
+      "strict-transport-security": "max-age=31536000; preload",
+      "vary": "Accept-Encoding",
+      "x-brand-id": "bewakoof",
+      "x-brand-name": "Bewakoof",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY",
+      "x-powered-by": "Next.js",
+      "x-xss-protection": "0"
+    },
+    "cookies": [
+      "ANONCHK",
+      "CLID",
+      "FP_CONTROLS_DATA",
+      "KP_MERCHANT_CONFIG",
+      "MR",
+      "MUID",
+      "SM",
+      "SRM_B",
+      "TapAd_3WAY_SYNCS",
+      "TapAd_DID",
+      "TapAd_TS",
+      "WZRK_S_8R9-845-Z84Z:8R9-845-Z84Z",
+      "X-AB",
+      "__Host-go_sid",
+      "_clck",
+      "_clsk",
+      "_fbp",
+      "_ga",
+      "_ga_F5TF0XY73D",
+      "_gcl_au",
+      "_s",
+      "_scid",
+      "_scid_r",
+      "_sctr",
+      "_sp_id.fd8c",
+      "_sp_ses.fd8c",
+      "abId",
+      "ba_a_id",
+      "gbuuid",
+      "kp_user_id",
+      "polaris_session",
+      "sc_at",
+      "t_gid",
+      "t_pt_gid",
+      "taboola_session_id",
+      "test_cookie",
+      "trkId",
+      "usr_trck",
+      "x-brand"
+    ],
+    "scriptSrcs": [
+      "https://www.googletagmanager.com/gtag/destination",
+      "https://tr.snapchat.com/config/com/d4c4a190-41c5-4ede-b611-e74d381c6a8b.js",
+      "https://sc-static.net/scevent.min.js",
+      "https://cdn.taboola.com/libtrc/unip/1814224/tfa.js",
+      "https://d2r1yp2w7bby2u.cloudfront.net/js/clevertap.min.js",
+      "https://connect.facebook.net/signals/config/266792363948685",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://cdn.branch.io/branch-latest.min.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://www.clarity.ms/tag/rjer8xmpdf",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://sdk.gokwik.co/sdk/latest/gokwik-sdk.min.js",
+      "https://www.bewakoof.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://www.bewakoof.com/_next/static/chunks/10758.5657aa6a77ce1c57.js",
+      "https://www.bewakoof.com/_next/static/chunks/webpack-b87a8efad7c2774c.js",
+      "https://www.bewakoof.com/_next/static/chunks/framework-ea624fa794affdb6.js",
+      "https://www.bewakoof.com/_next/static/chunks/main-e34befbd5ec863d6.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/_app-f09d30a05b6f979a.js",
+      "https://www.bewakoof.com/_next/static/chunks/fec483df-9d5b0a2eb08f528a.js",
+      "https://www.bewakoof.com/_next/static/chunks/2261-ee6ba36668e58970.js",
+      "https://www.bewakoof.com/_next/static/chunks/86526-e2d5e62c9d713769.js",
+      "https://www.bewakoof.com/_next/static/chunks/65236-e43b9897032e774e.js",
+      "https://www.bewakoof.com/_next/static/chunks/1216-26116b67edc96dff.js",
+      "https://www.bewakoof.com/_next/static/chunks/99635-5b226ca45c41c3b6.js",
+      "https://www.bewakoof.com/_next/static/chunks/60230-fd5f80bd3f435d0b.js",
+      "https://www.bewakoof.com/_next/static/chunks/25242-9c87422f074654de.js",
+      "https://www.bewakoof.com/_next/static/chunks/89282-adbe478cf162c636.js",
+      "https://www.bewakoof.com/_next/static/chunks/91384-8bc67ccfc68a6ebb.js",
+      "https://www.bewakoof.com/_next/static/chunks/93202-1b886f27c5f09ef6.js",
+      "https://www.bewakoof.com/_next/static/chunks/52951-0b85ff0fd2e37f6c.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/index-be1d688c2bb5cc5f.js",
+      "https://www.bewakoof.com/_next/static/dL2tEJtOmCoWlD5OWSyMx/_buildManifest.js",
+      "https://www.bewakoof.com/_next/static/dL2tEJtOmCoWlD5OWSyMx/_ssgManifest.js",
+      "https://eu1.clevertap-prod.com/a",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/935781221/",
+      "https://pdp.gokwik.co/v4/build/gokwik.js",
+      "https://pdp.gokwik.co/kwikpass/plugin/build/kp-custom-merchant.js",
+      "https://www.bewakoof.com/_next/static/chunks/56508-7056bc058e0bd857.js",
+      "https://www.bewakoof.com/_next/static/chunks/37009-42bae2e23dc93a64.js",
+      "https://www.bewakoof.com/_next/static/chunks/83667-9267935d34772816.js",
+      "https://www.bewakoof.com/_next/static/chunks/78743-eab5b4847d48a6a4.js",
+      "https://www.bewakoof.com/_next/static/chunks/22007-e6a810a75c8348ec.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/%5Bplp_handle%5D-b04220a5ac82e9c4.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/login-e5313522ca7b0620.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/wishlist-91e44a4ac804d2b1.js",
+      "https://www.gstatic.com/firebasejs/7.15.5/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/7.15.5/firebase-analytics.js",
+      "https://www.gstatic.com/firebasejs/7.15.5/firebase-performance.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "o7KS3-fVt15m4Cc1HeYh5HIpv532A4FvvYQzIf-LnsQ"
+      },
+      {
+        "key": "content-type",
+        "content": "text/html; charset=utf-8"
+      },
+      {
+        "key": "cache-control",
+        "content": "no-cache, no-store, must-revalidate"
+      },
+      {
+        "key": "pragma",
+        "content": "no-cache"
+      },
+      {
+        "key": "expires",
+        "content": "0"
+      },
+      {
+        "key": "msvalidate.01",
+        "content": "EA3F0DC751089224F0A97C414E310BE8"
+      },
+      {
+        "key": "google-signin-client_id",
+        "content": "140947639712-ukpgitufo1i1gc6nmd8o1l14tcu72nt2.apps.googleusercontent.com"
+      },
+      {
+        "key": "application-name",
+        "content": "Bewakoof"
+      },
+      {
+        "key": "msapplication-tilecolor",
+        "content": "#ffc40d"
+      },
+      {
+        "key": "msapplication-tileimage",
+        "content": "https://images.bewakoof.com/lib/icon/app-logo.png"
+      },
+      {
+        "key": "msapplication-config",
+        "content": "https://files.bewakoof.com/lib/default/images_css/browserconfig.xml"
+      },
+      {
+        "key": "theme-color",
+        "content": "#222222"
+      },
+      {
+        "key": "al:ios:app_store_id",
+        "content": "1100190514"
+      },
+      {
+        "key": "al:ios:app_name",
+        "content": "Bewakoof- Fashion Shopping App"
+      },
+      {
+        "key": "al:android:package",
+        "content": "com.bewakoof.bewakoof"
+      },
+      {
+        "key": "al:android:app_name",
+        "content": "Bewakoof Online Fashion Shopping App"
+      },
+      {
+        "key": "al:ios:url",
+        "content": "bewakoof://www.bewakoof.com"
+      },
+      {
+        "key": "al:android:url",
+        "content": "bewakoof://www.bewakoof.com"
+      },
+      {
+        "key": "branch:deeplink:$canonical_url",
+        "content": "https://www.bewakoof.com"
+      },
+      {
+        "key": "next-head-count",
+        "content": "41"
+      },
+      {
+        "key": "theme-color",
+        "content": "#fdd835"
+      },
+      {
+        "key": "mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "apple-mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "facebook-domain-verification",
+        "content": "cxgsonh2wweww71bgf9m81g3o3ocih"
+      },
+      {
+        "key": "fb:app_id",
+        "content": "119193024779571"
+      },
+      {
+        "key": "apple-mobile-web-app-title",
+        "content": "Bewakoof"
+      }
+    ],
+    "requestUrls": [
+      "https://www.bewakoof.com/",
+      "https://www.bewakoof.com/_next/static/css/29baaa270b2d013c.css",
+      "https://www.bewakoof.com/_next/static/css/51d71b14f7285459.css",
+      "https://www.bewakoof.com/_next/static/css/46723e1bd36ed611.css",
+      "https://www.bewakoof.com/_next/static/media/e1c529c04de64b40-s.p.woff2",
+      "https://www.bewakoof.com/_next/static/chunks/10758.5657aa6a77ce1c57.js",
+      "https://www.bewakoof.com/_next/static/chunks/main-e34befbd5ec863d6.js",
+      "https://www.bewakoof.com/_next/static/chunks/webpack-b87a8efad7c2774c.js",
+      "https://www.bewakoof.com/_next/static/chunks/framework-ea624fa794affdb6.js",
+      "https://www.bewakoof.com/images/",
+      "https://www.bewakoof.com/font/BaseNeueTrial-SuperExpBold.ttf",
+      "https://www.bewakoof.com/_next/static/chunks/pages/_app-f09d30a05b6f979a.js",
+      "https://images.bewakoof.com/web/",
+      "https://images.bewakoof.com/uploads/grid/app/",
+      "https://www.bewakoof.com/_next/static/chunks/2261-ee6ba36668e58970.js",
+      "https://www.bewakoof.com/_next/static/chunks/fec483df-9d5b0a2eb08f528a.js",
+      "https://www.bewakoof.com/_next/static/chunks/86526-e2d5e62c9d713769.js",
+      "https://www.bewakoof.com/_next/static/chunks/1216-26116b67edc96dff.js",
+      "https://www.bewakoof.com/_next/static/chunks/99635-5b226ca45c41c3b6.js",
+      "https://www.bewakoof.com/_next/static/chunks/65236-e43b9897032e774e.js",
+      "https://www.bewakoof.com/_next/static/chunks/25242-9c87422f074654de.js",
+      "https://www.bewakoof.com/_next/static/chunks/60230-fd5f80bd3f435d0b.js",
+      "https://www.bewakoof.com/_next/static/chunks/91384-8bc67ccfc68a6ebb.js",
+      "https://www.bewakoof.com/_next/static/chunks/93202-1b886f27c5f09ef6.js",
+      "https://www.bewakoof.com/_next/static/chunks/52951-0b85ff0fd2e37f6c.js",
+      "https://www.bewakoof.com/_next/static/dL2tEJtOmCoWlD5OWSyMx/_buildManifest.js",
+      "https://www.bewakoof.com/_next/static/dL2tEJtOmCoWlD5OWSyMx/_ssgManifest.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/index-be1d688c2bb5cc5f.js",
+      "https://www.bewakoof.com/_next/static/chunks/89282-adbe478cf162c636.js",
+      "https://pdp.gokwik.co/kwikpass/plugin/build/kp-custom-merchant.js",
+      "https://pdp.gokwik.co/v4/build/gokwik.js",
+      "https://gkx.gokwik.co/kp/api/v1/fp/cnfgs",
+      "https://cart-prod.bewakoof.com/cart/count",
+      "https://pdp.gokwik.co/v4/assets/icons/gokwik_gif.gif",
+      "https://pdp.gokwik.co/v4/assets/icons/",
+      "https://api-prod.bewakoof.com/v1/app-objects",
+      "https://www.bewakoof.com/_next/static/chunks/33776.cac0dcf200432506.js",
+      "https://www.bewakoof.com/_next/static/chunks/74640.bf6b4a557b4bf2d4.js",
+      "https://gkx.gokwik.co/kp/api/v1/configurations/19g6jlmixprud",
+      "https://www.bewakoof.com/_next/static/chunks/63517.329b526aea0c6dfe.js",
+      "https://www.bewakoof.com/_next/static/chunks/19264.e738b6da0f5ea9ed.js",
+      "https://www.bewakoof.com/_next/static/chunks/67859.1e9a9c93c68ee2c8.js",
+      "https://www.bewakoof.com/_next/static/chunks/47152.c9f484a96f2086a7.js",
+      "https://www.bewakoof.com/_next/static/chunks/241.6640a26b03177319.js",
+      "https://www.bewakoof.com/_next/static/chunks/51974.3a9cbc28d01133bb.js",
+      "https://www.bewakoof.com/_next/static/chunks/11655.8bb34da635da0639.js",
+      "https://gkx.gokwik.co/kp/api/v1/health/merchant",
+      "https://www.bewakoof.com/_next/static/chunks/69260.82c6911cb4c68639.js",
+      "https://www.bewakoof.com/_next/static/chunks/83667-9267935d34772816.js",
+      "https://www.bewakoof.com/_next/static/chunks/ea88be26.d29ebcf93290f3f5.js",
+      "https://www.bewakoof.com/_next/static/chunks/78743-eab5b4847d48a6a4.js",
+      "https://www.bewakoof.com/_next/static/chunks/22007-e6a810a75c8348ec.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/%5Bplp_handle%5D-b04220a5ac82e9c4.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/login-e5313522ca7b0620.js",
+      "https://www.bewakoof.com/_next/static/chunks/pages/wishlist-91e44a4ac804d2b1.js",
+      "https://www.bewakoof.com/_next/static/chunks/56508-7056bc058e0bd857.js",
+      "https://www.bewakoof.com/_next/static/chunks/37009-42bae2e23dc93a64.js",
+      "https://gkx.gokwik.co/ka/api/v1/m/op12",
+      "https://analytics.bewakoof.com/tags/web",
+      "https://sdk.gokwik.co/sdk/latest/gokwik-sdk.min.js",
+      "https://pdp.gokwik.co/kwikpass/kwikpass-sso.html",
+      "https://pdp.gokwik.co/kwikpass/plugin/build/kp-sso.js",
+      "https://hits.gokwik.co/gke/com.snowplowanalytics.snowplow/tp2",
+      "https://www.bewakoof.com/_next/static/css/0b767bdf95ab32c2.css",
+      "https://www.bewakoof.com/_next/static/css/10038ce2b55c7236.css",
+      "https://www.clarity.ms/tag/rjer8xmpdf",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://c.clarity.ms/c.gif",
+      "https://c.bing.com/c.gif",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://n.clarity.ms/collect",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://www.gstatic.com/firebasejs/7.15.5/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/7.15.5/firebase-analytics.js",
+      "https://cdn.taboola.com/libtrc/unip/1814224/tfa.js",
+      "https://www.google.com/ccm/collect",
+      "https://www.gstatic.com/firebasejs/7.15.5/firebase-performance.js",
+      "https://firebaseinstallations.googleapis.com/v1/projects/bewakoof.com:api-project-618955247303/installations",
+      "https://cdn.branch.io/branch-latest.min.js",
+      "https://sc-static.net/scevent.min.js",
+      "https://d2r1yp2w7bby2u.cloudfront.net/js/clevertap.min.js",
+      "https://trc.taboola.com/1814224/trc/3/json",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://app.link/_r",
+      "https://tr.snapchat.com/p",
+      "https://tr.snapchat.com/config/com/d4c4a190-41c5-4ede-b611-e74d381c6a8b.js",
+      "https://connect.facebook.net/signals/config/266792363948685",
+      "https://tr.snapchat.com/cm/i",
+      "https://eu1.clevertap-prod.com/a",
+      "https://www.google-analytics.com/g/collect",
+      "https://firebaseremoteconfig.googleapis.com/v1/projects/bewakoof.com:api-project-618955247303/namespaces/fireperf:fetch",
+      "https://tr.snapchat.com/cm/s",
+      "https://www.googletagmanager.com/gtag/destination",
+      "https://api2.branch.io/v1/open",
+      "https://tr6.snapchat.com/p",
+      "https://www.google.com/rmkt/collect/935781221/",
+      "https://pixel.tapad.com/idsync/ex/push",
+      "https://api2.branch.io/v1/pageview",
+      "https://pixel.tapad.com/idsync/ex/push/check",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/935781221/",
+      "https://www.google.xx/pagead/1p-user-list/935781221/",
+      "https://www.google.com/pagead/1p-user-list/935781221/",
+      "https://tr.snapchat.com/cm/p",
+      "https://trc-events.taboola.com/1814224/log/3/unip"
+    ],
+    "jsGlobals": {
+      "__NEXT_DATA__": null,
+      "__NEXT_DATA__.buildId": "dL2tEJtOmCoWlD5OWSyMx",
+      "next": null,
+      "next.version": "14.2.35",
+      "__svelte": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "snaptr": null,
+      "_tfa": null,
+      "clarity": null,
+      "analytics": null,
+      "clevertap": null,
+      "branch": null,
+      "_taboola": null,
+      "gokwikSdk": null,
+      "onYouTubeIframeAPIReady": null,
+      "firebase": null,
+      "firebase.SDK_VERSION": "7.15.5"
+    },
+    "selectors": {
+      "#__next": true,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": true,
+      "[data-styled]": true,
+      "[data-styled-components]": false,
+      "style[data-emotion]": true,
+      "[class*=\"css-\"]": true,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": true,
+      ".w-full": true,
+      ".flex.items-center": true,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": true,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": true,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": true,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": true,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "5 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 aspmx2.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "40 aspmx3.googlemail.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 google-site-verification=-TTsyPFCOB4bQlMHawiO4oZGcGX9pxqenB_NZNhhhgA _globalsign-domain-verification=kJ0qULESCvehnpJZqeZQqAhcb17pqLxA-zMPYw1JaS include:servers.mcsv.net include:_spf.google.com ~all"
+      },
+      {
+        "type": "NS",
+        "value": "a1-92.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a3-66.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a22-65.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a13-64.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a8-67.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a10-67.akam.net"
+      },
+      {
+        "type": "CNAME",
+        "value": "www.bewakoof.com.edgekey.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preload",
+        "href": "https://images.bewakoof.com/web/"
+      },
+      {
+        "rel": "publisher",
+        "href": "https://plus.google.com/+Bewakoof/"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "https://images.bewakoof.com/web/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://images.bewakoof.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https//www.googletagmanager.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://analytics.bewakoof.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://www.bewakoof.com/"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://connect.facebook.net"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://www.facebook.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://images.bewakoof.com/lib/icon/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://images.bewakoof.com/lib/icon/"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.json"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://pdp.gokwik.co"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://gkx.gokwik.co"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/e1c529c04de64b40-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/css/29baaa270b2d013c.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/29baaa270b2d013c.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/css/51d71b14f7285459.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/51d71b14f7285459.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/css/46723e1bd36ed611.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/46723e1bd36ed611.css"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://pdp.gokwik.co"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://api.gokwik.co"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/_next/static/chunks/56508-7056bc058e0bd857.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/_next/static/chunks/37009-42bae2e23dc93a64.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/_next/static/chunks/83667-9267935d34772816.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/_next/static/chunks/78743-eab5b4847d48a6a4.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/_next/static/chunks/22007-e6a810a75c8348ec.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/_next/static/chunks/pages/%5Bplp_handle%5D-b04220a5ac82e9c4.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/_next/static/chunks/pages/login-e5313522ca7b0620.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "/_next/static/chunks/pages/wishlist-91e44a4ac804d2b1.js"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "taboola_session_id",
+        "domain": ".taboola.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "X-AB",
+        "domain": "sc-static.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "trkId",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "gbuuid",
+        "domain": "www.bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "x-brand",
+        "domain": "www.bewakoof.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "abId",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "__Host-go_sid",
+        "domain": "www.bewakoof.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ba_a_id",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FP_CONTROLS_DATA",
+        "domain": "www.bewakoof.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "KP_MERCHANT_CONFIG",
+        "domain": "www.bewakoof.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "polaris_session",
+        "domain": ".bewakoof.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_sp_ses.fd8c",
+        "domain": "www.bewakoof.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__Host-go_sid",
+        "domain": "pdp.gokwik.co",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "kp_user_id",
+        "domain": ".gokwik.co",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "usr_trck",
+        "domain": ".gokwik.co",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_sp_id.fd8c",
+        "domain": "www.bewakoof.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "kp_user_id",
+        "domain": "www.bewakoof.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "CLID",
+        "domain": "www.clarity.ms",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_clck",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SRM_B",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SM",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "MUID",
+        "domain": ".clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ANONCHK",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_clsk",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_scid",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_scid_r",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "t_gid",
+        "domain": ".taboola.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "t_pt_gid",
+        "domain": ".taboola.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "WZRK_S_8R9-845-Z84Z:8R9-845-Z84Z",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_s",
+        "domain": ".app.link",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga_F5TF0XY73D",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "TapAd_TS",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_DID",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_3WAY_SYNCS",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "test_cookie",
+        "domain": ".doubleclick.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "sc_at",
+        "domain": ".snapchat.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_sctr",
+        "domain": ".bewakoof.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

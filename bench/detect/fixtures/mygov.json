@@ -1,0 +1,711 @@
+{
+  "id": "mygov",
+  "url": "https://www.mygov.in/",
+  "capturedAt": "2026-12-10T04:32:47.100Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.mygov.in/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.mygov.in/",
+    "headers": {
+      "accept-ranges": "bytes",
+      "cache-control": "public, max-age=226",
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-language": "en",
+      "content-length": "32911",
+      "content-security-policy": "upgrade-insecure-requests",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 10 Dec 2026 04:32:52 GMT",
+      "etag": "W/\"1796877091\"",
+      "expires": "Thu, 10 Dec 2026 04:36:38 GMT",
+      "last-modified": "Thu, 10 Dec 2026 04:31:31 GMT",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "strict-transport-security": "max-age=31536000; includeSubdomains;",
+      "vary": "Accept-Encoding",
+      "x-cache-hits": "3",
+      "x-content-type-options": "nosniff",
+      "x-drupal-dynamic-cache": "UNCACHEABLE (poor cacheability)",
+      "x-frame-options": "SAMEORIGIN",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [
+      "AlteonP",
+      "JSESSIONID",
+      "Path",
+      "__cf_bm",
+      "_ga",
+      "_ga_GQNNN9RDK4",
+      "bcookie",
+      "bscookie",
+      "lang",
+      "lidc",
+      "mid"
+    ],
+    "scriptSrcs": [
+      "https://www.googletagmanager.com/gtag/js",
+      "https://connect.facebook.net/en_US/bundle/sdk.js/",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.instagram.com/embed.js",
+      "https://connect.facebook.net/en_US/sdk.js",
+      "https://platform.twitter.com/widgets.js",
+      "https://www.instagram.com/embed.js",
+      "https://connect.facebook.net/en_US/sdk.js",
+      "https://platform.twitter.com/widgets.js",
+      "https://www.instagram.com/embed.js",
+      "https://www.mygov.in/core/assets/vendor/jquery/jquery.min.js",
+      "https://www.mygov.in/core/assets/vendor/once/once.min.js",
+      "https://www.mygov.in/core/misc/drupalSettingsLoader.js",
+      "https://www.mygov.in/core/misc/drupal.js",
+      "https://www.mygov.in/core/misc/drupal.init.js",
+      "https://www.mygov.in/modules/custom/home_page/js/statistics-block.js",
+      "https://www.mygov.in/modules/custom/home_page/js/get-involved.js",
+      "https://www.mygov.in/modules/custom/home_page/js/blog-winner.js",
+      "https://www.mygov.in/modules/custom/mygov_os_json/js/search-history.js",
+      "https://www.mygov.in/modules/custom/mygov_os_json/js/more-item.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/cookie-consent.js",
+      "https://www.mygov.in/core/assets/vendor/js-cookie/js.cookie.min.js",
+      "https://www.mygov.in/core/misc/jquery.form.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/owl.carousel.min.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/media.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/font-size.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/swithcer.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/jquery.tickerNews.min.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/jQuery.verticalCarousel.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/custom.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/mygov_util.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/calendar.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/champaign.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "robots",
+        "content": "index, follow"
+      },
+      {
+        "key": "mobileoptimized",
+        "content": "width"
+      },
+      {
+        "key": "handheldfriendly",
+        "content": "true"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "theme-color",
+        "content": "#1a3c6e"
+      },
+      {
+        "key": "mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "application-name",
+        "content": "MyGov"
+      },
+      {
+        "key": "apple-mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "apple-mobile-web-app-status-bar-style",
+        "content": "default"
+      },
+      {
+        "key": "apple-mobile-web-app-title",
+        "content": "MyGov"
+      }
+    ],
+    "requestUrls": [
+      "https://www.mygov.in/",
+      "https://www.mygov.in/core/modules/system/css/components/align.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/fieldgroup.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/container-inline.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/clearfix.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/details.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/hidden.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/item-list.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/js.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/resize.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/nowrap.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/system-status-counter.css",
+      "https://www.mygov.in/core/modules/system/css/components/position-container.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/system-status-report-counters.css",
+      "https://www.mygov.in/core/modules/system/css/components/reset-appearance.module.css",
+      "https://www.mygov.in/core/modules/system/css/components/system-status-report-general-info.css",
+      "https://www.mygov.in/modules/contrib/poll/css/poll.base.css",
+      "https://www.mygov.in/core/modules/system/css/components/tablesort.module.css",
+      "https://www.mygov.in/core/modules/views/css/views.module.css",
+      "https://www.mygov.in/modules/contrib/poll/css/poll.theme.css",
+      "https://www.mygov.in/modules/custom/home_page/css/loader.css",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/css/cookie-consent.css",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/css/owl.carousel.min.css",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/style.css",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/images/",
+      "https://www.mygov.in/core/misc/drupalSettingsLoader.js",
+      "https://www.mygov.in/core/assets/vendor/once/once.min.js",
+      "https://www.mygov.in/core/assets/vendor/jquery/jquery.min.js",
+      "https://www.mygov.in/core/misc/drupal.js",
+      "https://www.mygov.in/core/misc/drupal.init.js",
+      "https://www.mygov.in/modules/custom/home_page/js/statistics-block.js",
+      "https://cbpssubscriber.mygov.in/assets/uploads/3rpbtfC38B9muoRQ",
+      "https://www.mygov.in/modules/custom/mygov_os_json/js/search-history.js",
+      "https://www.mygov.in/modules/custom/home_page/js/get-involved.js",
+      "https://www.mygov.in/modules/custom/home_page/js/blog-winner.js",
+      "https://www.mygov.in/modules/custom/mygov_os_json/js/more-item.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/cookie-consent.js",
+      "https://www.mygov.in/core/assets/vendor/js-cookie/js.cookie.min.js",
+      "https://www.mygov.in/core/misc/jquery.form.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/fonts/NotoSans-Regular.woff2",
+      "https://static.mygov.in/static/resources/s3fs-public/2026-04/",
+      "https://static.mygov.in/static/resources/s3fs-public/2026-12/",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/fonts/NotoSans-Bold.woff2",
+      "https://static.mygov.in/static/resources/s3fs-public/2026-11/",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/fonts/NotoSans-SemiBold.woff2",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/fonts/NotoSans-Medium.woff2",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/fonts/NotoSans-Light.woff2",
+      "https://static.mygov.in/static/resources/s3fs-public/2026-10/",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/media.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/owl.carousel.min.js",
+      "https://static.mygov.in/static/resources/s3fs-public/2026-09/",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/jquery.tickerNews.min.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/swithcer.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/font-size.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/jQuery.verticalCarousel.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/mygov_util.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/custom.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/champaign.js",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/js/calendar.js",
+      "https://www.instagram.com/embed.js",
+      "https://static.mygov.in/media/quiz/2026/11/",
+      "https://static.mygov.in/innovateindia/2026/11/17/",
+      "https://static.mygov.in/media/quiz/2026/10/",
+      "https://static.mygov.in/media/pledge/assets/images/",
+      "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7533595311882272768",
+      "https://static.mygov.in/media/quiz/2026/08/",
+      "https://static.mygov.in/media/quiz/2026/05/",
+      "https://static.mygov.in/media/quiz/2026/07/",
+      "https://static.mygov.in/media/quiz/2026/12/",
+      "https://static.mygov.in/media/pledge/assets/images/khet-bachao/",
+      "https://static.mygov.in/static/resources/s3fs-public/podcast/",
+      "https://static.mygov.in/media/pledge/assets/images/say-no-to-tobacco-2026/",
+      "https://static.mygov.in/static/resources/s3fs-public/campaign/",
+      "https://static.mygov.in/static/resources/s3fs-public/2026-06/",
+      "https://static.mygov.in/static/resources/s3fs-public/2026-05/",
+      "https://static.mygov.in/media/pmevent/2026/10/",
+      "https://static.mygov.in/static/resources/s3fs-public/2025-11/",
+      "https://static.mygov.in/static/resources/s3fs-public/2025-01/",
+      "https://static.mygov.in/static/resources/s3fs-public/2025-05/",
+      "https://www.mygov.in/themes/custom/mygov_radix/src/assets/images/badges/",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://static.mygov.in/static/resources/s3fs-public/sitedesc_stats_stats.json",
+      "https://static.mygov.in/media/blog/blog.json",
+      "https://connect.facebook.net/en_US/sdk.js",
+      "https://playhls.media.nic.in/igot_vod/MyGov/Sept30/thumbnail/",
+      "https://platform.twitter.com/widgets.js",
+      "https://playhls.media.nic.in/igot_vod/MyGov/thumbnailnew/",
+      "https://platform.twitter.com/widgets/widget_iframe.1227a5674072e080ffb1ba14ac0c1079.html",
+      "https://static.licdn.com/aero-v1/sc/h/2nhh5v0v7j8srglil3a6rvu20",
+      "https://connect.facebook.net/en_US/bundle/sdk.js/",
+      "https://static.mygov.in/static/resources/s3fs-public/podcast/mygov_177001889251307401.mp3",
+      "https://static.mygov.in/static/resources/s3fs-public/podcast/mygov_1686722340113444521_0.mp3",
+      "https://static.mygov.in/static/resources/s3fs-public/podcast/mygov_177002711782937911.mp3",
+      "https://static.mygov.in/static/resources/s3fs-public/podcast/mygov_1679049720113444521_0.mp3",
+      "https://static.licdn.com/aero-v1/sc/h/e3e60132l1nth7qg6js89spdn",
+      "https://www.google-analytics.com/g/collect",
+      "https://static.licdn.com/aero-v1/sc/h/9ye98kluzcvshc4eau754uo41",
+      "https://static.mygov.in/static/resources/s3fs-public/podcast/mygov_177002749882937911.mp3",
+      "https://www.google.com/g/collect",
+      "https://playhls.media.nic.in/igot_vod/MyGov/17oct/Video/",
+      "https://www.linkedin.com/",
+      "https://www.instagram.com/reel/DgaVPIWE3DO/embed/captioned/"
+    ],
+    "jsGlobals": {
+      "jQuery": null,
+      "jQuery.fn.jquery": "3.7.1",
+      "Drupal": null,
+      "drupalSettings": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "FB": null,
+      "onYouTubeIframeAPIReady": null,
+      "twttr": null,
+      "instgrm": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": true,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": true,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": true,
+      ".instagram-media": true,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 mx.mgovcloud.in"
+      },
+      {
+        "type": "MX",
+        "value": "20 mx2.mgovcloud.in"
+      },
+      {
+        "type": "MX",
+        "value": "50 mx3.mgovcloud.in"
+      },
+      {
+        "type": "NS",
+        "value": "ns10.nic.in"
+      },
+      {
+        "type": "NS",
+        "value": "ns11.nic.in"
+      },
+      {
+        "type": "NS",
+        "value": "ns1.nic.in"
+      },
+      {
+        "type": "NS",
+        "value": "ns7.nic.in"
+      },
+      {
+        "type": "NS",
+        "value": "ns2.nic.in"
+      },
+      {
+        "type": "CNAME",
+        "value": "www.mygov.in.akamaized.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "canonical",
+        "href": "https://www.mygov.in/"
+      },
+      {
+        "rel": "shortlink",
+        "href": "https://www.mygov.in/"
+      },
+      {
+        "rel": "icon",
+        "href": "/themes/custom/mygov_radix/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/align.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/fieldgroup.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/container-inline.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/clearfix.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/details.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/hidden.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/item-list.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/js.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/nowrap.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/position-container.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/reset-appearance.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/resize.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/system-status-counter.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/system-status-report-counters.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/system-status-report-general-info.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/tablesort.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/poll/css/poll.base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/poll/css/poll.theme.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/views/css/views.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/custom/home_page/css/loader.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/custom/mygov_radix/src/assets/css/cookie-consent.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/custom/mygov_radix/src/assets/css/owl.carousel.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/custom/mygov_radix/src/assets/style.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.json"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static.mygov.in/static/resources/s3fs-public/pwa/icons/"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "Path",
+        "domain": "www.mygov.in",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "AlteonP",
+        "domain": "www.mygov.in",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "JSESSIONID",
+        "domain": ".www.linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "lang",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "bcookie",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bscookie",
+        "domain": ".www.linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "lidc",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "mid",
+        "domain": ".instagram.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga_GQNNN9RDK4",
+        "domain": ".mygov.in",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".mygov.in",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

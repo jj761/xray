@@ -1,0 +1,12 @@
+{
+  "id": "freshworks",
+  "url": "https://www.freshworks.com/",
+  "capturedAt": "2026-12-10T03:56:59.046Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "blocked_by_site",
+  "detail": "Cloudflare",
+  "finalUrl": "https://www.freshworks.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

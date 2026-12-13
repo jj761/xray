@@ -1,0 +1,1000 @@
+{
+  "id": "iitb",
+  "url": "https://www.iitb.ac.in/",
+  "capturedAt": "2026-12-10T03:54:39.552Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.iitb.ac.in/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.iitb.ac.in/",
+    "headers": {
+      "age": "0",
+      "cache-control": "must-revalidate, no-cache, private",
+      "content-encoding": "gzip",
+      "content-language": "en",
+      "content-security-policy": "upgrade-insecure-requests;",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 10 Dec 2026 03:54:43 GMT",
+      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+      "server": "nginx",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "vary": "Accept-Encoding",
+      "via": "1.1 varnish (Varnish/7.1)",
+      "x-cache": "MISS",
+      "x-content-type-options": "nosniff",
+      "x-drupal-cache": "HIT",
+      "x-drupal-dynamic-cache": "MISS",
+      "x-frame-options": "SAMEORIGIN",
+      "x-generator": "Drupal 10 (https://www.drupal.org)",
+      "x-powered-by": "PHP/8.4.27",
+      "x-varnish": "691964100",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [],
+    "scriptSrcs": [
+      "https://cdn.gtranslate.net/widgets/latest/dropdown.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.polyfill.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery/jquery.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.classlist.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.promise.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.raf.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/once/once.min.js",
+      "https://www.iitb.ac.in/modules/contrib/slick/js/jquery-type-polyfill.min.js",
+      "https://www.iitb.ac.in/core/misc/drupalSettingsLoader.js",
+      "https://www.iitb.ac.in/core/misc/drupal.js",
+      "https://www.iitb.ac.in/core/misc/drupal.init.js",
+      "https://www.iitb.ac.in/core/misc/debounce.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/version-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/data-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/disable-selection-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/unique-id-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/focusable-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/keycode-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/plugin-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/widget-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/labels-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/widgets/autocomplete-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/widgets/menu-min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/dblazy.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.once.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.sanitizer.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.dom.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/blazy.base.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.dataset.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.viewport.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.xlazy.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.observer.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.loading.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.webp.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/blazy.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/io/bio.min.js",
+      "https://www.iitb.ac.in/libraries/slick-carousel/slick/slick.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/io/bio.media.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/blazy.drupal.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/blazy.load.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/tabbable/index.umd.min.js",
+      "https://www.iitb.ac.in/core/misc/autocomplete.js",
+      "https://www.iitb.ac.in/modules/contrib/better_exposed_filters/js/better_exposed_filters.js",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/js/barrio.js",
+      "https://www.iitb.ac.in/libraries/colorbox/jquery.colorbox.js",
+      "https://www.iitb.ac.in/modules/contrib/colorbox/js/colorbox.js",
+      "https://www.iitb.ac.in/modules/contrib/colorbox/styles/default/colorbox_style.js",
+      "https://www.iitb.ac.in/libraries/dompurify/dist/purify.min.js",
+      "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js",
+      "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js",
+      "https://www.iitb.ac.in/themes/custom/iitb_bootstrap/js/global.js",
+      "https://www.iitb.ac.in/core/misc/progress.js",
+      "https://www.iitb.ac.in/core/assets/vendor/loadjs/loadjs.min.js",
+      "https://www.iitb.ac.in/core/misc/announce.js",
+      "https://www.iitb.ac.in/core/misc/message.js",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/js/messages.js",
+      "https://www.iitb.ac.in/core/misc/ajax.js",
+      "https://www.iitb.ac.in/core/misc/jquery.tabbable.shim.js",
+      "https://www.iitb.ac.in/core/misc/position.js",
+      "https://www.iitb.ac.in/modules/contrib/search_api_autocomplete/js/search_api_autocomplete.js",
+      "https://www.iitb.ac.in/modules/contrib/slick/js/slick.load.min.js",
+      "https://www.iitb.ac.in/modules/contrib/superfish/js/superfish.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/superfish.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/jquery.hoverIntent.minified.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/sfsmallscreen.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/supersubs.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/supposition.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/sftouchscreen.js",
+      "https://www.iitb.ac.in/modules/contrib/tb_megamenu/js/tb-megamenu-frontend.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "geo.position",
+        "content": "19.1335198814688, 72.91287248086915"
+      },
+      {
+        "key": "geo.region",
+        "content": "4WM7+98 मुम्बई, महाराष्ट्र"
+      },
+      {
+        "key": "geo.placename",
+        "content": "Main Gate Rd, IIT Area, Powai, Mumbai, Maharashtra 400076"
+      },
+      {
+        "key": "robots",
+        "content": "index, follow, nosnippet, noimageindex, notranslate, max-image-preview:standard"
+      },
+      {
+        "key": "place:location:latitude",
+        "content": "72.91287248086915"
+      },
+      {
+        "key": "place:location:longitude",
+        "content": "19.1335198814688"
+      },
+      {
+        "key": "generator",
+        "content": "Drupal 10 (https://www.drupal.org)"
+      },
+      {
+        "key": "mobileoptimized",
+        "content": "width"
+      },
+      {
+        "key": "handheldfriendly",
+        "content": "true"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1, shrink-to-fit=no"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "ie=edge"
+      }
+    ],
+    "requestUrls": [
+      "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+      "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.3.0/css/font-awesome.min.css",
+      "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/themes/base/menu.css",
+      "https://www.iitb.ac.in/modules/contrib/slick/css/layout/slick.module.css",
+      "https://www.iitb.ac.in/libraries/slick-carousel/slick/slick.css",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/css/superfish.css",
+      "https://www.iitb.ac.in/",
+      "https://www.iitb.ac.in/core/modules/system/css/components/fieldgroup.module.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/js.module.css",
+      "https://www.iitb.ac.in/modules/contrib/blazy/css/components/grid/blazy.grid.css",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/themes/base/theme.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/clearfix.module.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/system-status-counter.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/details.module.css",
+      "https://www.iitb.ac.in/core/modules/views/css/views.module.css",
+      "https://www.iitb.ac.in/modules/contrib/slick/css/theme/slick.theme.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/hidden.module.css",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/themes/base/core.css",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/themes/base/autocomplete.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/container-inline.module.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/nowrap.module.css",
+      "https://www.iitb.ac.in/core/misc/components/ajax-progress.module.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/system-status-report-general-info.css",
+      "https://www.iitb.ac.in/modules/contrib/blazy/css/components/blazy.loading.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/position-container.module.css",
+      "https://www.iitb.ac.in/modules/contrib/colorbox/styles/default/colorbox_style.css",
+      "https://www.iitb.ac.in/core/misc/components/autocomplete-loading.module.css",
+      "https://www.iitb.ac.in/modules/contrib/search_api_autocomplete/css/search_api_autocomplete.css",
+      "https://www.iitb.ac.in/modules/contrib/better_exposed_filters/css/better_exposed_filters.css",
+      "https://www.iitb.ac.in/modules/contrib/paragraphs/css/paragraphs.unpublished.css",
+      "https://www.iitb.ac.in/core/misc/components/progress.module.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/resize.module.css",
+      "https://www.iitb.ac.in/modules/contrib/blazy/css/blazy.css",
+      "https://www.iitb.ac.in/modules/contrib/tb_megamenu/css/tb_megamenu.base.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/tablesort.module.css",
+      "https://www.iitb.ac.in/modules/contrib/slick/css/theme/slick.theme--default.css",
+      "https://www.iitb.ac.in/modules/contrib/social_media_links/css/social_media_links.theme.css",
+      "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js",
+      "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js",
+      "https://www.iitb.ac.in/modules/contrib/tb_megamenu/css/tb_megamenu.bootstrap.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/progress.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/align.module.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/item-list.module.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/system-status-report-counters.css",
+      "https://www.iitb.ac.in/core/modules/system/css/components/reset-appearance.module.css",
+      "https://www.iitb.ac.in/libraries/slick-carousel/slick/slick-theme.css",
+      "https://www.iitb.ac.in/modules/contrib/bootstrap_styles/css/bs_example_classes/background-color-classes.css",
+      "https://www.iitb.ac.in/modules/contrib/bootstrap_styles/css/bs_example_classes/padding-classes.css",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/style/default/default.css",
+      "https://www.iitb.ac.in/modules/contrib/tb_megamenu/css/tb_megamenu.compatibility.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/node.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/form.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/user.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/contextual.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/image-button.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/help.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/variables.css",
+      "https://www.iitb.ac.in/modules/contrib/tb_megamenu/css/tb_megamenu.default.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/page.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/search-form.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/list-group.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/sidebar.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/shortcut.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/table.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/tabledrag.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/tableselect.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/book.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/field.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/feed-icon.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/affix.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/header.css",
+      "https://www.iitb.ac.in/modules/contrib/tb_megamenu/css/styles/blue.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/icons.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/item-list.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/media.css",
+      "https://www.iitb.ac.in/sites/default/files/color/iitb_bootstrap-51da8d9d/colors.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/components/menu_columns/menu_columns.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/views.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/webform.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/navigation.css",
+      "https://www.iitb.ac.in/themes/custom/iitb_bootstrap/css/theme-style.min.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/tablesort-indicator.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/site-footer.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/toolbar.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/skip-link.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/vertical-tabs.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/tabs.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/ui-dialog.css",
+      "https://www.iitb.ac.in/themes/custom/iitb_bootstrap/css/style.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/print.css",
+      "https://www.iitb.ac.in/themes/custom/iitb_bootstrap/css/gender-cell/gender-cell-style.min.css",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/colors/messages/messages-white.css",
+      "https://www.iitb.ac.in/sites/default/files/",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/css/components/ui.widget.css",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.polyfill.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.classlist.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.raf.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery/jquery.min.js",
+      "https://www.iitb.ac.in/modules/contrib/slick/js/jquery-type-polyfill.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.promise.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/once/once.min.js",
+      "https://www.iitb.ac.in/core/misc/drupalSettingsLoader.js",
+      "https://www.iitb.ac.in/core/misc/drupal.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/data-min.js",
+      "https://www.iitb.ac.in/core/misc/drupal.init.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/disable-selection-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/version-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/focusable-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/unique-id-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/keycode-min.js",
+      "https://www.iitb.ac.in/core/misc/debounce.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/plugin-min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/blazy.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/widgets/menu-min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.once.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.dataset.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.viewport.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/widgets/autocomplete-min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.sanitizer.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/widget-min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/blazy.base.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/dblazy.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.observer.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.xlazy.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/polyfill/blazy.webp.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.loading.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/plugin/blazy.dom.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/jquery.ui/ui/labels-min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/blazy.load.min.js",
+      "https://www.iitb.ac.in/modules/contrib/colorbox/js/colorbox.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/blazy.drupal.min.js",
+      "https://www.iitb.ac.in/modules/contrib/better_exposed_filters/js/better_exposed_filters.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/io/bio.min.js",
+      "https://www.iitb.ac.in/libraries/slick-carousel/slick/slick.min.js",
+      "https://www.iitb.ac.in/modules/contrib/blazy/js/base/io/bio.media.min.js",
+      "https://www.iitb.ac.in/core/misc/autocomplete.js",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/js/messages.js",
+      "https://www.iitb.ac.in/themes/custom/iitb_bootstrap/js/global.js",
+      "https://www.iitb.ac.in/core/assets/vendor/tabbable/index.umd.min.js",
+      "https://www.iitb.ac.in/core/assets/vendor/loadjs/loadjs.min.js",
+      "https://www.iitb.ac.in/modules/contrib/colorbox/styles/default/colorbox_style.js",
+      "https://www.iitb.ac.in/libraries/dompurify/dist/purify.min.js",
+      "https://www.iitb.ac.in/libraries/colorbox/jquery.colorbox.js",
+      "https://www.iitb.ac.in/themes/contrib/bootstrap_barrio/js/barrio.js",
+      "https://www.iitb.ac.in/core/misc/jquery.tabbable.shim.js",
+      "https://www.iitb.ac.in/core/misc/announce.js",
+      "https://www.iitb.ac.in/modules/contrib/search_api_autocomplete/js/search_api_autocomplete.js",
+      "https://www.iitb.ac.in/core/misc/ajax.js",
+      "https://www.iitb.ac.in/core/misc/position.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/supersubs.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/sftouchscreen.js",
+      "https://www.iitb.ac.in/modules/contrib/superfish/js/superfish.js",
+      "https://www.iitb.ac.in/core/misc/progress.js",
+      "https://www.iitb.ac.in/core/misc/message.js",
+      "https://www.iitb.ac.in/modules/contrib/tb_megamenu/js/tb-megamenu-frontend.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/sfsmallscreen.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/supposition.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/superfish.js",
+      "https://www.iitb.ac.in/modules/contrib/slick/js/slick.load.min.js",
+      "https://www.iitb.ac.in/libraries/drupal-superfish/jquery.hoverIntent.minified.js",
+      "https://fonts.googleapis.com/css2",
+      "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/fonts/bootstrap-icons.woff2",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/webfonts/fa-brands-400.woff2",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/webfonts/fa-solid-900.woff2",
+      "https://www.iitb.ac.in/libraries/slick-carousel/slick/fonts/slick.woff",
+      "https://www.iitb.ac.in/sites/default/files/styles/slick_media/public/2024-11/",
+      "https://www.iitb.ac.in/sites/default/files/styles/slick_media/public/2024-01/",
+      "https://www.iitb.ac.in/sites/default/files/inline-images/",
+      "https://www.iitb.ac.in/sites/default/files/styles/slick_media/public/2024-10/",
+      "https://www.iitb.ac.in/sites/default/files/styles/slick_media/public/2023-12/",
+      "https://www.iitb.ac.in/sites/default/files/styles/news_cards_480x380_/public/2026-12/",
+      "https://www.iitb.ac.in/libraries/slick-carousel/slick/ajax-loader.gif",
+      "https://cdn.gtranslate.net/widgets/latest/dropdown.js",
+      "https://www.iitb.ac.in/sites/default/files/styles/news_cards_480x380_/public/2026-11/",
+      "https://www.iitb.ac.in/sites/default/files/styles/research_highlights_cards_/public/2026-10/",
+      "https://www.iitb.ac.in/sites/default/files/styles/research_highlights_cards_/public/2026-08/",
+      "https://www.iitb.ac.in/sites/default/files/styles/research_highlights_cards_/public/2026-07/",
+      "https://www.iitb.ac.in/sites/default/files/styles/news_cards_480x380_/public/2026-06/",
+      "https://www.iitb.ac.in/sites/default/files/styles/research_highlights_cards_/public/2023-10/"
+    ],
+    "jsGlobals": {
+      "jQuery": null,
+      "jQuery.fn.jquery": "3.7.1",
+      "bootstrap": null,
+      "bootstrap.Tooltip.VERSION": "5.3.8",
+      "Drupal": null,
+      "drupalSettings": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": true,
+      ".row > [class*=\"col-\"]": true,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": true,
+      ".fa-solid": false,
+      ".fab": true,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": true,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": true,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": true,
+      "link[href*=\"cdnjs.cloudflare.com\"]": true,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 fmlr4.iitb.ac.in"
+      },
+      {
+        "type": "MX",
+        "value": "10 fmlr2.iitb.ac.in"
+      },
+      {
+        "type": "MX",
+        "value": "10 fmlr3.iitb.ac.in"
+      },
+      {
+        "type": "MX",
+        "value": "10 fmlr1.iitb.ac.in"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.iitb.ac.in -all"
+      },
+      {
+        "type": "NS",
+        "value": "dns3.iitb.ac.in"
+      },
+      {
+        "type": "NS",
+        "value": "dns2.iitb.ac.in"
+      },
+      {
+        "type": "NS",
+        "value": "dns1.iitb.ac.in"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "canonical",
+        "href": "https://www.iitb.ac.in/"
+      },
+      {
+        "rel": "shortlink",
+        "href": "https://www.iitb.ac.in/"
+      },
+      {
+        "rel": "icon",
+        "href": "/themes/custom/iitb_bootstrap/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.iitb.ac.in/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.iitb.ac.in/hi"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/libraries/slick-carousel/slick/slick.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/libraries/drupal-superfish/css/superfish.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/slick/css/layout/slick.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/assets/vendor/jquery.ui/themes/base/core.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/assets/vendor/jquery.ui/themes/base/autocomplete.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/assets/vendor/jquery.ui/themes/base/menu.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/misc/components/progress.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/misc/components/ajax-progress.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/misc/components/autocomplete-loading.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/align.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/fieldgroup.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/container-inline.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/clearfix.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/details.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/hidden.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/item-list.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/js.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/nowrap.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/position-container.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/reset-appearance.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/resize.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/system-status-counter.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/system-status-report-counters.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/system-status-report-general-info.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/system/css/components/tablesort.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/blazy/css/blazy.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/blazy/css/components/grid/blazy.grid.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/blazy/css/components/blazy.loading.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/modules/views/css/views.module.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/assets/vendor/jquery.ui/themes/base/theme.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/libraries/slick-carousel/slick/slick-theme.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/better_exposed_filters/css/better_exposed_filters.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/bootstrap_styles/css/bs_example_classes/background-color-classes.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/bootstrap_styles/css/bs_example_classes/padding-classes.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/colorbox/styles/default/colorbox_style.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/paragraphs/css/paragraphs.unpublished.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/search_api_autocomplete/css/search_api_autocomplete.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/slick/css/theme/slick.theme--default.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/slick/css/theme/slick.theme.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/social_media_links/css/social_media_links.theme.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/libraries/drupal-superfish/style/default/default.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.3.0/css/font-awesome.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/tb_megamenu/css/tb_megamenu.bootstrap.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/tb_megamenu/css/tb_megamenu.base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/tb_megamenu/css/tb_megamenu.default.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/tb_megamenu/css/tb_megamenu.compatibility.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/modules/contrib/tb_megamenu/css/styles/blue.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/variables.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/user.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/progress.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/node.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/form.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/affix.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/book.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/contextual.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/feed-icon.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/field.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/header.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/help.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/icons.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/image-button.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/item-list.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/list-group.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/media.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/page.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/search-form.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/shortcut.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/sidebar.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/site-footer.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/skip-link.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/table.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/tabledrag.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/tableselect.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/tablesort-indicator.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/ui.widget.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/tabs.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/toolbar.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/vertical-tabs.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/views.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/webform.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/ui-dialog.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/colors/messages/messages-white.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/core/../themes/contrib/bootstrap_barrio/components/menu_columns/menu_columns.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/custom/iitb_bootstrap/css/style.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/sites/default/files/color/iitb_bootstrap-51da8d9d/colors.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/custom/iitb_bootstrap/css/theme-style.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/custom/iitb_bootstrap/css/gender-cell/gender-cell-style.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/print.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/themes/contrib/bootstrap_barrio/css/components/navigation.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+      }
+    ],
+    "cookies": []
+  }
+}

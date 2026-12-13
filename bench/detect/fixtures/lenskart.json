@@ -1,0 +1,821 @@
+{
+  "id": "lenskart",
+  "url": "https://www.lenskart.com/",
+  "capturedAt": "2026-12-10T03:44:57.401Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.lenskart.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.lenskart.com/",
+    "headers": {
+      "access-control-allow-headers": "Content-Type, Authorization, X-Requested-With, sessiontoken, X-Api-Client, HTTP_CF_IPCOUNTRY",
+      "access-control-allow-methods": "GET, POST, OPTIONS",
+      "access-control-allow-origin": "*",
+      "cache-control": "private, no-cache, must-revalidate",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a6794114a8501c3d-XXX",
+      "content-encoding": "br",
+      "content-security-policy": "frame-ancestors 'none'",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 03:45:00 GMT",
+      "server": "cloudflare",
+      "server-timing": "cfEdge;dur=9,cfOrigin;dur=0,cfWorker;dur=398",
+      "vary": "Accept-Encoding",
+      "x-dns-prefetch-control": "on",
+      "x-frame-options": "SAMEORIGIN",
+      "x-powered-by": "Express"
+    },
+    "cookies": [
+      "__allow__customer__cookies__append",
+      "__cf_bm",
+      "_cfuvid",
+      "claireAiCount",
+      "claireAiId",
+      "clientV1",
+      "clientV1_in",
+      "countryCode",
+      "newArch",
+      "trafficSource"
+    ],
+    "scriptSrcs": [
+      "https://d2r1yp2w7bby2u.cloudfront.net/js/clevertap.min.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://cdn.redacto.io/dist/redacto.min.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/58474bfb-7a5a578831058723.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/54587-d56b7e5b7bf33ca4.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/91755-8d3b68363db8ab06.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/48230-9be9d62b0e6048d5.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/30026-f0787daee6d01db5.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/30896-393d7560d4ea5a7a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/82909-674b95bb51f1ec67.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/1126-5316b528cc89b7e9.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/56781-c980a39c4c44127f.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/33109.79a5d402ae226028.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/85452-54eaa005b645511f.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/57191-bd9f913005f8e1d3.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/21474-066a0ebb20a27447.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/41006-ca0c812faed42c6e.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/87664-c83935f09b8710a3.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/37886-34759f81d3cad6a2.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/9646.bb30b99f8185fc62.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/66837-915159435bf6693b.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/13313-8a3d5ebd83cf0fe5.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/home-splitter.ea17a2ef239f1e06.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/webpack-f4cde08c17d4d39a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/framework-7d3dc92bf3c4a3f5.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/main-5174c2d38d411a44.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/_app-060faf6e8fb17e63.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/index-ea2a31be3aeb295f.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/20261203110633_1449793_desktop/_buildManifest.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/20261203110633_1449793_desktop/_ssgManifest.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/29583-9248334d3946bd40.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/77253-a793579dcf3cf752.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/%5B...redisId%5D-febe37e075e69a5a.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "charset",
+        "content": "UTF-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover, minimal-ui, user-scalable=yes"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover, user-scalable=yes"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "IE=edge"
+      },
+      {
+        "key": "mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "apple-mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "apple-mobile-web-app-status-bar-style",
+        "content": "default"
+      },
+      {
+        "key": "apple-mobile-web-app-title",
+        "content": "Lenskart Lite"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "73V_LVwPRn8eEkQuxozPXCYU6-ra4o8d2Vazf-yHaT0"
+      }
+    ],
+    "requestUrls": [
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/c49dcee81b580683-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/f83e5507ec3854fa-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/636a5ac981f94f8b-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/d13ab8ed065835e4-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/4e2312c98e240c05-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/bfdf244a9384e8b2-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/ff4cefcdb5740b0a-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/66c5464579bf95d1-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/0d4277ce62acaedf-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/5fcb63deed33aab6-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/eaead17c7dbfcd5d-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/78d0dd042ac6d54d-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/54587-d56b7e5b7bf33ca4.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/91755-8d3b68363db8ab06.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/48230-9be9d62b0e6048d5.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/30896-393d7560d4ea5a7a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/82909-674b95bb51f1ec67.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/30026-f0787daee6d01db5.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/21474-066a0ebb20a27447.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/87664-c83935f09b8710a3.js",
+      "https://www.lenskart.com/",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/57191-bd9f913005f8e1d3.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/85452-54eaa005b645511f.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/41006-ca0c812faed42c6e.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/37886-34759f81d3cad6a2.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/20261203110633_1449793_desktop/_ssgManifest.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/20261203110633_1449793_desktop/_buildManifest.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/webpack-f4cde08c17d4d39a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/main-5174c2d38d411a44.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/_app-060faf6e8fb17e63.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/13313-8a3d5ebd83cf0fe5.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/home-splitter.ea17a2ef239f1e06.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/css/af635f774f1cf5bc.css",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/861fabf8a4ffc042-s.p.woff2",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/33109.79a5d402ae226028.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/framework-7d3dc92bf3c4a3f5.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/9646.bb30b99f8185fc62.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/56781-c980a39c4c44127f.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/1126-5316b528cc89b7e9.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/58474bfb-7a5a578831058723.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/66837-915159435bf6693b.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/index-ea2a31be3aeb295f.js",
+      "https://static5.lenskart.com/media/uploads/desktop-home/category/",
+      "https://static5.lenskart.com/media/uploads/desktop-home/new-assets/materials/",
+      "https://static5.lenskart.com/media/uploads/",
+      "https://static5.lenskart.com/media/uploads/desktop-home/new-assets/shapes/eyeglasses/",
+      "https://static5.lenskart.com/media/uploads/desktop-home/new-assets/trending/",
+      "https://static5.lenskart.com/media/uploads/desktop-home/trending/",
+      "https://cdn.redacto.io/dist/redacto.min.js",
+      "https://api.redacto.io/consent/public/organisations/3f566e8b-1f2f-492f-b9af-0cdd929520c5/workspaces/c43b8fff-b24b-44a4-adb6-b8c5d2b2e9b2/cookie-consent/notices/active-config",
+      "https://api-gateway.juno.lenskart.com/v2/sessions",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/CommonLoader.33010c9fabf4e74a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/DefaultSignInUp.208f32934c15dda7.js",
+      "https://www.lenskart.com/cdn-cgi/rum",
+      "https://api-gateway.juno.lenskart.com/v2/utility/clarity-flow/features/status",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/css/aa94488fb30f8d6e.css",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-category.223ce1d10f43d6b3.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-product-detail.ece44dae034be484.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/73453-4460a8f26575316a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-sort-data.6da88c41859d3938.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-ar-try-on.4c21acbfb6297794.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/30163-7deb8ad3e50b008b.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-ditto.3e7ea4e402b0eebb.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/nprogress.fdb339938d45ab46.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/54392-1675e9ebd5cd4960.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-cartv2.af0ccafb772bb19b.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/25429.49464f89bc7e56b2.js",
+      "https://static.lenskart.com/media/uploads/",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-express-delivery.a743c1866e66ee3b.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-home-reorder.4f896f2df94b7d29.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/redux-insta-store.252428a204c1db6f.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/chatbot-gateway-floater-component.e3fd464518779b9b.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/67749-56bb5cff1fd79c09.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/29583-9248334d3946bd40.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/css/c6acdacdc57e56aa.css",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/8e095c31-0f3a96fd1b95898a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/a374550a.3f9ab552cb2ed2e2.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/82440-27772c328dbb9050.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/14558-4e3d24ae1a3e3140.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/81709-a7966d881b38c121.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/77253-a793579dcf3cf752.js",
+      "https://d2r1yp2w7bby2u.cloudfront.net/js/clevertap.min.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/%5B...redisId%5D-febe37e075e69a5a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/90618-698a51a38710742b.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/wishlist-fad0b8badaf4db1e.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/24143-3478a4531ff5ac3a.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/56478-fca2657983f3a4a8.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/78993.2e2053b0eea73b47.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/7966-98a4c06d93b8b467.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/33233-20ce268a3aa0881b.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/95575-59cab4fafb8fb5d4.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/12789-56995b5d7e5692ce.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/90978-39219549b9b1b004.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/90942-500f46a33c0c0cf4.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/75621-d1002aeda4c02290.js",
+      "https://api-gateway.juno.lenskart.com/v2/products/wishlist",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/74301-5644b168a27707b6.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/9440-3ded22687047d5f2.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/3164-7a2e4d26b7071bee.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/91156-1c53ef303e24fa79.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/77526-aa6671ec24d466b1.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/26980-74ebd81137714846.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/70553-838197d58565914d.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/79120-3986a66f980861f7.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/DesktopSignInUp.62dc067052c65a54.js",
+      "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/cart-9bc7caf35455d277.js"
+    ],
+    "jsGlobals": {
+      "__NEXT_DATA__": null,
+      "__NEXT_DATA__.buildId": "20261203110633_1449793_desktop",
+      "next": null,
+      "next.version": "16.4.6",
+      "gtag": null,
+      "dataLayer": null,
+      "__tcfapi": null,
+      "__gpp": null,
+      "clevertap": null,
+      "__cfBeacon": null
+    },
+    "selectors": {
+      "#__next": true,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": true,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": true,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": true,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "0 mxa-00ac8d01.gslb.pphosted.com"
+      },
+      {
+        "type": "MX",
+        "value": "0 mxb-00ac8d01.gslb.pphosted.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.google.com include:amazonses.com ip4:13.228.245.208 ip4:167.89.0.0/17 ip4:208.117.48.0/20 ip4:50.31.32.0/19 ip4:198.37.144.0/20 ip4:198.21.0.0/21 ip4:192.254.112.0/20 ip4:168.245.0.0/17 ip4:149.72.0.0/16 ip4:159.183.0.0/16 ip4:223.165.113.0/24 ip4:223.165.115.0/24 ip4:223.165.118"
+      },
+      {
+        "type": "NS",
+        "value": "roxy.ns.cloudflare.com"
+      },
+      {
+        "type": "NS",
+        "value": "seth.ns.cloudflare.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.com/en-sa"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.com/en-ae"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.com/en-us"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.com/ar-sa"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.com/en-th"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.com/th-th"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.sg/"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.lenskart.com"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.com"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.lenskart.com"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.lenskart.com"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static5.lenskart.com/media/uploads/desktop-home/category/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static5.lenskart.com/media/uploads/desktop-home/new-assets/materials/"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.json"
+      },
+      {
+        "rel": "icon",
+        "href": "/"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static1.lenskart.com/media/desktop/img/Sep23/13-Sep/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://static-web-prod.lenskart.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://static1.lenskart.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://static5.lenskart.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://www.googletagmanager.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "//connect.facebook.net"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "//maps.googleapis.com"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/c49dcee81b580683-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/636a5ac981f94f8b-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/4e2312c98e240c05-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/f83e5507ec3854fa-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/bfdf244a9384e8b2-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/d13ab8ed065835e4-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/5fcb63deed33aab6-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/861fabf8a4ffc042-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/0d4277ce62acaedf-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/66c5464579bf95d1-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/ff4cefcdb5740b0a-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/78d0dd042ac6d54d-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/media/eaead17c7dbfcd5d-s.p.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/css/af635f774f1cf5bc.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/css/af635f774f1cf5bc.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/css/aa94488fb30f8d6e.css"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/29583-9248334d3946bd40.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/81709-a7966d881b38c121.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/77253-a793579dcf3cf752.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/%5B...redisId%5D-febe37e075e69a5a.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/90618-698a51a38710742b.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/wishlist-fad0b8badaf4db1e.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/8e095c31-0f3a96fd1b95898a.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/82440-27772c328dbb9050.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/14558-4e3d24ae1a3e3140.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/24143-3478a4531ff5ac3a.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/56478-fca2657983f3a4a8.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/7966-98a4c06d93b8b467.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/33233-20ce268a3aa0881b.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/95575-59cab4fafb8fb5d4.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/12789-56995b5d7e5692ce.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/90978-39219549b9b1b004.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/90942-500f46a33c0c0cf4.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/75621-d1002aeda4c02290.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/74301-5644b168a27707b6.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/9440-3ded22687047d5f2.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/3164-7a2e4d26b7071bee.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/91156-1c53ef303e24fa79.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/77526-aa6671ec24d466b1.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/26980-74ebd81137714846.js"
+      },
+      {
+        "rel": "prefetch",
+        "href": "https://static-web-prod.lenskart.com/EN-IN/desktop/20261203110633-1449793/_next/static/chunks/pages/cart-9bc7caf35455d277.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static5.lenskart.com/media/uploads/desktop-home/category/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://static5.lenskart.com/media/uploads/desktop-home/new-assets/materials/"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "clientV1",
+        "domain": ".www.lenskart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__allow__customer__cookies__append",
+        "domain": ".www.lenskart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "countryCode",
+        "domain": "www.lenskart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "trafficSource",
+        "domain": ".lenskart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".lenskart.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cfuvid",
+        "domain": ".lenskart.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "claireAiId",
+        "domain": ".www.lenskart.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "claireAiCount",
+        "domain": ".www.lenskart.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "newArch",
+        "domain": ".www.lenskart.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

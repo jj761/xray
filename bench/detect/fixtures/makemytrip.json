@@ -1,0 +1,12 @@
+{
+  "id": "makemytrip",
+  "url": "https://www.makemytrip.com/",
+  "capturedAt": "2026-12-10T03:48:40.523Z",
+  "probeListVersion": "529f92efc90d",
+  "finalUrl": null,
+  "documentStatus": null,
+  "snapshot": null,
+  "extra": null,
+  "status": "failed",
+  "detail": "http_error"
+}

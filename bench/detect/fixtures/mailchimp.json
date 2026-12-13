@@ -1,0 +1,1395 @@
+{
+  "id": "mailchimp",
+  "url": "https://mailchimp.com/",
+  "capturedAt": "2026-12-10T04:13:31.484Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://mailchimp.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://mailchimp.com/",
+    "headers": {
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 10 Dec 2026 04:13:33 GMT",
+      "intuit_tid": "1-6b1a244e-02ca1398513a5d951f5a0d73",
+      "server": "istio-envoy",
+      "server-timing": "",
+      "strict-transport-security": "max-age=15552000",
+      "vary": "Accept-Encoding",
+      "x-akamai-transformed": "9 - 0 pmb=mRUM,2",
+      "x-amzn-trace-id": "Root=1-6b1a244e-02ca1398513a5d951f5a0d73",
+      "x-edgeconnect-midmile-rtt": "39",
+      "x-edgeconnect-origin-mex-latency": "666",
+      "x-envoy-decorator-operation": "mailchimp-app-desired-service.mailchimp-monolith-mailchimpapp-use2-prd7.svc.cluster.local:8090/*",
+      "x-envoy-upstream-service-time": "418",
+      "x-frame-options": "SAMEORIGIN",
+      "x-intuit-upstream-locality-region": "us-east-2",
+      "x-plums-vary": "Accept-Encoding, Accept-Language, Cookie",
+      "x-request-id": "1-6b1a244e-02ca1398513a5d951f5a0d73",
+      "x-spanid": "6abae9fe-affa-a3d4-0198-2b75726817d7",
+      "x-ua-compatible": "IE=edge,chrome=1"
+    },
+    "cookies": [
+      "AnalyticsSyncHistory",
+      "DW",
+      "DW_Time",
+      "FPGSID",
+      "FPID",
+      "FPLC",
+      "MUID",
+      "OptanonConsent",
+      "TID",
+      "UserMatchHistory",
+      "__cf_bm",
+      "__obref",
+      "__pdst",
+      "_abck",
+      "_cfuvid",
+      "_cq_duid",
+      "_cq_session",
+      "_cq_suid",
+      "_fbp",
+      "_ga",
+      "_ga_N5HD1RTH6E",
+      "_gcl_au",
+      "_gtmeec",
+      "_mcid",
+      "_rdt_uuid",
+      "_tt_enable_cookie",
+      "_ttp",
+      "_twpid",
+      "_twsid",
+      "_uetsid",
+      "_uetvid",
+      "aatSession",
+      "bcookie",
+      "bm_sz",
+      "bscookie",
+      "cjConsent",
+      "cjUser",
+      "cro_segment_referrer",
+      "cro_segment_utm_campaign",
+      "cro_segment_utm_content",
+      "cro_segment_utm_medium",
+      "cro_segment_utm_source",
+      "cro_segment_utm_term",
+      "lead_session_data",
+      "li_sugr",
+      "lidc",
+      "muc_ads",
+      "nmstat",
+      "optimizelyEndUserId",
+      "optimizelySession",
+      "rbu",
+      "rlas3",
+      "status",
+      "ttcsid",
+      "ttcsid_C58U074K7EFNSJQ0A2B0",
+      "ver",
+      "visitor"
+    ],
+    "scriptSrcs": [
+      "https://bat.bing.com/p/insights/s/0.8.78",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://mailchimp.com/metrics/VIX32aeyujhBNTSh84nUgbWhXxV0AnYe8SId-nyfWzRXs_OV8mYA",
+      "https://bat.bing.com/p/insights/t/4058566",
+      "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+      "https://cdn3.optimizely.com/js/geo4.js",
+      "https://script.infinity-tracking.com/infinitytrack.js",
+      "https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js",
+      "https://cdn.segment.com/analytics.js/v1/XW9BLqe2lnNnSxE3BHbGk42LMyT7wdIf/analytics.min.js",
+      "https://s.pinimg.com/ct/lib/main.5f86658a.js",
+      "https://tag.demandbase.com/ea244f00e71620c8.min.js",
+      "https://bzrcdn.openai.com/sdk/oaiq.min.js",
+      "https://analytics.tiktok.com/i18n/pixel/events.js",
+      "https://img.en25.com/i/elqCfg.min.js",
+      "https://s.yimg.com/wi/ytc.js",
+      "https://mailchimp.com/metrics/VIWvxKewlx9RTVu1_orUgar1EhEgAnISoXwP-D6RXjFmAA",
+      "https://cdn.pdst.fm/ping.min.js",
+      "https://static.ads-twitter.com/uwt.js",
+      "https://c.amazon-adsystem.com/aat/amzn.js",
+      "https://vi.ml314.com/get",
+      "https://ml314.com/tag.aspx",
+      "https://www.mczbf.com/tags/224488055990/tag.js",
+      "https://www.mczbf.com/tags/447793271621/tag.js",
+      "https://siteimproveanalytics.com/js/siteanalyze_6114620.js",
+      "https://s.pinimg.com/ct/core.js",
+      "https://connect.facebook.net/signals/config/1592378257726461",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://www.redditstatic.com/ads/pixel.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://bat.bing.com/bat.js",
+      "https://mailchimp.com/metrics/VIX32aeyujhBM07C__Wngd7CIhoGAnYe8SId-nyfWzRXs_OV8mYA",
+      "https://mailchimp.com/metrics/VIWvxKewlAgxWVbUmP6k5rSwDVguGSED-iIDrGYA",
+      "https://mailchimp.com/metrics/VIWvxKewlAgxWVa1je7W4r6wDVguGSED-iIDrGYA",
+      "https://unpkg.com/web-vitals@5.0.1/dist/web-vitals.attribution.iife.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://mailchimp.com/metrics/",
+      "https://mailchimp.com/cdn/product/release/dist/js-src/ecs/cookie-preferences-manager.20fc3264ba1c0834.js",
+      "https://accounts.google.com/gsi/client",
+      "https://schema-cf.bc0a.com/corejs/be-schema-v3.js",
+      "https://mailchimp.com/ex.js",
+      "https://mailchimp.com/cdn/product/plums/cxp/js/experiment-loader.0590b2ae.1.js",
+      "https://mailchimp.com/cdn/product/plums/cxp/js/index.eb78da11.1.js",
+      "https://s2.go-mpulse.net/boomerang/QAT5G-9HZLF-7EDMX-YMVCJ-QZJDA",
+      "https://cdn.cookielaw.org/scripttemplates/202601.2.0/otBannerSdk.js",
+      "https://cdn.optimizely.com/js/8896740779.js",
+      "https://bat.bing.com/p/action/4058566.js",
+      "https://obs.herbgreencolumn.com/ct",
+      "https://lptag.liveperson.net/tag/tag.js",
+      "https://mailchimp.com/OwhJr4xnYeNV4EW4q7pUx287QCQ/ucakrLcpzYLDNV5G3G/N35QKw/KjdBRD/suFV4",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://ob.herbgreencolumn.com/i/52a636366034da11f1359c540cba8584.js",
+      "https://www.intuit.com/static/scripts/cookie-sync/cookiesync-pixel.js",
+      "https://edge.fullstory.com/s/fs.js",
+      "https://zncylzuczeq15wxvp-mailchimp.siteintercept.qualtrics.com/SIE/",
+      "https://js.zi-scripts.com/zi-tag.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "IE=edge,chrome=1"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "verify-v1",
+        "content": ""
+      },
+      {
+        "key": "msvalidate.01",
+        "content": ""
+      },
+      {
+        "key": "google-site-verification",
+        "content": "Xg1n4sbg_Ovzp2zQ3gVV-GBaWZKQeyuePwOikbHbwDU"
+      },
+      {
+        "key": "robots",
+        "content": "index,follow,archive"
+      },
+      {
+        "key": "language",
+        "content": "en"
+      },
+      {
+        "key": "path",
+        "content": "/"
+      },
+      {
+        "key": "entry_id",
+        "content": "66SJ9gsMD48tKLRxFYda2s"
+      },
+      {
+        "key": "content_type",
+        "content": "homePage"
+      },
+      {
+        "key": "title",
+        "content": "Email & SMS Marketing Platform | Mailchimp"
+      },
+      {
+        "key": "image",
+        "content": "https://mailchimp.com/ctf/images/yzco4xsimv0y/1SB1jCYU95Dh5YDdrucTh0/b8a7462001c1152ff92fef2c02b3b551/Intuit_Mailchimp_-_Wordmark_2023_-_Recirculation_.png"
+      },
+      {
+        "key": "optanonactivegroups",
+        "content": ",1,2,3,4,"
+      },
+      {
+        "key": "p:domain_verify",
+        "content": "35a2bd4487ac3b2d94afb4847f441843"
+      }
+    ],
+    "requestUrls": [
+      "https://mailchimp.com/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/5ti0F3znmaQ33B30TxuD1t/0ad3dac3dc8ab7c0f6635c3a7489cd1a/",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://mailchimp.com/ex.js",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/common.e1c5f104.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/critical.757303ce.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/below-fold.68aab752.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/marquee_carousel-less.e0aeba1d.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/dual_plan_module-less.0f2d2626.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/single_plan-less.c538813a.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/logo_carousel-less.6ad23932.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/spotlight_card_grid-less.6f9c60e7.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/p23_horizontal_grid-less.b26142f3.1.css",
+      "https://mailchimp.com/cdn/product/plums/cxp/css/page_specific/p23-less.cd4bd754.1.css",
+      "https://mailchimp.com/cdn/product/fonts/mailchimp/means/Means-Regular-Web.woff2",
+      "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Regular.woff2",
+      "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Medium.woff2",
+      "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Bold.woff2",
+      "https://mailchimp.com/cdn/product/release/dist/js-src/ecs/cookie-preferences-manager.20fc3264ba1c0834.js",
+      "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/dotcom/oneintuit2026-logos-mc-dotcom-inapp/",
+      "https://mailchimp.com/cdn/product/plums/cxp/js/experiment-loader.0590b2ae.1.js",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/6pOZcMncUueEdoPL3zELq4/ae35fd3df4589f17d50b06236fe0108c/",
+      "https://mailchimp.com/cdn/product/plums/cxp/js/index.eb78da11.1.js",
+      "https://mailchimp.com/OwhJr4xnYeNV4EW4q7pUx287QCQ/ucakrLcpzYLDNV5G3G/N35QKw/KjdBRD/suFV4",
+      "https://mailchimp.com/cdn/product/plums/",
+      "https://mailchimp.com/cdn/product/fonts/mailchimp/means/Means-RegularItalic-Web.woff2",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/2GPIXYrRAbOSG47MkvUevh/93663526d7d02eab3de8f0dc9844fb14/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/lLPB2LM4MwuRiP3xc9vMj/768e07e3a94c007942b84a5f8f4ccd20/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/5umtf1PYgQsvdF5zJdT46q/99021614478793346a907f871be6f5ea/",
+      "https://mailchimp.com/metrics/",
+      "https://schema-cf.bc0a.com/corejs/be-schema-v3.js",
+      "https://mailchimp.com/forms/gauid/",
+      "https://mailchimp.com/cdn/product/fonts/mailchimp/graphik/Graphik-Medium-Web.woff2",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/2lAhjuo0paUAZ2Ogoy9IXJ/9020c110436b68c9a62e4a7d72977127/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/5YEU38hU31vXeoY8q9Ajda/7c8cfd751257f3093ca9fdfb7f5d1948/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/3a2l7AuRB4Gjtoj6tU4rJn/147495bbcea789f2dcfe731e7606ccec/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/6Ggmu55mQ106yot4WsBtvz/577f456b5bf71c39e9fc86bff92ea87c/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/12TfhUq3Wlp2CRNBJ89dZS/c0be5f009474215926e95f53ec33eecb/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/2ErS7cGfDnz5Cr3jhdS2QE/3c5fdca213cb12cc96a9d8a962aadf2c/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/55h51B5wuhKZ9Vurqyown9/d12c7b500bdbfc20910425e3920941cc/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/2KqN9naeQKZnSf7XfGPCj2/aa83433aae851a550be4110ea73569dd/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/279EBhv2igCndSvvuIKyC2/4565f99e85571053d947fca8273b4baa/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/3EvTxoKcUA3eW5TZSRHVs5/7a6a503413923f5ffc194c56b33fc67c/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/27Y0yIFNJSWIhvDOdD7nv0/c64c343f8253b53edb9eca3608d8e70a/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/5WqS25IwWeGc9J76ri7Dlv/c29a2b36f9702f8f624fa60c53b0166f/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/6obikXeanQQUJNRjGEogna/7957c7fef6a7ac6e1afe60115f3f0b52/",
+      "https://s2.go-mpulse.net/boomerang/QAT5G-9HZLF-7EDMX-YMVCJ-QZJDA",
+      "https://accounts.google.com/gsi/client",
+      "https://sessions.bugsnag.com/",
+      "https://unpkg.com/web-vitals@5.0.1/dist/web-vitals.attribution.iife.js",
+      "https://mailchimp.com/metrics/VIWvxKewlAgxWVa1je7W4r6wDVguGSED-iIDrGYA",
+      "https://mailchimp.com/metrics/VIWvxKewlAgxWVbUmP6k5rSwDVguGSED-iIDrGYA",
+      "https://schema-cf.bc0a.com/accounts/f00000000197425/config/V3/live/mailchimp.com/be_schema_info.json",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/9692.eb98613f8db42ac8.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/4798.86b9a811ed29429f.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/6195.00bb071b4bee9eec.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/1103.4b9bd80e6ee6da32.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/2362.f21c6306a4ae007d.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/7100.6c56a7a9e87f9e2e.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/2130.f73af14d1d72975c.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/7163.355a57bb1a23e0a3.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/7385.aebe03774601e461.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/4379.4024b13b4a5c0621.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/3958.726799c38db2b1f2.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/8343.dda4b9696987b0e7.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/5385.da3dc3659d383b2d.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/5411.a34594db453aeb6c.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/4926.15901270fe2bb29f.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/9645.26179f4061eb19da.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/1128.205517cdcaa7e51d.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/7749.8e2be1bce309bde7.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/4073.4d87f08cdf690267.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/9805.964b4c9ef8a4dd96.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/9542.f0403cce5b71e01e.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/4598.7e908d7d51f8f153.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/3413.f11c951378cfb494.1.js",
+      "https://cdn.cookielaw.org/consent/41e15231-4a82-4457-b3aa-67f11aea3ee2/41e15231-4a82-4457-b3aa-67f11aea3ee2.json",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/7986.cfe81bc6f70f263c.1.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/5782.432400f339fb44ce.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/617.d16728ceeab07901.1.js",
+      "https://mailchimp.com/metrics/VIX32aeyujhBM07C__Wngd7CIhoGAnYe8SId-nyfWzRXs_OV8mYA",
+      "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/5697.532beff5c39d89a2.1.js",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/71oaxEj5ItFpfc1drEirCB/35e8b0a0d0456386e21a95b5c08aa2f8/",
+      "https://cdn.cookielaw.org/scripttemplates/202601.2.0/otBannerSdk.js",
+      "https://mailchimp.com/forms/pricing/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/6nwGGw6MPGMwGUYbTNhFSG/4768ec995a8036dfc21aa2a00065b7ec/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/1wconYLCQSqNJ6vNBgT1J9/12a4fd6db07b4fdad7994a0c91499ff1/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/18m0kOrj7b00EIJagZcjgI/fa0e0d9b8623536380d754a4f30da6e8/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/9oCpZNXE1PBqTJbgcMLpc/e54de54a20691271bc9596eb9060349c/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/5bbtKg1FyBWe8UXb8008ST/d94b0ad8a2aebaeac4a0c98a7d222837/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/2VacLdcruUWJVyWrlJI72Z/a88349935f2ea0bca7c5e299bb0ef46e/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/7qpmYJTyow27p6lOzQUKjw/9ded17b6fa35d251cd69f291d753b0ab/",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/44y6sApoPege3CSXu23OJR/8c8ab5311b12702d5948eec86a545d12/",
+      "https://cdn.cookielaw.org/consent/41e15231-4a82-4457-b3aa-67f11aea3ee2/01a1c631-7a90-7677-b5cf-d285b23b01dd/en.json",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://c.go-mpulse.net/api/config.json",
+      "https://analytics.google.com/g/s/collect",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://mailchimp.com/metrics/ag/g/c",
+      "https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/otFlat.json",
+      "https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/v2/otPcPanel.json",
+      "https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/otCommonStyles.css",
+      "https://mailchimp.com/metrics/VIWvxKewlx9RTVu1_orUgar1EhEgAnISoXwP-D6RXjFmAA",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/6724.abb5342f6d8989cd.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/9677.ec56a7ba790ecc7d.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/7222.58d9a68462bbbbd2.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/8535.5ef01d7c0ccc4d6b.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/7539.cff10fbfb984d532.1.js",
+      "https://siteimproveanalytics.com/js/siteanalyze_6114620.js",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://s.pinimg.com/ct/core.js",
+      "https://www.redditstatic.com/ads/pixel.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://cdn.cookielaw.org/logos/static/",
+      "https://cdn.cookielaw.org/logos/e386905c-240c-45e6-9cba-96e9d7c4775f/ce978e1d-2f5d-49c9-a89d-feda7813af54/3efe8afa-1069-405a-8b48-53bae3605d00/",
+      "https://mailchimp.com/cdn/product/fonts/mailchimp/graphik/Graphik-Regular-Web.woff2",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/1ZfkoDvzly4NM4CDJLyJuj/1343fc00b2ec43418c9ea821d8ac7b87/",
+      "https://e-10220.adzerk.net/e/10220/2427786/e.gif",
+      "https://secure.insightexpressai.com/adServer/adServerESI.aspx",
+      "https://mailchimp.com/cxp/udch/",
+      "https://secure.adnxs.com/px",
+      "https://jadserve.postrelease.com/rt.gif",
+      "https://di.rlcdn.com/712204.gif",
+      "https://bat.bing.com/bat.js",
+      "https://img.en25.com/i/elqCfg.min.js",
+      "https://ml314.com/tag.aspx",
+      "https://www.mczbf.com/tags/447793271621/tag.js",
+      "https://vi.ml314.com/get",
+      "https://www.mczbf.com/tags/224488055990/tag.js",
+      "https://bzrcdn.openai.com/sdk/oaiq.min.js",
+      "https://cdn.pdst.fm/ping.min.js",
+      "https://static.ads-twitter.com/uwt.js",
+      "https://s.yimg.com/wi/ytc.js",
+      "https://c.amazon-adsystem.com/aat/amzn.js",
+      "https://analytics.tiktok.com/i18n/pixel/events.js",
+      "https://zncylzuczeq15wxvp-mailchimp.siteintercept.qualtrics.com/SIE/",
+      "https://ob.herbgreencolumn.com/i/52a636366034da11f1359c540cba8584.js",
+      "https://www.intuit.com/static/scripts/cookie-sync/cookiesync-pixel.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/6787.2ad834a2bd56b9e3.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/9181.a37d6f85ec61cece.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/2429.066774c467edc788.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/2348.3b16de366712fc66.1.js",
+      "https://tag.demandbase.com/ea244f00e71620c8.min.js",
+      "https://s.pinimg.com/ct/lib/main.5f86658a.js",
+      "https://mailchimp.com/gtm/_/service_worker/6c10/sw_iframe.html",
+      "https://arttrk.com/pixel/",
+      "https://cdn.optimizely.com/js/8896740779.js",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://www.google.com/ccm/collect",
+      "https://di.rlcdn.com/api/segment",
+      "https://px.ads.linkedin.com/collect",
+      "https://idsync-svc.api.intuit.com/v1/idsync/batch",
+      "https://edge.fullstory.com/s/fs.js",
+      "https://pixel-config.reddit.com/pixels/t2_30i6k/config",
+      "https://mailchimp.com/gtm/g/collect",
+      "https://6114620.global.siteimproveanalytics.io/image.aspx",
+      "https://t.co/i/adsct",
+      "https://www.linkedin.com/px/li_sync",
+      "https://9894771.fls.doubleclick.net/activityi;src=9894771;type=klp;cat=entir0;rcb=12;ord=1796876017603.nj5q93x8;npa=0;auiddc=1195275189.1796876018;u1=undefined;u10=undefined;u11=en;u12=undefined%2ChomePage%2Cundefined%2Cundefined;u22=undefined;u3=undefined;u4=942609950.1796876017;u5=1796876017603.nj5q93x8;u6=2026-12-10T04%3A13%3A37.696%2B00%3A00;u7=page_view;u8=undefined;u9=undefined;gdid=dYWJhMj.dNWVlNT;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;user_data_mode=c;_tu=IAAB;gtb=2;gtm=45c92e6c81v9179259621za204zb858649894zd72249685xecxf4;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~117776795~119404696~119793973~120213116~120385422~123322201~124664543~124706729~124706737~124896445;epver=2;match_id=undefined;gap.gtb=2;em=tv.1~em.e0;emd=tvd.1~i1.fem.mc.r9.n2;dc_random=1796876019_yQJGmE8ml8Fu9_g7QiLDNFcpqtyPJsN7iw;_dc_test=1;~oref=https%3A%2F%2Fmailchimp.com%2F",
+      "https://trk.mailchimp.com/visitor/v200/svrGP",
+      "https://analytics.twitter.com/i/adsct",
+      "https://cdn.segment.com/analytics.js/v1/XW9BLqe2lnNnSxE3BHbGk42LMyT7wdIf/analytics.min.js",
+      "https://connect.facebook.net/signals/config/1592378257726461",
+      "https://pixels.spotify.com/v1/ingest",
+      "https://ml314.com/utsync.ashx",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/2500.e07bc392ff5da6de.1.js",
+      "https://s.company-target.com/s/sync",
+      "https://id.rlcdn.com/464526.gif",
+      "https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js",
+      "https://s.yimg.com/wi/config/10202975.json",
+      "https://pixels.spotify.com/v1/config/b1c5c9fd99204c88ba1cfe4ed5240654",
+      "https://bat.bing.com/p/action/4058566.js",
+      "https://alb.reddit.com/rp",
+      "https://px.ads.linkedin.com/wa/",
+      "https://bzrcdn.openai.com/pixel-config/v1/W3WEpZHEaZu5BH2eUuZVRv.json",
+      "https://ct.pinterest.com/user/",
+      "https://ct.pinterest.com/v3/",
+      "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js",
+      "https://api.company-target.com/api/v3/ip.json",
+      "https://script.infinity-tracking.com/infinitytrack.js",
+      "https://images.ctfassets.net/yzco4xsimv0y/Em2XJswGtDid0FQSfiCGe/b064c430c32037798ea423ccf6ac8f8e/",
+      "https://edge.fullstory.com/s/settings/ZHBMT/v1/web",
+      "https://bat.bing.com/action/0",
+      "https://sp.analytics.yahoo.com/sp.pl",
+      "https://cdn3.optimizely.com/js/geo4.js",
+      "https://obs.herbgreencolumn.com/ct",
+      "https://bzr.openai.com/v1/sdk/events",
+      "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+      "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+      "https://cdn.segment.com/v1/projects/XW9BLqe2lnNnSxE3BHbGk42LMyT7wdIf/settings",
+      "https://bat.bing.com/actionp/0",
+      "https://bat.bing.com/p/insights/t/4058566",
+      "https://mailchimp.com/metrics/VIX32aeyujhBNTSh84nUgbWhXxV0AnYe8SId-nyfWzRXs_OV8mYA",
+      "https://aax-eu.amazon-adsystem.com/s/iu3",
+      "https://www.mczbf.com/447793271621/pageInfo",
+      "https://www.mczbf.com/224488055990/pageInfo",
+      "https://jadserve.postrelease.com/conversion",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/24MM48KaUDg4QQ1ERDpHFf/2404404db2e969e795349bcaafd4c9f6/",
+      "https://9894771.fls.doubleclick.net/activityi;src=9894771;type=klp;cat=entir0;rcb=12;ord=1796876017603.nj5q93x8;npa=0;auiddc=1195275189.1796876018;u1=undefined;u10=undefined;u11=en;u12=undefined%2ChomePage%2Cundefined%2Cundefined;u22=undefined;u3=undefined;u4=942609950.1796876017;u5=1796876017603.nj5q93x8;u6=2026-12-10T04%3A13%3A43.846%2B00%3A00;u7=timer_8s;u8=undefined;u9=undefined;gdid=dYWJhMj.dNWVlNT;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;user_data_mode=c;_tu=IAAB;gtb=2;gtm=45c92e6c81v9179259621za204zb858649894zd72249685xecxf4;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~117776795~119404696~119793973~120213116~120385422~123322201~124664543~124706729~124706737~124896445;epver=2;match_id=undefined;gap.gtb=2;em=tv.1~em.e0;emd=tvd.1~i1.fem.mc.r9.n2;dc_random=1796876023_Ha_8dS2tpRWKzaoJjJG6MhvfG8_YKVJgNg;_dc_test=1;~oref=https%3A%2F%2Fmailchimp.com%2F",
+      "https://kds-pixel.kargo.com/api/v1/track",
+      "https://logx.optimizely.com/v1/events",
+      "https://bat.bing.net/actionp/0",
+      "https://bat.bing.com/p/insights/s/0.8.78",
+      "https://analytics.tiktok.com/api/v2/pixel",
+      "https://rs.fullstory.com/rec/page",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/2487.848ab6d631900748.1.js",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/8295.b3fbbc3dfa72ddf6.1.js",
+      "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+      "https://www.googleadservices.com/pagead/conversion/947197597/",
+      "https://mailchimp.com/metrics/as/p/c/947197597/",
+      "https://mailchimp.com/cdn/product/plums/chunks/js/9420.c2087926babb17cd.1.js",
+      "https://rum.api.intuit.com/v1/rum/web",
+      "https://bat.bing.com/p/insights/c/h",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/947197597/",
+      "https://www.google.com/pagead/1p-conversion/947197597/",
+      "https://uxfabric.intuitcdn.net/dtc/prod/dotcom-o11y/dotcom-o11y/mcdotcomo11y/latest/config.json",
+      "https://js.zi-scripts.com/zi-tag.js",
+      "https://lptag.liveperson.net/tag/tag.js",
+      "https://mailchimp.com/ctf/images/yzco4xsimv0y/3RFxYjbj6Kyk07aPgIJffm/467a83340ee392fd8c177e791f9addc6/",
+      "https://ad.doubleclick.net/activity;src=9894771;type=klp;cat=entir0;rcb=12;ord=1796876017603.nj5q93x8;npa=0;auiddc=1195275189.1796876018;u1=undefined;u10=undefined;u11=en;u12=undefined%2ChomePage%2Cundefined%2Cundefined;u22=undefined;u3=undefined;u4=942609950.1796876017;u5=1796876017603.nj5q93x8;u6=2026-12-10T04%3A13%3A37.696%2B00%3A00;u7=page_view;u8=undefined;u9=undefined;gdid=dYWJhMj.dNWVlNT;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;user_data_mode=c;_tu=IAAB;gtb=2;gtm=45c92e6c81v9179259621za204zb858649894zd72249685xecxf4;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~117776795~119404696~119793973~120213116~120385422~123322201~124664543~124706729~124706737~124896445;epver=2;match_id=undefined;gap.gtb=2;em=tv.1~em.e0;emd=tvd.1~i1.fem.mc.r9.n2;dc_random=1796876019_yQJGmE8ml8Fu9_g7QiLDNFcpqtyPJsN7iw;~oref=https%3A%2F%2Fmailchimp.com%2F",
+      "https://ad.doubleclick.net/activity;src=9894771;type=klp;cat=entir0;rcb=12;ord=1796876017603.nj5q93x8;npa=0;auiddc=1195275189.1796876018;u1=undefined;u10=undefined;u11=en;u12=undefined%2ChomePage%2Cundefined%2Cundefined;u22=undefined;u3=undefined;u4=942609950.1796876017;u5=1796876017603.nj5q93x8;u6=2026-12-10T04%3A13%3A43.846%2B00%3A00;u7=timer_8s;u8=undefined;u9=undefined;gdid=dYWJhMj.dNWVlNT;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;user_data_mode=c;_tu=IAAB;gtb=2;gtm=45c92e6c81v9179259621za204zb858649894zd72249685xecxf4;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~117776795~119404696~119793973~120213116~120385422~123322201~124664543~124706729~124706737~124896445;epver=2;match_id=undefined;gap.gtb=2;em=tv.1~em.e0;emd=tvd.1~i1.fem.mc.r9.n2;dc_random=1796876023_Ha_8dS2tpRWKzaoJjJG6MhvfG8_YKVJgNg;~oref=https%3A%2F%2Fmailchimp.com%2F",
+      "https://mailchimp.com/metrics/as/d/ccm/conversion/947197597/"
+    ],
+    "jsGlobals": {
+      "BOOMR": null,
+      "ga": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "twq": null,
+      "ttq": null,
+      "TiktokAnalyticsObject": "ttq",
+      "pintrk": null,
+      "lintrk": null,
+      "uetq": null,
+      "UET": null,
+      "rdt": null,
+      "OneTrust": null,
+      "OptanonWrapper": null,
+      "Optanon": null,
+      "hj": null,
+      "analytics": null,
+      "analytics.VERSION": "1.84.4",
+      "FS": null,
+      "_fs_namespace": "FS",
+      "optimizely": null,
+      "onYouTubeIframeAPIReady": null,
+      "google.accounts": null,
+      "twttr": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": true,
+      "#onetrust-consent-sdk": true,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": true,
+      "picture source[type=\"image/avif\"]": true,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": true,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "5 mx2.intuit.iphmx.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 mx1.intuit.iphmx.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 ip4:205.201.128.0/20 ip4:198.2.128.0/18 ip4:148.105.0.0/16 ip4:129.145.74.12 include:_spf.google.com include:mailsenders.netsuite.com include:_spf2.intuit.com include:_spf.qualtrics.com ip4:199.33.145.1 ip4:199.33.145.32 ip4:35.176.132.251 ip4:52.60.115.116 ~all"
+      },
+      {
+        "type": "NS",
+        "value": "a6-66.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a7-66.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a1-205.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a5-65.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a14-66.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a4-65.akam.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "canonical",
+        "href": "https://mailchimp.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mailchimp.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mailchimp.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mailchimp.com/es/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mailchimp.com/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mailchimp.com/pt-br/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mailchimp.com/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://mailchimp.com/it/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://eep.io"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://cdn.cookielaw.org"
+      },
+      {
+        "rel": "preload",
+        "href": "/ex.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/common.e1c5f104.1.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/critical.757303ce.1.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/below-fold.68aab752.1.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/cdn/product/fonts/mailchimp/means/Means-Regular-Web.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Regular.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Medium.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/cdn/product/fonts/mailchimp/tally/1.0.2/Tally-Bold.woff2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/common.e1c5f104.1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/critical.757303ce.1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/marquee_carousel-less.e0aeba1d.1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/dual_plan_module-less.0f2d2626.1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/single_plan-less.c538813a.1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/logo_carousel-less.6ad23932.1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/spotlight_card_grid-less.6f9c60e7.1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/presenters/modules/p23_horizontal_grid-less.b26142f3.1.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/page_specific/p23-less.cd4bd754.1.css"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://cdn.cookielaw.org"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/cdn/product/release/dist/js-src/ecs/cookie-preferences-manager.20fc3264ba1c0834.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://mailchimp.com/cdn/product/plums/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://mailchimp.com/cdn/product/plums/"
+      },
+      {
+        "rel": "mask-icon",
+        "href": "https://mailchimp.com/cdn/product/plums/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/mailchimp-favicons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/mailchimp-favicons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/mailchimp-favicons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/mailchimp-favicons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/mailchimp-favicons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/mailchimp-favicons/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://s2.go-mpulse.net/boomerang/QAT5G-9HZLF-7EDMX-YMVCJ-QZJDA"
+      },
+      {
+        "rel": "preload",
+        "href": "https://images.ctfassets.net/yzco4xsimv0y/Em2XJswGtDid0FQSfiCGe/b064c430c32037798ea423ccf6ac8f8e/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/ctf/images/yzco4xsimv0y/7btBXTuNuTZimn9VlK1uSV/b71773943b16ea698385c728bb2bf943/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://mailchimp.com/ctf/images/yzco4xsimv0y/5ti0F3znmaQ33B30TxuD1t/0ad3dac3dc8ab7c0f6635c3a7489cd1a/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://mailchimp.com/cdn/product/plums/cxp/css/below-fold.68aab752.1.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "bm_sz",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_mcid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "OptanonConsent",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "lead_session_data",
+        "domain": "mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPID",
+        "domain": ".mailchimp.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gtmeec",
+        "domain": ".mailchimp.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".bzrcdn.openai.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cfuvid",
+        "domain": ".bzrcdn.openai.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "DW",
+        "domain": ".insightexpressai.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "DW_Time",
+        "domain": ".insightexpressai.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TID",
+        "domain": ".insightexpressai.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "FPLC",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPGSID",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "_ttp",
+        "domain": ".tiktok.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cfuvid",
+        "domain": ".siteintercept.qualtrics.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "_rdt_uuid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "visitor",
+        "domain": ".postrelease.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "status",
+        "domain": ".postrelease.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "rlas3",
+        "domain": ".rlcdn.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "nmstat",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_abck",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cjConsent",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cjUser",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "rbu",
+        "domain": ".reddit.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "li_sugr",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__obref",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "lidc",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_twpid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "UserMatchHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "AnalyticsSyncHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bcookie",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "muc_ads",
+        "domain": ".t.co",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".t.co",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "optimizelyEndUserId",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bscookie",
+        "domain": ".www.linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "optimizelySession",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cro_segment_referrer",
+        "domain": "mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "cro_segment_utm_source",
+        "domain": "mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "cro_segment_utm_medium",
+        "domain": "mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "cro_segment_utm_campaign",
+        "domain": "mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "cro_segment_utm_term",
+        "domain": "mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "cro_segment_utm_content",
+        "domain": "mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "__pdst",
+        "domain": "mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "_cq_duid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cq_suid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "_cq_session",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_tt_enable_cookie",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ttp",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ver",
+        "domain": ".postrelease.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "aatSession",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetsid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetvid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga_N5HD1RTH6E",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_twsid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "ttcsid",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ttcsid_C58U074K7EFNSJQ0A2B0",
+        "domain": ".mailchimp.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

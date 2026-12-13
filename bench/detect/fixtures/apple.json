@@ -1,0 +1,1053 @@
+{
+  "id": "apple",
+  "url": "https://www.apple.com/",
+  "capturedAt": "2026-12-10T04:17:20.730Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.apple.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.apple.com/",
+    "headers": {
+      "cache-control": "max-age=0",
+      "content-encoding": "gzip",
+      "content-security-policy": "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com w",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:17:23 GMT",
+      "expires": "Thu, 10 Dec 2026 04:17:23 GMT",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "server": "Apple",
+      "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+      "vary": "Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [
+      "ac_bnd",
+      "geo",
+      "mk_epub",
+      "s_cc",
+      "s_fid",
+      "s_vi"
+    ],
+    "scriptSrcs": [
+      "https://www.apple.com/v/homepage/a/scripts/head.built.js",
+      "https://www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.umd.js",
+      "https://www.apple.com/metrics/ac-analytics/2.31.0/scripts/ac-analytics.js",
+      "https://www.apple.com/metrics/ac-analytics/2.31.0/scripts/auto-init.js",
+      "https://www.apple.com/ac/globalfooter/8/en_US/scripts/ac-globalfooter.built.js",
+      "https://www.apple.com/ac/localeswitcher/4/en_US/scripts/localeswitcher.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/holiday2026.built.js",
+      "https://www.apple.com/autopush/us/fam-gallery/scripts/endless-entertainment-gallery.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/inline-media.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/main.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/homepage.built.js",
+      "https://www.apple.com/metrics/data-relay/1.2.0/scripts/data-relay.js",
+      "https://www.apple.com/metrics/data-relay/1.2.0/scripts/auto-relay.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "color-scheme",
+        "content": "only light"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1, viewport-fit=cover"
+      },
+      {
+        "key": "analytics-track",
+        "content": "apple - index/tab"
+      },
+      {
+        "key": "analytics-s-channel",
+        "content": "homepage"
+      },
+      {
+        "key": "analytics-s-bucket-0",
+        "content": "applestoreww"
+      },
+      {
+        "key": "analytics-s-bucket-1",
+        "content": "applestoreww"
+      },
+      {
+        "key": "analytics-s-bucket-2",
+        "content": "applestoreww"
+      },
+      {
+        "key": "globalnav-store-key",
+        "content": "SFX9YPYY9PPXCU9KH"
+      }
+    ],
+    "requestUrls": [
+      "https://www.apple.com/",
+      "https://www.apple.com/wss/fonts",
+      "https://www.apple.com/v/homepage/a/styles/homepage.built.css",
+      "https://www.apple.com/ac/globalfooter/8/en_US/styles/ac-globalfooter.built.css",
+      "https://www.apple.com/v/homepage/a/styles/main.built.css",
+      "https://www.apple.com/autopush/us/fam-gallery/styles/home-gallery.built.css",
+      "https://www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.css",
+      "https://www.apple.com/ac/localnav/9/styles/ac-localnav.built.css",
+      "https://www.apple.com/v/homepage/a/styles/inline-media.built.css",
+      "https://www.apple.com/homepage/styles/index_4lzsykg9.built.css",
+      "https://www.apple.com/v/homepage/a/scripts/head.built.js",
+      "https://www.apple.com/ac/globalfooter/8/en_US/scripts/ac-globalfooter.built.js",
+      "https://www.apple.com/metrics/ac-analytics/2.31.0/scripts/auto-init.js",
+      "https://www.apple.com/v/homepage/a/scripts/holiday2026.built.js",
+      "https://www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.umd.js",
+      "https://www.apple.com/autopush/us/fam-gallery/scripts/endless-entertainment-gallery.built.js",
+      "https://www.apple.com/ac/localeswitcher/4/en_US/scripts/localeswitcher.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/inline-media.built.js",
+      "https://www.apple.com/metrics/data-relay/1.2.0/scripts/auto-relay.js",
+      "https://www.apple.com/v/homepage/a/scripts/homepage.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/main.built.js",
+      "https://www.apple.com/metrics/data-relay/1.2.0/scripts/data-relay.js",
+      "https://www.apple.com/metrics/ac-analytics/2.31.0/scripts/ac-analytics.js",
+      "https://www.apple.com/us/shop/bag/status",
+      "https://www.apple.com/api-www/global-elements/global-header/v1/flyouts",
+      "https://www.apple.com/search-services/suggestions/defaultlinks/",
+      "https://securemetrics.apple.com/b/ss/applestoreww/1/JS-2.23.0/s76662023238944",
+      "https://www.apple.com/ac/globalfooter/8/en_US/assets/ac-footer/legacy/appleicons_text.woff",
+      "https://www.apple.com/ac/localeswitcher/4/en_xx/content/localeswitcher.json",
+      "https://www.apple.com/v/homepage/a/scripts/ComponentMap-thvKzGgL.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/HpViewport-DHyTaS-L.built.js",
+      "https://www.apple.com/ac/localeswitcher/4/en_xx/styles/localeswitcher.built.css",
+      "https://www.apple.com/v/homepage/a/scripts/inlineMediaSource-CPCc_KTS.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/videoWatch-Dp-HXwn9.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/_commonjsHelpers-JypJ4tLA.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/AnimSystemModel-CyyfEbM8.built.js",
+      "https://www.apple.com/v/homepage/a/scripts/index-DSp7vY0t.built.js",
+      "https://www.apple.com/v/homepage/images/holiday-2026/a/",
+      "https://www.apple.com/v/homepage/images/iphone-family/a/",
+      "https://www.apple.com/v/homepage/images/logos/apple-homeview/a/",
+      "https://www.apple.com/v/homepage/images/apple-homeview/a/",
+      "https://www.apple.com/105/media/us/homepage/2026/5c860636-9312-49bb-9597-d145f535822c/anim/hero-green/",
+      "https://www.apple.com/105/media/us/homepage/2026/1bdb0ca8-e18e-4c40-a862-ba60aee14d53/anim/hero/"
+    ],
+    "jsGlobals": {
+      "s_c_il": null,
+      "AppMeasurement": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": false,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 mx-in.g.apple.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 mx-in-hfd.apple.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 mx-in-vib.apple.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 mx-in-ma.apple.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 mx-in-rn.apple.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 mx-in-sg.apple.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.apple.com include:_spf-txn.apple.com ~all"
+      },
+      {
+        "type": "NS",
+        "value": "b.ns.apple.com"
+      },
+      {
+        "type": "NS",
+        "value": "c.ns.apple.com"
+      },
+      {
+        "type": "NS",
+        "value": "d.ns.apple.com"
+      },
+      {
+        "type": "NS",
+        "value": "a.ns.apple.com"
+      },
+      {
+        "type": "CNAME",
+        "value": "www-apple-com.v.aaplimg.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "canonical",
+        "href": "https://www.apple.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ae-ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/am/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/at/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/au/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/az/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/befr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/benl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/bg/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/xx-ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/xx/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/br/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/bw/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ca/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ca/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/cf/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/chde/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/chfr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ci/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/cl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/cm/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/co/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/cz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/de/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/dk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ee/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/eg-ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/eg/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/es/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/fi/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/fr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ge/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/gn/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/gq/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/gr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/gw/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/hk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/hk/en/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/hr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/hu/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/id/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ie/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/il/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/in/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/it/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/jo-ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/jo/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/jp/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ke/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/kg/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/kr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/kw-ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/kw/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/kz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/la/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lae/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/li/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lu/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/lv/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ma/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/md/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/me/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/mg/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/mk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ml/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/mo/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/mt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/mu/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/mx/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/my/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/mz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ne/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ng/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/nl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/no/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/nz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/om-ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/om/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ph/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/pl/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/pt/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/qa-ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/qa/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ro/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/sa-ar/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/sa/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/se/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/sg/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/si/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/sk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/sn/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/th/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/tj/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/tm/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/tn/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/tr/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/tw/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ua/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/ug/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/uk/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/us-es/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/uz/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/vn/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com/za/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.apple.com.cn/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/api-www/global-elements/global-header/v1/assets/globalheader.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/ac/globalfooter/8/en_US/styles/ac-globalfooter.built.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/ac/localnav/9/styles/ac-localnav.built.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/wss/fonts"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/v/homepage/a/styles/main.built.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/v/homepage/a/styles/homepage.built.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/autopush/us/fam-gallery/styles/home-gallery.built.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/v/homepage/a/styles/inline-media.built.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/homepage/styles/index_4lzsykg9.built.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/ac/localeswitcher/4/en_xx/styles/localeswitcher.built.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "geo",
+        "domain": ".apple.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "ac_bnd",
+        "domain": "www.apple.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "s_fid",
+        "domain": ".apple.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "s_cc",
+        "domain": ".apple.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "mk_epub",
+        "domain": ".apple.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "s_vi",
+        "domain": ".apple.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "un",
+  "url": "https://www.un.org/",
+  "capturedAt": "2026-12-10T04:22:51.285Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "403",
+  "finalUrl": "https://www.un.org/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

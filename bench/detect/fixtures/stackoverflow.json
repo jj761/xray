@@ -1,0 +1,12 @@
+{
+  "id": "stackoverflow",
+  "url": "https://stackoverflow.com/",
+  "capturedAt": "2026-12-10T04:02:38.627Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "blocked_by_site",
+  "detail": "Cloudflare",
+  "finalUrl": "https://stackoverflow.com/questions",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

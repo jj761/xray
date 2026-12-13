@@ -1,0 +1,12 @@
+{
+  "id": "moneycontrol",
+  "url": "https://www.moneycontrol.com/",
+  "capturedAt": "2026-12-10T03:50:56.418Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "blocked_by_site",
+  "detail": "Akamai",
+  "finalUrl": "https://www.moneycontrol.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

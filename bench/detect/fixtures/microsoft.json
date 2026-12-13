@@ -1,0 +1,1800 @@
+{
+  "id": "microsoft",
+  "url": "https://www.microsoft.com/",
+  "capturedAt": "2026-12-10T04:17:32.981Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.microsoft.com/en-ae",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.microsoft.com/en-ae",
+    "headers": {
+      "accept-ch": "Sec-CH-UA-Platform-Version",
+      "cache-control": "max-age=600,s-maxage=86400",
+      "content-encoding": "gzip",
+      "content-length": "23023",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:17:35 GMT",
+      "ms-commit-id": "95c2899",
+      "ms-cv": "CASMicrosoftCV2e04899b.0",
+      "ms-cv-esi": "CASMicrosoftCV2e04899b.0",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "tls_version": "tls1.3",
+      "vary": "Accept-Encoding",
+      "x-azure-ref": "xxx",
+      "x-cascade-version": "vNext",
+      "x-rtag": "Homepage_Echo",
+      "x-trace-id": "5328fb9ef9038209d80b49577893c0cd"
+    },
+    "cookies": [
+      ".AspNetCore.OpenIdConnect.Nonce.CfDJ8GwRkW8fnbJNvkjxKqD7_pyfqWaFAAT8zGWaKeTgmpCO6VaKZYaqOXOv_cfDoRE7lxDam8FWDmsO805bJBPM-V1AqhXU9R28kfI-0OI1w47wInQYUC0wUXtwYx6vU91pUiw8qdYLcE_OR66IMTEAz7Y7Hb0b1GFH0y7f",
+      "AMCVS_EA76ADE95776D2EC7F000101%40AdobeOrg",
+      "AMCV_EA76ADE95776D2EC7F000101%40AdobeOrg",
+      "ANONCHK",
+      "ASLBSA",
+      "ASLBSACORS",
+      "AnalyticsSyncHistory",
+      "CAS_PROGRAM",
+      "CLID",
+      "Cascade.AuthSSO",
+      "MC1",
+      "MR",
+      "MS0",
+      "MSCC",
+      "MSFPC",
+      "MSPBack",
+      "MSPRequ",
+      "MUID",
+      "OParams",
+      "SM",
+      "SRM_B",
+      "UserMatchHistory",
+      "__cf_bm",
+      "_clck",
+      "_clsk",
+      "_cs_c",
+      "_cs_cvars",
+      "_cs_id",
+      "_cs_s",
+      "_cs_s_ctx",
+      "_hjHasCachedUserAttributes",
+      "_uetsid",
+      "_uetvid",
+      "ai_session",
+      "ak_bmsc",
+      "at_check",
+      "bcookie",
+      "bscookie",
+      "demdex",
+      "esctx-0GrkOrVpB6c",
+      "everest_g_v2",
+      "everest_session_v2",
+      "fpc",
+      "li_sugr",
+      "lidc",
+      "mbox",
+      "stsservicecookie",
+      "test_cookie",
+      "uaid",
+      "x-ms-gateway-slice"
+    ],
+    "scriptSrcs": [
+      "https://www.clarity.ms/tag/uet/4000034",
+      "https://bat.bing.com/bat.js",
+      "https://www.clarity.ms/tag/rcwvv0hsnp",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://www.clarity.ms/tag/rcwvv0hsnp",
+      "https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-env/base.ACSHASH8cd32d1ad0be8a1a9b98c8f1eda1aae6.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-polyfills.ACSHASHtrue.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-jquery.ACSHASH75d0cb3e9ff9fee40f5ce5fd93c17fb2.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-jquery-cookie.ACSHASH5c75a4fa9fb3503322f8a0c9dd51512d.min.js",
+      "https://www.microsoft.com/msonecloudapi/assets/reimaginesharedhead.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/exp-analytics/v1.ACSHASHbf7b336dbb370c984e1bf59b1a980d86.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/exp-cookiecomp/v1.ACSHASHa238861e6209e4e02576ddf5d1749c8b.min.js",
+      "https://www.microsoft.com/etc.clientlibs/microsoft/components/structure/page/clientlibs/visitor.ACSHASHb62afce26e7190363962d16ddaa42321.min.js",
+      "https://www.microsoft.com/etc.clientlibs/microsoft/components/structure/page/clientlibs/experimentation.ACSHASH312c76058a871d54d367898c995c2fd5.min.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://bat.bing.com/p/action/4000034.js",
+      "https://static.hj.contentsquare.net/c/hotjar-6627002.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/universalheader/v1/universalheader/clientlibs/site.ACSHASHd9c9fd98fe2a540a7662eb6492aa9c30.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/dynamic-price/v1/dynamic-price/clientlibs/sites.ACSHASHa26d031bf8c00f082570666bfff25659.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button-group/v1.ACSHASHa8f6d2dc1b905a230e92d49a735d71da.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-site.ACSHASHa6896a8aeb4cfffd9202c553c29b233d.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/foundational/action/v1/action/clientlib/site.ACSHASH319be30bf70cf1a150e8493f9464d7d1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/heading-block/v1.ACSHASH57139ca045eed734b0a106c24907e4bf.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/hero/hero-featured-slider/hero-featured-slider-item/v1.ACSHASHf2fe9fad815176be3c209a46c13ee2da.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-item/v1.ACSHASH8935384ada8e82db9920f4786c0b8dc7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/tag/tag/v1.ACSHASH1a0bf106c7fb3b1ba7575e87ed3fbe07.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button-group/v1.ACSHASHa8f6d2dc1b905a230e92d49a735d71da.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/heading-block/v1.ACSHASH57139ca045eed734b0a106c24907e4bf.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/hero/hero-featured-slider/hero-featured-slider-item/v1.ACSHASHf2fe9fad815176be3c209a46c13ee2da.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-item/v1.ACSHASH8935384ada8e82db9920f4786c0b8dc7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-indicator/v1.ACSHASH4a463216d57b51081eb20b4ab78fbaeb.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-indicator/v1.ACSHASH4a463216d57b51081eb20b4ab78fbaeb.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/icon/v1.ACSHASHb837374df75d350848e31c537af7e141.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel/v1.ACSHASHad94407d1a633fb12e5f6aa1a6cc341d.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/layout/layout/v1.ACSHASH9478f825adf7452cc210d3d9e9ec6a21.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-item/v1.ACSHASH8935384ada8e82db9920f4786c0b8dc7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/components/dialog-fields/reimagine/foundational/carousel/carousel/v1/carousel/utils/site.ACSHASH166d1eae54c77a2428160a7caa93c4e2.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/foundational/carousel/carousel/v1/carousel/clientlibs/site.ACSHASHaf3c682323ce13b8ca35ba42fd2bf14c.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/hero/hero-featured-slider/hero-featured-slider/v1.ACSHASHfe99a2f611d32c34de4b0aa7d229f12d.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/icon/v1.ACSHASHb837374df75d350848e31c537af7e141.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/icon/v1.ACSHASHb837374df75d350848e31c537af7e141.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/icon/v1.ACSHASHb837374df75d350848e31c537af7e141.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/icon/v1.ACSHASHb837374df75d350848e31c537af7e141.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/secondary-nav/secondary-nav/v1.ACSHASH9a92095d51b583f4220925e162958e90.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-site.ACSHASHa6896a8aeb4cfffd9202c553c29b233d.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/secondary-nav/secondary-nav-item/v1.ACSHASHe78d2543e5e672b1c92a4d4779c46878.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/base/ui-shell/v1.ACSHASH64c37fe725076f19bee2ce1eb0dd2077.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/blade/hero/quicklinks/v1/quicklinks/clientlibs.ACSHASHdee8f1d326213f9a847b828432bbf981.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card-grid/featured/v2.ACSHASH951a2b2fe7178768ccddf8bc10cffff8.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/heading-block/v1.ACSHASH57139ca045eed734b0a106c24907e4bf.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button-group/v1.ACSHASHa8f6d2dc1b905a230e92d49a735d71da.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-banner/v1.ACSHASH41ac9b0bb8887ded7a86ae7c28085aa4.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/banner/banner-featured/v1.ACSHASH71164ae7815fb97e26e9f98d60e87c69.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/heading-block/v1.ACSHASH57139ca045eed734b0a106c24907e4bf.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button-group/v1.ACSHASHa8f6d2dc1b905a230e92d49a735d71da.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card-grid/featured/v2.ACSHASH951a2b2fe7178768ccddf8bc10cffff8.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/link/v1.ACSHASH7918485a189b0e378d272365e9d1bae6.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/badge/v1.ACSHASHfb073eb0b52ae096b12772e6e488e786.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/link/v1.ACSHASH7918485a189b0e378d272365e9d1bae6.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/badge/v1.ACSHASHfb073eb0b52ae096b12772e6e488e786.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/link/v1.ACSHASH7918485a189b0e378d272365e9d1bae6.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/badge/v1.ACSHASHfb073eb0b52ae096b12772e6e488e786.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/link/v1.ACSHASH7918485a189b0e378d272365e9d1bae6.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/badge/v1.ACSHASHfb073eb0b52ae096b12772e6e488e786.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/utility/logo-footer/v1.ACSHASHe9f445dbc09c1dfcb438f46f041c6c97.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/back-to-top/v1.ACSHASH448a7eb8036b5e7670b4bd17f47d2dd3.min.js",
+      "https://uhf.microsoft.com/statics/20261102.14.06/js/entry.js",
+      "https://wcpstatic.microsoft.com/mscc/lib/v2/wcp-consent.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-env/publisher.ACSHASHcd629aed3cfa3b0e32904897f5959c98.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-utils.ACSHASH2e8da8c9230bc7589ee557f90d9f8431.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/clientlib-accessibility-footnotes.ACSHASH56276a039730a295cfa359a3f9eebf35.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-telemetry.ACSHASH75700fee831fecc12a43889e71860361.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-csp.ACSHASHbbc1d812f5e6f9afa757a7bfa6b782e9.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/embed-thirdparty.ACSHASH27de1aa1215463b126ed9a49430c4872.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/clientlib-httpclient.ACSHASH81e898694b0509d4273f98ebfa8f3470.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-cookieconsent.ACSHASHc892f451b0c4db9c8ab2601a427c9b2c.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/featurecontrol.ACSHASHf120033122e43a4cb0b53bb306afc5dc.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/custom-oneds.ACSHASH4d22f621051b942501faa5091ffd2394.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/cookie-compliance-manager.ACSHASHdec0d75e509be6ebf6b36ff24c516111.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-uhf.ACSHASH51647d1996247d663b110906f8aa8200.min.js",
+      "https://www.microsoft.com/msonecloudapi/assets/reimaginesharedbody.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/embed-partnerscripts.ACSHASH1ce21d38f84f2986b3a781f27298cfca.min.js",
+      "https://www.microsoft.com/etc.clientlibs/microsoft/clientlibs/clientlib-thirdparty/v85.js",
+      "https://cdnssl.clicktale.net/www32/ptc/05d32363-d534-4d93-9b65-cde674775e71.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "UTF-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1, shrink-to-fit=no"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "ie=edge"
+      },
+      {
+        "key": "content-page-ref",
+        "content": "QyejA8RNdXaoycf3MlFmXXYaqUzUQcDZH1FIhpYT4OV7ggFX24c6JU7MkA5OEuMz1MTx1Kor7L9Z_r_OXJWRXA"
+      },
+      {
+        "key": "robots",
+        "content": "index, follow"
+      },
+      {
+        "key": "template",
+        "content": "reimagine-consumer-global-homepage-template"
+      },
+      {
+        "key": "awa-canvastype",
+        "content": "web"
+      },
+      {
+        "key": "awa-istented",
+        "content": "false"
+      },
+      {
+        "key": "awa-pgtmp",
+        "content": "reimagine-consumer-global-homepage-template"
+      },
+      {
+        "key": "awa-pagetype",
+        "content": "MSCOM Home Page"
+      },
+      {
+        "key": "awa-market",
+        "content": "en-ae"
+      },
+      {
+        "key": "awa-cms",
+        "content": "AEM"
+      },
+      {
+        "key": "awa-pgtmp",
+        "content": "reimagine-consumer-global-homepage-template"
+      },
+      {
+        "key": "awa-pageid",
+        "content": "3de3af527edfa1e7be6f9898407bcc48"
+      },
+      {
+        "key": "thirdparty-config",
+        "content": "v85"
+      },
+      {
+        "key": "format-detection",
+        "content": "telephone=no"
+      },
+      {
+        "key": "cas-exp-visitor",
+        "content": "/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/visitor.ACSHASHb62afce26e7190363962d16ddaa42321.min.js"
+      },
+      {
+        "key": "cas-exp-at",
+        "content": "/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/experimentation.ACSHASH312c76058a871d54d367898c995c2fd5.min.js"
+      },
+      {
+        "key": "exp-visitor-anchor",
+        "content": ""
+      },
+      {
+        "key": "exp-atjs-anchor",
+        "content": ""
+      },
+      {
+        "key": "awa-program",
+        "content": "echo"
+      },
+      {
+        "key": "awa-enabledfeatures",
+        "content": "DisableBasePageQsp;ccs_test;StoreInternalSSR;LocaleDetection;QspEnabled;ccs_uba-brief;ccs_CcsAmaIntegration;contentbackfillgenerate;esiproductcards;feature-controlled-mwf;uhf-ms-io-endpoint;uhf-esi-cv;uhf-esi-cache;contentsquare;mediapixel;holiday-themer;lazyload-static-components;clientlibDefer;ups"
+      },
+      {
+        "key": "last-modified",
+        "content": "Thu, 10 Dec 2026 04:10:26 GMT"
+      }
+    ],
+    "requestUrls": [
+      "https://www.microsoft.com/",
+      "https://www.microsoft.com/en-gulf/",
+      "https://www.microsoft.com/en-ae",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/page/base.ACSHASH055c6e77c9a29621d5dbc31542e72c0e.min.css",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/themes/store.ACSHASH94d661eddae45b14c9f57e0b79a7fe67.min.css",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/page/web-components.ACSHASH49ce3f32719402e72fd9e492f723a39e.min.css",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-uhf.ACSHASHf9f2395c582fa601707b7a5dfae9f05f.min.css",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-env/base.ACSHASH8cd32d1ad0be8a1a9b98c8f1eda1aae6.min.js",
+      "https://www.microsoft.com/msonecloudapi/assets/reimaginesharedhead.js",
+      "https://www.microsoft.com/msonecloudapi/assets/reimaginesharedhead.css",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-polyfills.ACSHASHtrue.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/universalheader/v1/universalheader/clientlibs/site.ACSHASHba88550b05d37722ac0b4ce30f3c4d6c.min.css",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-jquery.ACSHASH75d0cb3e9ff9fee40f5ce5fd93c17fb2.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-jquery-cookie.ACSHASH5c75a4fa9fb3503322f8a0c9dd51512d.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/universalheader/v1/universalheader/clientlibs/site.ACSHASHd9c9fd98fe2a540a7662eb6492aa9c30.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/exp-analytics/v1.ACSHASHbf7b336dbb370c984e1bf59b1a980d86.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH7e10f81cd8049d18e4c29865a8d3d821.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/tag/tag/v1.ACSHASH1a0bf106c7fb3b1ba7575e87ed3fbe07.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-item/v1.ACSHASH8935384ada8e82db9920f4786c0b8dc7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button-group/v1.ACSHASHa8f6d2dc1b905a230e92d49a735d71da.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASH74759a9d86bed064603c66923492bf87.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/heading-block/v1.ACSHASH57139ca045eed734b0a106c24907e4bf.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/hero/hero-featured-slider/hero-featured-slider-item/v1.ACSHASHf2fe9fad815176be3c209a46c13ee2da.min.js",
+      "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/normal/latest.woff2",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/icon/v1.ACSHASHb837374df75d350848e31c537af7e141.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel/v1.ACSHASHad94407d1a633fb12e5f6aa1a6cc341d.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/layout/layout/v1.ACSHASH9478f825adf7452cc210d3d9e9ec6a21.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/hero/hero-featured-slider/hero-featured-slider/v1.ACSHASHfe99a2f611d32c34de4b0aa7d229f12d.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/secondary-nav/secondary-nav-item/v1.ACSHASHe78d2543e5e672b1c92a4d4779c46878.min.js",
+      "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/light/latest.woff2",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/base/ui-shell/v1.ACSHASH64c37fe725076f19bee2ce1eb0dd2077.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/secondary-nav/secondary-nav/v1.ACSHASH9a92095d51b583f4220925e162958e90.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHde543a89982577e4862118719f556f12.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/banner/banner-featured/v1.ACSHASH71164ae7815fb97e26e9f98d60e87c69.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card-grid/featured/v2.ACSHASH951a2b2fe7178768ccddf8bc10cffff8.min.js",
+      "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/youtube_red",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-M365-Icon-Bounce-Premium-Left:VP5-1920x600",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Featured-Surface-Laptop-13-2Ed-Pro-12-2Ed-SnapdragonX2-Platinum-Attract",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/linkedin-2",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/mcaps-X-black",
+      "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/semilight/latest.woff2",
+      "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/Bold/latest.woff2",
+      "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/Semibold/latest.woff2",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH429a0c7d8fc0cdc51d2f8987d60b54e1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-banner/v1.ACSHASH41ac9b0bb8887ded7a86ae7c28085aa4.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/link/v1.ACSHASH7918485a189b0e378d272365e9d1bae6.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/back-to-top/v1.ACSHASH448a7eb8036b5e7670b4bd17f47d2dd3.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/badge/v1.ACSHASHfb073eb0b52ae096b12772e6e488e786.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/utility/logo-footer/v1.ACSHASHe9f445dbc09c1dfcb438f46f041c6c97.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH647c964d690934f7d745ba7db2be70d7.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-indicator/v1.ACSHASH4a463216d57b51081eb20b4ab78fbaeb.min.js",
+      "https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+      "https://uhf.microsoft.com/statics/20261102.14.06/js/entry.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/dynamic-price/v1/dynamic-price/clientlibs/sites.ACSHASH21a62deda101598fd74a61798e99114e.min.css",
+      "https://uhf.microsoft.com/statics/20261102.14.06/css/style-BHCVI91Z.css",
+      "https://uhf.microsoft.com/images/microsoft/",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/clientlib-accessibility-footnotes.ACSHASHb2d30e95453cf147c793e14d4b8085dd.min.css",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-site.ACSHASHa6896a8aeb4cfffd9202c553c29b233d.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/foundational/action/v1/action/clientlib/site.ACSHASH319be30bf70cf1a150e8493f9464d7d1.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/dynamic-price/v1/dynamic-price/clientlibs/sites.ACSHASHa26d031bf8c00f082570666bfff25659.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/components/dialog-fields/reimagine/foundational/carousel/carousel/v1/carousel/utils/site.ACSHASH166d1eae54c77a2428160a7caa93c4e2.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/foundational/carousel/carousel/v1/carousel/clientlibs/site.ACSHASHaf3c682323ce13b8ca35ba42fd2bf14c.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/blade/hero/quicklinks/v1/quicklinks/clientlibs.ACSHASHdee8f1d326213f9a847b828432bbf981.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-env/publisher.ACSHASHcd629aed3cfa3b0e32904897f5959c98.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-utils.ACSHASH2e8da8c9230bc7589ee557f90d9f8431.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/clientlib-accessibility-footnotes.ACSHASH56276a039730a295cfa359a3f9eebf35.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-cookieconsent.ACSHASHc892f451b0c4db9c8ab2601a427c9b2c.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-telemetry.ACSHASH75700fee831fecc12a43889e71860361.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-csp.ACSHASHbbc1d812f5e6f9afa757a7bfa6b782e9.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/embed-thirdparty.ACSHASH27de1aa1215463b126ed9a49430c4872.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/clientlib-httpclient.ACSHASH81e898694b0509d4273f98ebfa8f3470.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/featurecontrol.ACSHASHf120033122e43a4cb0b53bb306afc5dc.min.js",
+      "https://www.clarity.ms/tag/rcwvv0hsnp",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/cookie-compliance-manager.ACSHASHdec0d75e509be6ebf6b36ff24c516111.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-reimagine/resources/fonts/segoe-sans/west-european/latest.woff2",
+      "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-uhf.ACSHASH51647d1996247d663b110906f8aa8200.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/custom-oneds.ACSHASH4d22f621051b942501faa5091ffd2394.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/exp-cookiecomp/v1.ACSHASHa238861e6209e4e02576ddf5d1749c8b.min.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/button-group/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/button/index-v1.45.0.js",
+      "https://www.microsoft.com/msonecloudapi/assets/reimaginesharedbody.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/heading-block/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/hero/hero-featured-slider/hero-featured-slider-item/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/carousel/carousel-item/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/tag/tag/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/media/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/indicator/indicator/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/hero/hero-featured-slider/hero-featured-slider/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/icon/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/carousel/carousel/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/base/layout/layout/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/carousel/carousel-indicator/index-v1.45.0.js",
+      "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Apps",
+      "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Xbox-Controller",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/455251-Card-Feature-Xbox-Game-Pass",
+      "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Tablet",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Reimagine-Surface-Laptop-Intel-13in-1Ed-13pt8in-15in-8Ed-Trio-Platinum-COMMR-Homepage",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-CP-Windows11-GlobalLaunch",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/secondary-nav/secondary-nav/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/banner/banner-featured/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/examples/base/ui-shell/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/text-block/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/card/card-feature/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/secondary-nav/secondary-nav-item/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/card-grid/featured/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/card/card-banner/index-v1.45.0.js",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-XSS-CP-Xbox-Series-S-Evergreen",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-Microsoft-Edge-Landscape",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-XSX-CP-Xbox-Series-X",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/460793-Card-Feature-M365-Copilot",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-Teams-Commercial-Meeting",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-AI",
+      "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/mcaps-facebook-logo",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/back-to-top/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/badge/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/utility/logo-footer/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/link/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util1-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/fill-color.mixin-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util21-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/pagination-item.const-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/scrollslider/scrollslider-item/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util7-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/vfi-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/surface.styles-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/i18nMixin-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util8-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util6-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/video-autoplay-controller-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util9-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/tag.const-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/secondary-nav-item.const-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/link.styles-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/tab-compound.viewport.styles-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util2-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/scrollslider/scrollslider/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util11-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util4-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/utils-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/tabs.styles-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util19-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util14-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/card-base.styles-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/spacing-tokens.const-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/dropdown/dropdown/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/dropdown/dropdown-trigger/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/base/layout/layout-column/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util20-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/divider/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/menu-list/menu-list/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/footnote.const-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/sticky/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/show-more-show-less.mixin-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/base/elements/surface-element/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util10-v1.45.0.js",
+      "https://uhf.microsoft.com/statics/20261102.14.06/js/index-478qN5s3.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/container.styles-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/dropdown-trigger.const-v1.45.0.js",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util5-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/pill/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/input/input/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util12-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util18-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/tabs/tab-panel/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/tabs/tab/index-v1.45.0.js",
+      "https://wcpstatic.microsoft.com/mscc/lib/v2/wcp-consent.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/list-item/index-v1.45.0.js",
+      "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/checkbox.styles-v1.45.0.js",
+      "https://uhf-exp-fd-gbcrdgggfbggh0g3.b02.azurefd.net/api/v1/tas",
+      "https://j.clarity.ms/collect",
+      "https://uhf.microsoft.com/statics/20261102.14.06/js/index-B8sDcx8i.js",
+      "https://uhf.microsoft.com/statics/20261102.14.06/js/client-BY9SflKR.js",
+      "https://uhf.microsoft.com/statics/20261102.14.06/js/MeControl-D4RjoPZp.js",
+      "https://www.microsoft.com/store/buy/cartcount",
+      "https://browser.events.data.microsoft.com/OneCollector/1.0/",
+      "https://www.microsoft.com/etc.clientlibs/microsoft/clientlibs/clientlib-thirdparty/v85.js",
+      "https://www.microsoft.com/etc.clientlibs/microsoft/components/structure/page/clientlibs/visitor.ACSHASHb62afce26e7190363962d16ddaa42321.min.js",
+      "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/embed-partnerscripts.ACSHASH1ce21d38f84f2986b3a781f27298cfca.min.js",
+      "https://www.microsoft.com/etc.clientlibs/microsoft/components/structure/page/clientlibs/experimentation.ACSHASH312c76058a871d54d367898c995c2fd5.min.js",
+      "https://www.microsoft.com/cascadeauth/store/account/silentauth",
+      "https://uhf.microsoft.com/statics/20261102.14.06/js/index-CQVn7Dmw.js",
+      "https://uhf.microsoft.com/statics/20261102.14.06/js/Index-rMmMtAfu.js",
+      "https://uhf.microsoft.com/statics/20261102.14.06/strings/en.js",
+      "https://bat.bing.com/bat.js",
+      "https://rtd-tm.everesttech.net/creative2/",
+      "https://px.ads.linkedin.com/collect/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/923371515/",
+      "https://dpm.demdex.net/id",
+      "https://bat.bing.com/p/action/4000034.js",
+      "https://pixel.everesttech.net/px2/4249",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.clarity.ms/tag/uet/4000034",
+      "https://login.microsoftonline.com/consumers/oauth2/v2.0/authorize",
+      "https://bat.bing.com/action/0",
+      "https://www.google.com/pagead/1p-user-list/923371515/",
+      "https://www.linkedin.com/px/li_sync",
+      "https://target.microsoft.com/rest/v1/delivery",
+      "https://msftenterprise.sc.omtrdc.net/id",
+      "https://www.google.xx/pagead/1p-user-list/923371515/",
+      "https://login.live.com/oauth20_authorize.srf",
+      "https://www.microsoft.com/cascadeauth/account/signin-oidc",
+      "https://c.clarity.ms/c.gif",
+      "https://c.bing.com/c.gif",
+      "https://cdnssl.clicktale.net/www32/ptc/05d32363-d534-4d93-9b65-cde674775e71.js",
+      "https://c.az.clicktale.net/pageview",
+      "https://c.az.clicktale.net/pageEvent",
+      "https://static.hj.contentsquare.net/c/hotjar-6627002.js",
+      "https://c.az.clicktale.net/dvar",
+      "https://k.af.clicktale.net/v2/recording"
+    ],
+    "jsGlobals": {
+      "jQuery": null,
+      "jQuery.fn.jquery": "3.5.1",
+      "$": null,
+      "litElementVersions": null,
+      "litHtmlVersions": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "uetq": null,
+      "UET": null,
+      "hj": null,
+      "_hjSettings": null,
+      "hjSiteSettings": null,
+      "clarity": null,
+      "heap": null,
+      "_satellite": null,
+      "s_c_il": null,
+      "adobe": null,
+      "Visitor": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": true,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 microsoft-com.mail.protection.outlook.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns1-39.azure-dns.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns4-39.azure-dns.info"
+      },
+      {
+        "type": "NS",
+        "value": "ns3-39.azure-dns.org"
+      },
+      {
+        "type": "NS",
+        "value": "ns2-39.azure-dns.net"
+      },
+      {
+        "type": "CNAME",
+        "value": "www.microsoft.com-c-3.edgekey.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.microsoft.com/en-ae"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-us"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-nz"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/de-at"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fr-be"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/nl-be"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/da-dk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fi-fi"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-ie"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-hk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/zh-hk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-sg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-in"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-au"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-ca"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-cy"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-eg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-gb"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-il"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-jo"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-lb"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-lk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-mt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-my"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-ng"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-ph"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-pk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-sa"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-za"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ar-eg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ar-iq"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ar-ly"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ar-sa"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/bg-bg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/cs-cz"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/de-ch"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/de-de"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/el-gr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-ar"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-bo"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-cl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-co"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-cr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-do"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-ec"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-es"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-gt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-mx"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-ni"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-pa"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-pe"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-pr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-py"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-sv"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-uy"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-ve"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/et-ee"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fr-ca"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fr-ch"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fr-dz"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fr-fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fr-lu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fr-ma"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/fr-tn"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/he-il"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/hr-hr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/hu-hu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/id-id"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/is-is"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/it-it"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ja-jp"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ko-kr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/lt-lt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/lv-lv"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/nb-no"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/nl-nl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/pl-pl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/pt-br"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/pt-pt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ro-md"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ro-ro"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ru-by"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ru-kz"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ru-ru"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/sk-sk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/sl-si"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/sv-se"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/th-th"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/tr-tr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/uk-ua"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/zh-cn"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/zh-tw"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/de-lu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/es-hn"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/vi-vn"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/ar-ae"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-ae"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/bs-latn-ba"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/sr-latn-rs"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/sr-latn-me"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.microsoft.com/en-us"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/page/base.ACSHASH055c6e77c9a29621d5dbc31542e72c0e.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/themes/store.ACSHASH94d661eddae45b14c9f57e0b79a7fe67.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/page/web-components.ACSHASH49ce3f32719402e72fd9e492f723a39e.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-uhf.ACSHASHf9f2395c582fa601707b7a5dfae9f05f.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/msonecloudapi/assets/reimaginesharedhead.css"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://cdn-dynmedia-1.microsoft.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://cdn-dynmedia-1.microsoft.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://web.vortex.data.microsoft.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://web.vortex.data.microsoft.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://img-prod-cms-rt-microsoft-com.akamaized.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://img-prod-cms-rt-microsoft-com.akamaized.net"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://c.s-microsoft.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://c.s-microsoft.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://bat.bing.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://bat.bing.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://cdnssl.clicktale.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://cdnssl.clicktale.net"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://d.impactradius-event.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://d.impactradius-event.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://js.monitor.azure.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://js.monitor.azure.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://mem.gfx.ms"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://mem.gfx.ms"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://wcpstatic.microsoft.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://wcpstatic.microsoft.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://www.clarity.ms"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://www.clarity.ms"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://fpt.microsoft.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fpt.microsoft.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://publisher.liveperson.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://publisher.liveperson.net"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://accdn.lpsnmedia.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://accdn.lpsnmedia.net"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://lpcdn.lpsnmedia.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://lpcdn.lpsnmedia.net"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://lptag.liveperson.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://lptag.liveperson.net"
+      },
+      {
+        "rel": "preload",
+        "href": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/Semibold/latest.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/normal/latest.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/Bold/latest.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/semilight/latest.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/light/latest.woff2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/echo/etc.clientlibs/microsoft/components/content/universalheader/v1/universalheader/clientlibs/site.ACSHASHba88550b05d37722ac0b4ce30f3c4d6c.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://uhf.microsoft.com/statics/20261102.14.06/css/style-BHCVI91Z.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/echo/etc.clientlibs/microsoft/components/content/dynamic-price/v1/dynamic-price/clientlibs/sites.ACSHASH21a62deda101598fd74a61798e99114e.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/echo/etc.clientlibs/microsoft/clientlibs/clientlib-accessibility-footnotes.ACSHASHb2d30e95453cf147c793e14d4b8085dd.min.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": ".AspNetCore.OpenIdConnect.Nonce.CfDJ8GwRkW8fnbJNvkjxKqD7_pyfqWaFAAT8zGWaKeTgmpCO6VaKZYaqOXOv_cfDoRE7lxDam8FWDmsO805bJBPM-V1AqhXU9R28kfI-0OI1w47wInQYUC0wUXtwYx6vU91pUiw8qdYLcE_OR66IMTEAz7Y7Hb0b1GFH0y7f",
+        "domain": "www.microsoft.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "CLID",
+        "domain": "www.clarity.ms",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_clck",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ai_session",
+        "domain": "www.microsoft.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MSCC",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ak_bmsc",
+        "domain": ".microsoft.com",
+        "httpOnly": true,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_clsk",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "Cascade.AuthSSO",
+        "domain": "www.microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "at_check",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "ASLBSA",
+        "domain": "www.microsoft.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "ASLBSACORS",
+        "domain": "www.microsoft.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "li_sugr",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bcookie",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "lidc",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "test_cookie",
+        "domain": ".doubleclick.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "demdex",
+        "domain": ".demdex.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "AMCVS_EA76ADE95776D2EC7F000101%40AdobeOrg",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "_uetsid",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetvid",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "everest_session_v2",
+        "domain": ".everesttech.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "everest_g_v2",
+        "domain": ".everesttech.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "UserMatchHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "AnalyticsSyncHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "esctx-0GrkOrVpB6c",
+        "domain": ".login.microsoftonline.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "fpc",
+        "domain": "login.microsoftonline.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "x-ms-gateway-slice",
+        "domain": "login.microsoftonline.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "stsservicecookie",
+        "domain": "login.microsoftonline.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bscookie",
+        "domain": ".www.linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MC1",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MS0",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MSFPC",
+        "domain": "www.microsoft.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "mbox",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "AMCV_EA76ADE95776D2EC7F000101%40AdobeOrg",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "MSPRequ",
+        "domain": ".login.live.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "uaid",
+        "domain": ".login.live.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "OParams",
+        "domain": ".login.live.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "MSPBack",
+        "domain": ".login.live.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "MR",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SRM_B",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SM",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "MUID",
+        "domain": ".clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ANONCHK",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cs_c",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cs_id",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cs_cvars",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "_cs_s",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cs_s_ctx",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_hjHasCachedUserAttributes",
+        "domain": ".microsoft.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      }
+    ]
+  }
+}

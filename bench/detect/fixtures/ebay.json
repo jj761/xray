@@ -1,0 +1,12 @@
+{
+  "id": "ebay",
+  "url": "https://www.ebay.com/",
+  "capturedAt": "2026-12-10T04:17:15.236Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "403",
+  "finalUrl": "https://www.ebay.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

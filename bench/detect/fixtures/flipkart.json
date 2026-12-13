@@ -1,0 +1,706 @@
+{
+  "id": "flipkart",
+  "url": "https://www.flipkart.com/",
+  "capturedAt": "2026-12-10T03:44:09.200Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.flipkart.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.flipkart.com/",
+    "headers": {
+      "accept-ch": "Sec-CH-UA,Sec-CH-UA-Arch,Sec-CH-UA-Full-Version,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Model,Sec-CH-UA-Platform,Sec-CH-UA-Platform-Version",
+      "ak-grn": "0.af97d817.1796874251.77c1d9e5",
+      "cache-control": "private, no-cache, no-store, must-revalidate",
+      "content-encoding": "br",
+      "content-security-policy": "default-src 'self' https://*.flipkart.com https://*.flixcart.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.flixcart.com https://js-agent.newrelic.com https://bam.nr-data.net https://dpm.demdex.net https://flipkart.d1.sc.omtrdc.net https://www.youtube.com https://s.ytimg.com http://d",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 03:44:11 GMT",
+      "last-modified": "Mon, 14 Dec 2026 02:19:15 GMT",
+      "pragma": "no-cache",
+      "vary": "Accept-Encoding",
+      "x-akamai-transformed": "0 - 0 -",
+      "x-request-id": "BR-a52898bd-8885-4fd8-8a46-0122f5976bff"
+    },
+    "cookies": [
+      "K-ACTION",
+      "Network-Type",
+      "S",
+      "SN",
+      "T",
+      "at",
+      "bm_lso",
+      "bm_s",
+      "bm_so",
+      "dpr",
+      "fonts-loaded",
+      "h2NetworkBandwidth",
+      "isH2EnabledBandwidth",
+      "ud",
+      "vd",
+      "vh",
+      "vw"
+    ],
+    "scriptSrcs": [
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/fkvendor.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/CrossCommon.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/app.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/OVHomePageTS.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/DesktopComponents.js",
+      "https://www.flipkart.com/2FkA/F4VP/L/Ly/DQ4UfCQ/hmpErk9r/HwdhJBIC/KRQ/OdmEQAQJ8AQ"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "UTF-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width,minimum-scale=1,user-scalable=no"
+      },
+      {
+        "key": "apple-mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "origin-trial",
+        "content": "Ag2u/vELL5NF6mE73AicUuM6oJQDd76KDfqabCVz0DXI7+/zLQzfI/pzE0XR9OhbgG5PhzCXFDcCnmBO9qGd3gMAAABleyJvcmlnaW4iOiJodHRwczovL3d3dy5mbGlwa2FydC5jb206NDQzIiwiZmVhdHVyZSI6IldlYlNoYXJlIiwiZXhwaXJ5IjoxNDkyNDczNjAwLCJpc1N1YmRvbWFpbiI6dHJ1ZX0="
+      },
+      {
+        "key": "al:android:url",
+        "content": "https://www.flipkart.com/"
+      },
+      {
+        "key": "al:ios:url",
+        "content": "https://www.flipkart.com/"
+      },
+      {
+        "key": "theme-color",
+        "content": "#56ADFF"
+      },
+      {
+        "key": "alexaverifyid",
+        "content": "bZ_obbgr4n0Ekihuw7N_rKoOqOw"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "WGDp73cQJI4DXzpyPaTV1VGDeKLhNaoZDoM0kjCbPnU"
+      },
+      {
+        "key": "al:android:package",
+        "content": "com.flipkart.android"
+      }
+    ],
+    "requestUrls": [
+      "https://www.flipkart.com/",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/DesktopComponents.css",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/fonts/Inter-Regular.woff2",
+      "https://rukminim2.flixcart.com/fk-p-flap/1570/770/image/",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/fonts/Inter-SemiBold.woff2",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/fonts/Inter-Bold.woff2",
+      "https://rukminim2.flixcart.com/fk-p-flap/1600/780/image/",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/fkvendor.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/CrossCommon.js",
+      "https://www.flipkart.com/2FkA/F4VP/L/Ly/DQ4UfCQ/hmpErk9r/HwdhJBIC/KRQ/OdmEQAQJ8AQ",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/DesktopComponents.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/app.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/CrossPlatformModules.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/OVHomePageTS.js",
+      "https://rukminim2.flixcart.com/fk-p-flap/26/22/image/",
+      "https://rukminim2.flixcart.com/fk-p-flap/46/18/image/",
+      "https://rukminim2.flixcart.com/fk-p-flap/29/22/image/",
+      "https://rukminim2.flixcart.com/fk-p-flap/36/18/image/",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/",
+      "https://sonic.fdp.api.flipkart.com/4/data/collector/business",
+      "https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/",
+      "https://rukminim2.flixcart.com/www/1600/530/promos/03/12/2026/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/drone/q/k/y/",
+      "https://rukminim2.flixcart.com/www/1600/530/promos/02/12/2026/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/sweatshirt/o/8/w/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/shopsy-mobile/t/r/l/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/panty/z/j/r/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/shoe/a/n/f/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/shoe/l/6/b/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/jacket/i/h/e/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/sweatshirt/8/i/7/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/headphone/p/r/t/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/shoe/h/i/d/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/shoe/c/d/i/",
+      "https://rukminim2.flixcart.com/image/140/187/xif0q/shoe/y/2/h/",
+      "https://rukminim2.flixcart.com/fk-p-flap/68/68/image/",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/MultiWidgetpage.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/commonLazyLoadChunk.css",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/en-js.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/commonLazyLoadChunk.js",
+      "https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/lazyLoadChunk.css",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/lazyLoadChunk.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/StorePageTS.js",
+      "https://1.rome.api.flipkart.com/4/user/state",
+      "https://js-agent.newrelic.com/nr-spa-1.317.0.min.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/ProductPageTS.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/BrowsePageTS.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/CartWidgets.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/CartPageHelper.js",
+      "https://1.sonic.fdp.api.flipkart.com/4/data/collector/business",
+      "https://bam.nr-data.net/1/NRJS-dd5f16cdf95712c6cba",
+      "https://bam.nr-data.net/events/1/NRJS-dd5f16cdf95712c6cba",
+      "https://bam.nr-data.net/jserrors/1/NRJS-dd5f16cdf95712c6cba",
+      "https://bam.nr-data.net/ins/1/NRJS-dd5f16cdf95712c6cba",
+      "https://rukminim2.flixcart.com/fk-p-flap/480/230/image/",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/LoginBSRenderer.css",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/LoginBSRenderer.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/BaseActionNonCritical.js",
+      "https://1.rome.api.flipkart.com/4/page/fetch",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/OmnitureLazyChunk.js",
+      "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/MapiActionNonCriticalActions.js"
+    ],
+    "jsGlobals": {
+      "_": null,
+      "_.VERSION": "4.18.1",
+      "newrelic": null,
+      "NREUM": null,
+      "onYouTubeIframeAPIReady": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": true,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 eu-smtp-inbound-1.mimecast.com"
+      },
+      {
+        "type": "MX",
+        "value": "1 eu-smtp-inbound-2.mimecast.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 ip4:148.139.0.0/16 ip4:199.91.136.0/21 ip4:13.126.94.72 include:eu._netblocks.mimecast.com include:zoho.flipkart.com include:_spf.google.com include:spf.protection.outlook.com include:spf.flipkart.com include:sendclean.net include:_spf-emea.onbmc.com ip4:103.4.255.64/26 ip4:103.4.254.64/26 ip"
+      },
+      {
+        "type": "NS",
+        "value": "sdns14.ultradns.biz"
+      },
+      {
+        "type": "NS",
+        "value": "sdns14.ultradns.net"
+      },
+      {
+        "type": "NS",
+        "value": "sdns14.ultradns.com"
+      },
+      {
+        "type": "NS",
+        "value": "sdns14.ultradns.org"
+      },
+      {
+        "type": "CNAME",
+        "value": "www.flipkart.com.edgekey.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "dns-prefetch",
+        "href": "https://1.rome.api.flipkart.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://2.rome.api.flipkart.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://static-assets-web.flixcart.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://rukminim2.flixcart.com"
+      },
+      {
+        "rel": "icon",
+        "href": "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/app-icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/app-icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/app-icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/app-icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/app-icons/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "apple-touch-startup-image",
+        "href": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/splash-screen/"
+      },
+      {
+        "rel": "preload",
+        "href": "//static-assets-web.flixcart.com/batman-returns/batman-returns/p/fonts/Inter-Regular.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "//static-assets-web.flixcart.com/batman-returns/batman-returns/p/fonts/Inter-SemiBold.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "//static-assets-web.flixcart.com/batman-returns/batman-returns/p/fonts/Inter-Bold.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://rukminim2.flixcart.com/fk-p-flap/1570/770/image/"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.flipkart.com"
+      },
+      {
+        "rel": "alternate",
+        "href": "android-app://com.flipkart.android/flipkart/hp_seg"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/DesktopComponents.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/commonLazyLoadChunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/lazyLoadChunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/LoginBSRenderer.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "T",
+        "domain": ".flipkart.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "K-ACTION",
+        "domain": ".flipkart.com",
+        "httpOnly": true,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ud",
+        "domain": ".flipkart.com",
+        "httpOnly": true,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bm_so",
+        "domain": ".www.flipkart.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "vh",
+        "domain": ".flipkart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "vw",
+        "domain": ".flipkart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "dpr",
+        "domain": ".flipkart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "fonts-loaded",
+        "domain": "www.flipkart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "Network-Type",
+        "domain": ".flipkart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "isH2EnabledBandwidth",
+        "domain": "www.flipkart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "h2NetworkBandwidth",
+        "domain": "www.flipkart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "bm_lso",
+        "domain": ".www.flipkart.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "at",
+        "domain": ".flipkart.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "vd",
+        "domain": ".flipkart.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "S",
+        "domain": ".flipkart.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SN",
+        "domain": ".flipkart.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bm_s",
+        "domain": ".www.flipkart.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nykaa",
+  "url": "https://www.nykaa.com/",
+  "capturedAt": "2026-12-10T03:44:32.075Z",
+  "probeListVersion": "529f92efc90d",
+  "finalUrl": null,
+  "documentStatus": null,
+  "snapshot": null,
+  "extra": null,
+  "status": "failed",
+  "detail": "http_error"
+}

@@ -1,0 +1,930 @@
+{
+  "id": "razorpay",
+  "url": "https://razorpay.com/",
+  "capturedAt": "2026-12-10T03:47:17.185Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://razorpay.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://razorpay.com/",
+    "headers": {
+      "age": "22408",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, s-maxage=31536000, stale-if-error=31536000, stale-while-revalidate=31536000",
+      "content-encoding": "br",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 09 Dec 2026 21:33:51 GMT",
+      "etag": "W/\"2cb7e3-wVxP9cmxZxsXM2UyCkYHbTPvmSw\"",
+      "link": "</.well-known/api-catalog>; rel=\"api-catalog\", <https://razorpay.com/docs/>; rel=\"service-doc\", </.well-known/mcp/server-card.json>; rel=\"mcp-server\", </agents.md>; rel=\"agent-manifest\", </pricing.md>; rel=\"pricing\"",
+      "server": "CloudFront",
+      "strict-transport-security": "max-age=315360000; includeSubDomains",
+      "vary": "Accept-Encoding",
+      "via": "rws, 1.1 e398192cbf3033799f300d7d727655d0.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "yYiZyIwT5DY4kQ__YarVoR-M3eKOdag8zkncVelJkSdNHErkjW4wjA==",
+      "x-amz-cf-pop": "XXX",
+      "x-app-middleware": "framerProxyMiddleware",
+      "x-cache": "Hit from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-download-options": "noopen",
+      "x-frame-options": "SAMEORIGIN",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies": [
+      "ANONCHK",
+      "AnalyticsSyncHistory",
+      "CLID",
+      "MR",
+      "MUID",
+      "SM",
+      "SRM_B",
+      "UserMatchHistory",
+      "__cf_bm",
+      "_clck",
+      "_clsk",
+      "_fbp",
+      "_ga",
+      "_ga_F42RZ69DW8",
+      "_gcl_au",
+      "ab_user_id",
+      "additional-cache-params",
+      "ajs_anonymous_id",
+      "bcookie",
+      "bscookie",
+      "clientId",
+      "cloudfront_viewer_country",
+      "cloudfront_viewer_country_region",
+      "cloudfront_viewer_country_region_name",
+      "lastActivityTimeStamp",
+      "li_sugr",
+      "lidc",
+      "ra_clientId",
+      "ra_f_utm_default",
+      "ra_la_default",
+      "ra_s_id_default",
+      "ra_s_r_default",
+      "ra_s_utm_default",
+      "ra_utm_default",
+      "sessionId",
+      "sessionReferrer",
+      "test_cookie",
+      "visit_time_stamp"
+    ],
+    "scriptSrcs": [
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://www.clarity.ms/tag/rypows4c4t",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://connect.facebook.net/signals/config/697927486977350",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://cdn.segment.com/next-integrations/integrations/vendor/commons.59560acdd69ed701c941.js.gz",
+      "https://cdn.segment.com/next-integrations/integrations/vendor/commons.1b78f84a8c1751144d06.js.gz",
+      "https://cdn.segment.com/next-integrations/integrations/linkedin-insight-tag/1.0.1/linkedin-insight-tag.dynamic.js.gz",
+      "https://cdn.segment.com/next-integrations/integrations/facebook-pixel/2.11.5/facebook-pixel.dynamic.js.gz",
+      "https://cdn.segment.com/analytics.js/v1/YNK2Ge3yl0IaYj8PLndL5V6vfPZPQxZo/analytics.min.js",
+      "https://browser.sentry-cdn.com/10.32.1/bundle.tracing.min.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://razorpay.com/build/analytics-sdk/analytics-sdk-min.js",
+      "https://razorpay.com/build/razor-analytics/razorAnalytics-1.min.js",
+      "https://razorpay.com/build/razor-analytics-plugins/razorAnalyticsPlugins-1.min.js",
+      "https://razorpay.com/build/razor-analytics/razorAnalyticsCore-1.min.js",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/928471290/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/349725439/",
+      "https://events.framer.com/script",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/script_main.BAMIKbyh.mjs",
+      "https://razorpay.com/build/razorAnalyticsFramer.js",
+      "https://accounts.razorpay.com/registersw.min.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width"
+      },
+      {
+        "key": "generator",
+        "content": "Framer 18ca687"
+      },
+      {
+        "key": "framer-search-index",
+        "content": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/searchIndex-13Imdd5jMzn0.json"
+      },
+      {
+        "key": "framer-search-index-fallback",
+        "content": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/searchIndex-1bHowZprG9ZI.json"
+      },
+      {
+        "key": "referrer",
+        "content": "no-referrer-when-downgrade"
+      },
+      {
+        "key": "robots",
+        "content": "max-image-preview:large"
+      }
+    ],
+    "requestUrls": [
+      "https://razorpay.com/",
+      "https://browser.sentry-cdn.com/10.32.1/bundle.tracing.min.js",
+      "https://framerusercontent.com/assets/vQyevYAyHtARFwPqUzQGpnDs.woff2",
+      "https://framerusercontent.com/assets/W37bix7pCgc8hhC8tEyBk7RE.woff2",
+      "https://app.framerstatic.com/Inter-SemiBold.latin-RDYY2AG2.woff2",
+      "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+      "https://fonts.gstatic.com/s/tasaorbiter/v2/3XF4Erw3860rsdSUVZx78hPcTvQoDGHxaFGfVH4Cwpu-9g.woff2",
+      "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ag.woff2",
+      "https://events.framer.com/script",
+      "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+      "https://framerusercontent.com/images/",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://razorpay.com/build/razorAnalyticsFramer.js",
+      "https://razorpay.com/build/analytics-sdk/analytics-sdk-min.js",
+      "https://framerusercontent.com/assets/acCFRdEBz2aU6MYwDyiR0JNFNhk.woff2",
+      "https://framerusercontent.com/assets/DXD0Q7LSl7HEvDzucnyLnGBHM.woff2",
+      "https://framerusercontent.com/assets/d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2",
+      "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+      "https://framerusercontent.com/assets/M7jrzPRuvpfMkx6YitOJlREB8k.woff2",
+      "https://razorpay.com/build/razor-analytics/razorAnalytics-1.min.js",
+      "https://razorpay.com/build/razor-analytics-plugins/razorAnalyticsPlugins-1.min.js",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/rolldown-runtime.Bi-D_2cA.mjs",
+      "https://accounts.razorpay.com/registersw.min.js",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/react.2-S6CtlC.mjs",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/motion.CF48B_Tg.mjs",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/framer.1LLuQQiG.mjs",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/wsEpAt6tx.Bw6c28w1.mjs",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/EjdkB705TjB-2SwE13TxbT8piW1FvG5nHdhVvJuaZD8.G-WV9dGq.mjs",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/aKDxl0uH4.a3YwIIaQ.mjs",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/script_main.BAMIKbyh.mjs",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/YZTPKiqP_.BbPlB1xA.mjs",
+      "https://razorpay.com/build/razor-analytics/razorAnalyticsCore-1.min.js",
+      "https://cdn.segment.com/analytics.js/v1/YNK2Ge3yl0IaYj8PLndL5V6vfPZPQxZo/analytics.min.js",
+      "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/shared-lib.jCs7xxjL.mjs",
+      "https://lumberjack.razorpay.com/v1/track",
+      "https://accounts.razorpay.com/register-sw/",
+      "https://o515678.ingest.sentry.io/api/5848561/envelope/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/928471290/",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://www.google.com/ccm/collect",
+      "https://www.google.com/rmkt/collect/928471290/",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://analytics.google.com/g/collect",
+      "https://www.google.com/rmkt/collect/349725439/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/349725439/",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://www.google.com/pagead/1p-user-list/928471290/",
+      "https://www.google.xx/pagead/1p-user-list/928471290/",
+      "https://cdn.segment.com/v1/projects/YNK2Ge3yl0IaYj8PLndL5V6vfPZPQxZo/settings",
+      "https://www.google.com/pagead/1p-user-list/349725439/",
+      "https://www.google.xx/pagead/1p-user-list/349725439/",
+      "https://cdn.segment.com/analytics-next/bundles/ajs-destination.bundle.40628baed746e9904edc.js",
+      "https://cdn.segment.com/analytics-next/bundles/schemaFilter.bundle.a6a77355d52c20e3a83d.js",
+      "https://framer.com/edit/beta/init.mjs",
+      "https://api.segment.io/v1/p",
+      "https://api.segment.io/v1/t",
+      "https://cdn.segment.com/next-integrations/integrations/facebook-pixel/2.11.5/facebook-pixel.dynamic.js.gz",
+      "https://cdn.segment.com/next-integrations/integrations/linkedin-insight-tag/1.0.1/linkedin-insight-tag.dynamic.js.gz",
+      "https://app.framerstatic.com/chunk-F26OTZY2.mjs",
+      "https://cdn.segment.com/next-integrations/integrations/vendor/commons.1b78f84a8c1751144d06.js.gz",
+      "https://cdn.segment.com/next-integrations/integrations/vendor/commons.59560acdd69ed701c941.js.gz",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://connect.facebook.net/signals/config/697927486977350",
+      "https://px.ads.linkedin.com/collect",
+      "https://www.clarity.ms/tag/rypows4c4t",
+      "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+      "https://www.linkedin.com/px/li_sync",
+      "https://c.clarity.ms/c.gif",
+      "https://px.ads.linkedin.com/wa/",
+      "https://n.clarity.ms/collect",
+      "https://c.bing.com/c.gif",
+      "https://lumberjack-metrics.razorpay.com/v1/frontend-metrics",
+      "https://framerusercontent.com/assets/8X4YfeFTa4dHaAn9mPBITL0A.json",
+      "https://events.framer.com/anonymous",
+      "https://smart-assist.razorpay.com/",
+      "https://framer.com/edit/beta",
+      "https://app.framerstatic.com/chunk-GLASEPUO.mjs",
+      "https://app.framerstatic.com/chunk-4VRG2DZJ.mjs",
+      "https://app.framerstatic.com/chunk-XBNBJMVK.mjs",
+      "https://app.framerstatic.com/editorbar.Q6PITH7K.mjs",
+      "https://app.framerstatic.com/chunk-WLHSDIGQ.mjs",
+      "https://smart-assist.razorpay.com/build/browser/js/modern/main.12635ead.js",
+      "https://smart-assist.razorpay.com/build/browser/smart_assist_chat.remoteEntry.js",
+      "https://framer.com/bootstrap.a053231ad5352d927320e92775f85afac999b430.js",
+      "https://app-metrics.razorpay.com/static/blade-analytics.js",
+      "https://api.framer.com/auth/web/access-token",
+      "https://smart-assist.razorpay.com/build/browser/js/modern/271.50abcc06.js",
+      "https://smart-assist.razorpay.com/build/browser/js/modern/294.9671b6e2.js",
+      "https://smart-assist.razorpay.com/build/browser/js/modern/935.16fce927.js",
+      "https://smart-assist.razorpay.com/build/browser/js/modern/818.9064e3fa.js",
+      "https://smart-assist.razorpay.com/build/browser/js/modern/946.a0f8a1b7.js",
+      "https://smart-assist.razorpay.com/build/browser/js/modern/165.04954bf3.js",
+      "https://www.google.com/measurement/conversion"
+    ],
+    "jsGlobals": {
+      "Sentry": null,
+      "Sentry.SDK_VERSION": "10.32.1",
+      "__SENTRY__": null,
+      "__framer_importFromPackage": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.9.445",
+      "_fbq": null,
+      "lintrk": null,
+      "clarity": null,
+      "analytics": null,
+      "analytics.VERSION": "1.84.4",
+      "onYouTubeIframeAPIReady": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": true,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": true,
+      "[data-framer-name]": true,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": true,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": true
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-74.awsdns-09.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-723.awsdns-26.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1400.awsdns-47.org"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1939.awsdns-50.co.uk"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "icon",
+        "href": "https://framerusercontent.com/images/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://framerusercontent.com/images/"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://cdn.segment.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://razorpay.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://lumberjack.razorpay.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://sentry-cdn.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://clarity.ms"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://cdn.segment.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://razorpay.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://browser.sentry-cdn.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://browser.sentry-cdn.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com"
+      },
+      {
+        "rel": "api-catalog",
+        "href": "/.well-known/api-catalog"
+      },
+      {
+        "rel": "service-doc",
+        "href": "https://razorpay.com/docs/"
+      },
+      {
+        "rel": "mcp-server",
+        "href": "/.well-known/mcp"
+      },
+      {
+        "rel": "agent-manifest",
+        "href": "/agents.md"
+      },
+      {
+        "rel": "pricing",
+        "href": "/pricing.md"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://razorpay.com/import-stack/"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/rolldown-runtime.Bi-D_2cA.mjs"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/react.2-S6CtlC.mjs"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/framer.1LLuQQiG.mjs"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/motion.CF48B_Tg.mjs"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/EjdkB705TjB-2SwE13TxbT8piW1FvG5nHdhVvJuaZD8.G-WV9dGq.mjs"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/shared-lib.jCs7xxjL.mjs"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/wsEpAt6tx.Bw6c28w1.mjs"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/aKDxl0uH4.a3YwIIaQ.mjs"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://framerusercontent.com/sites/4ejO0XSNntUWAG6MAFfjPp/YZTPKiqP_.BbPlB1xA.mjs"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "ab_user_id",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "additional-cache-params",
+        "domain": "razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "visit_time_stamp",
+        "domain": "razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cloudfront_viewer_country",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cloudfront_viewer_country_region",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cloudfront_viewer_country_region_name",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ra_utm_default",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "sessionReferrer",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "clientId",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "sessionId",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "lastActivityTimeStamp",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ra_f_utm_default",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ra_clientId",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ra_s_utm_default",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ra_s_r_default",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ra_s_id_default",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ra_la_default",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga_F42RZ69DW8",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "test_cookie",
+        "domain": ".doubleclick.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ajs_anonymous_id",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_fbp",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "li_sugr",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bcookie",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "lidc",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__cf_bm",
+        "domain": ".linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "UserMatchHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "AnalyticsSyncHistory",
+        "domain": ".linkedin.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "CLID",
+        "domain": "www.clarity.ms",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_clck",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bscookie",
+        "domain": ".www.linkedin.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_clsk",
+        "domain": ".razorpay.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SRM_B",
+        "domain": ".c.bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SM",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "MUID",
+        "domain": ".clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MR",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ANONCHK",
+        "domain": ".c.clarity.ms",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

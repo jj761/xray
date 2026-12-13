@@ -1,0 +1,1428 @@
+{
+  "id": "booking",
+  "url": "https://www.booking.com/",
+  "capturedAt": "2026-12-10T04:16:29.468Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.booking.com/",
+  "documentStatus": 202,
+  "snapshot": {
+    "url": "https://www.booking.com/",
+    "headers": {
+      "accept-ch": "ECT",
+      "content-length": "8869",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:16:32 GMT",
+      "nel": "{ failure_fraction: 0.1, report_to: 'default', max_age: 604800 }",
+      "report-to": "{ max_age: 604800, group: 'default', endpoints: [{ url: 'https://nellie.booking.com/report' }] }",
+      "server": "CloudFront",
+      "server-timing": "cdn-cache-hit,cdn-rid;desc=\"y8Fl23xi43C_LhIs5p6juPhF2tVKtdflE05y6scSy24feKCx-mvvCg==\",cdn-hit-layer;desc=\"REC\",cdn-downstream-fbl;dur=34",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "via": "1.1 97c608c51c30f9a86b35039c9df349e4.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "y8Fl23xi43C_LhIs5p6juPhF2tVKtdflE05y6scSy24feKCx-mvvCg==",
+      "x-amz-cf-pop": "XXX",
+      "x-booking-edge-functions-status": "E: common-request-context-security, et-edge-handlers, common-request-context-device, common-request-context-commercial, common-request-context-locale, buid, common-request-context-routing",
+      "x-cache": "Miss from cloudfront"
+    },
+    "cookies": [
+      "FPAU",
+      "FPID",
+      "FPLC",
+      "IDE",
+      "MUID",
+      "OptanonConsent",
+      "TDCPM",
+      "TDID",
+      "XA",
+      "XB",
+      "_ga",
+      "_ga_A12345",
+      "_gcl_au",
+      "_ly_su",
+      "_rdt_uuid",
+      "_uetsid",
+      "_uetvid",
+      "_yjsu_yjad",
+      "aatSession",
+      "ad-id",
+      "aws-waf-token",
+      "bk_nav_search",
+      "bkng",
+      "bkng_ap_sso_session",
+      "bkng_prue",
+      "bkng_sso_auth",
+      "bkng_sso_ses",
+      "bkng_sso_session",
+      "c",
+      "g",
+      "g_state",
+      "id5",
+      "pcm_consent",
+      "pcm_pac",
+      "persisted_lang",
+      "rbu",
+      "ts",
+      "uid"
+    ],
+    "scriptSrcs": [
+      "https://www.googletagmanager.com/gtag/destination",
+      "https://www.googletagmanager.com/gtag/destination",
+      "https://bat.bing.com/bat.js",
+      "https://c.amazon-adsystem.com/aat/amzn.js",
+      "https://www.redditstatic.com/ads/pixel.js",
+      "https://s.yimg.jp/images/listing/tool/cv/ytag.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://cdn.cookielaw.org/consent/3ea94870-d4b1-483a-b1d2-faf1d982bb31/OtAutoBlock.js",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://cdn.cookielaw.org/scripttemplates/202501.2.0/otBannerSdk.js",
+      "https://accounts.google.com/gsi/client",
+      "https://gum.criteo.com/sync",
+      "https://cf.bstatic.com/psb/capla/static/js/932e2119.0ce56b96.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.56ecd00d.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/15334676.ac6e715f.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/51c2f39b.6d8cff31.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/cfaf9a2b.362053a2.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/82cf6828.8950591f.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2ab355fc.d12fa2c9.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/dc32f6b7.ea6be50a.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2d35db29.e50bfbc1.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/b9a82cb8.760284d9.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/81da5f32.d00e10e0.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/72736a66.40246ac4.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/d06482ef.6ef519b0.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/3c74eed1.99a8ac20.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/09fb2abd.6ddfedcc.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/1d87ea19.29e8007c.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/0fdff3cd.8eb07709.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/0d919837.e506f597.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/27bbaa9c.01f9daab.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/7e8161ba.94930a08.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/31e40d2f.2553eb31.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/ebe49056.2cff1b62.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2c7ad93f.1f0e3087.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/8f1f9b37.85e7c1b2.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/d0a06113.63998993.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/576b4e35.25d6c2aa.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/client.0b36e5fa.js",
+      "https://cf.bstatic.com/psb/capla/static/js/4a89d2db.5245783d.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/0a098284.1be6b596.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/b65e71e5.f21ff886.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/86f961ac.37bcb8ef.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/12888182.bc65607b.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/ba07265b.59acf108.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/d453fd14.23f41c43.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/f278ba2b.c89303f8.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/31b24ea7.a338196c.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/95c8ee1c.72921078.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/782ad794.a9311c77.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/38055147.db8f0da6.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/d204dbe9.a4b4c1ba.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/eb9a4926.619dd661.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2bda684b.db8446d9.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/58c58ec7.860cf5db.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/4bd23c76.d3cd8d8d.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/829f8fa8.cb5ccd27.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/ce5dd60b.6804ffbc.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/c2edf532.913ab868.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/88a7e062.5873ed15.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2a004d52.5d819f08.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2aa64dbf.1365699a.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/5115337f.649da987.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/79628b93.e3771274.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/92b51b75.6867f816.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/68dc9f6c.2e39588f.chunk.js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://d8c14d4960ca.edge.sdk.awswaf.com/d8c14d4960ca/a18a4859af9c/challenge.js",
+      "https://bstatic.com/libs/google-one-tap/0.8.0/google-one-tap.min.js",
+      "https://dynamic.criteo.com/js/ld/ld.js",
+      "https://js.adsrvr.org/up_loader.1.1.0.js",
+      "https://tag.flvcdn.net/lytag.js",
+      "https://js.adsrvr.org/up_loader.3.0.0.js"
+    ],
+    "meta": [
+      {
+        "key": "booking-verification",
+        "content": "eyJyZiI6IiIsInRpIjoxNzk2ODc2MTk1LCJsYiI6Im1rdDEyM3NjLTQ4ZDgxM2VjLTRlMGItNDUwNS05NzQwLTE2NzYwMDkwMzY5MiIsImlwIjoiOTQuNzYuMC4yMTciLCJpYyI6InVzIiwidWEiOiJNb3ppbGxhLzUuMCAoWDExOyBMaW51eCB4ODZfNjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIEhlYWRsZXNzQ2hyb21lLzE1OS4wLjgxNTQuNiBTYWZhcmkvNTM3LjM2"
+      },
+      {
+        "key": "robots",
+        "content": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+      },
+      {
+        "key": "fb:pages",
+        "content": "131840030178250, 1425349334428496, 117615518393985, 1565844503706287, 517612321758712, 1668799180037291, 265097377176252, 1643712662515912, 303492549842824, 1638321783047271, 809709019119342, 959185470826086, 217466488652137, 641365839348517, 203741606405114"
+      },
+      {
+        "key": "fb:app_id",
+        "content": "145362478954725"
+      },
+      {
+        "key": "wb:webmaster",
+        "content": "48970bbca45d28c2"
+      },
+      {
+        "key": "al:ios:app_store_id",
+        "content": "367003839"
+      },
+      {
+        "key": "al:ios:app_name",
+        "content": "Booking.com Hotel Reservations"
+      },
+      {
+        "key": "al:android:app_name",
+        "content": "Booking.com Hotel Reservation"
+      },
+      {
+        "key": "al:android:package",
+        "content": "com.booking"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "hBGbQDv6qfAgPY0P53tkv7KEIxjnDsju75ScOsASHm8"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "FnQUGgarokGZOLL7XCJR4hCITq2LlfCYk5F-2Th-Pgg"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "15ju2P2JqNf6Ig8gmR9rGNypdqb5iDBo5KEXerfMrB8"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "tla2duzLAGElK5X2_BVuEGfd6Uj5PUcVZ99z_RHAGHo"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "rwJyNfipbZvxQhL4990TXKtdglKEZN-KNV33yaKVwGQ"
+      },
+      {
+        "key": "yandex-verification",
+        "content": "6fbe6b565c8dc8d4"
+      },
+      {
+        "key": "msvalidate.01",
+        "content": "F9604BB1734C7DEE44F1E53461DA18AC"
+      },
+      {
+        "key": "majestic-site-verification",
+        "content": "MJ12_052e6a2e-6a79-4b37-abd6-8d6fc08dc103"
+      },
+      {
+        "key": "seznam-wmt",
+        "content": "mR3BMuBQ2CDsSGup6TTtuHXBYvtCZwOI"
+      },
+      {
+        "key": "sogou_site_verification",
+        "content": "DTBkjoPXLT"
+      },
+      {
+        "key": "yandex-verification",
+        "content": "4477fe9ada72e258"
+      },
+      {
+        "key": "msvalidate.01",
+        "content": "A786B9F1EA9578E05E9F141F9319B20A"
+      },
+      {
+        "key": "360-site-verification",
+        "content": "2e8c87fed403eba0443b3593b6e00448"
+      },
+      {
+        "key": "shenma-site-verification",
+        "content": "4e703a72c5a92fafdcf3dc553f1bfe46_1675157508"
+      },
+      {
+        "key": "seznam-wmt",
+        "content": "9gBZsh9E8gAyVYYz41yqxU0yh3Pg3wBZ"
+      },
+      {
+        "key": "yandex-verification",
+        "content": "b39bb9c0352d5825"
+      },
+      {
+        "key": "naver-site-verification",
+        "content": "bb795db22fd3c55ca4b2b71bcf593b09d57c4705"
+      },
+      {
+        "key": "window-target",
+        "content": "_top"
+      },
+      {
+        "key": "content-script-type",
+        "content": "text/javascript"
+      },
+      {
+        "key": "content-style-type",
+        "content": "text/css"
+      },
+      {
+        "key": "content-type",
+        "content": "text/html; charset=utf-8"
+      },
+      {
+        "key": "charset",
+        "content": "UTF-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "key": "content-language",
+        "content": "en-us"
+      },
+      {
+        "key": "referrer",
+        "content": "origin"
+      }
+    ],
+    "requestUrls": [
+      "https://www.booking.com/",
+      "https://www.booking.com/__challenge_h78IRKX3kpQxScCExxShBNwRUlb/d8c14d4960ca/a18a4859af9c/challenge.js",
+      "https://www.booking.com/__challenge_h78IRKX3kpQxScCExxShBNwRUlb/d8c14d4960ca/a18a4859af9c/inputs",
+      "https://www.booking.com/__challenge_h78IRKX3kpQxScCExxShBNwRUlb/d8c14d4960ca/a18a4859af9c/mp_verify",
+      "https://www.booking.com/__challenge_h78IRKX3kpQxScCExxShBNwRUlb/d8c14d4960ca/a18a4859af9c/telemetry",
+      "https://cdn.cookielaw.org/consent/3ea94870-d4b1-483a-b1d2-faf1d982bb31/OtAutoBlock.js",
+      "https://cf.bstatic.com/psb/capla/static/css/client.af8eaa37.css",
+      "https://cf.bstatic.com/psb/capla/static/css/12888182.ead499ef.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/31b24ea7.7433a648.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/b65e71e5.749f7ac1.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/782ad794.340f375c.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/38055147.8d131ac4.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/95c8ee1c.1e68004b.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/2bda684b.6158cbdd.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/eb9a4926.4a9defdf.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/dc32f6b7.de94343d.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/2ab355fc.6cc431cc.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/2a004d52.6fd4ca90.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/88a7e062.6fd4ca90.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/72736a66.0d18d5ea.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/09fb2abd.3d9b4949.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/d06482ef.0d18d5ea.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/c2edf532.73aed8ec.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/ce5dd60b.995c8ce3.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/829f8fa8.bb18d79f.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/4bd23c76.8d562c3e.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/0fdff3cd.b6347f20.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/1d87ea19.a23fe1e0.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/81da5f32.c4e8f438.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/b9a82cb8.c9e578c9.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/2d35db29.f461a9ca.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/576b4e35.aecaa8a0.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/8f1f9b37.da868ea5.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/2c7ad93f.360c7f80.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/31e40d2f.cf288cd8.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/7e8161ba.181f1b40.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/27bbaa9c.2a6197d0.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/0d919837.75360adb.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/js/4a89d2db.5245783d.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/0a098284.1be6b596.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.56ecd00d.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/15334676.ac6e715f.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/51c2f39b.6d8cff31.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/cfaf9a2b.362053a2.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/82cf6828.8950591f.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/client.0b36e5fa.js",
+      "https://account.booking.com/privacy-consents/implicit",
+      "https://cf.bstatic.com/psb/capla/static/js/2ab355fc.d12fa2c9.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2d35db29.e50bfbc1.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/dc32f6b7.ea6be50a.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/b9a82cb8.760284d9.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.780fd5e6.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/d06482ef.6ef519b0.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/81da5f32.d00e10e0.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/72736a66.40246ac4.chunk.js",
+      "https://t-cf.bstatic.com/design-assets/assets/v3.210.0/illustrations-traveller/",
+      "https://t-cf.bstatic.com/design-assets/assets/v3.210.0/images-flags/",
+      "https://cf.bstatic.com/psb/capla/static/js/3c74eed1.99a8ac20.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.730acec3.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/09fb2abd.6ddfedcc.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.cd92e895.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/1d87ea19.29e8007c.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/0fdff3cd.8eb07709.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.d116ee97.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.acddac3b.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.71ebe6ac.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/0d919837.e506f597.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/27bbaa9c.01f9daab.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.c2b00229.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.7479ea1b.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.f36c0717.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.2e2b9814.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/7e8161ba.94930a08.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/31e40d2f.2553eb31.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/ebe49056.2cff1b62.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.b7325bf9.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.244913c4.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/d0a06113.63998993.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.e3e52808.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2c7ad93f.1f0e3087.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.7f86f284.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.5775d2ee.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/8f1f9b37.85e7c1b2.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/576b4e35.25d6c2aa.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.99c26d38.client.js",
+      "https://cf.bstatic.com/psb/capla/static/js/remoteEntry.e087a0a9.client.js",
+      "https://cf.bstatic.com/xdata/images/city/600x600/",
+      "https://cf.bstatic.com/xdata/images/hotel/356x200/",
+      "https://cf.bstatic.com/psb/capla/static/js/b65e71e5.f21ff886.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/86f961ac.37bcb8ef.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/d453fd14.23f41c43.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/12888182.bc65607b.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/ba07265b.59acf108.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/f278ba2b.c89303f8.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/31b24ea7.a338196c.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/782ad794.a9311c77.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/95c8ee1c.72921078.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/38055147.db8f0da6.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/d204dbe9.a4b4c1ba.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/eb9a4926.619dd661.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2bda684b.db8446d9.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/58c58ec7.860cf5db.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/829f8fa8.cb5ccd27.chunk.js",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://cf.bstatic.com/psb/capla/static/js/ce5dd60b.6804ffbc.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/4bd23c76.d3cd8d8d.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/c2edf532.913ab868.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2aa64dbf.1365699a.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/79628b93.e3771274.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/5115337f.649da987.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/92b51b75.6867f816.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/88a7e062.5873ed15.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/68dc9f6c.2e39588f.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/2a004d52.5d819f08.chunk.js",
+      "https://q-xx.bstatic.com/xdata/images/xphoto/248x248/",
+      "https://r-xx.bstatic.com/xdata/images/xphoto/248x248/",
+      "https://cdn.cookielaw.org/consent/3ea94870-d4b1-483a-b1d2-faf1d982bb31/3ea94870-d4b1-483a-b1d2-faf1d982bb31.json",
+      "https://sink.gw.booking.com/v1/sink",
+      "https://cf.bstatic.com/psb/capla/static/css/e99826d6.46aa9d00.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/js/b5373891.39ca0869.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/7c759e4a.369e3806.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/3a472aae.51e25326.chunk.js",
+      "https://cf.bstatic.com/psb/capla/static/js/4a8c16ee.c1b2b1cf.chunk.js",
+      "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "https://cf.bstatic.com/psb/capla/static/js/e99826d6.3c48d75d.chunk.js",
+      "https://cdn.cookielaw.org/scripttemplates/202501.2.0/otBannerSdk.js",
+      "https://www.booking.com/page/v0/chunk-metadata",
+      "https://nellie.booking.com/csp-report-uri",
+      "https://cdn.cookielaw.org/consent/3ea94870-d4b1-483a-b1d2-faf1d982bb31/01971113-172e-78f5-a37b-7e00f3524e9f/en-us.json",
+      "https://cdn.cookielaw.org/scripttemplates/202501.2.0/assets/otCommonStyles.css",
+      "https://cf.bstatic.com/psb/capla/static/js/7c8fc42b.d08ae984.chunk.js",
+      "https://c360.booking.com/v1/c360/multitrack/",
+      "https://www.booking.com/cn/hook/hasChinesePhoneNumber",
+      "https://bstatic.com/libs/google-one-tap/0.8.0/google-one-tap.min.js",
+      "https://www.booking.com/dml/graphql",
+      "https://cf.bstatic.com/xdata/images/xphoto/max800/",
+      "https://q-xx.bstatic.com/xdata/images/city/170x136/",
+      "https://r-xx.bstatic.com/xdata/images/city/170x136/",
+      "https://cf.bstatic.com/psb/capla/static/css/5aeeadf2.75f5b865.chunk.css",
+      "https://cf.bstatic.com/psb/capla/static/css/23a04686.de1030ae.chunk.css",
+      "https://cf.bstatic.com/xdata/images/hotel/400x320/",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://d8c14d4960ca.edge.sdk.awswaf.com/d8c14d4960ca/a18a4859af9c/challenge.js",
+      "https://cf.bstatic.com/psb/capla/static/js/5aeeadf2.0bb9aa45.chunk.js",
+      "https://accounts.google.com/gsi/client",
+      "https://cf.bstatic.com/xdata/images/hotel/square600/",
+      "https://www.booking.com/js_errors",
+      "https://cf.bstatic.com/psb/capla/static/js/e8c1562b.aa4fc6de.chunk.js",
+      "https://us.creativecdn.com/tags/v1-booking",
+      "https://www.redditstatic.com/ads/pixel.js",
+      "https://accounts.google.com/gsi/style",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://gum.criteo.com/sync",
+      "https://www.booking.com/pr_ue",
+      "https://www.booking.com/pr_tm",
+      "https://dynamic.criteo.com/js/ld/ld.js",
+      "https://js.adsrvr.org/up_loader.1.1.0.js",
+      "https://js.adsrvr.org/up_loader.3.0.0.js",
+      "https://c.amazon-adsystem.com/aat/amzn.js",
+      "https://accounts.google.com/gsi/status",
+      "https://google.com/.well-known/web-identity",
+      "https://s.yimg.jp/images/listing/tool/cv/ytag.js",
+      "https://accounts.google.com/gsi/fedcm/config/passive.json",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://www.google.com/ccm/collect",
+      "https://cf.bstatic.com/psb/capla/static/js/643e7b95.83355a30.chunk.js",
+      "https://tag.flvcdn.net/lytag.js",
+      "https://bat.bing.com/bat.js",
+      "https://accounts.google.com/gsi/fedcm/listaccounts",
+      "https://ib.adnxs.com/setuid",
+      "https://ash46.creativecdn.com/info",
+      "https://alb.reddit.com/rp",
+      "https://d8c14d4960ca.edge.sdk.awswaf.com/d8c14d4960ca/a18a4859af9c/telemetry",
+      "https://cdn.id5-sync.com/api/1.0/id5-api.js",
+      "https://www.googletagmanager.com/gtag/destination",
+      "https://insight.adsrvr.org/track/cei",
+      "https://gum.criteo.com/syncframe",
+      "https://cf.bstatic.com/psb/capla/static/js/932e2119.0ce56b96.chunk.js",
+      "https://bat.bing.com/p/action/15005356.js",
+      "https://gtp-mktg.booking.com/g/collect",
+      "https://gtp-mktg.booking.com/_/service_worker/6c10/sw_iframe.html",
+      "https://bat.bing.com/action/0",
+      "https://sslwidget.criteo.com/event",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/988382855/",
+      "https://match.adsrvr.org/track/cei",
+      "https://js.adsrvr.org/universal_pixel.js",
+      "https://cf.bstatic.com/psb/capla/static/js/f54fbddc.45217dfd.chunk.js",
+      "https://bat.bing.com/actionp/0",
+      "https://bat.bing.com/p/conversions/t/15005356",
+      "https://www.google.com/rmkt/collect/988382855/",
+      "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+      "https://apm.yahoo.co.jp/tags/5b97a066-e822-44b9-a1b4-ae646fbee371/events/page_view",
+      "https://dm.slim02.jp/tppa/v2/vs",
+      "https://insight.adsrvr.org/track/realtimeconversion",
+      "https://widget.us.criteo.com/event",
+      "https://www.google.com/pagead/1p-user-list/988382855/",
+      "https://cf.bstatic.com/psb/capla/static/js/2da77e5f.6b0cba8c.chunk.js",
+      "https://ib.adnxs.com/getuid",
+      "https://lbs.eu-1-id5-sync.com/lbs/v1",
+      "https://cm.g.doubleclick.net/pixel",
+      "https://www.google.xx/pagead/1p-user-list/988382855/",
+      "https://lb.eu-1-id5-sync.com/lb/v1",
+      "https://id5-sync.com/bounce",
+      "https://s.amazon-adsystem.com/iu3",
+      "https://ad.doubleclick.net/activity;src=4228414;type=views;cat=views;rcb=11;ord=8359089154885;npa=0;auiddc=651718144.1796876205;u1=undefined;u2=undefined;u3=3;u4=304142;u5=BHD;u6=undefined;u7=undefined;u9=undefined;u10=undefined;u11=undefined;u12=undefined;u13=undefined;u14=undefined;u15=en-us;u16=undefined;u17=006b1a27a08a1c6100365365c5926a6782;u18=undefined;u19=0;u20=index;u21=undefined;u23=0;u24=undefined;u25=undefined;u26=undefined;u27=undefined;u28=undefined;u34=global_on;u35=0;u36=0;u42=006b1a27a08a1c6100365365c5926a6782_1796875200;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c81v9181466989z879615461za20gzb79615461zd79615461xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938469~118131810~119793972~120213116~120385423~123322201~124706729~124706737;epver=2;dc_random=1796876209_zmYr9UCYq2wtPThBKR-_za6w8t-K9h5Apg",
+      "https://pixel.rubiconproject.com/tap.php",
+      "https://match.adsrvr.org/track/cmf/google",
+      "https://id5-sync.com/gm/v3",
+      "https://match.adsrvr.org/track/cmf/rubicon"
+    ],
+    "jsGlobals": {
+      "_": null,
+      "_.VERSION": "4.18.1",
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "uetq": null,
+      "UET": null,
+      "rdt": null,
+      "criteo_q": null,
+      "OneTrust": null,
+      "OptanonWrapper": null,
+      "Optanon": null,
+      "google.accounts": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": true,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": true,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": true,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 mxa-0032a201.gslb.pphosted.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 mxb-0032a201.gslb.pphosted.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com -all"
+      },
+      {
+        "type": "NS",
+        "value": "ns-508.awsdns-63.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1288.awsdns-33.org"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1959.awsdns-52.co.uk"
+      },
+      {
+        "type": "NS",
+        "value": "ns-716.awsdns-25.net"
+      },
+      {
+        "type": "CNAME",
+        "value": "d1of1hbywxxm65.cloudfront.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/client.af8eaa37.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/b65e71e5.749f7ac1.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/12888182.ead499ef.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/31b24ea7.7433a648.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/95c8ee1c.1e68004b.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/782ad794.340f375c.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/38055147.8d131ac4.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/eb9a4926.4a9defdf.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/2bda684b.6158cbdd.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/4bd23c76.8d562c3e.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/829f8fa8.bb18d79f.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/ce5dd60b.995c8ce3.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/c2edf532.73aed8ec.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/88a7e062.6fd4ca90.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/2a004d52.6fd4ca90.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/2ab355fc.6cc431cc.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/dc32f6b7.de94343d.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/2d35db29.f461a9ca.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/b9a82cb8.c9e578c9.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/81da5f32.c4e8f438.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/72736a66.0d18d5ea.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/d06482ef.0d18d5ea.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/09fb2abd.3d9b4949.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/1d87ea19.a23fe1e0.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/0fdff3cd.b6347f20.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/0d919837.75360adb.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/27bbaa9c.2a6197d0.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/7e8161ba.181f1b40.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/31e40d2f.cf288cd8.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/2c7ad93f.360c7f80.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/8f1f9b37.da868ea5.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/css/576b4e35.aecaa8a0.chunk.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.booking.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.en-gb.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.de.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.nl.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.fr.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.es.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.es-ar.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.es-mx.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.ca.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.it.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.pt-pt.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.pt-br.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.no.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.fi.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.sv.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.da.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.cs.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.hu.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.ro.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.ja.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.zh-cn.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.zh-tw.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.pl.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.el.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.ru.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.tr.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.bg.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.ar.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.ko.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.he.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.lv.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.uk.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.id.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.ms.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.th.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.et.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.hr.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.lt.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.sk.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.sr.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.sl.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.vi.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.tl.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.is.html"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.booking.com/index.hi.html"
+      },
+      {
+        "rel": "icon",
+        "href": "https://cf2.bstatic.com/static/img/favicon/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://cf2.bstatic.com/static/img/favicon/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://cf2.bstatic.com/static/img/favicon/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://cf2.bstatic.com/static/img/apple-touch-icon/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cf.bstatic.com/psb/capla/static/js/4a89d2db.5245783d.chunk.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cf.bstatic.com/psb/capla/static/js/client.0b36e5fa.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://cf.bstatic.com/psb/capla/static/js/0a098284.1be6b596.chunk.js"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/js/../../static/css/e99826d6.46aa9d00.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/js/../../static/css/5aeeadf2.75f5b865.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cf.bstatic.com/psb/capla/static/js/../../static/css/23a04686.de1030ae.chunk.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://accounts.google.com/gsi/style"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "pcm_pac",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bkng_sso_auth",
+        "domain": ".booking.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "pcm_consent",
+        "domain": ".booking.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bkng",
+        "domain": ".booking.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bkng_ap_sso_session",
+        "domain": ".account.booking.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bkng_sso_session",
+        "domain": ".booking.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bkng_sso_ses",
+        "domain": ".booking.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "persisted_lang",
+        "domain": ".booking.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "OptanonConsent",
+        "domain": ".www.booking.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "bk_nav_search",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "bkng_prue",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "uid",
+        "domain": ".criteo.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "g_state",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "g",
+        "domain": ".creativecdn.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "c",
+        "domain": ".creativecdn.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ts",
+        "domain": ".creativecdn.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_rdt_uuid",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "rbu",
+        "domain": ".reddit.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ga_A12345",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_yjsu_yjad",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ly_su",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPID",
+        "domain": ".booking.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPAU",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "FPLC",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "TDID",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "XA",
+        "domain": ".yahoo.co.jp",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "XB",
+        "domain": ".yahoo.co.jp",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TDCPM",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "aatSession",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetsid",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_uetvid",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "ad-id",
+        "domain": ".amazon-adsystem.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "MUID",
+        "domain": ".bing.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "aws-waf-token",
+        "domain": ".booking.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "IDE",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "id5",
+        "domain": ".id5-sync.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

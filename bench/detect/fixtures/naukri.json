@@ -1,0 +1,12 @@
+{
+  "id": "naukri",
+  "url": "https://www.naukri.com/",
+  "capturedAt": "2026-12-10T03:49:13.186Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "blocked_by_site",
+  "detail": "Akamai",
+  "finalUrl": "https://www.naukri.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

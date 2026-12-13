@@ -1,0 +1,13 @@
+{
+  "id": "india-gov",
+  "url": "https://www.india.gov.in/",
+  "capturedAt": "2026-12-10T04:32:17.010Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "finalUrl": null,
+  "documentStatus": null,
+  "snapshot": null,
+  "extra": null,
+  "status": "failed",
+  "detail": "connect_error"
+}

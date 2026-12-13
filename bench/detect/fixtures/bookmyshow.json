@@ -1,0 +1,12 @@
+{
+  "id": "bookmyshow",
+  "url": "https://in.bookmyshow.com/",
+  "capturedAt": "2026-12-10T03:49:21.922Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "blocked_by_site",
+  "detail": "Cloudflare",
+  "finalUrl": "https://in.bookmyshow.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

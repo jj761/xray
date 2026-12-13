@@ -1,0 +1,12 @@
+{
+  "id": "pepperfry",
+  "url": "https://www.pepperfry.com/",
+  "capturedAt": "2026-12-10T03:46:34.280Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "403",
+  "finalUrl": "https://www.pepperfry.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

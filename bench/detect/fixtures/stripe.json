@@ -1,0 +1,1013 @@
+{
+  "id": "stripe",
+  "url": "https://stripe.com/",
+  "capturedAt": "2026-12-10T04:04:20.942Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://stripe.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://stripe.com/",
+    "headers": {
+      "content-encoding": "gzip",
+      "content-security-policy": "base-uri 'none'; child-src 'none'; connect-src https://c.increment.com https://c.stripe.dev https://c.stripe.global https://c.stripe.partners blob: https://b.stripecdn.com https://errors.stripe.com https://ext.stripe.com https://r.stripe.com https://stripe-images.s3.us-west-1.amazonaws.com https://s",
+      "content-type": "text/html; charset=utf-8",
+      "cross-origin-opener-policy": "same-origin-allow-popups; report-to=\"wsp_coop\"",
+      "cross-origin-opener-policy-report-only": "same-origin-allow-popups; report-to=\"wsp_coop\"",
+      "date": "Thu, 10 Dec 2026 04:04:23 GMT",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "report-to": "{\"group\":\"wsp_coop\",\"max_age\":8640,\"endpoints\":[{\"url\":\"https://q.stripe.com/coop-report?s=kDKqIk_Eg24A4-9_-2lfZyDnwzM_eYL3M37I0NWYJGE3MtW2-sLNFodZRXvdO40=\"}],\"include_subdomains\":true}, {\"group\":\"wsp_coep\",\"max_age\":8640,\"endpoints\":[{\"url\":\"https://q.stripe.com/coep-report?s=kDKqIk_Eg24A4-9_-2lfZy",
+      "reporting-endpoints": "wsp_coop=\"https://q.stripe.com/coop-report?s=kDKqIk_Eg24A4-9_-2lfZyDnwzM_eYL3M37I0NWYJGE3MtW2-sLNFodZRXvdO40=\", wsp_coep=\"https://q.stripe.com/coep-report?s=kDKqIk_Eg24A4-9_-2lfZyDnwzM_eYL3M37I0NWYJGE3MtW2-sLNFodZRXvdO40=\", csp=\"https://q.stripe.com/csp-report-v2?q=kDKqIk_Eg24A4-9_-2lfZyDnwzM_eYL3M3",
+      "server": "nginx",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-mkt-cache": "HIT",
+      "x-stripe-proxy-response": "upstream",
+      "x-stripe-server-rpc-duration-micros": "46126",
+      "x-wc": "3ff"
+    },
+    "cookies": [
+      "cid"
+    ],
+    "scriptSrcs": [
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/49450.ba8bdeacb2ae3f4e.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/99791.e13ff0ba513ecbb1.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/60864.681ef1e18d6f8e25.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/41056.391e5aa5bf17b4e4.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/33429.ebf4f50cc61d4859.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/7205.b1fa6a14487cf1a1.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/29658.230298d5fcee0081.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/36978.924493346d1504b6.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/72252.cdfab8a8c6c7e3e4.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/55556.c120acaca1226a50.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/8653.b1423805849013a7.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/66084.2df5c58fcbb72480.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/27355.903cdaadb9326fc2.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/54252.b109314146e3cf30.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/93051.1cc9f5f6e52dff0a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/70191.75cd9e3319850053.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/98762.cbc5581c9806ac88.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/92661.79b136b3bed60df6.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/65142.01bbe82aafd86a0d.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/92255.54da7a0601353f09.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/17383.894f236a9f1c48ef.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/87381.98aeb4190c8ee14a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/11744.21f4f6e9276240c0.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/77966.62ac43bc73d1fda1.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/91774.c0ff77fe2c8d4ba0.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/42850.e2d829a9dc4349d0.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/71378.e90398e8f260e180.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/34507.6c1a77fb757fbdcc.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/58519.e65e69443cb8c16b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/28129.12e84712f6d5fccf.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/67680.9cf78fa8c0374f08.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/44936.21d9b59e8d7bdccb.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/96236.54c5521825150db4.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/17250.af03d28f2079a63c.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/52564.1a228dfb0d5ccd0b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/99498.012a085d63fca20f.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/10613.33284403173d5b91.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/39452.4e5b9a526cff20a7.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/42322.a92400a8423b776b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/10269.12ec91a4dd98de7b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/webpack-0713658ae54c2052.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/framework-c4f698a998fed36e.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/main-3c7d998f8c27c812.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/pages/_app-c186fb676de1c9c8.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/c67c952e-5362035f70172687.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/d814da65-0c10661a7e2a8854.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/55369f66-92e84f6aba0a73a8.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/91479-8b2c0430e7ec3a2b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/57271-a584c448ac97cc99.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/6747-2f3668478271c842.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/17504-d8af186f7630520d.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/97591-a7ccb7f063e45970.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/95692-c72d9203c801106c.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/93287-73eb4b2f68b68d3f.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/7654-acc4d592494bb4ed.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/47923-678657648347bd7a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/96815-8ecb88f9d38798a0.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/14964-adae35c13abf8445.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/26227-5539e7845ca95a64.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/49382-65f84126e968a354.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/78891-91b90de7046c0e82.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/51948-7a98305366972128.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/44959-824897380d4d9f4d.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/86516-f1ba3bfa1d251b5a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/49061-bfed20cb0b7bb482.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/47296-30d163ea8b70286e.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/67461-e7e4c8292b62cacf.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/12936-0a28d9a8a19e9cc6.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/pages/index-e7ba98d4e8fc8a72.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/TB7CPYzirBOhDCYooPcyjfy9UEKoKO%2B9dl%2BnSTZi41I%3D/_buildManifest.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/TB7CPYzirBOhDCYooPcyjfy9UEKoKO%2B9dl%2BnSTZi41I%3D/_ssgManifest.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/36322.1afe8adb9afbca38.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "edge-experiment-treatments",
+        "content": "wpp_react_homepage_aa.control.ursula.df350faa-23a5-c071-2d5b-f9059b44ccd8.a.s"
+      },
+      {
+        "key": "experiment-treatments",
+        "content": "wpp_react_homepage_aa.control.ursula.4d427b03-5352-4284-b8b5-90d0fa220746.a.s"
+      },
+      {
+        "key": "experiment-token",
+        "content": "b057adf65308fd0edf488b69035e442cf5e3f487"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1, viewport-fit=cover"
+      },
+      {
+        "key": "format-detection",
+        "content": "telephone=no, email=no"
+      },
+      {
+        "key": "facebook-domain-verification",
+        "content": "zvsnguqc5l0xz3at5o9beubpl46dv8"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "YZ3mpq9xGeE9VLTDkYo5EkDiyHJthA2_OaPVnclHSUA"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "ZgGi2-xDdfnaWxdfjn5AqtUS11jKWqSXAV_EHODFzdE"
+      },
+      {
+        "key": "request-country",
+        "content": ""
+      },
+      {
+        "key": "next-head-count",
+        "content": "130"
+      }
+    ],
+    "requestUrls": [
+      "https://stripe.com/",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/68647b588dde29bc.css",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/Sohne.cb178166.woff2",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/c0f4def06d9ed82d.css",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/4d4cff52cc6e0b17.css",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/3c0b03f86ee5d739.css",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/1c6d237095e3a37d.css",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/SourceCodePro-Medium.f5ba3e6a.woff2",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/49450.ba8bdeacb2ae3f4e.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/60864.681ef1e18d6f8e25.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/99791.e13ff0ba513ecbb1.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/41056.391e5aa5bf17b4e4.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/33429.ebf4f50cc61d4859.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/7205.b1fa6a14487cf1a1.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/36978.924493346d1504b6.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/72252.cdfab8a8c6c7e3e4.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/8653.b1423805849013a7.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/55556.c120acaca1226a50.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/29658.230298d5fcee0081.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/66084.2df5c58fcbb72480.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/27355.903cdaadb9326fc2.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/54252.b109314146e3cf30.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/93051.1cc9f5f6e52dff0a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/70191.75cd9e3319850053.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/87381.98aeb4190c8ee14a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/65142.01bbe82aafd86a0d.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/98762.cbc5581c9806ac88.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/77966.62ac43bc73d1fda1.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/92661.79b136b3bed60df6.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/92255.54da7a0601353f09.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/11744.21f4f6e9276240c0.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/34507.6c1a77fb757fbdcc.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/91774.c0ff77fe2c8d4ba0.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/42850.e2d829a9dc4349d0.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/71378.e90398e8f260e180.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/28129.12e84712f6d5fccf.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/67680.9cf78fa8c0374f08.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/58519.e65e69443cb8c16b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/44936.21d9b59e8d7bdccb.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/17383.894f236a9f1c48ef.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/96236.54c5521825150db4.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/52564.1a228dfb0d5ccd0b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/17250.af03d28f2079a63c.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/10269.12ec91a4dd98de7b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/42322.a92400a8423b776b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/39452.4e5b9a526cff20a7.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/webpack-0713658ae54c2052.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/10613.33284403173d5b91.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/99498.012a085d63fca20f.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/91479-8b2c0430e7ec3a2b.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/framework-c4f698a998fed36e.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/57271-a584c448ac97cc99.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/17504-d8af186f7630520d.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/47923-678657648347bd7a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/d814da65-0c10661a7e2a8854.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/93287-73eb4b2f68b68d3f.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/6747-2f3668478271c842.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/main-3c7d998f8c27c812.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/55369f66-92e84f6aba0a73a8.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/96815-8ecb88f9d38798a0.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/97591-a7ccb7f063e45970.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/26227-5539e7845ca95a64.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/14964-adae35c13abf8445.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/78891-91b90de7046c0e82.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/49382-65f84126e968a354.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/7654-acc4d592494bb4ed.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/44959-824897380d4d9f4d.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/51948-7a98305366972128.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/86516-f1ba3bfa1d251b5a.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/49061-bfed20cb0b7bb482.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/47296-30d163ea8b70286e.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/67461-e7e4c8292b62cacf.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/95692-c72d9203c801106c.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/12936-0a28d9a8a19e9cc6.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/TB7CPYzirBOhDCYooPcyjfy9UEKoKO%2B9dl%2BnSTZi41I%3D/_ssgManifest.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/TB7CPYzirBOhDCYooPcyjfy9UEKoKO%2B9dl%2BnSTZi41I%3D/_buildManifest.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/c67c952e-5362035f70172687.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/pages/index-e7ba98d4e8fc8a72.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/pages/_app-c186fb676de1c9c8.js",
+      "https://images.stripeassets.com/fzn2n1nzq965/vYmk6v8n7oDAwbDpwhjV6/846f9b3e214549b8f14e2b8c8cfe9343/",
+      "https://images.stripeassets.com/fzn2n1nzq965/3NcSrMqMgaKe75QNr8wZI8/46d520dfc48c5b9f1c59dcde9460b58c/",
+      "https://images.stripeassets.com/fzn2n1nzq965/6qXXr6LHgF0pDzCKGr90jG/ee23b420081aa216b844b2117cc5ff3d/",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/36322.1afe8adb9afbca38.js",
+      "https://b.stripecdn.com/stripethirdparty-srv/assets/v33.1/PrivacyCompliance.html",
+      "https://stripe.com/cookie-settings/enforcement-mode",
+      "https://b.stripecdn.com/stripethirdparty-srv/assets/v33.1/PrivacyCompliance.2a784d61fe051092c5dd.bundle.js",
+      "https://b.stripecdn.com/stripethirdparty-srv/assets/v33.1/vendors~AddressAutocomplete~AffirmInContext~AfterpayInContext~AlgoliaSearch~AmazonPayButton~ApplePay~834487d7.1fe7f389cb7255baebcd.bundle.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/40414.32a09a2196c281fe.js",
+      "https://stripe.com/notifications",
+      "https://r.stripe.com/0",
+      "https://images.stripeassets.com/fzn2n1nzq965/1Vf8oT9Fm6dEwpnEx5PgK1/055956f38d7fd8b0cc7419692ef29778/",
+      "https://images.stripeassets.com/fzn2n1nzq965/6BTjJGdjfGVA8brPwj7p3M/fcf084ff85142366e118fe85ee78b632/",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/9ace22a18310bc79.css",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/33082.707f7117158b1cc5.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/21584-dc7ce1767eb0ec27.js",
+      "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/98932.ced5a45710274bb4.js",
+      "https://b.stripecdn.com/stripethirdparty-srv/assets/v33.1/GoogleTagManager.html",
+      "https://b.stripecdn.com/stripethirdparty-srv/assets/v33.1/GoogleTagManager.d1238f0d2797867a533d.bundle.js",
+      "https://stripe.com/source-attribution/imt.js",
+      "https://b.stripecdn.com/mkt-statics-srv/assets/imt-429d4ae7e573bcc9703fa7a558bd04fb.js",
+      "https://ext.stripe.com/universal-chat/agent-availability",
+      "https://stripe.com/_workers/_next/static/chunks/dotGeneration.worker.bf20e833.js",
+      "https://stripe.com/_workers/_next/static/chunks/waveGeometry.worker.07101200.js",
+      "https://www.googletagmanager.com/gtm.js"
+    ],
+    "jsGlobals": {
+      "__NEXT_DATA__": null,
+      "__NEXT_DATA__.buildId": "TB7CPYzirBOhDCYooPcyjfy9UEKoKO+9dl+nSTZi41I=",
+      "next": null,
+      "next.version": "14.2.32",
+      "__SENTRY__": null
+    },
+    "selectors": {
+      "#__next": true,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": true,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": true,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": true,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": true,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": true,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 aspmx2.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "30 aspmx3.googlemail.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-705.awsdns-24.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns-423.awsdns-52.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1087.awsdns-07.org"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1882.awsdns-43.co.uk"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/Sohne.cb178166.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/SourceCodePro-Medium.f5ba3e6a.woff2"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://r.stripe.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://r.stripe.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://images.stripeassets.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://images.stripeassets.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://assets.stripeassets.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://assets.stripeassets.com"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://stripe.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/es-us"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/zh-us"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/ae"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/at"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-at"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/au"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/nl-be"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/fr-be"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/de-be"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-be"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-bg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/br"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-br"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-ca"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/fr-ca"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/de-ch"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/fr-ch"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/it-ch"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-ch"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/cn"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-cn"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-cy"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-cz"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/de"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-de"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-dk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-ee"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/es"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-es"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-fi"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/sv-fi"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/gb"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-gi"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-gr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-hk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/zh-hk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-hr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/it-hr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-hu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/ie"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/in"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/it"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-it"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/jp"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-jp"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/de-li"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-li"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-lt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/fr-lu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/de-lu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-lu"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-lv"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-my"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/zh-my"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-mt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/mx"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-mx"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/nl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-nl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-no"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/nz"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-pl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/pt-pt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-pt"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-ro"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/se"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-se"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-sg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/zh-sg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-si"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/it-si"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-sk"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/th"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/en-th"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/br"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/nl"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/de"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/it"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/jp"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/zh-sg"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/es"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/se"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://stripe.com/th"
+      },
+      {
+        "rel": "icon",
+        "href": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "https://assets.stripeassets.com/fzn2n1nzq965/nu0iR4KqmkdJ52fgRts09/c3a10df318e7ffb1f516073daadea625/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "b.stripecdn.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "b.stripecdn.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/4d4cff52cc6e0b17.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/4d4cff52cc6e0b17.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/1c6d237095e3a37d.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/1c6d237095e3a37d.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/68647b588dde29bc.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/68647b588dde29bc.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/c0f4def06d9ed82d.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/c0f4def06d9ed82d.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/3c0b03f86ee5d739.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/3c0b03f86ee5d739.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "cid",
+        "domain": ".stripe.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}

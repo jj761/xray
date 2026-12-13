@@ -1,0 +1,12 @@
+{
+  "id": "meesho",
+  "url": "https://www.meesho.com/",
+  "capturedAt": "2026-12-10T03:44:35.469Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "http_error",
+  "detail": "403",
+  "finalUrl": "https://www.meesho.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

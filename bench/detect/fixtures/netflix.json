@@ -1,0 +1,750 @@
+{
+  "id": "netflix",
+  "url": "https://www.netflix.com/",
+  "capturedAt": "2026-12-10T04:38:44.180Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.netflix.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.netflix.com/",
+    "headers": {
+      "accept-ch": "Sec-CH-UA-Platform-Version,Sec-CH-UA-Model",
+      "cache-control": "no-cache, no-store, must-revalidate",
+      "content-encoding": "gzip",
+      "content-security-policy-report-only": "default-src https: wss: 'unsafe-inline' 'unsafe-eval'; font-src https: data: ; img-src  https: data: blob: ; media-src https: blob: ; worker-src https: blob: ; report-uri https://www.netflix.com/log/www/csp/1;",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:38:47 GMT",
+      "expires": "0",
+      "pragma": "no-cache",
+      "server": "envoy",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "via": "2 i-009838d4045c5e3e5 (eu-west-1), 1.1 c000.cdg001.ix.nflxvideo.net (FTL-L4-KDOF)",
+      "x-b3-traceid": "6b1a2cd624cac41b449c96f5378588c2",
+      "x-content-type-options": "nosniff",
+      "x-envoy-decorator-operation": "lo_svc",
+      "x-envoy-upstream-service-time": "477",
+      "x-frame-options": "DENY",
+      "x-netflix-cookieandmsl.profileguid.match": "NA",
+      "x-netflix-headerandcookie.profileguid.match": "NA",
+      "x-netflix-headerandmsl.profileguid.match": "NA",
+      "x-netflix.nfstatus": "1_1",
+      "x-netflix.proxy.execution-time": "488",
+      "x-netflix.request.growth.session.id": "b36f31db-8432-4652-a0a7-2431f417477b",
+      "x-netflix.zuul.netty.content.compressor.target": "gzip",
+      "x-originating-url": "http://www.netflix.com/",
+      "x-request-id": "74f7e0e4-2cc3-4dc9-b245-31fbab10f37c",
+      "x-robots-tag": "index",
+      "x-xss-protection": "1; mode=block; report=https://www.netflix.com/ichnaea/log/freeform/xssreport"
+    },
+    "cookies": [
+      "IDE",
+      "NetflixId",
+      "OptanonConsent",
+      "SecureNetflixId",
+      "TDCPM",
+      "TDID",
+      "TapAd_3WAY_SYNCS",
+      "TapAd_DID",
+      "TapAd_TS",
+      "X-AB",
+      "_GRECAPTCHA",
+      "_OT_sm",
+      "_gcl_au",
+      "_ttp",
+      "audit",
+      "audit_p",
+      "flwssn",
+      "gsid",
+      "khaos",
+      "khaos_p",
+      "netflix-sans-bold-3-loaded",
+      "netflix-sans-normal-3-loaded",
+      "nfvdid",
+      "sc_at"
+    ],
+    "scriptSrcs": [
+      "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+      "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/scripttemplates/otSDKStub.js",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/scripttemplates/202610.1.0/otBannerSdk.js",
+      "https://assets.nflxext.com/web/ffe/wp/ui/landingPages/nmhp/nmhpFrameworkClient.938e877a61b353fccb91.js",
+      "https://www.google.com/recaptcha/enterprise.js",
+      "https://www.google.com/recaptcha/enterprise.js"
+    ],
+    "meta": [
+      {
+        "key": "origin-trial",
+        "content": "A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "origin-trial",
+        "content": "A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0"
+      },
+      {
+        "key": "content-type",
+        "content": "text/html; charset=UTF-8"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "IE=edge"
+      },
+      {
+        "key": "origin-trial",
+        "content": "Aob+++752GiUzm1RNSIkM9TINnQDxTlxz02v8hFJK/uGO2hmXnJqH8c/ZpI05b2nLsHDhGO3Ce2zXJUFQmO7jA4AAAB1eyJvcmlnaW4iOiJodHRwczovL25ldGZsaXguY29tOjQ0MyIsImZlYXR1cmUiOiJFbmNyeXB0ZWRNZWRpYUhkY3BQb2xpY3lDaGVjayIsImV4cGlyeSI6MTU0MzI0MzQyNCwiaXNTdWJkb21haW4iOnRydWV9"
+      },
+      {
+        "key": "origin-trial",
+        "content": "A4kVXP34D+/QxH4FdxE9rIGQJrtL8y0lfWbBzSw70h3GzE88EYnBg25g0qHYrb1CfUCGfS7NddPBM7pJ4eyCGHAAAABpeyJvcmlnaW4iOiJodHRwczovL25ldGZsaXguY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJBcHBMb2NhbEZvbGRlciIsImV4cGlyeSI6MTc0OTIzMjM1NCwiaXNTdWJkb21haW4iOnRydWV9"
+      },
+      {
+        "key": "origin-trial",
+        "content": "AjTmN7qEIgoaq7BqLVd8cnA8EhgYDHYZVKMnkOD8zNwVF6fCs46fju03kNCoIEJiDKICo8idTRFBmwWUZrHnVAsAAABxeyJvcmlnaW4iOiJodHRwczovL25ldGZsaXguY29tOjQ0MyIsImZlYXR1cmUiOiJFbWFpbFZlcmlmaWNhdGlvblByb3RvY29sIiwiZXhwaXJ5IjoxODAzOTQ1NjAwLCJpc1N1YmRvbWFpbiI6dHJ1ZX0="
+      },
+      {
+        "key": "apple-mobile-web-app-capable",
+        "content": "yes"
+      },
+      {
+        "key": "apple-mobile-web-app-status-bar-style",
+        "content": "black"
+      },
+      {
+        "key": "format-detection",
+        "content": "telephone=no"
+      },
+      {
+        "key": "apple-touch-icon",
+        "content": "https://assets.nflxext.com/en_us/layout/ecweb/netflix-app-icon_152.jpg"
+      },
+      {
+        "key": "al:ios:url",
+        "content": "nflx://www.netflix.com/"
+      },
+      {
+        "key": "al:ios:app_store_id",
+        "content": "363590051"
+      },
+      {
+        "key": "al:ios:app_name",
+        "content": "Netflix"
+      },
+      {
+        "key": "al:android:url",
+        "content": "nflx://www.netflix.com/"
+      },
+      {
+        "key": "al:android:package",
+        "content": "com.netflix.mediaclient"
+      },
+      {
+        "key": "al:android:app_name",
+        "content": "Netflix"
+      },
+      {
+        "key": "emotion-insertion-point",
+        "content": "toolkit"
+      },
+      {
+        "key": "emotion-insertion-point",
+        "content": "default"
+      }
+    ],
+    "requestUrls": [
+      "https://www.netflix.com/",
+      "https://assets.nflxext.com/web/ffe/wp/@nf-web-ui/ui-shared/dist/less/signup/nmhp/nmhp.1afe2e52bff213979e1d.css",
+      "https://occ.a.nflxso.net/dnmt/api/v6/iL4oJVDYZ8KLSrJ6eG2OwtghbfQ/",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/scripttemplates/otSDKStub.js",
+      "https://occ.a.nflxso.net/genc/hawkins/6.2.0/consumer/font/netflix-sans-mono-variable-full.woff2",
+      "https://logs.netflix.com/log/wwwhead/cl/2",
+      "https://assets.nflxext.com/ffe/siteui/vlv3/8bb27017-c41b-40e2-b47d-263711819ff2/web/",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/consent/87b6a5c0-0104-4e96-a291-092c11350111/87b6a5c0-0104-4e96-a291-092c11350111.json",
+      "https://occ.a.nflxso.net/genc/hawkins/6.2.0/consumer/font/netflix-sans-core-variable-full.woff2",
+      "https://occ.a.nflxso.net/dnmt/api/v6/jXBzyCe8ipOg2XQkxoKMq9wr74g/",
+      "https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Rg.woff2",
+      "https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Md.woff2",
+      "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "https://assets.nflxext.com/web/ffe/wp/ui/landingPages/nmhp/nmhpFrameworkClient.938e877a61b353fccb91.js",
+      "https://occ-0-2448-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/",
+      "https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Bd.woff2",
+      "https://logs.netflix.com/log/www/cl/2",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/scripttemplates/202610.1.0/otBannerSdk.js",
+      "https://www.netflix.com/log/www/1",
+      "https://assets.nflxext.com/web/ffe/wp/6207.0d55e110021126370fd1.js",
+      "https://assets.nflxext.com/web/ffe/wp/1967.ea2a1bf738a712b0f42a.js",
+      "https://assets.nflxext.com/web/ffe/wp/1695.5b440217b21f92bed660.js",
+      "https://assets.nflxext.com/web/ffe/wp/1066.81648ce1d882eac7c2a2.js",
+      "https://assets.nflxext.com/web/ffe/wp/5346.ba1239ca1584b350828b.js",
+      "https://assets.nflxext.com/web/ffe/wp/795.d5c4df3aa70857ba4195.js",
+      "https://assets.nflxext.com/web/ffe/wp/4114.e1b03049c9610b137738.js",
+      "https://assets.nflxext.com/web/ffe/wp/3543.35644f1a21fba8f58990.js",
+      "https://assets.nflxext.com/web/ffe/wp/4985.90e5eef0bf74d69f1e5c.js",
+      "https://assets.nflxext.com/web/ffe/wp/2549.e979a324c168eb206467.js",
+      "https://assets.nflxext.com/web/ffe/wp/4120.1d12975916007b54d7af.js",
+      "https://assets.nflxext.com/web/ffe/wp/1559.16af121d3b6e1b96882b.js",
+      "https://www.netflix.com/graphql",
+      "https://assets.nflxext.com/web/ffe/wp/6845.87c2b27243f6c0a93e74.js",
+      "https://assets.nflxext.com/web/ffe/wp/1745.28eaa57d20e07919199d.js",
+      "https://assets.nflxext.com/web/ffe/wp/4203.40760c8524b9fe1e096b.js",
+      "https://www.google.com/recaptcha/enterprise.js",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/consent/87b6a5c0-0104-4e96-a291-092c11350111/019ae4b5-d8fb-7693-90ba-7a61d24a8837/en.json",
+      "https://cookies-data.onetrust.io/cfw/cmp/v1/session",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/scripttemplates/202610.1.0/assets/otFlat.json",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/scripttemplates/202610.1.0/assets/v2/otPcTab.json",
+      "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+      "https://www.netflix.com/ichnaea/log",
+      "https://ae.nflximg.net/monet/scripts/adtech_iframe_target_05.html",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/consent/87b6a5c0-0104-4e96-a291-092c11350111/019ae4b5-d8fb-7693-90ba-7a61d24a8837/logos/static/",
+      "https://www.google.com/recaptcha/enterprise/anchor",
+      "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/consent/87b6a5c0-0104-4e96-a291-092c11350111/019ae4b5-d8fb-7693-90ba-7a61d24a8837/logos/dd6b162f-1a32-456a-9cfe-897231c7763c/4345ea78-053c-46d2-b11e-09adaef973dc/",
+      "https://ichnaea-web.netflix.com/log",
+      "https://ae.nflximg.net/monet/scripts/netflix_tag_05.html",
+      "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css",
+      "https://js.adsrvr.org/up_loader.3.0.0.js",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://connect.facebook.net/signals/config/829253787145710",
+      "https://www.gstatic.com/recaptcha/api2/",
+      "https://analytics.tiktok.com/i18n/pixel/events.js",
+      "https://sc-static.net/scevent.min.js",
+      "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js",
+      "https://www.google.com/rmkt/collect/981179826/",
+      "https://www.google.com/ccm/collect",
+      "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+      "https://tr.snapchat.com/cm/i",
+      "https://www.google.com/rmkt/collect/17080120652/",
+      "https://tr.snapchat.com/config/net/83129519-c5b8-449c-9442-de249017abb3.js",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17080120652/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/981179826/",
+      "https://tr.snapchat.com/p",
+      "https://www.googleadservices.com/pagead/conversion/981179826/",
+      "https://analytics.tiktok.com/api/v2/pixel",
+      "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+      "https://www.google.com/pagead/1p-user-list/17080120652/",
+      "https://www.google.com/pagead/1p-user-list/981179826/",
+      "https://tr.snapchat.com/cm/s",
+      "https://www.google.xx/pagead/1p-user-list/981179826/",
+      "https://www.google.xx/pagead/1p-user-list/17080120652/",
+      "https://tr6.snapchat.com/p",
+      "https://insight.adsrvr.org/track/realtimeconversion",
+      "https://pixel.tapad.com/idsync/ex/push",
+      "https://pixel.tapad.com/idsync/ex/push/check",
+      "https://tr.snapchat.com/cm/p",
+      "https://insight.adsrvr.org/track/cei",
+      "https://match.adsrvr.org/track/cei",
+      "https://js.adsrvr.org/universal_pixel.js",
+      "https://cm.g.doubleclick.net/pixel",
+      "https://match.adsrvr.org/track/cmf/google",
+      "https://pixel.rubiconproject.com/tap.php",
+      "https://ib.adnxs.com/getuid",
+      "https://match.adsrvr.org/track/cmf/rubicon",
+      "https://www.google.com/pagead/1p-conversion/981179826/",
+      "https://www.google.com/recaptcha/enterprise/webworker.js"
+    ],
+    "jsGlobals": {
+      "_": null,
+      "_.VERSION": "4.17.21",
+      "dataLayer": null,
+      "OneTrust": null,
+      "OptanonWrapper": null,
+      "Optanon": null,
+      "grecaptcha": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": true,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": true,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": true,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": true,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": false,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx2.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx3.googlemail.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1984.awsdns-56.co.uk"
+      },
+      {
+        "type": "NS",
+        "value": "ns-659.awsdns-18.net"
+      },
+      {
+        "type": "NS",
+        "value": "ns-81.awsdns-10.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1372.awsdns-43.org"
+      },
+      {
+        "type": "CNAME",
+        "value": "ftl-www.netflix.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preload",
+        "href": "https://assets.nflxext.com/web/ffe/wp/ui/landingPages/nmhp/nmhpFrameworkClient.938e877a61b353fccb91.js"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "https://assets.nflxext.com/us/ffe/siteui/common/icons/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://assets.nflxext.com/us/ffe/siteui/common/icons/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://assets.nflxext.com/web/ffe/wp/@nf-web-ui/ui-shared/dist/less/signup/nmhp/nmhp.1afe2e52bff213979e1d.css"
+      },
+      {
+        "rel": "preload",
+        "href": "https://occ.a.nflxso.net/dnmt/api/v6/iL4oJVDYZ8KLSrJ6eG2OwtghbfQ/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://occ.a.nflxso.net/genc/hawkins/6.2.0/consumer/font/netflix-sans-core-variable-full.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "https://occ.a.nflxso.net/genc/hawkins/6.2.0/consumer/font/netflix-sans-mono-variable-full.woff2"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "X-AB",
+        "domain": "sc-static.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_GRECAPTCHA",
+        "domain": "www.google.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "flwssn",
+        "domain": ".netflix.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "nfvdid",
+        "domain": ".netflix.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "SecureNetflixId",
+        "domain": ".netflix.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "NetflixId",
+        "domain": ".netflix.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "gsid",
+        "domain": ".netflix.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "netflix-sans-normal-3-loaded",
+        "domain": ".netflix.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "netflix-sans-bold-3-loaded",
+        "domain": ".netflix.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_OT_sm",
+        "domain": "www.netflix.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "OptanonConsent",
+        "domain": ".netflix.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ttp",
+        "domain": ".tiktok.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".nflximg.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_TS",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_DID",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_3WAY_SYNCS",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "sc_at",
+        "domain": ".snapchat.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TDID",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "IDE",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "audit_p",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "khaos",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "khaos_p",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "audit",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TDCPM",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

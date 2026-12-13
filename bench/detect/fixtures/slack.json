@@ -1,0 +1,663 @@
+{
+  "id": "slack",
+  "url": "https://slack.com/",
+  "capturedAt": "2026-12-10T04:36:33.032Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://slack.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://slack.com/",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, quic=\":443\"; ma=2592000",
+      "content-encoding": "br",
+      "content-length": "28343",
+      "content-security-policy": "default-src 'self' https://a.slack-edge.com/ https://b.slack-edge.com/; script-src https: 'nonce-GbXyK5GStkqy4EbXXpe80fTl' 'unsafe-hashes' 'sha256-GUpueGUVrcw+untrijipvFOtKP0qk0+9gXJmtL5n0q4=' 'sha256-B4AFXj4F5I7gyTm8Q/i9fq1czuaca3qF8KdTh5CX0GE=' 'strict-dynamic' 'unsafe-inline' 'wasm-unsafe-eval' '",
+      "content-type": "text/html; charset=utf-8",
+      "cross-origin-opener-policy": "same-origin",
+      "date": "Thu, 10 Dec 2026 04:36:35 GMT",
+      "referrer-policy": "no-referrer",
+      "reporting-endpoints": "csp-main=\"https://slackb.com/report-to\"",
+      "server": "Apache",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "timing-allow-origin": "*",
+      "vary": "Accept-Encoding",
+      "via": "1.1 slack-prod.tinyspeck.com, ingress-www-iad-external-prod-0a39ffac3b4db41f8,ingress-edge-fra-prod-0468dbe8425160919",
+      "x-backend": "main_normal",
+      "x-edge-backend": "envoy-www",
+      "x-envoy-upstream-service-time": "123",
+      "x-frame-options": "SAMEORIGIN",
+      "x-server": "slack-www-hhvm-main-iad-7viov7lnoxpj",
+      "x-slack-edge-shared-secret-outcome": "no-match",
+      "x-slack-shared-secret-outcome": "no-match",
+      "x-slack-unique-id": "006f9455-a5e0-4e14-a417-466e1e021ab4",
+      "x-xss-protection": "0"
+    },
+    "cookies": [
+      "OptanonConsent",
+      "PageCount",
+      "VISITOR_INFO1_LIVE",
+      "VISITOR_PRIVACY_METADATA",
+      "YSC",
+      "__Secure-ROLLOUT_TOKEN",
+      "__Secure-YNID",
+      "b",
+      "utm",
+      "x"
+    ],
+    "scriptSrcs": [
+      "https://t.contentsquare.net/uxa/eaf9ce4ae4903.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.youtube.com/s/player/98ec7f09/www-widgetapi.vflset/www-widgetapi.js",
+      "https://www.youtube.com/iframe_api",
+      "https://a.slack-edge.com/bv1-13-br/manifest.e1d125aeb9ee754e.marketing.min.js",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://reveal.clearbit.com/v1/companies/reveal",
+      "https://cdn.cookielaw.org/scripttemplates/202604.2.0/otBannerSdk.js",
+      "https://a.slack-edge.com/bv1-13-br/rollup-marketing.dc1ea6020e2a636d.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-core.2636467a5e46ee66.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-page-index.f08670de5e42cd6e.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-page-index-revamped-25.839e071ced08453c.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-autoscroll-asset-text-carousel.eda24dd0d3c4ec2c.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/swiper.40ccad387ff058df.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-video-control.9fc2ddc8d6e39015.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-component-content-switcher.694349bd9d1b0c70.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-sticky-toc.dd7347c16bce07af.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-customer-videos.ccaabc979a83266f.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/expanded-marketing-page-footer.6331f019b3210fc8.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-page-yext-search.9471614218f68606.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/expanded-marketing-page-navigation.0eeb595395d43017.marketing.min.js",
+      "https://cdn.schemaapp.com/javascript/highlight.js"
+    ],
+    "meta": [
+      {
+        "key": "facebook-domain-verification",
+        "content": "chiwsajpoybn2cnqyj9w8mvrey56m0"
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "author",
+        "content": "Slack"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "x-ua-compatible",
+        "content": "IE=edge,chrome=1"
+      },
+      {
+        "key": "referrer",
+        "content": "origin-when-cross-origin"
+      },
+      {
+        "key": "color-scheme",
+        "content": "light"
+      }
+    ],
+    "requestUrls": [
+      "https://slack.com/",
+      "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "https://a.slack-edge.com/bv1-13-br/rollup-style-spacesuit.72aa5e299f75f358.min.css",
+      "https://a.slack-edge.com/bv1-13-br/marketing-style-page-expanded-nav-es.b2ec11f2ef46e0d1.min.css",
+      "https://reveal.clearbit.com/v1/companies/reveal",
+      "https://a.slack-edge.com/bv1-13-br/legacy-style-libs-swiper.5fac27f383e63eb5.min.css",
+      "https://a.slack-edge.com/bv1-13-br/marketing-style-page-index-2025.dd32d822e03b1f98.min.css",
+      "https://a.slack-edge.com/bv1-13-br/marketing-style-onetrust-banner.a766f6366824ca39.min.css",
+      "https://a.slack-edge.com/bv1-13-br/rollup-style-product-uis-custom.4c221f0db7ec90f6.min.css",
+      "https://a.slack-edge.com/bv1-13-br/marketing-style-component-bento-box-sticky-toc.bec013b00d3d7582.min.css",
+      "https://a.slack-edge.com/bv1-13-br/manifest.e1d125aeb9ee754e.marketing.min.js",
+      "https://a.slack-edge.com/e3d847e/marketing/img/nav/",
+      "https://a.slack-edge.com/98078a4/marketing/img/nav/",
+      "https://a.slack-edge.com/ada16e6/marketing/img/nav/",
+      "https://a.slack-edge.com/efbd118/marketing/img/homepage/revamped-25/hero/",
+      "https://a.slack-edge.com/5cb5052/marketing/img/homepage/revamped-25/hero/",
+      "https://a.slack-edge.com/e518805/marketing/img/homepage/revamped-25/hero/icons/",
+      "https://a.slack-edge.com/5082f7d/marketing/img/homepage/revamped-25/hero/icons/",
+      "https://a.slack-edge.com/d957279/marketing/img/homepage/revamped-25/hero/icons/",
+      "https://a.slack-edge.com/9bbc4a5/marketing/img/homepage/revamped-25/hero/icons/",
+      "https://a.slack-edge.com/2840e1b/marketing/img/homepage/revamped-25/hero/icons/",
+      "https://a.slack-edge.com/efbd118/marketing/img/homepage/revamped-25/dark-component/uis/",
+      "https://a.slack-edge.com/bv1-13-br/salesforce-sans-bold-1385939fead426e2.woff2",
+      "https://a.slack-edge.com/bv1-13-br/salesforce-sans-regular-8bfcbbd54976174c.woff2",
+      "https://a.slack-edge.com/bv1-13-br/salesforce-sans-semi-bold-32ef2933d5cf7e38.woff2",
+      "https://a.slack-edge.com/bf88f75/marketing/img/homepage/code-channels/",
+      "https://a.slack-edge.com/bv1-13-br/avant-garde-181346a5874daa50.woff2",
+      "https://a.slack-edge.com/bv1-13-br/rollup-marketing.dc1ea6020e2a636d.marketing.min.js",
+      "https://a.slack-edge.com/d83eb17/marketing/img/homepage/revamped-25/dark-component/uis/",
+      "https://a.slack-edge.com/efbd118/marketing/img/homepage/revamped-24/customer-videos/preview-posters/",
+      "https://a.slack-edge.com/66e1519/marketing/img/homepage/revamped-24/customer-videos/preview-posters/",
+      "https://a.slack-edge.com/1f40066/marketing/img/nav/",
+      "https://a.slack-edge.com/46e7977/marketing/img/nav/",
+      "https://a.slack-edge.com/b74a44d/marketing/img/nav/",
+      "https://a.slack-edge.com/bv1-13-br/",
+      "https://a.slack-edge.com/bv1-13-br/marketing-autoscroll-asset-text-carousel.eda24dd0d3c4ec2c.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/salesforce-sans-light-italic-6e48ca13a5de1047.woff2",
+      "https://a.slack-edge.com/bv1-13-br/salesforce-sans-book-d4b6246e65ff691a.woff2",
+      "https://a.slack-edge.com/bv1-13-br/marketing-core.2636467a5e46ee66.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-page-index.f08670de5e42cd6e.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-video-control.9fc2ddc8d6e39015.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-page-index-revamped-25.839e071ced08453c.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-sticky-toc.dd7347c16bce07af.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-customer-videos.ccaabc979a83266f.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/expanded-marketing-page-footer.6331f019b3210fc8.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-page-yext-search.9471614218f68606.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/expanded-marketing-page-navigation.0eeb595395d43017.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/swiper.40ccad387ff058df.marketing.min.js",
+      "https://a.slack-edge.com/bv1-13-br/marketing-component-content-switcher.694349bd9d1b0c70.marketing.min.js",
+      "https://cdn.cookielaw.org/consent/3bcd90cf-1e32-46d7-adbd-634f66b65b7d/3bcd90cf-1e32-46d7-adbd-634f66b65b7d.json",
+      "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/",
+      "https://slack.com/clog/track/",
+      "https://cdn.cookielaw.org/scripttemplates/202604.2.0/otBannerSdk.js",
+      "https://www.youtube.com/iframe_api",
+      "https://a.slack-edge.com/ed0b821/marketing/img/homepage/revamped-25/hero/",
+      "https://cdn.cookielaw.org/consent/3bcd90cf-1e32-46d7-adbd-634f66b65b7d/01a18358-f14f-7c8a-a1f3-1fb04e858958/en.json",
+      "https://www.youtube.com/s/player/98ec7f09/www-widgetapi.vflset/www-widgetapi.js",
+      "https://cdn.cookielaw.org/scripttemplates/202604.2.0/assets/otFlat.json",
+      "https://cdn.cookielaw.org/scripttemplates/202604.2.0/assets/v2/otPcCenter.json",
+      "https://cdn.cookielaw.org/scripttemplates/202604.2.0/assets/otCommonStyles.css",
+      "https://cdn.cookielaw.org/logos/static/",
+      "https://cdn.cookielaw.org/logos/ddb906c9-f57b-40fc-85a1-c8bcbc371b0d/1ce30484-b023-4ff1-a118-3a9dc53fce45/f83dd0bf-3d5c-47ca-b065-8f247adfeacd/",
+      "https://www.youtube-nocookie.com/embed/",
+      "https://www.youtube-nocookie.com/s/_/ytembeds/_/ss/k=ytembeds.base.feXu08ifgw4.L.W.O/am=AAAAAEAAADg/d=1/br=1/rs=AGKMywH2NVhD1sjXSnulDrUnJ9P5Mzp2gg/m=root,base",
+      "https://www.youtube-nocookie.com/s/player/98ec7f09/www-player.css",
+      "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+      "https://www.youtube-nocookie.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qXw7S3hMo8I.es5.O/am=AAAAAEAAADg/d=1/excm=base,root/br=1/rs=AGKMywElRd5QdDexNNZaUPaNOP1JQCyicQ/m=root,base",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://www.youtube-nocookie.com/s/player/98ec7f09/player_embed_tcl.vflset/en_US/base.js",
+      "https://a.slack-edge.com/efbd118/marketing/img/homepage/revamped-24/customer-videos/backgrounds/",
+      "https://a.slack-edge.com/522d799/marketing/img/nav/",
+      "https://a.slack-edge.com/c024bd8/marketing/img/homepage/revamped-25/hero/",
+      "https://a.slack-edge.com/1b84522/marketing/img/homepage/code-channels/",
+      "https://a.slack-edge.com/84f9021/marketing/img/homepage/true-prospects/hero-revamp/logos/",
+      "https://a.slack-edge.com/0530554/marketing/img/homepage/true-prospects/hero-revamp/logos/",
+      "https://a.slack-edge.com/b161f1f/marketing/img/homepage/true-prospects/hero-revamp/logos/",
+      "https://a.slack-edge.com/62e58ce/marketing/img/homepage/true-prospects/hero-revamp/logos/",
+      "https://a.slack-edge.com/7b45c83/marketing/img/homepage/revamped-25/carousels/",
+      "https://a.slack-edge.com/5cb5052/marketing/img/homepage/revamped-25/carousels/",
+      "https://a.slack-edge.com/efbd118/marketing/img/homepage/revamped-25/carousels/",
+      "https://a.slack-edge.com/9556f45/marketing/img/homepage/revamped-24/customer-videos/preview-clips/",
+      "https://a.slack-edge.com/66e1519/marketing/img/homepage/revamped-24/customer-videos/preview-clips/",
+      "https://www.youtube-nocookie.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qXw7S3hMo8I.es5.O/ck=ytembeds.base.feXu08ifgw4.L.W.O/am=AAAAAEAAADg/d=1/exm=base,root/excm=base,root/ed=1/br=1/rs=AGKMywGO-8XcwDS6kmXsiaEZ2d7C8voS2w/m=r78Drb",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://t.contentsquare.net/uxa/eaf9ce4ae4903.js",
+      "https://cdn.schemaapp.com/javascript/highlight.js",
+      "https://pagead2.googlesyndication.com/ccm/collect",
+      "https://www.google.com/js/th/kv5RSc10uL9AthgHmHysrecEYZ-3l0uTJypWFR33gL8.js",
+      "https://a.slack-edge.com/efbd118/marketing/img/homepage/revamped-24/customer-videos/preview-clips/",
+      "https://www.youtube-nocookie.com/youtubei/v1/log_event"
+    ],
+    "jsGlobals": {
+      "jQuery": null,
+      "jQuery.fn.jquery": "3.6.3",
+      "$": null,
+      "Swiper": null,
+      "gtag": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "OneTrust": null,
+      "OptanonWrapper": null,
+      "Optanon": null,
+      "optimizely": null,
+      "YT": null,
+      "onYouTubeIframeAPIReady": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": true,
+      "#onetrust-consent-sdk": true,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": true,
+      ".swiper-container": true,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": true,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx2.googlemail.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 aspmx3.googlemail.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.qualtrics.com include:mail.zendesk.com include:_spfextra.slack.com -all"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1901.awsdns-45.co.uk"
+      },
+      {
+        "type": "NS",
+        "value": "ns-1493.awsdns-58.org"
+      },
+      {
+        "type": "NS",
+        "value": "ns-166.awsdns-20.com"
+      },
+      {
+        "type": "NS",
+        "value": "ns-606.awsdns-11.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preconnect",
+        "href": "https://d34u8crftukxnk.cloudfront.net"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://slack.com"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/en-au"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/en-gb"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/en-in"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/fr-ca"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/fr-fr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/de-de"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/es-es"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/es-la"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/ja-jp"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/pt-br"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/ko-kr"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/it-it"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/zh-cn"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com/intl/zh-tw"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://slack.com"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "https://a.slack-edge.com/9cc0056/img/icons/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://a.slack-edge.com/bv1-13-br/rollup-style-spacesuit.72aa5e299f75f358.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://a.slack-edge.com/bv1-13-br/rollup-style-product-uis-custom.4c221f0db7ec90f6.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://a.slack-edge.com/bv1-13-br/marketing-style-page-index-2025.dd32d822e03b1f98.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://a.slack-edge.com/bv1-13-br/legacy-style-libs-swiper.5fac27f383e63eb5.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://a.slack-edge.com/bv1-13-br/marketing-style-page-expanded-nav-es.b2ec11f2ef46e0d1.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://a.slack-edge.com/bv1-13-br/marketing-style-component-bento-box-sticky-toc.bec013b00d3d7582.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://a.slack-edge.com/bv1-13-br/marketing-style-onetrust-banner.a766f6366824ca39.min.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "utm",
+        "domain": ".slack.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "b",
+        "domain": ".slack.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "x",
+        "domain": ".slack.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__Secure-YNID",
+        "domain": ".youtube.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "YSC",
+        "domain": ".youtube.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": true
+      },
+      {
+        "name": "__Secure-ROLLOUT_TOKEN",
+        "domain": ".youtube.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "VISITOR_INFO1_LIVE",
+        "domain": ".youtube.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "VISITOR_PRIVACY_METADATA",
+        "domain": ".youtube.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "OptanonConsent",
+        "domain": ".slack.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "PageCount",
+        "domain": ".slack.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      }
+    ]
+  }
+}

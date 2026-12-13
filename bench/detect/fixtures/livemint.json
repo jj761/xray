@@ -1,0 +1,1865 @@
+{
+  "id": "livemint",
+  "url": "https://www.livemint.com/",
+  "capturedAt": "2026-12-10T04:31:13.408Z",
+  "probeListVersion": "529f92efc90d",
+  "budgetMs": 45000,
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://www.livemint.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://www.livemint.com/",
+    "headers": {
+      "akamai-cache-status": "Miss from child, NotCacheable from parent",
+      "akamai-grn": "0.b697d817.1796877075.231cf1ff",
+      "alt-svc": "h3=\":443\"; ma=93600",
+      "cache-control": "public, must-revalidate, max-age=30",
+      "content-encoding": "br",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:31:15 GMT",
+      "strict-transport-security": "max-age=63072000 ; preload",
+      "vary": "Accept-Encoding",
+      "x-frame-options": "SAMEORIGIN",
+      "x-page-type": "home",
+      "x-powered-by": "Next.js"
+    },
+    "cookies": [
+      "CMID",
+      "CMPRO",
+      "CMPS",
+      "DPSync4",
+      "FCCDCF",
+      "FCNEC",
+      "IDE",
+      "KADUSERCOOKIE",
+      "KRTBCOOKIE_80",
+      "Meta-Geo",
+      "OAU",
+      "PugT",
+      "SPugT",
+      "SyncRTB4",
+      "TDCPM",
+      "TDID",
+      "TEST-COOKIE",
+      "TapAd_3WAY_SYNCS",
+      "TapAd_DID",
+      "TapAd_TS",
+      "UID",
+      "XID",
+      "__eoi",
+      "__gads",
+      "__gpi",
+      "_cb",
+      "_cb_svref",
+      "_cc_dc",
+      "_cc_id",
+      "_chartbeat2",
+      "_ga",
+      "_ga_YJ7JJ91HSQ",
+      "_gcl_au",
+      "_ht_fp",
+      "_scor_uid",
+      "_sharedid",
+      "_sharedid_cst",
+      "_sp_id.9d0c",
+      "_sp_ses.9d0c",
+      "_tfpvi",
+      "_twpid",
+      "_twsid",
+      "ac_r",
+      "ad-id",
+      "ad-privacy",
+      "admtr",
+      "audit",
+      "audit_p",
+      "avcid-inm-uid",
+      "avcid-sov-uid",
+      "avcid-ttd-uid",
+      "ccsid",
+      "ccuid",
+      "cdpecho_city",
+      "cdpecho_country",
+      "chkChromeAb67Sec",
+      "cto_bidid",
+      "cto_bundle",
+      "demdex",
+      "did",
+      "didts",
+      "dpm",
+      "e_i_w_1789220674_del",
+      "e_s_w_1789220674_del",
+      "echo_fp",
+      "g",
+      "g_state",
+      "i",
+      "id",
+      "id5",
+      "id5_unrecognized",
+      "iid",
+      "isCdpApiCalled",
+      "isCdpTargetSet",
+      "iuid",
+      "khaos",
+      "khaos_p",
+      "ljt_reader",
+      "ljtrtbexp",
+      "lm-location",
+      "mc",
+      "nnls",
+      "obuid",
+      "pd",
+      "pdid",
+      "pi",
+      "pid",
+      "ppid",
+      "pxrc",
+      "receive-cookie-deprecation",
+      "rlas3",
+      "sp",
+      "suid",
+      "ts",
+      "uid",
+      "viewer_token",
+      "wrvUserID"
+    ],
+    "scriptSrcs": [
+      "https://cdn.moengage.com/webpush/moe_webSdk.min.latest.js",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+      "https://static.ads-twitter.com/uwt.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://analytics.htmedia.in/analytics-js/tracker.js",
+      "https://sb.scorecardresearch.com/cs/6035286/beacon.js",
+      "https://www.livemint.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://www.livemint.com/_next/static/chunks/16560-b1b8bf5a9fbb22b3.js",
+      "https://www.livemint.com/_next/static/chunks/70972.6f2bc4f656e6f4c1.js",
+      "https://www.livemint.com/_next/static/chunks/26417-dcf54283b85bf987.js",
+      "https://www.livemint.com/_next/static/chunks/24619.d1e0551d662c16e4.js",
+      "https://www.livemint.com/_next/static/chunks/8ac4c968-65e9c132a83870e6.js",
+      "https://www.livemint.com/_next/static/chunks/60628-dccddbfc7761a23f.js",
+      "https://www.livemint.com/_next/static/chunks/68034-aa4331b61c3cb07b.js",
+      "https://www.livemint.com/_next/static/chunks/55508.f057c99b6189278e.js",
+      "https://www.livemint.com/_next/static/chunks/64861.732934273b1c40f4.js",
+      "https://www.livemint.com/_next/static/chunks/73345.4c2b0bc209fde16d.js",
+      "https://www.livemint.com/_next/static/chunks/75401.c04ef62ac8316b61.js",
+      "https://www.livemint.com/_next/static/chunks/73020.850aa9c722124ff7.js",
+      "https://www.livemint.com/_next/static/chunks/48752.cbb634c6445fbfbe.js",
+      "https://www.livemint.com/_next/static/chunks/56629.66d3948f2fa74f4f.js",
+      "https://www.livemint.com/_next/static/chunks/51016.d190410362eb8703.js",
+      "https://www.livemint.com/_next/static/chunks/24704.400c42808a65147f.js",
+      "https://www.livemint.com/_next/static/chunks/89951.a595b35fc0302cce.js",
+      "https://www.livemint.com/_next/static/chunks/92341.3d3492bb8b17db80.js",
+      "https://www.livemint.com/_next/static/chunks/78793.a8dfea73767db6ef.js",
+      "https://www.livemint.com/_next/static/chunks/26403.580fe55fabf92f99.js",
+      "https://www.livemint.com/_next/static/chunks/webpack-18e807d63fe2a7b2.js",
+      "https://www.livemint.com/_next/static/chunks/framework-b21a9a9d949ebca4.js",
+      "https://www.livemint.com/_next/static/chunks/main-10e4dc5cd8d0c78e.js",
+      "https://www.livemint.com/_next/static/chunks/pages/_app-e8439674bd1934f3.js",
+      "https://www.livemint.com/_next/static/chunks/13747-65887759086d3f7d.js",
+      "https://www.livemint.com/_next/static/chunks/40577-0f54480df86e42b3.js",
+      "https://www.livemint.com/_next/static/chunks/pages/index-33062f01f865e43a.js",
+      "https://www.livemint.com/_next/static/livemint_react_v5.2.6/_buildManifest.js",
+      "https://www.livemint.com/_next/static/livemint_react_v5.2.6/_ssgManifest.js",
+      "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+      "https://c.amazon-adsystem.com/aax2/apstag.js",
+      "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010403/pubads_impl.js",
+      "https://config.aps.amazon-adsystem.com/configs/04490307-82e6-4a26-8a03-ce88452d8ffd",
+      "https://fundingchoicesmessages.google.com/i/1055314",
+      "https://assets.clients.bidcliq.com/sites/9cad1210-3371-4076-be31-20fffda7b0a0/prebid.js",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxWKrM4ZzpYaXxpf-Ja20d2JnaYbFg5RCuM57kBmKsGTp6t-upWarb5N4199djVAVBut0gGMq9M34ZQLkDzHg_wH7sXSSHKYdIed1S67KEsQJd0I1ksE9qaG9L8IL5bMnQ_C8VH3JA==",
+      "https://cdn.jsdelivr.net/gh/prebid/shared-id/pubcid.js/docs/pubcid.min.js",
+      "https://invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js",
+      "https://cdn.mgaru.dev/static/myGaruStandalone.js",
+      "https://tags.crwdcntrl.net/lt/c/16589/sync.min.js",
+      "https://cdn.delivrfy.cloud/api/1.0/esp.js",
+      "https://connectid.analytics.yahoo.com/connectId-gpt.js",
+      "https://ads.pubmatic.com/AdServer/js/google-esp.js",
+      "https://dmp.im-apps.net/secure-signal/provider.js",
+      "https://oa.openxcdn.net/esp.js",
+      "https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js",
+      "https://accounts.google.com/gsi/client",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/916305918/",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/916305918/",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxUbpLUqhF19v22RU7pnWzM1EQkwtpap2kvkMqqo82VR-vATPrh2Zk2uWsgtCqX3vU3Q0Xf-zuInA1qSF0aG_p08nevgkacuI7oR-bgmKyD3bovgEfhtWhP-mwVlOyPDtc-MNBnLrg==",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxUzBmBVgNOr9sdlKjakgm31EuX_q0Z_Mw7Ksqw2K3Qhf14nbiunXA-gAoHjHFx9pRsdnefquxCtVDaZZOCUEVqtnWYwbiOFeV4q8pDXng5_S-govGdBxumGheXnmxWuqA-JdueEbg==",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxXgxfusJWymzDyehvTfPKj7IOgTZfRqZEJjX678oXi6LDDGjWleiXhUy0b-bHU-ID4oQXadiQuBWnj_9LTV2w1wD26pKoesCcEzif4lmsNllKcvtBbrWL8M6g80zFx2ekkAta4t-g==",
+      "https://carbon-cdn.ccgateway.net/script",
+      "https://static.chartbeat.com/js/chartbeat.js",
+      "https://static.chartbeat.com/js/chartbeat_mab.js",
+      "https://www.livemint.com/lm-img/cdp/prod/sdk/echo-sdk.js",
+      "https://clients.bidcliq.com/sites/9cad1210-3371-4076-be31-20fffda7b0a0/9cad1210-3371-4076-be31-20fffda7b0a0.js",
+      "https://www.livemint.com/lm-img/sso/prod/vms/bottom-slider-sdk.js",
+      "https://www.livemint.com/lm-img/subscription/mint-offer/getOfferHome.js",
+      "https://accounts.google.com/gsi/client",
+      "https://www.livemint.com/lm-img/sso/prod/sdk/sso-sdk.js",
+      "https://www.livemint.com/lm-img/js/lm-inp-tracker.js",
+      "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+      "https://link.rubiconproject.com/magnite/17094.js",
+      "https://script-api.ccgateway.net/1/userId",
+      "https://script-api.ccgateway.net/script/launcher/2/user.js",
+      "https://script-api.ccgateway.net/script/launcher/6/api.js",
+      "https://script-api.ccgateway.net/setUser",
+      "https://script-api.ccgateway.net/script/bundle"
+    ],
+    "meta": [
+      {
+        "key": "fb:pages",
+        "content": "170844986298918"
+      },
+      {
+        "key": "fb:pages",
+        "content": "1395893943962978"
+      },
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0, user-scalable=yes"
+      },
+      {
+        "key": "robots",
+        "content": "max-image-preview:large,noodp,noydir"
+      },
+      {
+        "key": "robots",
+        "content": "follow, index"
+      },
+      {
+        "key": "referrer",
+        "content": "no-referrer-when-downgrade"
+      },
+      {
+        "key": "theme-color",
+        "content": "#ffffff"
+      },
+      {
+        "key": "google-signin-client_id",
+        "content": "59036276639-9ufea2catbasbmb6mmjn7kdsgpma6edn.apps.googleusercontent.com"
+      },
+      {
+        "key": "google-site-verification",
+        "content": "EwQFATcR7wbTZdv5oERLKcEEss7qLvsi494nTO6F-oA"
+      },
+      {
+        "key": "fb:pages",
+        "content": "170844986298918"
+      },
+      {
+        "key": "fb:pages",
+        "content": "1395893943962978"
+      },
+      {
+        "key": "pf",
+        "content": "false"
+      },
+      {
+        "key": "cxenseparse:pageclass",
+        "content": "home"
+      },
+      {
+        "key": "screen-name",
+        "content": "home"
+      },
+      {
+        "key": "tweetmeme-title",
+        "content": "Business News Today: Read Latest Business News, Live India Share Market News, Finance & Economy News | Mint"
+      },
+      {
+        "key": "apple-itunes-app",
+        "content": "app-id=470175900"
+      },
+      {
+        "key": "fb:app_id",
+        "content": "145745172237147"
+      },
+      {
+        "key": "fb:admins",
+        "content": "100006440206928"
+      },
+      {
+        "key": "fb:pages",
+        "content": "170844986298918"
+      },
+      {
+        "key": "msvalidate.01",
+        "content": "F146C6DA8734CA14341A01D125A1F554"
+      },
+      {
+        "key": "theme-color",
+        "content": "#ffffff"
+      },
+      {
+        "key": "origin-trial",
+        "content": "AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="
+      },
+      {
+        "key": "origin-trial",
+        "content": "Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="
+      },
+      {
+        "key": "origin-trial",
+        "content": "A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"
+      },
+      {
+        "key": "origin-trial",
+        "content": "A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"
+      },
+      {
+        "key": "origin-trial",
+        "content": "A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"
+      }
+    ],
+    "requestUrls": [
+      "https://www.livemint.com/",
+      "https://www.livemint.com/_next/static/css/1fb160fa47547c06.css",
+      "https://www.livemint.com/lm-img/img/2026/12/10/248x186/",
+      "https://www.livemint.com/_next/static/css/f65e598387c91a6f.css",
+      "https://www.livemint.com/_next/static/chunks/16560-b1b8bf5a9fbb22b3.js",
+      "https://www.livemint.com/_next/static/chunks/24619.d1e0551d662c16e4.js",
+      "https://www.livemint.com/_next/static/chunks/26417-dcf54283b85bf987.js",
+      "https://www.livemint.com/_next/static/chunks/70972.6f2bc4f656e6f4c1.js",
+      "https://www.livemint.com/_next/static/chunks/60628-dccddbfc7761a23f.js",
+      "https://www.livemint.com/_next/static/chunks/68034-aa4331b61c3cb07b.js",
+      "https://www.livemint.com/_next/static/chunks/8ac4c968-65e9c132a83870e6.js",
+      "https://www.livemint.com/_next/static/chunks/55508.f057c99b6189278e.js",
+      "https://www.livemint.com/_next/static/chunks/64861.732934273b1c40f4.js",
+      "https://www.livemint.com/_next/static/chunks/73020.850aa9c722124ff7.js",
+      "https://www.livemint.com/_next/static/chunks/73345.4c2b0bc209fde16d.js",
+      "https://www.livemint.com/_next/static/chunks/48752.cbb634c6445fbfbe.js",
+      "https://www.livemint.com/_next/static/chunks/75401.c04ef62ac8316b61.js",
+      "https://www.livemint.com/_next/static/chunks/51016.d190410362eb8703.js",
+      "https://www.livemint.com/_next/static/chunks/89951.a595b35fc0302cce.js",
+      "https://www.livemint.com/_next/static/chunks/24704.400c42808a65147f.js",
+      "https://www.livemint.com/lm-img/images/",
+      "https://www.livemint.com/_next/static/chunks/92341.3d3492bb8b17db80.js",
+      "https://www.livemint.com/_next/static/chunks/26403.580fe55fabf92f99.js",
+      "https://www.livemint.com/_next/static/chunks/56629.66d3948f2fa74f4f.js",
+      "https://www.livemint.com/_next/static/chunks/78793.a8dfea73767db6ef.js",
+      "https://www.livemint.com/_next/static/chunks/webpack-18e807d63fe2a7b2.js",
+      "https://www.livemint.com/_next/static/chunks/main-10e4dc5cd8d0c78e.js",
+      "https://www.livemint.com/_next/static/chunks/framework-b21a9a9d949ebca4.js",
+      "https://www.livemint.com/lm-img/img/static/",
+      "https://www.livemint.com/_next/static/chunks/13747-65887759086d3f7d.js",
+      "https://www.livemint.com/_next/static/livemint_react_v5.2.6/_buildManifest.js",
+      "https://www.livemint.com/_next/static/livemint_react_v5.2.6/_ssgManifest.js",
+      "https://www.livemint.com/_next/static/chunks/40577-0f54480df86e42b3.js",
+      "https://www.livemint.com/_next/static/chunks/pages/index-33062f01f865e43a.js",
+      "https://www.livemint.com/_next/static/chunks/pages/_app-e8439674bd1934f3.js",
+      "https://sb.scorecardresearch.com/cs/6035286/beacon.js",
+      "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+      "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+      "https://c.amazon-adsystem.com/aax2/apstag.js",
+      "https://analytics.htmedia.in/analytics-js/tracker.js",
+      "https://apigw.livemint.com/ccfg/api/v1/subscription/panel/web-paywall-config/fetch/web/non-content",
+      "https://www.livemint.com/_next/static/chunks/9315.90d61a05cd7e416c.js",
+      "https://static.chartbeat.com/js/chartbeat.js",
+      "https://static.chartbeat.com/js/chartbeat_mab.js",
+      "https://www.livemint.com/lm-img/fonts/lm_fonts.css",
+      "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010403/pubads_impl.js",
+      "https://www.livemint.com/_next/static/chunks/68837-33bf9371967eae56.js",
+      "https://www.livemint.com/_next/static/chunks/38218.d494941d19ace914.js",
+      "https://www.livemint.com/_next/static/chunks/4735.cbefbc5431310eaf.js",
+      "https://www.livemint.com/_next/static/chunks/92291.070293fa16362d02.js",
+      "https://www.livemint.com/_next/static/chunks/36220.cf68b2eee425e6cc.js",
+      "https://www.livemint.com/_next/static/chunks/24636.8af2fc4f0f730653.js",
+      "https://www.livemint.com/lm-img/cdp/prod/sdk/echo-sdk.js",
+      "https://www.livemint.com/api/lm/remove-premium-icon",
+      "https://www.livemint.com/lm-img/img/2026/12/09/600x338/",
+      "https://www.livemint.com/lm-img/img/2026/03/05/248x186/",
+      "https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuOKfAZ9hiA.woff2",
+      "https://fonts.gstatic.com/s/lora/v32/0QI6MX1D_JOuGQbT0gvTJPa787z5vBJBkq0.woff2",
+      "https://fonts.gstatic.com/s/lora/v32/0QIvMX1D_JOuMwr7Iw.woff2",
+      "https://fonts.gstatic.com/s/inter/v12/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7.woff2",
+      "https://fonts.gstatic.com/s/lora/v32/0QI6MX1D_JOuGQbT0gvTJPa787wsuxJBkq0.woff2",
+      "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+      "https://config.aps.amazon-adsystem.com/configs/04490307-82e6-4a26-8a03-ce88452d8ffd",
+      "https://www.googletagmanager.com/gtm.js",
+      "https://dap.hindustantimes.com/internalSync",
+      "https://dap.livemint.com/ge",
+      "https://www.livemint.com/api/lm/getfilefroms3",
+      "https://www.hindustantimes.com/cdp/user/lm",
+      "https://sb.scorecardresearch.com/b",
+      "https://sb.scorecardresearch.com/b2",
+      "https://clients.bidcliq.com/sites/9cad1210-3371-4076-be31-20fffda7b0a0/9cad1210-3371-4076-be31-20fffda7b0a0.js",
+      "https://fundingchoicesmessages.google.com/i/1055314",
+      "https://ping.chartbeat.net/ping",
+      "https://www.livemint.com/_next/static/chunks/54090.900fa087ec6d2493.js",
+      "https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/",
+      "https://dap.livemint.com/com.htdigital.streams/tp2",
+      "https://web-banner.ads.aps.amazon-adsystem.com/e/dtb/bid",
+      "https://personalize.livemint.com/rfu",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxWKrM4ZzpYaXxpf-Ja20d2JnaYbFg5RCuM57kBmKsGTp6t-upWarb5N4199djVAVBut0gGMq9M34ZQLkDzHg_wH7sXSSHKYdIed1S67KEsQJd0I1ksE9qaG9L8IL5bMnQ_C8VH3JA==",
+      "https://cdn.jsdelivr.net/gh/prebid/shared-id/pubcid.js/docs/pubcid.min.js",
+      "https://fundingchoicesmessages.google.com/el/AGSKWxV-JzsNmTc_QRrByNLbgh6lc8CVLJgLeoHlZ5q2F0j_g_yUNEZMg7BTwCD_x3Ki1iUs6PYm8KUbYidOFFJuMZT5B1bECTxXJMfzAC3d6_J8b9WCRDGrnwm1wLXDS4D2CYugdBhlDQ==",
+      "https://cdn.mgaru.dev/static/myGaruStandalone.js",
+      "https://cdn.delivrfy.cloud/api/1.0/esp.js",
+      "https://ads.pubmatic.com/AdServer/js/google-esp.js",
+      "https://dmp.im-apps.net/secure-signal/provider.js",
+      "https://assets.clients.bidcliq.com/sites/9cad1210-3371-4076-be31-20fffda7b0a0/prebid.js",
+      "https://oa.openxcdn.net/esp.js",
+      "https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js",
+      "https://tags.crwdcntrl.net/lt/c/16589/sync.min.js",
+      "https://connectid.analytics.yahoo.com/connectId-gpt.js",
+      "https://invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js",
+      "https://api.ipify.org/",
+      "https://www.livemint.com/cdp/api/v4/user/benefit",
+      "https://idrs.adtelligent.com/get",
+      "https://gum.criteo.com/sid/json",
+      "https://cm.g.doubleclick.net/partnerpixels",
+      "https://api64.ipify.org/",
+      "https://assets.clients.bidcliq.com/sites/temp/render.js",
+      "https://static.ads-twitter.com/uwt.js",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://id5-sync.com/api/esp/increment",
+      "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+      "https://ups.im-apps.net/9001/pid",
+      "https://www.google.com/ccm/collect",
+      "https://ad.doubleclick.net/ccm/s/collect",
+      "https://aax-eu.amazon-adsystem.com/s/iu3",
+      "https://cdn.jsdelivr.net/gh/prebid/currency-file@1/latest.json",
+      "https://at.teads.tv/fpc",
+      "https://securepubads.g.doubleclick.net/gampad/ads",
+      "https://id5-sync.com/api/config/prebid",
+      "https://accounts.google.com/gsi/client",
+      "https://ittr.eskimi.com/prebidjs",
+      "https://targeting.unrulymedia.com/unruly_prebid",
+      "https://image6.pubmatic.com/AdServer/UCookieSetPug",
+      "https://57f91516f7b413e513622df101a650bd.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+      "https://ident.mygaru.com/v2/id",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/916305918/",
+      "https://www.google.com/rmkt/collect/916305918/",
+      "https://stats.g.doubleclick.net/g/collect",
+      "https://www.googleadservices.com/pagead/conversion/916305918/",
+      "https://analytics.google.com/g/collect",
+      "https://t.co/1/i/adsct",
+      "https://www.google.xx/ads/ga-audiences",
+      "https://www.google.xx/pagead/1p-user-list/916305918/",
+      "https://analytics.twitter.com/1/i/adsct",
+      "https://www.google.com/pagead/1p-user-list/916305918/",
+      "https://accounts.google.com/gsi/style",
+      "https://www.google.com/ads/measurement/l",
+      "https://bcp.crwdcntrl.net/6/map",
+      "https://www.livemint.com/lm-img/sso/prod/vms/bottom-slider-sdk.js",
+      "https://tpc.googlesyndication.com/simgad/17096026365339263842",
+      "https://tpc.googlesyndication.com/simgad/1135368220267178303",
+      "https://accounts.google.com/gsi/status",
+      "https://tpc.googlesyndication.com/pagead/js/r20261209/r20110914/client/window_focus.js",
+      "https://tpc.googlesyndication.com/safeframe/1-0-46/js/ext.js",
+      "https://google.com/.well-known/web-identity",
+      "https://accounts.google.com/gsi/fedcm/config/passive.json",
+      "https://csync.loopme.me/",
+      "https://direct.adsrvr.org/bid/bidder/direct2a35sb9v",
+      "https://ortb.vdo.ai/hb",
+      "https://display.bidder.taboola.com/OpenRTB/TaboolaHB/auction",
+      "https://shb.richaudience.com/hb/",
+      "https://krk2.kargo.com/api/v1/prebid",
+      "https://securepubads.g.doubleclick.net/pcs/view",
+      "https://rtb.openx.net/openrtbb/prebidjs",
+      "https://accounts.google.com/gsi/fedcm/listaccounts",
+      "https://aax-eu.amazon-adsystem.com/s/v3/pr",
+      "https://fastlane.rubiconproject.com/a/api/fastlane.json",
+      "https://krk2.kargo.com/api/v1/event/timeout",
+      "https://fonts.googleapis.com/css",
+      "https://zz43629hpr.pub.tappx.com/rtb/",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxUv_5C1euvywzomMlTuzfucf5ftBe517mNMK-4imIILZUmkpUn_uTE2-NpP-TILLMtys1ODsPQ0hsQ8qIX_OyrUvxdMCAWUuyVdsmdllHMKzsCOQfYXkyaao1VH3pzkL2p1Mt-cvNb29uH8KV_5Xucnd5naFAHGABAw-lZ9E3z4IWlo8It3AdjHuGyw/_/msn-1.js/inc_v2/ad_/text_ad./conad.-SponsorAd.",
+      "https://htlb.casalemedia.com/openrtb/pbjs",
+      "https://n1.smartyads.com/",
+      "https://a.teads.tv/hb/bid-request",
+      "https://id5-sync.com/bounce",
+      "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+      "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+      "https://cdn.taboola.com/libtrc/hindustantimes-display/loader.js",
+      "https://beacon.bidder.taboola.com/timeout",
+      "https://lb.eu-1-id5-sync.com/lb/v1",
+      "https://lbs.eu-1-id5-sync.com/lbs/v1",
+      "https://cdn.taboola.com/scripts/prebid_iframe_sync.html",
+      "https://zz43629hpr.pub.tappx.com/cs/usersync.php",
+      "https://aax-eu.amazon-adsystem.com/s/ecm3",
+      "https://pagead2.googlesyndication.com/pagead/show_companion_ad.js",
+      "https://beacon.bidder.taboola.com/bidError",
+      "https://s.richaudience.com/err/",
+      "https://creativecdn.com/cm-notify",
+      "https://sync.1rx.io/usersync2/rmpssp",
+      "https://onetag-sys.com/match/",
+      "https://ssum-sec.casalemedia.com/usermatch",
+      "https://pixel.rubiconproject.com/exchange/sync.php",
+      "https://match.adsrvr.org/track/usersync",
+      "https://eu-sync.richaudience.com/f7872c90c5d3791e2b51f7edce1a0a5d/",
+      "https://u.openx.net/w/1.0/cm",
+      "https://ap.lijit.com/beacon/amazon",
+      "https://cs.admanmedia.com/e1edfb9aa2a9066a203a7fce17c3a388.gif",
+      "https://as.ck-ie.com/prebidjs",
+      "https://sync.richaudience.com/bf7c142f4339da0278e83698a02b0854/",
+      "https://match.prod.bidr.io/cookie-sync/amzn",
+      "https://cs.media.net/cksync",
+      "https://ssbsync.smartadserver.com/api/sync",
+      "https://crb.kargo.com/api/v1/dinitsync",
+      "https://ups.analytics.yahoo.com/ups/58252/sync",
+      "https://ssp.api.tappx.com/cs/usersync.php",
+      "https://id5-sync.com/gm/v3",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxUbpLUqhF19v22RU7pnWzM1EQkwtpap2kvkMqqo82VR-vATPrh2Zk2uWsgtCqX3vU3Q0Xf-zuInA1qSF0aG_p08nevgkacuI7oR-bgmKyD3bovgEfhtWhP-mwVlOyPDtc-MNBnLrg==",
+      "https://dpm.demdex.net/ibs:dpid=903&dpuuid=8aed9708-cfa7-48f6-b807-51a0211b4e69&gdpr=0&gdpr_consent=&redir=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Daam",
+      "https://ads.pubmatic.com/AdServer/js/user_sync.html",
+      "https://js-sec.indexww.com/um/ixmatch.html",
+      "https://dpm.demdex.net/",
+      "https://ittpx.eskimi.com/sync",
+      "https://sync.connectad.io/iFrameSyncer",
+      "https://match.adsrvr.org/track/cmf/casale",
+      "https://match.adsrvr.org/track/cmf/generic",
+      "https://ep1.adtrafficquality.google/getconfig/sodar",
+      "https://dsum-sec.casalemedia.com/rrum",
+      "https://4e58ed6e3161f70cd8ee10529511f6b1.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+      "https://cs-tam.minutemedia-prebid.com/sync-iframe",
+      "https://hbopenbid.pubmatic.com/translator",
+      "https://cm.g.doubleclick.net/pixel",
+      "https://sync.richaudience.com/f7872c90c5d3791e2b51f7edce1a0a5d/",
+      "https://ups.analytics.yahoo.com/ups/58922/cms",
+      "https://match.prod.bidr.io/cookie-sync/ie",
+      "https://sync.1rx.io/usersync2/rmphb",
+      "https://match.adsrvr.org/track/cmf/google",
+      "https://ap.lijit.com/pixel",
+      "https://ib.adnxs.com/getuid",
+      "https://ib.adnxs.com/prebid/setuid",
+      "https://b01a41f77fc41183c9686b145e7df04d.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+      "https://cs-tam.yellowblue.io/sync-iframe",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxUzBmBVgNOr9sdlKjakgm31EuX_q0Z_Mw7Ksqw2K3Qhf14nbiunXA-gAoHjHFx9pRsdnefquxCtVDaZZOCUEVqtnWYwbiOFeV4q8pDXng5_S-govGdBxumGheXnmxWuqA-JdueEbg==",
+      "https://pixel.rubiconproject.com/tap.php",
+      "https://amazon-tam-match.dotomi.com/match/bounce/current",
+      "https://sync.richaudience.com/a16582f729b43087fa6353b148f7ea54/",
+      "https://sync.richaudience.com/a566db6afba33978322ef47fa16ca6fe/",
+      "https://dsum-sec.casalemedia.com/crum",
+      "https://match.adsrvr.org/track/cmf/openx",
+      "https://us-u.openx.net/w/1.0/sd",
+      "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+      "https://ce.lijit.com/beacon/amazon",
+      "https://match.adsrvr.org/track/cmf/rubicon",
+      "https://match.prod.bidr.io/cookie-sync/svr",
+      "https://eus.rubiconproject.com/usync.html",
+      "https://eb2.3lift.com/getuid",
+      "https://b1sync.outbrain.com/usersync/index",
+      "https://ad.360yield.com/server_match",
+      "https://c1.adform.net/serving/cookie/match",
+      "https://cs.admanmedia.com/f6840be316cff8120b331878d1e34728.gif",
+      "https://x.bidswitch.net/sync",
+      "https://sync.inmobi.com/prebid",
+      "https://ups.analytics.yahoo.com/ups/58934/cms",
+      "https://i.liadm.com/s/31327",
+      "https://fundingchoicesmessages.google.com/el/AGSKWxWfu6-_m-KBT9RPrdInS4AwwuAL5vaNyWpcRUrrwQNPB8zMkxQ8YO6cphHr27o6AONlVYNktbECuztIafepbdkzdKxHZAVS-LE7lCsAx0N2hIudndOLbvQzvC4d-mLc-oyQjA8eQQ==",
+      "https://fundingchoicesmessages.google.com/f/AGSKWxXgxfusJWymzDyehvTfPKj7IOgTZfRqZEJjX678oXi6LDDGjWleiXhUy0b-bHU-ID4oQXadiQuBWnj_9LTV2w1wD26pKoesCcEzif4lmsNllKcvtBbrWL8M6g80zFx2ekkAta4t-g==",
+      "https://sync.connectad.io/umatch/1",
+      "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+      "https://rtb.openx.net/sync/dds",
+      "https://cms.quantserve.com/pixel/p-CXt61zNBpKUt1.gif",
+      "https://cms.quantserve.com/pixel/p-25CIknq_eSg16.gif",
+      "https://www.google.com/recaptcha/api2/aframe",
+      "https://sync.connectad.io/pixel/1",
+      "https://sync.inmobi.com/sync",
+      "https://pagead2.googlesyndication.com/pagead/sodar",
+      "https://pagead2.googlesyndication.com/bg/yZ0Z_j-ix9FQla7E-qwkpypJAqk7VG-l0tHreVq6bHI.js",
+      "https://ce.lijit.com/merge",
+      "https://t.adx.opera.com/pub/sync",
+      "https://fundingchoicesmessages.google.com/el/AGSKWxWVF9e4lWg1d4OGtjc8SgE14HAFr6iIC0xOi08jGQsEtymx17CmaSPGKX1LEGOtHXAuRumesJHZiPUIxblZS7HD5pDJk0cN496AMfOuBkIj_WmtLqvAzRI0aQ8xRrWBAwRPjzFUJA==",
+      "https://pixel-us-east.rubiconproject.com/exchange/sync.php",
+      "https://cdn.adgebra.net/js/IBN.js",
+      "https://ut.pubmatic.com/geo",
+      "https://u.openx.net/w/1.0/sd",
+      "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612080101/gpt",
+      "https://sync.richaudience.com/56de28daec17f015f2616ad233dc11d2/",
+      "https://image6.pubmatic.com/AdServer/PugMaster",
+      "https://sync.srv.stackadapt.com/sync",
+      "https://dpm.demdex.net/ibs:dpid=19566&dpuuid=35FC830F-010F-4321-AE3D-9DB80BAADF6F",
+      "https://elb.the-ozone-project.com/usersync-api/v1/getuid",
+      "https://um.simpli.fi/pubmatic",
+      "https://pixel.tapad.com/idsync/ex/receive",
+      "https://idsync.rlcdn.com/420486.gif",
+      "https://pixel.tapad.com/idsync/ex/receive/check",
+      "https://image2.pubmatic.com/AdServer/Pug",
+      "https://idsync.rlcdn.com/1000.gif",
+      "https://cm.adform.net/cookie",
+      "https://www.livemint.com/_next/static/css/776f2caa86fc2878.css",
+      "https://www.livemint.com/_next/static/css/85fbef061db54b85.css",
+      "https://www.livemint.com/_next/static/chunks/85270.d37c095a475405ec.js",
+      "https://www.livemint.com/_next/static/chunks/66621.d09cf70eb96f8abc.js",
+      "https://www.livemint.com/_next/static/chunks/5668.3aa803cca7fce9b6.js",
+      "https://www.livemint.com/_next/static/chunks/6149.f47256def3548fb4.js",
+      "https://www.livemint.com/_next/static/chunks/22340.a241679c737e3ccc.js",
+      "https://www.livemint.com/_next/static/chunks/6baa49ab.0ee2ded6b33c5f21.js",
+      "https://pippio.com/api/sync",
+      "https://dis.criteo.com/dis/usersync.aspx",
+      "https://www.livemint.com/lm-img/subscription/mint-offer/getOfferHome.js",
+      "https://www.livemint.com/api/cms/page",
+      "https://personalize.livemint.com/popular-story",
+      "https://www.livemint.com/lm-img/sso/prod/sdk/sso-sdk.js",
+      "https://www.livemint.com/lm-img/js/lm-inp-tracker.js",
+      "https://www.livemint.com/lm-img/sso/prod/sdk/css/loader.css",
+      "https://www.livemint.com/lm-img/sso/prod/sdk/css/benefits.css",
+      "https://www.livemint.com/lm-img/sso/prod/sdk/css/Login.css",
+      "https://simage4.pubmatic.com/AdServer/SPug",
+      "https://connect.facebook.net/en_US/fbevents.js",
+      "https://api.hindustantimes.com/datainsight/fuelprice/getalldata/metro/petrol/2026-12-10",
+      "https://api-mintgenie.livemint.com/api-gateway/core/api/v1/holiday/getMarketStatusByTime",
+      "https://api-mintgenie.livemint.com/api-gateway/fundamental/markets-data/live-price/v2",
+      "https://api-mintgenie.livemint.com/api-gateway/fundamental/api/v2/indices/home/getHomeIndices",
+      "https://api-mintgenie.livemint.com/api-gateway/fundamental/api/v2/charts",
+      "https://t.co/i/adsct",
+      "https://analytics.twitter.com/i/adsct",
+      "https://cdn.moengage.com/webpush/moe_webSdk.min.latest.js",
+      "https://link.rubiconproject.com/magnite/17094.js",
+      "https://carbon-cdn.ccgateway.net/script",
+      "https://script-api.ccgateway.net/1/userId",
+      "https://script-api.ccgateway.net/script/launcher/2/user.js",
+      "https://script-api.ccgateway.net/script/launcher/6/api.js",
+      "https://script-api.ccgateway.net/setUser",
+      "https://script-api.ccgateway.net/script/bundle",
+      "https://pb-ing-02.ccgateway.net/v1.0/parent/0eb6f0830e/engagement/trigger/page_visit",
+      "https://pb-ing-02.ccgateway.net/v1.0/parent/0eb6f0830e/engagement/trigger/ad_impression",
+      "https://sync.crwdcntrl.net/qmap",
+      "https://pb-ing-02.ccgateway.net/v1.0/parent/0eb6f0830e/engagement/trigger/user_sync",
+      "https://www.googleadservices.com/ccm/conversion/916305918/"
+    ],
+    "jsGlobals": {
+      "__NEXT_DATA__": null,
+      "__NEXT_DATA__.buildId": "livemint_react_v5.2.6",
+      "next": null,
+      "next.version": "15.5.29",
+      "regeneratorRuntime": null,
+      "ga": null,
+      "dataLayer": null,
+      "google_tag_manager": null,
+      "google_tag_data": null,
+      "fbq": null,
+      "fbq.version": "2.0",
+      "_fbq": null,
+      "twq": null,
+      "googletag": null,
+      "apstag": null,
+      "__tcfapi": null,
+      "__gpp": null,
+      "__uspapi": null,
+      "webengage": null,
+      "Moengage": null,
+      "COMSCORE": null,
+      "_comscore": null,
+      "_sf_async_config": null,
+      "pSUPERFLY": null,
+      "google.accounts": null,
+      "twttr": null
+    },
+    "selectors": {
+      "#__next": true,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": true,
+      ".swiper-container": true,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": true,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": true,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": true,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": true,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": false,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf_cnt0._livemint.com._spf.godmarc.io ~all"
+      },
+      {
+        "type": "NS",
+        "value": "a7-66.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a20-65.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a9-67.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a1-232.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a16-67.akam.net"
+      },
+      {
+        "type": "NS",
+        "value": "a18-64.akam.net"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "icon",
+        "href": "https://www.livemint.com/lm-img/images/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://www.livemint.com/lm-img/img/2026/12/10/90x90/"
+      },
+      {
+        "rel": "preload",
+        "href": "https://www.livemint.com/lm-img/img/2026/12/10/248x186/"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://www.livemint.com"
+      },
+      {
+        "rel": "icon",
+        "href": "https://www.livemint.com/lm-img/images/"
+      },
+      {
+        "rel": "amphtml",
+        "href": "https://www.livemint.com/amp"
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.livemint.com/hindi"
+      },
+      {
+        "rel": "image_src",
+        "href": "https://www.livemint.com/lm-img/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://www.livemint.com/lm-img/icons/img/apple/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://www.livemint.com/lm-img/icons/img/apple/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://www.livemint.com/lm-img/icons/img/apple/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://www.livemint.com/lm-img/icons/img/apple/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://www.livemint.com/lm-img/icons/img/apple/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://www.livemint.com/lm-img/icons/img/apple/"
+      },
+      {
+        "rel": "icon",
+        "href": "https://www.livemint.com/lm-img/images/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://securepubads.g.doubleclick.net"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://c.amazon-adsystem.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://dap.livemint.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://clients.bidcliq.com"
+      },
+      {
+        "rel": "dns-prefetch",
+        "href": "https://sb.scorecardresearch.com"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/css/1fb160fa47547c06.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/1fb160fa47547c06.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/css/f65e598387c91a6f.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/f65e598387c91a6f.css"
+      },
+      {
+        "rel": "compression-dictionary",
+        "href": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612080101/gpt"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://www.livemint.com/lm-img/fonts/lm_fonts.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://accounts.google.com/gsi/style"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/776f2caa86fc2878.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/85fbef061db54b85.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://www.livemint.com/lm-img/sso/prod/sdk/css/benefits.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://www.livemint.com/lm-img/sso/prod/sdk/css/Login.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://www.livemint.com/lm-img/sso/prod/sdk/css/loader.css"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "lm-location",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "Meta-Geo",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": true
+      },
+      {
+        "name": "_ht_fp",
+        "domain": ".hindustantimes.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ppid",
+        "domain": ".hindustantimes.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_scor_uid",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_sp_ses.9d0c",
+        "domain": "www.livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cb",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_chartbeat2",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_cb_svref",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "UID",
+        "domain": ".scorecardresearch.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "XID",
+        "domain": ".scorecardresearch.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_ht_fp",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "isCdpTargetSet",
+        "domain": "www.livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "isCdpApiCalled",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "echo_fp",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ppid",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "cdpecho_country",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "cdpecho_city",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_sp_id.9d0c",
+        "domain": "www.livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_sharedid",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_sharedid_cst",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "uid",
+        "domain": ".criteo.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "e_i_w_1789220674_del",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "e_s_w_1789220674_del",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_twpid",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "iuid",
+        "domain": ".mygaru.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_gcl_au",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "IDE",
+        "domain": ".doubleclick.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ad-id",
+        "domain": ".amazon-adsystem.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ad-privacy",
+        "domain": ".amazon-adsystem.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_tfpvi",
+        "domain": "www.livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cto_bundle",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "cto_bidid",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "g_state",
+        "domain": "www.livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "__gads",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__gpi",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "__eoi",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "viewer_token",
+        "domain": ".csync.loopme.me",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "g",
+        "domain": ".creativecdn.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ts",
+        "domain": ".creativecdn.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "id5",
+        "domain": ".id5-sync.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "id5_unrecognized",
+        "domain": ".id5-sync.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "uid",
+        "domain": ".connectad.io",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "khaos",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "khaos_p",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "receive-cookie-deprecation",
+        "domain": ".rubiconproject.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TDID",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "CMID",
+        "domain": ".casalemedia.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "CMPS",
+        "domain": ".casalemedia.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "CMPRO",
+        "domain": ".casalemedia.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "pdid",
+        "domain": ".richaudience.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "i",
+        "domain": ".openx.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ljt_reader",
+        "domain": ".lijit.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "admtr",
+        "domain": ".admanmedia.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "wrvUserID",
+        "domain": ".minutemedia-prebid.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "pid",
+        "domain": ".smartadserver.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "demdex",
+        "domain": ".demdex.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "dpm",
+        "domain": ".dpm.demdex.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ljtrtbexp",
+        "domain": ".lijit.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "avcid-ttd-uid",
+        "domain": ".richaudience.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "avcid-sov-uid",
+        "domain": ".richaudience.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "pd",
+        "domain": ".openx.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TDCPM",
+        "domain": ".adsrvr.org",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "FCCDCF",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "obuid",
+        "domain": ".outbrain.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ac_r",
+        "domain": ".admanmedia.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "FCNEC",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "mc",
+        "domain": ".quantserve.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TEST-COOKIE",
+        "domain": ".inmobi.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "OAU",
+        "domain": ".opera.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "sp",
+        "domain": ".quantserve.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "audit_p",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "audit",
+        "domain": ".rubiconproject.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "iid",
+        "domain": ".inmobi.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "id",
+        "domain": ".connectad.io",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "avcid-inm-uid",
+        "domain": ".richaudience.com",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "KADUSERCOOKIE",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "chkChromeAb67Sec",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "pi",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "DPSync4",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SyncRTB4",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "suid",
+        "domain": ".simpli.fi",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_TS",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_DID",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "rlas3",
+        "domain": ".rlcdn.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "TapAd_3WAY_SYNCS",
+        "domain": ".tapad.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "KRTBCOOKIE_80",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "PugT",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "pxrc",
+        "domain": ".rlcdn.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "did",
+        "domain": ".pippio.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "didts",
+        "domain": ".pippio.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "nnls",
+        "domain": ".pippio.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "pxrc",
+        "domain": ".pippio.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "SPugT",
+        "domain": ".pubmatic.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_twsid",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict",
+        "session": false
+      },
+      {
+        "name": "_ga_YJ7JJ91HSQ",
+        "domain": ".livemint.com",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ccuid",
+        "domain": ".ccgateway.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "ccsid",
+        "domain": ".ccgateway.net",
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cc_dc",
+        "domain": ".crwdcntrl.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      },
+      {
+        "name": "_cc_id",
+        "domain": ".crwdcntrl.net",
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "session": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,592 @@
+{
+  "id": "remix",
+  "url": "https://remix.run/",
+  "capturedAt": "2026-12-10T04:08:40.555Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://remix.run/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://remix.run/",
+    "headers": {
+      "accept-ranges": "bytes",
+      "age": "0",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-encoding": "gzip",
+      "content-length": "27810",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 10 Dec 2026 04:08:44 GMT",
+      "fly-request-id": "01M9F279AWAGFDE4HAG8Y0EK99-fra",
+      "link": "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"",
+      "permissions-policy": "camera=(), geolocation=(), microphone=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Fly/96f5d6a5 (2026-12-07)",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "Accept, Accept-Encoding",
+      "via": "1.1 fly.io, 1.1 varnish",
+      "x-cache": "MISS",
+      "x-cache-hits": "0",
+      "x-content-type-options": "nosniff",
+      "x-served-by": "cache-xxx",
+      "x-timer": "S1796875724.640982,VS0,VE685"
+    },
+    "cookies": [],
+    "scriptSrcs": [
+      "https://cdn.usefathom.com/script.js",
+      "https://remix.run/assets/app/actions/public/entry.@rkrtEv.ts"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+      },
+      {
+        "key": "theme-color",
+        "content": "#121212"
+      }
+    ],
+    "requestUrls": [
+      "https://remix.run/",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/polyfill.@OcqOJT.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/trusted-types.@7wNeoB.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/resolve.@NoiiOU.js",
+      "https://remix.run/assets/app/ui/public/css-mixins.@HyAUKP.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Broute-pattern%401.1.0/node_modules/%40remix-run/route-pattern/dist/lib/route-pattern/serialize.@tbkSQc.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/styles/tokens.@mJqgU8.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/konami-code.@ulKRAW.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/package-logos.@xgICdY.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/listbox.@-DwCN3.js",
+      "https://remix.run/assets/app/styles/public/home.@zdcOQJ.css",
+      "https://remix.run/assets/app/styles/public/global.@PBQ0rf.css",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/nonce.@ZN0N-1.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/landing-enhancements.@97a4RZ.tsx",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/landing-nav.@b5i6RK.tsx",
+      "https://remix.run/assets/app/actions/public/fathom.@apt6hu.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/loading-screen.@uh5gga.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/lib/dismissable-layer.@tsH-mg.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/lib/finish-animations.@kPzAFy.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/lib/typeahead.@nuQiaq.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/animation/prefers-reduced-motion.@pXXX1s.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/native-resolve.@i0SKVD.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/animation/animate-mixins.@bZSpzG.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/diff-dom.@6lT7nY.js",
+      "https://remix.run/assets/app/routes.@rSdvcE.ts",
+      "https://remix.run/assets/app/ui/public/wordmark.@mmoZt2.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/style/stylesheet.@9SV8Hz.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/feature-section.@etMXCH.tsx",
+      "https://remix.run/assets/app/actions/public/remix-landing/landing-content.@OSKw_l.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/stack-explorer-content.@Y5u_XC.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/tabs.@kSw625.js",
+      "https://remix.run/assets/app/styles/public/md.@9E-zoE.css",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/lib/focus-boundary.@JxL4kF.js",
+      "https://remix.run/assets/app/ui/public/theme.@Qn8g6C.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/portal.@0NDpMM.js",
+      "https://remix.run/assets/app/actions/public/document-redirect.@qw-qRq.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Broute-pattern%401.1.0/node_modules/%40remix-run/route-pattern/dist/lib/route-pattern.@J7zFsL.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/preset-glow.@mUxxMq.tsx",
+      "https://remix.run/assets/app/actions/public/remix-landing/landing-scroll.@FKLCTK.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/features.@ViyrFh.js",
+      "https://remix.run/assets/npm/.pnpm/fathom-client%403.7.2/node_modules/fathom-client/dist/fathom-client.esm.@txc6lU.js",
+      "https://remix.run/assets/app/ui/public/icon.@vKluLE.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/create-element.@dUV2hk.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/anchor.@kNLEul.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/utils/math.@RcwuCl.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/stream-protocol.@toousR.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bfetch-router%401.1.0/node_modules/%40remix-run/fetch-router/dist/lib/route-helpers/method.@BMuKAG.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/animation/tween.@wFFWoK.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/frame-runtime.@unUxsT.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/vnode.@-Jvj51.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Broute-pattern%401.1.0/node_modules/%40remix-run/route-pattern/dist/lib/href.@QNwG68.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/lib/focus-portal.@UypD0X.js",
+      "https://remix.run/assets/app/actions/public/entry.@rkrtEv.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/mixins/on-mixin.@hoIg3y.js",
+      "https://remix.run/assets/app/ui/public/document-sync.@VNKLTj.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/select.@tjvwAP.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/run.@VetKc9.js",
+      "https://remix.run/assets/app/ui/public/brand-context-menu.@atORTV.ts",
+      "https://remix.run/assets/app/ui/public/document-head.@1QZWal.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/popover.@o7BWaC.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/lib/keydown.@tR5zBO.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/presets.@FAImrJ.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/prefetch.@VZJyXw.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/style/css-mixin.@Ke1Jhx.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/mixins/mixin.@yHowVI.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/vdom.@Je3bGK.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/navigation.@YRzW0_.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/mixins/attrs-mixin.@9ScPM4.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Broute-pattern%401.1.0/node_modules/%40remix-run/route-pattern/dist/lib/join.@3iwNm4.js",
+      "https://remix.run/assets/app/ui/public/document-head-sync.@SEyy0E.ts",
+      "https://remix.run/assets/app/styles/public/font/jet-brains-mono.@9yA31S.woff2",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/animation/spring.@_2WuUt.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/code-snippet.@ePAhiL.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bfetch-router%401.1.0/node_modules/%40remix-run/fetch-router/dist/lib/route-helpers/form.@ntQRC9.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/mixins/ref-mixin.@unXATS.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/scroll-logo.@He1NHE.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/lib/wait-for-css-transition.@UwUBaO.js",
+      "https://remix.run/assets/app/ui/public/newsletter-subscribe.@4Z7lEU.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Broute-pattern%401.1.0/node_modules/%40remix-run/route-pattern/dist/lib/route-pattern/split.@Y5YU7_.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/frame.@Lb8evP.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/model-loader.@m9rOeI.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/stack-explorer.@ulGhyX.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Broute-pattern%401.1.0/node_modules/%40remix-run/route-pattern/dist/lib/route-pattern/parse.@wk8bHu.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/client-entries.@acUDz6.js",
+      "https://remix.run/assets/app/ui/public/keyboard.@AX4dWN.ts",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Broute-pattern%401.1.0/node_modules/%40remix-run/route-pattern/dist/lib/unreachable.@E0r0VO.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/env.@n0wNEM.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bfetch-router%401.1.0/node_modules/%40remix-run/fetch-router/dist/lib/route-map.@N0VKFp.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/lib/scroll-lock.@fmhxZc.js",
+      "https://remix.run/assets/npm/.pnpm/tabbable%406.5.2/node_modules/tabbable/dist/index.esm.@qfOTkU.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/section-nav.@lMyacn.tsx",
+      "https://remix.run/assets/app/actions/public/remix-landing/runner-media.@9mz6WG.ts",
+      "https://remix.run/assets/app/styles/public/font/inter-roman-latin-var.@G1hza8.woff2",
+      "https://remix.run/assets/app/actions/public/remix-landing/utils/reduced-motion.@kSOH8k.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/create-remix-command.@_pVTK6.tsx",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bui%400.15.0/node_modules/%40remix-run/ui/dist/animation/animate-layout-mixin.@bjm08J.js",
+      "https://remix.run/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/self.@893yhP.js",
+      "https://remix.run/landing/",
+      "https://cdn.usefathom.com/script.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/components/particle-canvas.@F1JUaQ.tsx",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/camera-transition.@mUm2Uo.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/frame-governor.@jZzSEL.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/model-texture.@5Y2sFF.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/particles.@pZ43Qs.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/types.@nJxfRu.ts",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/build/three.module.@zpyYrL.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/mouse-sim.@ulILGv.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/pausable-clock.@1JnIfm.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/engine.@kHufXz.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/rest-baker.@EPZnGB.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/morph.@z2sTuH.ts",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/postprocessing/UnrealBloomPass.@9x8kOL.js",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/preset-glsl.@hGqpQc.ts",
+      "https://remix.run/assets/app/actions/public/remix-landing/engine/background-pass.@v-mC9B.ts",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/postprocessing/AfterimagePass.@x6R8bx.js",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/postprocessing/EffectComposer.@nea9ha.js",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/postprocessing/RenderPass.@jRuSPA.js",
+      "https://cdn.usefathom.com/",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/postprocessing/Pass.@omDNSV.js",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/shaders/LuminosityHighPassShader.@SYxGDV.js",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/shaders/AfterimageShader.@gfb4Ft.js",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/postprocessing/ShaderPass.@H1cp5u.js",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/build/three.core.@AntV_D.js",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/postprocessing/MaskPass.@IdjSa0.js",
+      "https://remix.run/assets/npm/.pnpm/three%400.184.0/node_modules/three/examples/jsm/shaders/CopyShader.@wmJsga.js",
+      "https://remix.run/landing/models/model-kit-runner.pts",
+      "https://remix.run/landing/models/racecar.pts"
+    ],
+    "jsGlobals": {
+      "fathom": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": false,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": false,
+      "[class*=\"md:\"]": false,
+      "[class*=\"lg:\"]": false,
+      ".w-full": false,
+      ".flex.items-center": false,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": false,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": false,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": true,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": false,
+      "img[srcset]": false,
+      "picture source[type=\"image/webp\"]": true,
+      "picture source[type=\"image/avif\"]": true,
+      "img[src*=\"/_next/image\"]": false,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "1 aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt1.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "5 alt2.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt3.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "10 alt4.aspmx.l.google.com"
+      },
+      {
+        "type": "MX",
+        "value": "15 zrclaxmx37k7sdl5p4t5opddt3hbaqtkwnnh3f2o76gje5dgzkdq.mx-verification.google.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:_spf.google.com ~all"
+      },
+      {
+        "type": "NS",
+        "value": "anirban.ns.cloudflare.com"
+      },
+      {
+        "type": "NS",
+        "value": "aron.ns.cloudflare.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/"
+      },
+      {
+        "rel": "icon",
+        "href": "/"
+      },
+      {
+        "rel": "preload",
+        "href": "/landing/"
+      },
+      {
+        "rel": "preload",
+        "href": "/assets/app/styles/public/font/inter-roman-latin-var.@G1hza8.woff2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/app/styles/public/global.@PBQ0rf.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/app/styles/public/home.@zdcOQJ.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/app/styles/public/md.@9E-zoE.css"
+      },
+      {
+        "rel": "alternate",
+        "href": "/blog/rss.xml"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://remix.run/"
+      },
+      {
+        "rel": "alternate",
+        "href": "/index.md"
+      },
+      {
+        "rel": "describedby",
+        "href": "/llms.txt"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/app/actions/public/entry.@rkrtEv.ts"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/polyfill.@OcqOJT.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/run.@VetKc9.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/app/actions/public/document-redirect.@qw-qRq.ts"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/app/actions/public/fathom.@apt6hu.ts"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/features.@ViyrFh.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/native-resolve.@i0SKVD.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/nonce.@ZN0N-1.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/frame.@Lb8evP.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/vdom.@Je3bGK.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/style/stylesheet.@9SV8Hz.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/frame-runtime.@unUxsT.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/navigation.@YRzW0_.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/prefetch.@VZJyXw.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/vnode.@-Jvj51.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/fathom-client%403.7.2/node_modules/fathom-client/dist/fathom-client.esm.@txc6lU.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/env.@n0wNEM.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/trusted-types.@7wNeoB.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/resolve.@NoiiOU.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/portal.@0NDpMM.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/client-entries.@acUDz6.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/diff-dom.@6lT7nY.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/style/css-mixin.@Ke1Jhx.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/mixins/mixin.@yHowVI.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bcomponent%401.4.0/node_modules/%40remix-run/component/dist/runtime/stream-protocol.@toousR.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/npm/.pnpm/%40remix-run%2Bmultiple-import-maps-polyfill%401.0.2/node_modules/%40remix-run/multiple-import-maps-polyfill/dist/lib/self.@893yhP.js"
+      }
+    ],
+    "cookies": []
+  }
+}

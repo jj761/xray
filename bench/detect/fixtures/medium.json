@@ -1,0 +1,12 @@
+{
+  "id": "medium",
+  "url": "https://medium.com/",
+  "capturedAt": "2026-12-10T04:14:43.806Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "blocked_by_site",
+  "detail": "Cloudflare",
+  "finalUrl": "https://medium.com/",
+  "documentStatus": 403,
+  "snapshot": null,
+  "extra": null
+}

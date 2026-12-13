@@ -1,0 +1,587 @@
+{
+  "id": "tailwindcss",
+  "url": "https://tailwindcss.com/",
+  "capturedAt": "2026-12-10T04:09:14.362Z",
+  "probeListVersion": "529f92efc90d",
+  "status": "ok",
+  "detail": null,
+  "finalUrl": "https://tailwindcss.com/",
+  "documentStatus": 200,
+  "snapshot": {
+    "url": "https://tailwindcss.com/",
+    "headers": {
+      "age": "7",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a67964a72cf21c31-XXX",
+      "content-encoding": "br",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 04:09:16 GMT",
+      "etag": "W/\"14ci9qnmltgitat\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=z3hx%2FydDxo18SNxsogNzSd1Gn7s%2FzVqjDk9yv3qgcLSRMwIT%2BXI0sKg7kSN2TqKXmo2foBQKbXGCrwlnQVey3vdkO%2FmilsRacwj7Qbkg4Z7wUbaSAZw%2F9SX68KlOrtvi0w%3D%3D\"}]}",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=63072000",
+      "vary": "accept-encoding",
+      "x-matched-path": "/",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "x-powered-by": "Next.js",
+      "x-vercel-cache": "HIT",
+      "x-vercel-id": "bom1::sfo1::bq6xz-1796875756932-11350f74cc1e"
+    },
+    "cookies": [
+      "_ga",
+      "_ga_TMR96VNVMT"
+    ],
+    "scriptSrcs": [
+      "https://tailwindcss.com/_next/static/chunks/0srs2cqqpk188.js",
+      "https://tailwindcss.com/_next/static/chunks/0aqjr575~-kiw.js",
+      "https://tailwindcss.com/_next/static/chunks/0z_50l.zjgt03.js",
+      "https://tailwindcss.com/_next/static/chunks/turbopack-00669_q1z8o3u.js",
+      "https://tailwindcss.com/_next/static/chunks/0y97be86sc~2s.js",
+      "https://tailwindcss.com/_next/static/chunks/17o076c4jq00a.js",
+      "https://tailwindcss.com/_next/static/chunks/0wixf9kntow24.js",
+      "https://tailwindcss.com/_next/static/chunks/14npz~h5j0o4o.js",
+      "https://tailwindcss.com/_next/static/chunks/07~aodfidibfj.js",
+      "https://tailwindcss.com/_next/static/chunks/0ctxx.71d48c7.js",
+      "https://tailwindcss.com/_next/static/chunks/0-w~_j13fbofx.js",
+      "https://tailwindcss.com/_next/static/chunks/0eift~.g6ajk7.js",
+      "https://tailwindcss.com/_next/static/chunks/122cqq07nrvzt.js",
+      "https://tailwindcss.com/_next/static/chunks/03~yq9q893hmn.js",
+      "https://tailwindcss.com/_next/static/chunks/08gyl.us_fmj7.js"
+    ],
+    "meta": [
+      {
+        "key": "charset",
+        "content": "utf-8"
+      },
+      {
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "key": "next-size-adjust",
+        "content": ""
+      },
+      {
+        "key": "apple-mobile-web-app-title",
+        "content": "Tailwind CSS"
+      },
+      {
+        "key": "application-name",
+        "content": "Tailwind CSS"
+      },
+      {
+        "key": "msapplication-tilecolor",
+        "content": "#38bdf8"
+      },
+      {
+        "key": "msapplication-config",
+        "content": "/favicons/browserconfig.xml?v=4"
+      },
+      {
+        "key": "theme-color",
+        "content": "oklch(.13 .028 261.692)"
+      },
+      {
+        "key": "theme-color",
+        "content": "white"
+      }
+    ],
+    "requestUrls": [
+      "https://tailwindcss.com/",
+      "https://tailwindcss.com/_next/static/media/",
+      "https://tailwindcss.com/_next/static/media/IBMPlexMono_Italic-s.p.15oe4fv9c-bbx.woff2",
+      "https://tailwindcss.com/_next/static/media/IBMPlexMono_Regular-s.p.182ynbf68e-7x.woff2",
+      "https://tailwindcss.com/_next/static/chunks/0n9_1tq74i09x.css",
+      "https://tailwindcss.com/_next/static/media/IBMPlexMono_MediumItalic-s.p.0i6~4uf_-vfrr.woff2",
+      "https://tailwindcss.com/_next/static/media/IBMPlexMono_SemiBoldItalic-s.p.0.skgl0kdzuzk.woff2",
+      "https://tailwindcss.com/_next/static/media/Ubuntu_Mono_bold-s.p.0_c25cd9jck4l.woff2",
+      "https://tailwindcss.com/_next/static/media/IBMPlexMono_SemiBold-s.p.0ruh16q_m63mu.woff2",
+      "https://tailwindcss.com/_next/static/media/SourceSansPro_Regular_ttf-s.p.0~_u57fu-gtq..woff2",
+      "https://tailwindcss.com/_next/static/media/IBMPlexMono_Medium-s.p.1415hm2grr_xe.woff2",
+      "https://tailwindcss.com/_next/static/chunks/017r-ibrf-le-.css",
+      "https://tailwindcss.com/_next/static/media/InterVariable_Italic-s.p.0lyls.rsx6v21.woff2",
+      "https://tailwindcss.com/_next/static/media/InterVariable-s.p.0r27kd5h06n72.woff2",
+      "https://www.googletagmanager.com/gtag/js",
+      "https://tailwindcss.com/_next/static/chunks/0srs2cqqpk188.js",
+      "https://tailwindcss.com/_next/static/chunks/08gyl.us_fmj7.js",
+      "https://tailwindcss.com/_next/static/chunks/17o076c4jq00a.js",
+      "https://tailwindcss.com/_next/static/chunks/turbopack-00669_q1z8o3u.js",
+      "https://tailwindcss.com/_next/static/chunks/0wixf9kntow24.js",
+      "https://tailwindcss.com/_next/static/chunks/0-w~_j13fbofx.js",
+      "https://tailwindcss.com/_next/static/chunks/07~aodfidibfj.js",
+      "https://tailwindcss.com/_next/static/chunks/0z_50l.zjgt03.js",
+      "https://tailwindcss.com/_next/static/chunks/0eift~.g6ajk7.js",
+      "https://tailwindcss.com/_next/static/chunks/0ctxx.71d48c7.js",
+      "https://tailwindcss.com/_next/static/chunks/122cqq07nrvzt.js",
+      "https://tailwindcss.com/_next/static/chunks/14npz~h5j0o4o.js",
+      "https://tailwindcss.com/_next/static/chunks/0y97be86sc~2s.js",
+      "https://tailwindcss.com/_next/static/chunks/0aqjr575~-kiw.js",
+      "https://tailwindcss.com/docs/installation",
+      "https://tailwindcss.com/partners",
+      "https://tailwindcss.com/showcase",
+      "https://tailwindcss.com/blog",
+      "https://www.google-analytics.com/g/collect",
+      "https://tailwindcss.com/docs/installation/using-vite",
+      "https://tailwindcss.com/docs"
+    ],
+    "jsGlobals": {
+      "next": null,
+      "next.version": "16.2.6",
+      "__next_f": null
+    },
+    "selectors": {
+      "#__next": false,
+      "#__nuxt": false,
+      "#___gatsby": false,
+      "#app": false,
+      "#root": false,
+      "[data-reactroot]": false,
+      "[data-reactid]": false,
+      "[ng-version]": false,
+      "[ng-app]": false,
+      "[data-ng-app]": false,
+      "app-root": false,
+      "[data-v-app]": false,
+      "[data-server-rendered]": false,
+      "[data-svelte-h]": false,
+      "[data-sveltekit-preload-data]": false,
+      "astro-island": false,
+      "[data-astro-cid]": false,
+      "[data-astro-source-file]": false,
+      "[q\\:container]": false,
+      "[data-hk]": false,
+      "[x-data]": false,
+      "[hx-get]": false,
+      "[hx-post]": false,
+      "[data-turbo]": false,
+      "[data-controller]": false,
+      "[data-remix-run]": false,
+      "[data-react-helmet]": false,
+      "[data-rh]": false,
+      "[data-emotion]": false,
+      "[data-styled]": false,
+      "[data-styled-components]": false,
+      "style[data-emotion]": false,
+      "[class*=\"css-\"]": true,
+      "[class*=\"MuiBox-root\"]": false,
+      "[class*=\"Mui\"]": false,
+      "[class*=\"chakra-\"]": false,
+      "[class*=\"ant-\"]": false,
+      ".container-fluid": false,
+      ".navbar-expand-lg": false,
+      ".row > [class*=\"col-\"]": false,
+      "[class*=\"tw-\"]": false,
+      "[class*=\"sm:\"]": true,
+      "[class*=\"md:\"]": true,
+      "[class*=\"lg:\"]": true,
+      ".w-full": true,
+      ".flex.items-center": true,
+      ".uk-container": false,
+      ".columns.is-multiline": false,
+      ".grid-x": false,
+      ".mdc-button": false,
+      ".material-icons": false,
+      ".material-symbols-outlined": false,
+      ".fa": false,
+      ".fas": false,
+      ".fa-solid": false,
+      ".fab": false,
+      "i[class^=\"fa-\"]": false,
+      "[class*=\"wp-block-\"]": false,
+      "#wpadminbar": false,
+      "link[href*=\"wp-content\"]": false,
+      "link[href*=\"wp-includes\"]": false,
+      ".woocommerce": false,
+      "[class*=\"elementor\"]": false,
+      ".et_pb_section": false,
+      "#page.site": false,
+      "[data-drupal-selector]": false,
+      ".shopify-section": false,
+      "#shopify-section-header": false,
+      "[data-shopify]": false,
+      "[data-section-type]": false,
+      "#SITE_CONTAINER": false,
+      "[data-mesh-id]": false,
+      ".sqs-block": false,
+      "[data-squarespace-cacheversion]": false,
+      "html[data-wf-site]": false,
+      "html[data-wf-page]": false,
+      ".w-nav": false,
+      ".gh-head": false,
+      ".gh-portal-trigger": false,
+      "[data-framer-hydrate-v2]": false,
+      "[data-framer-name]": false,
+      "#framer-main": false,
+      ".t-records": false,
+      "[data-tilda-page-id]": false,
+      ".weebly-header": false,
+      "#bigcommerce-scripts": false,
+      "[data-content-region]": false,
+      ".page-wrapper[data-mage-init]": false,
+      "[data-mage-init]": false,
+      "body.cms-index-index": false,
+      "[data-builder-content-id]": false,
+      ".dmBody": false,
+      ".hs-form": false,
+      ".hbspt-form": false,
+      ".hs-cta-wrapper": false,
+      "#hubspot-messages-iframe-container": false,
+      "script[data-hubspot-rendered]": false,
+      "#intercom-container": false,
+      ".intercom-lightweight-app": false,
+      "#launcher[title*=\"Zendesk\"]": false,
+      "iframe#launcher": false,
+      "iframe[title*=\"Zendesk\"]": false,
+      "#fc_frame": false,
+      "#freshworks-container": false,
+      "#crisp-chatbox": false,
+      ".crisp-client": false,
+      "#tidio-chat": false,
+      "#tawkchat-container": false,
+      "iframe[title*=\"chat widget\"]": false,
+      "#chat-widget-container": false,
+      "#zsiq_float": false,
+      ".zsiq_floatmain": false,
+      "#onetrust-banner-sdk": false,
+      "#onetrust-consent-sdk": false,
+      "#CybotCookiebotDialog": false,
+      "#didomi-host": false,
+      "#usercentrics-root": false,
+      ".cc-window": false,
+      "#cookie-law-info-bar": false,
+      ".cky-consent-container": false,
+      "#iubenda-cs-banner": false,
+      "#truste-consent-track": false,
+      ".osano-cm-window": false,
+      ".g-recaptcha": false,
+      ".grecaptcha-badge": false,
+      ".h-captcha": false,
+      ".cf-turnstile": false,
+      "iframe[src*=\"youtube.com/embed\"]": false,
+      "iframe[src*=\"player.vimeo.com\"]": false,
+      ".wistia_embed": false,
+      ".video-js": false,
+      ".jwplayer": false,
+      "iframe[src*=\"google.com/maps\"]": false,
+      ".leaflet-container": false,
+      ".mapboxgl-map": false,
+      ".gm-style": false,
+      ".swiper": false,
+      ".swiper-container": false,
+      ".slick-slider": false,
+      ".owl-carousel": false,
+      ".splide": false,
+      ".glide": false,
+      ".flickity-enabled": false,
+      ".algolia-autocomplete": false,
+      ".DocSearch": false,
+      ".aa-Autocomplete": false,
+      ".trustpilot-widget": false,
+      ".yotpo": false,
+      ".jdgm-widget": false,
+      ".okeReviews": false,
+      "#disqus_thread": false,
+      ".giscus": false,
+      ".twitter-tweet": false,
+      ".instagram-media": false,
+      ".addthis_toolbox": false,
+      ".a2a_kit": false,
+      ".sharethis-inline-share-buttons": false,
+      "amp-img": false,
+      "html[amp]": false,
+      "html[⚡]": false,
+      "link[rel=\"amphtml\"]": false,
+      "link[rel=\"manifest\"]": true,
+      "link[rel=\"preconnect\"][href*=\"fonts.gstatic.com\"]": false,
+      "link[href*=\"fonts.googleapis.com\"]": false,
+      "link[href*=\"use.typekit.net\"]": false,
+      "link[href*=\"use.fontawesome.com\"]": false,
+      "link[href*=\"cdn.jsdelivr.net\"]": false,
+      "link[href*=\"cdnjs.cloudflare.com\"]": false,
+      "link[href*=\"unpkg.com\"]": false,
+      "meta[name=\"next-head-count\"]": false,
+      "noscript#__next_css__DO_NOT_USE__": false,
+      "script#__NEXT_DATA__": false,
+      "script#__NUXT_DATA__": false,
+      "script[src*=\"/_next/\"]": true,
+      "script[src*=\"/_nuxt/\"]": false,
+      "script[src*=\"/_astro/\"]": false,
+      "script[src*=\"/_app/immutable/\"]": false,
+      "script[type=\"module\"]": false,
+      "script[type=\"speculationrules\"]": false,
+      "script[type=\"text/partytown\"]": false,
+      "script[data-cfasync]": false,
+      "script[data-cf-beacon]": false,
+      "script[src*=\"googletagmanager.com\"]": false,
+      "noscript iframe[src*=\"googletagmanager.com\"]": false,
+      "img[src*=\"facebook.com/tr\"]": false,
+      "img[loading=\"lazy\"]": true,
+      "img[srcset]": true,
+      "picture source[type=\"image/webp\"]": false,
+      "picture source[type=\"image/avif\"]": false,
+      "img[src*=\"/_next/image\"]": true,
+      "img[src*=\"cdn.shopify.com\"]": false,
+      "img[src*=\"images.ctfassets.net\"]": false,
+      "img[src*=\"cdn.sanity.io\"]": false,
+      "img[src*=\"res.cloudinary.com\"]": false,
+      "img[src*=\"imgix.net\"]": false,
+      "img[src*=\"ik.imagekit.io\"]": false,
+      "img[src*=\"wixstatic.com\"]": false,
+      "img[src*=\"squarespace-cdn.com\"]": false,
+      "img[src*=\"cloudfront.net\"]": false,
+      "form[action*=\"mailchimp\"]": false,
+      "form[action*=\"list-manage.com\"]": false,
+      "form[action*=\"formspree.io\"]": false,
+      "form[data-netlify]": false,
+      "form[action*=\"hsforms\"]": false,
+      "form[action*=\"typeform\"]": false,
+      "iframe[src*=\"typeform.com\"]": false,
+      "iframe[src*=\"calendly.com\"]": false,
+      ".calendly-inline-widget": false,
+      "iframe[src*=\"stripe.com\"]": false,
+      "iframe[src*=\"js.stripe.com\"]": false,
+      "#paypal-button-container": false,
+      ".razorpay-payment-button": false,
+      "iframe[src*=\"razorpay.com\"]": false
+    },
+    "dns": [
+      {
+        "type": "MX",
+        "value": "10 in1-smtp.messagingengine.com"
+      },
+      {
+        "type": "MX",
+        "value": "20 in2-smtp.messagingengine.com"
+      },
+      {
+        "type": "TXT",
+        "value": "v=spf1 include:spf.messagingengine.com -all"
+      },
+      {
+        "type": "NS",
+        "value": "roxy.ns.cloudflare.com"
+      },
+      {
+        "type": "NS",
+        "value": "anuj.ns.cloudflare.com"
+      }
+    ]
+  },
+  "extra": {
+    "links": [
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/IBMPlexMono_Italic-s.p.15oe4fv9c-bbx.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/IBMPlexMono_Medium-s.p.1415hm2grr_xe.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/IBMPlexMono_MediumItalic-s.p.0i6~4uf_-vfrr.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/IBMPlexMono_Regular-s.p.182ynbf68e-7x.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/IBMPlexMono_SemiBold-s.p.0ruh16q_m63mu.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/IBMPlexMono_SemiBoldItalic-s.p.0.skgl0kdzuzk.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/InterVariable-s.p.0r27kd5h06n72.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/InterVariable_Italic-s.p.0lyls.rsx6v21.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/SourceSansPro_Regular_ttf-s.p.0~_u57fu-gtq..woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/Ubuntu_Mono_bold-s.p.0_c25cd9jck4l.woff2"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/chunks/017r-ibrf-le-.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/chunks/0n9_1tq74i09x.css"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/chunks/08gyl.us_fmj7.js"
+      },
+      {
+        "rel": "preload",
+        "href": "data:text/javascript;base64,CiAgaWYgKCEoJ191cGRhdGVUaGVtZScgaW4gd2luZG93KSkgewogICAgd2luZG93Ll91cGRhdGVUaGVtZSA9IGZ1bmN0aW9uIHVwZGF0ZVRoZW1lKHRoZW1lKSB7CiAgICAgIGxldCBjbGFzc0xpc3QgPSBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuY2xhc3NMaXN0OwoKICAgICAgY2xhc3NMaXN0LnJlbW92ZSgibGlnaHQiLCAiZGFyayIsICJzeXN0ZW0iKTsKICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnbWV0YVtuYW1lPSJ0aGVtZS1jb2xvciJdJykuZm9yRWFjaChlbCA9PiBlbC5yZW1vdmUoKSkKICAgICAgaWYgKHRoZW1lID09PSAnZGFyaycpIHsKICAgICAgICBjbGFzc0xpc3QuYWRkKCdkYXJrJykKCiAg"
+      },
+      {
+        "rel": "preload",
+        "href": "https://www.googletagmanager.com/gtag/js"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "preload",
+        "href": "/_next/static/media/"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "/favicons/"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicons/"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicons/"
+      },
+      {
+        "rel": "manifest",
+        "href": "/favicons/site.webmanifest"
+      },
+      {
+        "rel": "mask-icon",
+        "href": "/favicons/"
+      },
+      {
+        "rel": "shortcut icon",
+        "href": "/favicons/"
+      },
+      {
+        "rel": "alternate",
+        "href": "/feeds/feed.xml"
+      },
+      {
+        "rel": "alternate",
+        "href": "/feeds/atom.xml"
+      },
+      {
+        "rel": "alternate",
+        "href": "/feeds/feed.json"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://KNPXZI5B0M-dsn.algolia.net"
+      },
+      {
+        "rel": "icon",
+        "href": "/"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "_ga_TMR96VNVMT",
+        "domain": ".tailwindcss.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      },
+      {
+        "name": "_ga",
+        "domain": ".tailwindcss.com",
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "session": false
+      }
+    ]
+  }
+}
