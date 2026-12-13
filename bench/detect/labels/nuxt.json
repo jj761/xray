@@ -1,0 +1,41 @@
+{
+  "site": "nuxt",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nuxt",
+      "evidence": [
+        "header x-powered-by: Nuxt",
+        "global useNuxtApp",
+        "selector #__nuxt",
+        "scripts /_nuxt/"
+      ]
+    },
+    {
+      "id": "vue",
+      "evidence": ["implied by Nuxt", "global __VUE__"]
+    },
+    {
+      "id": "vercel",
+      "evidence": ["header server: Vercel", "cookie __vdpl"]
+    },
+    {
+      "id": "vercel-analytics",
+      "evidence": ["globals va, vaq, si"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS jaxson.ns.cloudflare.com, tessa.ns.cloudflare.com"]
+    },
+    {
+      "id": "cloudflare-email-routing",
+      "evidence": ["MX amir.mx.cloudflare.net and two more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ]
+}

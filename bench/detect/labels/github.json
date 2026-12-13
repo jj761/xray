@@ -1,0 +1,47 @@
+{
+  "site": "github",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "hotwire-turbo",
+      "evidence": ["global Turbo", "selector [data-turbo]"]
+    },
+    {
+      "id": "lit",
+      "evidence": ["global litHtmlVersions"]
+    },
+    {
+      "id": "contentful",
+      "evidence": ["images images.ctfassets.net/8aevphvgewt8/...", "video videos.ctfassets.net"]
+    },
+    {
+      "id": "primer",
+      "evidence": ["stylesheet github.githubassets.com/assets/primer-primitives-*.css"]
+    },
+    {
+      "id": "microsoft-365",
+      "evidence": ["MX github-com.mail.protection.outlook.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-520.awsdns-01.net and three more awsdns servers"]
+    },
+    {
+      "id": "ns1",
+      "evidence": ["NS dns1.p08.nsone.net and three more nsone.net servers"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    },
+    {
+      "id": "marketo",
+      "evidence": ["SPF include:mktomail.com"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:servers.mcsv.net"]
+    }
+  ],
+  "unsure": []
+}

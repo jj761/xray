@@ -1,0 +1,70 @@
+{
+  "site": "airbnb",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "envoy",
+      "evidence": ["header server: envoy"]
+    },
+    {
+      "id": "ruby-on-rails",
+      "evidence": ["meta csrf-param=authenticity_token"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": [
+        "script www.googletagmanager.com/gtm.js",
+        "script www.airbnb.com/gtg/gtm-46mk/gtm.js (first-party gateway)",
+        "global google_tag_manager"
+      ]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "requests analytics.google.com/g/s/collect, stats.g.doubleclick.net/g/collect",
+        "cookies FPID, FPLC"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "requests www.googleadservices.com/pagead/conversion/1023009977/, googleads.g.doubleclick.net/pagead/viewthroughconversion/788919195/"
+      ]
+    },
+    {
+      "id": "the-trade-desk",
+      "evidence": ["script js.adsrvr.org/conversionEvents-v1.min.js"]
+    },
+    {
+      "id": "podscribe",
+      "evidence": ["requests verifi.pdscrb.com/tag, ipv4.pdscrb.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "ns1",
+      "evidence": ["NS dns1.p08.nsone.net and two more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "meta-pixel",
+      "why": "only a www.facebook.com/tr request, no fbevents.js or fbq (sent through server-side tagging)"
+    },
+    {
+      "id": "snapchat-pixel",
+      "why": "only a tr.snapchat.com/p request, no Snap script"
+    },
+    {
+      "id": "pinterest-tag",
+      "why": "only a ct.pinterest.com/v3/ request, no Pinterest script"
+    },
+    {
+      "id": "react",
+      "why": "no React global or marker in the snapshot"
+    }
+  ],
+  "notes": "Unidentified tag d34r8q7sht0t9k.cloudfront.net/tag.js not labeled."
+}

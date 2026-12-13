@@ -1,0 +1,39 @@
+{
+  "site": "boat-lifestyle",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "amazon-s3",
+      "evidence": ["header server: AmazonS3", "header x-amz-server-side-encryption"]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["header via: ... cloudfront.net (CloudFront)", "header x-amz-cf-id"]
+    },
+    {
+      "id": "tailwind-css",
+      "evidence": ["script cdn.tailwindcss.com", "global tailwind.config"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2", "font from fonts.gstatic.com/s/inter/"]
+    },
+    {
+      "id": "shopify",
+      "evidence": [
+        "request www.boat-lifestyle.com/cdn/shopifycloud/storefront/...",
+        "cookies _shopify_analytics, _shopify_essential"
+      ]
+    },
+    {
+      "id": "gokwik",
+      "evidence": ["request pdp.gokwik.co/merchant-integration/build/merchant.integration.js"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-226.awsdns-28.com and three more awsdns servers"]
+    }
+  ],
+  "unsure": [],
+  "notes": "The request was redirected to a regional storefront."
+}

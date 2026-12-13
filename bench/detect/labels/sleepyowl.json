@@ -1,0 +1,92 @@
+{
+  "site": "sleepyowl",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "shopify",
+      "evidence": [
+        "global Shopify.shop=sleepy-owl-coffee.myshopify.com",
+        "scripts cdn.shopify.com/extensions/",
+        "meta shopify-digital-wallet"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header cf-ray"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.2.1"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["requests www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/collect", "cookies _ga, _ga_MVVH9592JL"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "script googleads.g.doubleclick.net/pagead/viewthroughconversion/861248767/",
+        "requests www.googleadservices.com/pagead/conversion/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "script scripts.clarity.ms/.../clarity.js",
+        "global clarity",
+        "cookies _clck, _clsk"
+      ]
+    },
+    {
+      "id": "trackier",
+      "evidence": ["scripts static-cdn.trackier.com/js/trackier-web-sdk.js"]
+    },
+    {
+      "id": "shopflo",
+      "evidence": [
+        "scripts bridge.shopflo.com/js/shopflo.bundle.js",
+        "requests checkout.shopflo.co"
+      ]
+    },
+    {
+      "id": "matomo",
+      "evidence": ["global Piwik", "cookies _pk_id.*, _pk_ses.*"]
+    },
+    {
+      "id": "new-relic",
+      "evidence": ["request js-agent.newrelic.com/nr-spa-1.278.3.min.js"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2", "font fonts.gstatic.com/s/rubik/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "elastic-email",
+      "evidence": ["SPF include:_spf.elasticemail.com"]
+    },
+    {
+      "id": "godaddy-dns",
+      "evidence": ["NS ns29.domaincontrol.com, ns30.domaincontrol.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ],
+  "notes": "Scripts from healthciaz.com, cndfonts.com, emagecdn.com, artfut.com and shoptimize trackers were not labeled."
+}

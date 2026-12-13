@@ -1,0 +1,82 @@
+{
+  "site": "scroll",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS maria.ns.cloudflare.com, ace.ns.cloudflare.com"]
+    },
+    {
+      "id": "vue",
+      "evidence": [
+        "script cdnjs.cloudflare.com/ajax/libs/vue/2.5.17/vue.min.js",
+        "global Vue.version=2.5.17"
+      ]
+    },
+    {
+      "id": "jquery",
+      "evidence": [
+        "script ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+        "global jQuery.fn.jquery=3.4.1"
+      ]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["global webpackJsonp"]
+    },
+    {
+      "id": "stripe",
+      "evidence": ["script js.stripe.com/v3", "global Stripe", "cookies __stripe_mid, __stripe_sid"]
+    },
+    {
+      "id": "google-ad-manager",
+      "evidence": ["script securepubads.g.doubleclick.net/tag/js/gpt.js", "global googletag"]
+    },
+    {
+      "id": "amazon-publisher-services",
+      "evidence": ["script c.amazon-adsystem.com/aax2/apstag.js", "global apstag"]
+    },
+    {
+      "id": "pubmatic",
+      "evidence": ["script ads.pubmatic.com/AdServer/js/pwt/159549/2471/pwt.js"]
+    },
+    {
+      "id": "google-funding-choices",
+      "evidence": ["scripts fundingchoicesmessages.google.com", "global __tcfapi", "cookie FCCDCF"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect", "cookies _ga, _ga_G1T78Y8E5C"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2", "fonts from fonts.gstatic.com"]
+    },
+    {
+      "id": "font-awesome",
+      "evidence": ["request use.fontawesome.com/releases/v5.0.6/css/all.css", "selector .fa"]
+    },
+    {
+      "id": "digitalocean-spaces",
+      "evidence": ["images from sc0.blr1.cdn.digitaloceanspaces.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-ses",
+      "evidence": ["SPF include:amazonses.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady, no request to YouTube"
+    }
+  ]
+}

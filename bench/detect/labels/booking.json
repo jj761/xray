@@ -1,0 +1,98 @@
+{
+  "site": "booking",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "amazon-cloudfront",
+      "evidence": [
+        "header server: CloudFront",
+        "header via: ... cloudfront.net (CloudFront)",
+        "header x-amz-cf-pop",
+        "CNAME d1of1hbywxxm65.cloudfront.net"
+      ]
+    },
+    {
+      "id": "aws-waf",
+      "evidence": ["script d8c14d4960ca.edge.sdk.awswaf.com/.../challenge.js"]
+    },
+    {
+      "id": "lodash",
+      "evidence": ["global _.VERSION=4.18.1"]
+    },
+    {
+      "id": "react-helmet",
+      "evidence": ["selector [data-rh]"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by React Helmet"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["cookies _ga, _ga_A12345", "request gtp-mktg.booking.com/g/collect"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": ["request googleads.g.doubleclick.net/pagead/viewthroughconversion/988382855/"]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": [
+        "scripts cdn.cookielaw.org/.../OtAutoBlock.js, otSDKStub.js",
+        "global OneTrust",
+        "selector #onetrust-consent-sdk"
+      ]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global UET"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js", "global rdt"]
+    },
+    {
+      "id": "amazon-ads",
+      "evidence": ["script c.amazon-adsystem.com/aat/amzn.js"]
+    },
+    {
+      "id": "criteo",
+      "evidence": ["script dynamic.criteo.com/js/ld/ld.js", "global criteo_q"]
+    },
+    {
+      "id": "the-trade-desk",
+      "evidence": ["scripts js.adsrvr.org/up_loader.1.1.0.js, up_loader.3.0.0.js"]
+    },
+    {
+      "id": "yahoo-japan-ads",
+      "evidence": ["script s.yimg.jp/images/listing/tool/cv/ytag.js"]
+    },
+    {
+      "id": "rtb-house",
+      "evidence": ["request us.creativecdn.com/tags/v1-booking"]
+    },
+    {
+      "id": "proofpoint",
+      "evidence": ["MX mxa-0032a201.gslb.pphosted.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-508.awsdns-63.com and two more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "ant-design",
+      "why": "only class names containing ant-"
+    }
+  ],
+  "notes": "Tags not labeled: tag.flvcdn.net/lytag.js (unidentified), ID5 (an ID module), and sync requests (adnxs, rubiconproject, doubleclick cm)."
+}

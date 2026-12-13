@@ -1,0 +1,75 @@
+{
+  "site": "gitlab",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nuxt",
+      "evidence": [
+        "selectors #__nuxt, script#__NUXT_DATA__, script[src*=\"/_nuxt/\"]",
+        "global useNuxtApp"
+      ]
+    },
+    {
+      "id": "vue",
+      "evidence": ["global __VUE__", "implied by Nuxt"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": ["scripts cdn.cookielaw.org/.../OtAutoBlock.js, otSDKStub.js", "global OneTrust"]
+    },
+    {
+      "id": "marketo-measure",
+      "evidence": [
+        "scripts cdn.bizible.com/scripts/bizible.js, cdn.bizible.com/xdc.js",
+        "cookies _biz_uid, _biz_nA"
+      ]
+    },
+    {
+      "id": "marketo",
+      "evidence": ["script munchkin.marketo.net/munchkin.js", "global Munchkin"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__"]
+    },
+    {
+      "id": "cloudinary",
+      "evidence": ["images res.cloudinary.com/about-gitlab-com/image/upload/..."]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS diva.ns.cloudflare.com, jermaine.ns.cloudflare.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "google-analytics",
+      "why": "only the globals ga and gtag; no collect request or _ga cookie"
+    },
+    {
+      "id": "microsoft-advertising",
+      "why": "only the global uetq, no bat.js"
+    },
+    {
+      "id": "microsoft-clarity",
+      "why": "only the global clarity, no Clarity script"
+    },
+    {
+      "id": "livechat",
+      "why": "only the global LC_API, no LiveChat script"
+    }
+  ],
+  "notes": "SPF include via vali.email is Valimail's SPF management, not a sender; not labeled."
+}

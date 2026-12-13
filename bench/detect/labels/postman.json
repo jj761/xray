@@ -1,0 +1,88 @@
+{
+  "site": "postman",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": ["global next.version=16.4.6", "scripts /_mk-www-next/_next/static/chunks/"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header cf-ray", "cookie __cf_bm"]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "evidence": ["script static.cloudflareinsights.com/beacon.min.js", "global __cfBeacon"]
+    },
+    {
+      "id": "aws-elb",
+      "evidence": ["cookies AWSALBTG, AWSALBTGCORS on www.postman.com"]
+    },
+    {
+      "id": "transcend",
+      "evidence": ["scripts transcend-cdn.com/cm/.../airgap.js"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js", "global rdt"]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "demandbase",
+      "evidence": ["script tag.demandbase.com/5bd5afc6abd4af8f.min.js"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global uetq"]
+    },
+    {
+      "id": "marketo",
+      "evidence": ["script munchkin.marketo.net/munchkin.js"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq"]
+    },
+    {
+      "id": "influ2",
+      "evidence": ["script www.influ2.com/tracker"]
+    },
+    {
+      "id": "mntn",
+      "evidence": ["script dx.mountain.com/spx"]
+    },
+    {
+      "id": "common-room",
+      "evidence": ["script cdn.cr-relay.com/v1/site/.../signals.js"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__", "request o1224273.ingest.us.sentry.io/api/.../envelope/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-397.awsdns-49.com and three more awsdns servers"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "google-analytics",
+      "why": "only gtag/js was loaded, no collection request"
+    },
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ]
+}

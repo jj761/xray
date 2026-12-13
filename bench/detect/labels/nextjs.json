@@ -1,0 +1,48 @@
+{
+  "site": "nextjs",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "global next.version=16.6.0-canary.10",
+        "scripts /_next/static/",
+        "header x-nextjs-prerender"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "vercel",
+      "evidence": ["header server: Vercel", "header x-vercel-id", "header x-vercel-cache"]
+    },
+    {
+      "id": "vercel-analytics",
+      "evidence": ["globals va, vaq, si"]
+    },
+    {
+      "id": "vercel-dns",
+      "evidence": ["NS ns1.vercel-dns.com, ns2.vercel-dns.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:servers.mcsv.net"]
+    },
+    {
+      "id": "sendgrid",
+      "evidence": ["SPF include:sendgrid.net"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (md:, lg:, w-full)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "site": "basecamp",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "posthog",
+      "evidence": [
+        "script ph.basecamp.com/static/array.js",
+        "global posthog",
+        "cookie ph_phc_..._posthog"
+      ]
+    },
+    {
+      "id": "plausible",
+      "evidence": ["global plausible"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS seamus.ns.cloudflare.com, tina.ns.cloudflare.com"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:servers.mcsv.net", "selector form[action*=\"list-manage.com\"]"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "stimulus",
+      "why": "only the selector [data-controller], no Stimulus global"
+    }
+  ]
+}

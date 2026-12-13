@@ -1,0 +1,42 @@
+{
+  "site": "rbi",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "aspnet",
+      "evidence": ["cookie ASP.NET_SessionId"]
+    },
+    {
+      "id": "azure-front-door",
+      "evidence": ["header x-azure-ref", "DNS CNAME www-rbi-b5d3czf8gxhgg0dh.z01.azurefd.net"]
+    },
+    {
+      "id": "f5-big-ip",
+      "evidence": ["cookies TS0178b498, f5avr..._cspm_"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["script /js/libs/jquery.min.js", "global jQuery.fn.jquery=3.7.1"]
+    },
+    {
+      "id": "jquery-ui",
+      "evidence": [
+        "script /JQuery/ui/jquery.ui.revampRBI.js",
+        "stylesheet JQuery/css/jquery-ui-1.8.18.custom2.css"
+      ]
+    },
+    {
+      "id": "modernizr",
+      "evidence": ["script /js/libs/modernizr-2.5.3.min.js", "global Modernizr._version=3.6.0"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["script www.google-analytics.com/analytics.js", "cookies _ga, _gid"]
+    },
+    {
+      "id": "constellix",
+      "evidence": ["NS ns21.constellix.com and five more constellix servers"]
+    }
+  ],
+  "unsure": []
+}

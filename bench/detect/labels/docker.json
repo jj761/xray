@@ -1,0 +1,144 @@
+{
+  "site": "docker",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "wordpress",
+      "evidence": ["meta generator=WordPress 7.1.5", "selector [class*=\"wp-block-\"]"]
+    },
+    {
+      "id": "pantheon",
+      "evidence": ["header x-pantheon-styx-hostname", "CNAME live-docker.pantheonsite.io"]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header x-served-by: cache-xxx, cache-xxx", "header via: 1.1 varnish"]
+    },
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx"]
+    },
+    {
+      "id": "lit",
+      "evidence": ["globals litElementVersions, litHtmlVersions"]
+    },
+    {
+      "id": "new-relic",
+      "evidence": ["global NREUM, newrelic", "request js-agent.newrelic.com/nr-spa-1.324.1.min.js"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "script www.google-analytics.com/analytics.js",
+        "request analytics.google.com/g/collect"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": ["script googleads.g.doubleclick.net/pagead/viewthroughconversion/842916875/"]
+    },
+    {
+      "id": "segment",
+      "evidence": [
+        "scripts cdn.segment.com/analytics.js/v1/...",
+        "global analytics.VERSION=1.84.4",
+        "request api.segment.io/v1/p"
+      ]
+    },
+    {
+      "id": "marketo",
+      "evidence": [
+        "script munchkin.marketo.net/munchkin.js",
+        "global Munchkin",
+        "request 790-ssb-375.mktoresp.com/webevents/visitWebPage"
+      ]
+    },
+    {
+      "id": "sixsense",
+      "evidence": ["scripts j.6sc.co/6si.min.js", "cookie 6suuid"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq"]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "twitter-ads",
+      "evidence": ["script static.ads-twitter.com/uwt.js", "global twq"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js", "global rdt"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": ["script scripts.clarity.ms/.../clarity.js", "global clarity"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": [
+        "scripts cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+        "global OneTrust",
+        "cookie OptanonConsent"
+      ]
+    },
+    {
+      "id": "recaptcha",
+      "evidence": ["script www.google.com/recaptcha/api.js", "selector .grecaptcha-badge"]
+    },
+    {
+      "id": "adobe-launch",
+      "evidence": ["script assets.adobedtm.com/.../launch-*.min.js", "global _satellite"]
+    },
+    {
+      "id": "adobe-experience-platform",
+      "evidence": ["global alloy", "request edge.adobedc.net/ee/.../interact"]
+    },
+    {
+      "id": "adobe-audience-manager",
+      "evidence": ["requests dpm.demdex.net/id, docker.demdex.net/dest5.html", "cookies AMCV_*"]
+    },
+    {
+      "id": "vwo",
+      "evidence": ["request dev.visualwebsiteoptimizer.com/j.php", "global VWO"]
+    },
+    {
+      "id": "common-room",
+      "evidence": ["script cdn.cr-relay.com/v1/site/.../signals.js"]
+    },
+    {
+      "id": "vector",
+      "evidence": ["script cdn.vector.co/pixel.js"]
+    },
+    {
+      "id": "zoominfo",
+      "evidence": ["script js.zi-scripts.com/zi-tag.js"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-568.awsdns-07.net and three more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "microsoft-advertising",
+      "why": "only c.bing.com/c.gif from the Clarity script"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ],
+  "notes": "Cross-site sync requests (everesttech, t.co, alb.reddit) were not labeled on their own."
+}

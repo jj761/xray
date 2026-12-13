@@ -1,0 +1,35 @@
+{
+  "site": "rust-lang",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "github-pages",
+      "evidence": [
+        "header server: GitHub.com",
+        "header x-github-request-id",
+        "CNAME rust-lang.github.io"
+      ]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header x-fastly-request-id", "header x-served-by: cache-xxx"]
+    },
+    {
+      "id": "highlightjs",
+      "evidence": ["script /static/scripts/highlight.pack.js"]
+    },
+    {
+      "id": "mailgun",
+      "evidence": ["MX mxa.mailgun.org, mxb.mailgun.org", "SPF include:mailgun.org"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:servers.mcsv.net"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-683.awsdns-21.net and three more"]
+    }
+  ],
+  "unsure": []
+}

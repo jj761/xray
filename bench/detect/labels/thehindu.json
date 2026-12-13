@@ -1,0 +1,158 @@
+{
+  "site": "thehindu",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "evidence": ["script static.cloudflareinsights.com/beacon.min.js", "global __cfBeacon"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS damon.ns.cloudflare.com, serena.ns.cloudflare.com"]
+    },
+    {
+      "id": "cdnjs",
+      "evidence": ["requests cdnjs.cloudflare.com (10)"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.4.1"]
+    },
+    {
+      "id": "requirejs",
+      "evidence": ["global require.version=2.3.6"]
+    },
+    {
+      "id": "datadog-rum",
+      "evidence": ["script www.datadoghq-browser-agent.com/us5/v7/datadog-rum.js", "global DD_RUM"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["script www.google-analytics.com/analytics.js", "cookies _ga, _gid"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "script googleads.g.doubleclick.net/pagead/viewthroughconversion/948603690/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "google-ad-manager",
+      "evidence": ["script securepubads.g.doubleclick.net/tag/js/gpt.js", "global googletag"]
+    },
+    {
+      "id": "prebid",
+      "evidence": ["global pbjs.version=v11.47.0"]
+    },
+    {
+      "id": "google-funding-choices",
+      "evidence": ["scripts fundingchoicesmessages.google.com/i/22390678"]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": [
+        "stylesheet fonts.googleapis.com",
+        "selector link[href*=\"fonts.googleapis.com\"]"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq"]
+    },
+    {
+      "id": "twitter-ads",
+      "evidence": ["script static.ads-twitter.com/uwt.js", "global twq"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global UET"]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "scripts www.clarity.ms/tag/fmtawr0xqb, scripts.clarity.ms/0.8.82-beta/clarity.js"
+      ]
+    },
+    {
+      "id": "amplitude",
+      "evidence": [
+        "scripts cdn.amplitude.com/libs/analytics-browser-gtm-2.45.10-min.js.gz",
+        "global amplitude"
+      ]
+    },
+    {
+      "id": "clevertap",
+      "evidence": ["script d2r1yp2w7bby2u.cloudfront.net/js/clevertap.min.js", "global clevertap"]
+    },
+    {
+      "id": "comscore",
+      "evidence": ["script sb.scorecardresearch.com/cs/11398210/beacon.js", "global COMSCORE"]
+    },
+    {
+      "id": "chartbeat",
+      "evidence": ["scripts static.chartbeat.com/js/chartbeat.js", "global _sf_async_config"]
+    },
+    {
+      "id": "piano",
+      "evidence": [
+        "scripts cdn.piano.io/api/tinypass.min.js, api-esp.piano.io/public/sdk/vx/sdk.js, cdn.cxense.com/cx.js",
+        "cookies _pcid, __tbc"
+      ]
+    },
+    {
+      "id": "jw-player",
+      "evidence": [
+        "script content.jwplatform.com/players/quMecVXw-HxxKTB2U.js",
+        "global jwplayer",
+        "selector .jwplayer"
+      ]
+    },
+    {
+      "id": "trustarc",
+      "evidence": [
+        "scripts consent.truste.com/notice, consent.truste.com/asset/tcfapi2.2.js",
+        "cookie notice_behavior"
+      ]
+    },
+    {
+      "id": "opinary",
+      "evidence": ["requests widgets.opinary.com, api.opinary.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "matomo",
+      "why": "only the global _paq"
+    },
+    {
+      "id": "owl-carousel",
+      "why": "only the selector .owl-carousel"
+    },
+    {
+      "id": "bootstrap",
+      "why": "only the grid selector .row > [class*=\"col-\"]"
+    },
+    {
+      "id": "google-adsense",
+      "why": "only pagead2.googlesyndication.com requests that Ad Manager also makes"
+    }
+  ],
+  "notes": "Not labeled: bidders, ID modules, sync requests, the Google IMA SDK, npttech, the bzrcdn.openai.com tag. Mail is self-hosted."
+}

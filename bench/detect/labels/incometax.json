@@ -1,0 +1,63 @@
+{
+  "site": "incometax",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "drupal",
+      "evidence": [
+        "global Drupal",
+        "selector [data-drupal-selector]",
+        "path /iec/foportal/sites/default/files/"
+      ]
+    },
+    {
+      "id": "akamai",
+      "evidence": [
+        "header akamai-grn",
+        "header akamai_rtt",
+        "DNS CNAME www.incometax.gov.in.edgekey.net"
+      ]
+    },
+    {
+      "id": "dynatrace",
+      "evidence": ["script /iec/foservices/ruxitagentjs_ICA7NVfghqrux_*.js"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.5.1"]
+    },
+    {
+      "id": "underscore",
+      "evidence": ["global _.VERSION=1.13.8"]
+    },
+    {
+      "id": "modernizr",
+      "evidence": ["global Modernizr._version=2.8.3"]
+    },
+    {
+      "id": "addtoany",
+      "evidence": ["scripts static.addtoany.com/menu/page.js", "global a2a"]
+    },
+    {
+      "id": "bootstrap",
+      "evidence": [
+        "script cdn.jsdelivr.net/npm/entreprise7pro-bootstrap@3.4.5/dist/js/bootstrap.min.js"
+      ]
+    },
+    {
+      "id": "videojs",
+      "evidence": ["request vjs.zencdn.net/7.6.6/video-js.min.css"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "ant-design",
+      "why": "only class names starting with ant-"
+    },
+    {
+      "id": "slick",
+      "why": "only the class .slick-slider"
+    }
+  ],
+  "notes": "Redirected to /iec/foportal/."
+}

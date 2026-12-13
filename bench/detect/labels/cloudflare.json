@@ -1,0 +1,82 @@
+{
+  "site": "cloudflare",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "astro",
+      "evidence": [
+        "meta generator=Astro v6.3.7",
+        "global Astro",
+        "selector astro-island",
+        "scripts /_astro/"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray", "cookie __cf_bm"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS ns3.cloudflare.com and four more cloudflare.com servers"]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "evidence": ["script static.cloudflareinsights.com/beacon.min.js", "global __cfBeacon"]
+    },
+    {
+      "id": "cloudflare-zaraz",
+      "evidence": ["script /static/z/s.js", "cookies cfz_google-analytics_v4, cfz_zaraz-analytics"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": [
+        "scripts ot.www.cloudflare.com/ot/scripttemplates/otSDKStub.js",
+        "global OneTrust",
+        "selector #onetrust-consent-sdk",
+        "cookie OptanonConsent"
+      ]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["cookie _ga", "cookie cfz_google-analytics_v4"]
+    },
+    {
+      "id": "adobe-experience-platform",
+      "evidence": ["cookie kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity"]
+    },
+    {
+      "id": "cloudflare-email-security",
+      "evidence": ["MX mxa.global.inbound.cf-emailsecurity.net"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:spf1.mcsv.net"]
+    },
+    {
+      "id": "mandrill",
+      "evidence": ["SPF include:spf.mandrillapp.com"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    },
+    {
+      "id": "atlassian-statuspage",
+      "evidence": ["SPF include:stspg-customer.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "microsoft-advertising",
+      "why": "only the global uetq, no request to bat.bing.com"
+    },
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ]
+}

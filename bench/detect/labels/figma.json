@@ -1,0 +1,68 @@
+{
+  "site": "figma",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "global next.version=15.5.24",
+        "scripts /_netlify/_next/static/chunks/",
+        "header x-nextjs-prerender"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "netlify",
+      "evidence": [
+        "header x-nf-request-id",
+        "header cache-status: \"Netlify Edge\"",
+        "scripts /_netlify/"
+      ]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["header via: ... cloudfront.net (CloudFront)", "header x-amz-cf-pop"]
+    },
+    {
+      "id": "sanity",
+      "evidence": ["images cdn.sanity.io/images/599r6htc/", "selector img[src*=\"cdn.sanity.io\"]"]
+    },
+    {
+      "id": "vimeo",
+      "evidence": ["requests player.vimeo.com/video/1106141794"]
+    },
+    {
+      "id": "statsig",
+      "evidence": ["requests featureassets.org/v1/initialize, prodregistryv2.org/v1/rgstr"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__"]
+    },
+    {
+      "id": "emotion",
+      "evidence": ["selectors [data-emotion], style[data-emotion]"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-326.awsdns-40.com and three more"]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["script /_netlify/_next/static/chunks/webpack-c5f89dc079ea7b11.js"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "segment",
+      "why": "only the cookie ajs_anonymous_id, no Segment script"
+    }
+  ]
+}

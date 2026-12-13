@@ -1,0 +1,94 @@
+{
+  "site": "wix",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "wix",
+      "evidence": [
+        "meta generator=Wix.com Website Builder",
+        "header x-meta-site-is-wix-site: 1",
+        "header x-wix-request-id",
+        "scripts static.parastorage.com/services/wix-thunderbolt/..."
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "react",
+      "evidence": [
+        "global React.version=18.3.1",
+        "script static.parastorage.com/unpkg/react@18.3.1/..."
+      ]
+    },
+    {
+      "id": "lodash",
+      "evidence": ["global _.VERSION=4.18.1"]
+    },
+    {
+      "id": "sentry",
+      "evidence": [
+        "global Sentry.SDK_VERSION=7.120.3",
+        "script browser.sentry-cdn.com/7.120.3/bundle.tracing.es5.min.js"
+      ]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["requests analytics.google.com, stats.g.doubleclick.net", "cookie _ga"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "scripts googleads.g.doubleclick.net/pagead/viewthroughconversion/1006927621/ and three more",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "google-campaign-manager",
+      "evidence": ["requests 4382365.fls.doubleclick.net"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq.version=2.9.445"]
+    },
+    {
+      "id": "twitter-ads",
+      "evidence": ["script static.ads-twitter.com/uwt.js", "global twq"]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global UET"]
+    },
+    {
+      "id": "yahoo-dot",
+      "evidence": ["script s.yimg.com/wi/ytc.js"]
+    },
+    {
+      "id": "magellan-ai",
+      "evidence": ["script cdn.mgln.ai/pixel.min.js", "requests mgln.ai"]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "ns1",
+      "evidence": ["NS dns1.p03.nsone.net and three more"]
+    }
+  ],
+  "unsure": [],
+  "notes": "Not labeled: the bzrcdn.openai.com tag, Tapad sync, Wix's own analytics (frog.wix.com) and DNS (wixdns.net)."
+}

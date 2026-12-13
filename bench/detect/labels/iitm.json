@@ -1,0 +1,48 @@
+{
+  "site": "iitm",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "drupal",
+      "evidence": [
+        "global Drupal",
+        "selector [data-drupal-selector]",
+        "scripts /sites/default/files/js/js_*.js"
+      ]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.7.1"]
+    },
+    {
+      "id": "moment",
+      "evidence": ["global moment.version=2.24.0"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["script www.google-analytics.com/analytics.js", "cookies _ga, _gid"]
+    },
+    {
+      "id": "youtube",
+      "evidence": [
+        "selector iframe[src*=\"youtube.com/embed\"]",
+        "requests www.youtube.com/s/_/ytembeds/",
+        "cookies YSC on .youtube.com"
+      ]
+    },
+    {
+      "id": "google-custom-search",
+      "evidence": ["script cse.google.com/cse.js"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "owl-carousel",
+      "why": "only the class .owl-carousel"
+    },
+    {
+      "id": "slick",
+      "why": "only the class .slick-slider"
+    }
+  ]
+}

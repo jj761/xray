@@ -1,0 +1,40 @@
+{
+  "site": "plausible",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "plausible",
+      "evidence": ["script /js/pa-6_srOGVV9SLMWJ1ZpUAbG.js", "global plausible"]
+    },
+    {
+      "id": "alpinejs",
+      "evidence": ["global Alpine", "script /assets/js/alpine.js", "selector [x-data]"]
+    },
+    {
+      "id": "jekyll",
+      "evidence": ["meta generator=Jekyll v3.9.2"]
+    },
+    {
+      "id": "bunnycdn",
+      "evidence": ["header server: BunnyCDN"]
+    },
+    {
+      "id": "bunny-dns",
+      "evidence": ["NS coco.bunny.net, kiki.bunny.net"]
+    },
+    {
+      "id": "hey",
+      "evidence": ["MX work-mx.app.hey.com"]
+    },
+    {
+      "id": "help-scout",
+      "evidence": ["SPF include:helpscoutemail.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ]
+}

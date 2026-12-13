@@ -1,0 +1,105 @@
+{
+  "site": "physicswallah",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "global next.version=14.2.35",
+        "scripts /gcms-fe/_next/static/chunks/",
+        "meta next-size-adjust"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx"]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["DNS CNAME ds3ca99dpdke2.cloudfront.net"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS tani.ns.cloudflare.com, hugh.ns.cloudflare.com"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/collect", "cookies _ga, _ga_9RN512817V"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "scripts googleads.g.doubleclick.net/pagead/viewthroughconversion/629144942/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["requests bat.bing.com/bat.js", "global uetq", "cookies _uetsid, _uetvid"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "script scripts.clarity.ms/.../clarity.js",
+        "global clarity",
+        "cookies _clck, _clsk"
+      ]
+    },
+    {
+      "id": "firebase",
+      "evidence": [
+        "requests www.gstatic.com/firebasejs/10.13.1/firebase-remote-config.js",
+        "requests firebaseinstallations.googleapis.com"
+      ]
+    },
+    {
+      "id": "lit",
+      "evidence": ["globals litElementVersions, litHtmlVersions"]
+    },
+    {
+      "id": "unleash",
+      "evidence": [
+        "request unleash-edge-prod.penpencil.co/api/frontend",
+        "cookie gcms-client-side-unleash-id"
+      ]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "mailersend",
+      "evidence": ["MX inbound.mailersend.net", "SPF include:_spf.mailersend.net"]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["script /gcms-fe/_next/static/chunks/webpack-8f0f5bbddb354930.js"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "grafana-faro",
+      "why": "only a request to faro-platform.penpencil.co/collect, a custom host"
+    },
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ]
+}

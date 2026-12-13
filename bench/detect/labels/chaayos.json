@@ -1,0 +1,94 @@
+{
+  "site": "chaayos",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "shopify",
+      "evidence": [
+        "header powered-by: Shopify",
+        "global Shopify.shop=bazaar-chaayos.myshopify.com",
+        "scripts cdn.shopify.com"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header cf-ray", "header nel with cf-nel"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS lily.ns.cloudflare.com, dilbert.ns.cloudflare.com"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com/css2"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect", "cookies _ga, _ga_760V6GP9GP"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "request www.googleadservices.com/pagead/conversion/857135357/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "script scripts.clarity.ms/.../clarity.js",
+        "global clarity",
+        "cookies _clck, _clsk"
+      ]
+    },
+    {
+      "id": "breeze",
+      "evidence": ["scripts sdk.breezesdk.store/...", "requests app.breezesdk.store"]
+    },
+    {
+      "id": "shiprocket",
+      "evidence": [
+        "script sr-cdn.shiprocket.in/sr-promise/static/uc.js",
+        "request uc.shiprocket.in/v1/track/user"
+      ]
+    },
+    {
+      "id": "contlo",
+      "evidence": [
+        "script marketing.contlo.com/js/contlo_messaging_v3.js",
+        "requests events.contlo.com"
+      ]
+    },
+    {
+      "id": "juspay",
+      "evidence": ["request api.juspay.in/merchants/chaayos/paymentmethods"]
+    },
+    {
+      "id": "flickity",
+      "evidence": ["global Flickity"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "clevertap",
+      "why": "only the global clevertap, no CleverTap script or request"
+    },
+    {
+      "id": "svelte",
+      "why": "only the global __svelte"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ],
+  "notes": "The page also loads scripts from charles.ldgaqplopq.com and files.slideruletools.com, not identified."
+}

@@ -1,0 +1,128 @@
+{
+  "site": "gymshark",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "header x-powered-by: Next.js",
+        "global next.version=15.5.28",
+        "selector #__next"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "opennext",
+      "evidence": ["header x-opennext: 1"]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["header server: CloudFront", "header x-amz-cf-id"]
+    },
+    {
+      "id": "aws-waf",
+      "evidence": [
+        "script 10ef4229c7d0.edge.sdk.awswaf.com/.../challenge.js",
+        "cookie aws-waf-token"
+      ]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["cookie _ga, _ga_PQJ0N2K1QF"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "scripts googleads.g.doubleclick.net/pagead/viewthroughconversion/823557903/, .../933026149/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq.version=2.9.445"]
+    },
+    {
+      "id": "tiktok-pixel",
+      "evidence": ["scripts analytics.tiktok.com/i18n/pixel/events.js", "global ttq"]
+    },
+    {
+      "id": "pinterest-tag",
+      "evidence": ["scripts s.pinimg.com/ct/core.js", "global pintrk"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global UET"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js", "global rdt"]
+    },
+    {
+      "id": "amazon-ads",
+      "evidence": ["script c.amazon-adsystem.com/aat/amzn.js"]
+    },
+    {
+      "id": "the-trade-desk",
+      "evidence": ["script js.adsrvr.org/up_loader.3.0.0.js"]
+    },
+    {
+      "id": "applovin",
+      "evidence": [
+        "scripts s.axon.ai/pixel.js, res4.applovin.com/p/104/...",
+        "request b.applovin.com/v1/pixel"
+      ]
+    },
+    {
+      "id": "dynamic-yield",
+      "evidence": [
+        "scripts cdn.dynamicyield.com/api/8786363/api_dynamic.js, api_static.js",
+        "cookies _dyid, _dyjsession"
+      ]
+    },
+    {
+      "id": "mparticle",
+      "evidence": [
+        "request mp.gymshark.com/tags/JS/v2/<key>/mparticle.js",
+        "cookie mprtcl-v4_98FE4316"
+      ]
+    },
+    {
+      "id": "algolia",
+      "evidence": ["request 2deaes0cuo-dsn.algolia.net/1/indexes/.../query", "cookie _ALGOLIA"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": ["scripts cdn.cookielaw.org/scripttemplates/otSDKStub.js", "global OneTrust"]
+    },
+    {
+      "id": "intercom",
+      "evidence": ["script widget.intercom.io/widget/r2v7ynki", "global Intercom"]
+    },
+    {
+      "id": "datadog-rum",
+      "evidence": ["global DD_RUM", "cookie _dd_s"]
+    },
+    {
+      "id": "proofpoint",
+      "evidence": ["MX mx07-005a6901.pphosted.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-1444.awsdns-52.org and two more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "slick",
+      "why": "only the selector .slick-slider"
+    }
+  ],
+  "notes": "Not labeled: Braze (only the global braze), the khaos and audit cookies, Gymshark's own metrics scripts."
+}

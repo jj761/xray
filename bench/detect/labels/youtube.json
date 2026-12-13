@@ -1,0 +1,19 @@
+{
+  "site": "youtube",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "polymer",
+      "evidence": ["global Polymer.version=3.5.0"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com/css2", "fonts fonts.gstatic.com/s/roboto/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX smtp.google.com"]
+    }
+  ],
+  "unsure": []
+}

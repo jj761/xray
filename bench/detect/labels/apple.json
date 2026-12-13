@@ -1,0 +1,16 @@
+{
+  "site": "apple",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "adobe-analytics",
+      "evidence": [
+        "global AppMeasurement",
+        "request securemetrics.apple.com/b/ss/applestoreww/1/JS-2.23.0/...",
+        "cookies s_vi, s_fid"
+      ]
+    }
+  ],
+  "unsure": [],
+  "notes": "Apple's own CDN (aaplimg.com), DNS and mail servers were not labeled."
+}

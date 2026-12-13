@@ -1,0 +1,67 @@
+{
+  "site": "substack",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": [
+        "header server: cloudflare",
+        "header cf-ray",
+        "requests /cdn-cgi/challenge-platform/"
+      ]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "evidence": ["script static.cloudflareinsights.com/beacon.min.js", "global __cfBeacon"]
+    },
+    {
+      "id": "express",
+      "evidence": ["header x-powered-by: Express"]
+    },
+    {
+      "id": "react-helmet",
+      "evidence": ["selector [data-rh]"]
+    },
+    {
+      "id": "react",
+      "evidence": [
+        "script substackcdn.com/bundle/static/js/lib-react.*.js",
+        "implied by React Helmet"
+      ]
+    },
+    {
+      "id": "datadog-rum",
+      "evidence": [
+        "script www.datadoghq-browser-agent.com/us1/v5/datadog-rum.js",
+        "global DD_RUM",
+        "cookie _dd_s"
+      ]
+    },
+    {
+      "id": "aws-elb",
+      "evidence": ["cookies AWSALBTG, AWSALBTGCORS"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["fonts fonts.gstatic.com/s/spectral/"]
+    },
+    {
+      "id": "mailgun",
+      "evidence": ["MX mxa.mailgun.org, mxb.mailgun.org", "SPF include:mailgun.org"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS ali.ns.cloudflare.com, lee.ns.cloudflare.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "segment",
+      "why": "only the cookie ajs_anonymous_id"
+    }
+  ]
+}

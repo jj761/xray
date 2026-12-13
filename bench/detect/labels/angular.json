@@ -1,0 +1,40 @@
+{
+  "site": "angular",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "angular",
+      "evidence": ["selector [ng-version]", "script angular.dev/main-*.js"]
+    },
+    {
+      "id": "firebase-hosting",
+      "evidence": ["header vary: x-fh-requested-host", "TXT hosting-site"]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header x-served-by: cache-xxx", "headers x-cache, x-timer"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com/css2", "fonts fonts.gstatic.com/s/inter/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX smtp.google.com"]
+    },
+    {
+      "id": "google-cloud-dns",
+      "evidence": ["NS ns-cloud-a1.googledomains.com and three more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ]
+}

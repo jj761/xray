@@ -1,0 +1,36 @@
+{
+  "site": "isro",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": [
+        "header server: cloudflare",
+        "header cf-ray",
+        "DNS CNAME www.isro.gov.in.cdn.cloudflare.net"
+      ]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "evidence": ["script static.cloudflareinsights.com/beacon.min.js", "global __cfBeacon"]
+    },
+    {
+      "id": "swiper",
+      "evidence": ["global Swiper"]
+    },
+    {
+      "id": "bootstrap",
+      "evidence": ["global bootstrap.Tooltip.VERSION=5.3.8"]
+    },
+    {
+      "id": "aos",
+      "evidence": ["script /assets/vendor/aos/aos.js"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "font-awesome",
+      "why": "only the classes .fa, .fas, .fab, no Font Awesome file by name"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "site": "hotstar",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "akamai",
+      "evidence": [
+        "header server: AkamaiNetStorage",
+        "header akamai-grn",
+        "DNS CNAME www.hotstar.com-sni.edgekey.net"
+      ]
+    },
+    {
+      "id": "akamai-bot-manager",
+      "evidence": ["cookies _abck, bm_sz"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX smtp.google.com"]
+    },
+    {
+      "id": "proofpoint",
+      "evidence": ["MX mxa-0083d201.gslb.pphosted.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-1645.awsdns-13.co.uk and three more awsdns servers"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (w-full, flex items-center)"
+    }
+  ],
+  "notes": "The page served was a short gate page (logo and background image only), likely the answer for visitors outside India."
+}

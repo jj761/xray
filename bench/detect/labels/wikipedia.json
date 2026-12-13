@@ -1,0 +1,11 @@
+{
+  "site": "wikipedia",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "apache-traffic-server",
+      "evidence": ["header server: ATS/9.2.16"]
+    }
+  ],
+  "unsure": []
+}

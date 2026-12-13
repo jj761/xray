@@ -1,0 +1,29 @@
+{
+  "site": "gov-uk",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx"]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header x-served-by: cache-xxx", "header x-timer"]
+    },
+    {
+      "id": "ruby-on-rails",
+      "evidence": ["meta csrf-param=authenticity_token", "header x-runtime"]
+    },
+    {
+      "id": "speedcurve",
+      "evidence": ["scripts /assets/frontend/govuk_publishing_components/vendor/lux/lux-*.js"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "varnish",
+      "why": "via: 1.1 varnish is Fastly's"
+    }
+  ],
+  "notes": "GOV.UK's own publishing components were not labeled."
+}

@@ -1,0 +1,77 @@
+{
+  "site": "stanford",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "header x-powered-by: Next.js",
+        "global next.version=16.2.9",
+        "scripts /_next/static/chunks/"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "turbopack",
+      "evidence": ["script /_next/static/chunks/turbopack-0jsowzivjhjgb.js"]
+    },
+    {
+      "id": "netlify",
+      "evidence": [
+        "header server: Netlify",
+        "header x-nf-request-id",
+        "CNAME stanford.netlifyglobalcdn.com"
+      ]
+    },
+    {
+      "id": "storyblok",
+      "evidence": ["requests a2-us.storyblok.com, a-us.storyblok.com"]
+    },
+    {
+      "id": "contentsquare",
+      "evidence": ["scripts t.contentsquare.net/uxa/deb31d7b75181.js", "cookie _cs_id"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq.version=2.9.445"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect", "cookie _ga"]
+    },
+    {
+      "id": "font-awesome",
+      "evidence": ["globals FontAwesomeConfig, ___FONT_AWESOME___"]
+    },
+    {
+      "id": "youtube",
+      "evidence": ["scripts www.youtube.com/iframe_api, www-widgetapi.js", "global YT"]
+    },
+    {
+      "id": "proofpoint",
+      "evidence": ["MX mxa-00000d07.gslb.pphosted.com"]
+    },
+    {
+      "id": "dns-made-easy",
+      "evidence": ["NS ns5.dnsmadeeasy.com and two more"]
+    },
+    {
+      "id": "qualtrics",
+      "evidence": ["SPF include:_spf.qualtrics.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "hotjar",
+      "why": "only the globals hj and _hjSettings, no Hotjar script loaded"
+    },
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names"
+    }
+  ],
+  "notes": "SPF includes for the inbox provider (Microsoft) and icpbounce.com were not labeled. Roboto and googleads requests come from the YouTube embed."
+}

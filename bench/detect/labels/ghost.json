@@ -1,0 +1,66 @@
+{
+  "site": "ghost",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "hugo",
+      "evidence": ["meta generator=Hugo 0.119.0"]
+    },
+    {
+      "id": "netlify",
+      "evidence": [
+        "header server: Netlify",
+        "header x-nf-request-id",
+        "header cache-status: \"Netlify Edge\"",
+        "script /.netlify/scripts/rum"
+      ]
+    },
+    {
+      "id": "alpinejs",
+      "evidence": ["global Alpine.version=3.10.0", "selector [x-data]"]
+    },
+    {
+      "id": "plausible",
+      "evidence": ["global plausible", "script /js/script.js"]
+    },
+    {
+      "id": "ahrefs-analytics",
+      "evidence": ["script analytics.ahrefs.com/analytics.js"]
+    },
+    {
+      "id": "dub",
+      "evidence": ["script www.dubcdn.com/analytics/script.js"]
+    },
+    {
+      "id": "firstpromoter",
+      "evidence": ["script cdn.firstpromoter.com/fpr.js"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "campaign-monitor",
+      "evidence": ["SPF include:cmail1.com"]
+    },
+    {
+      "id": "mandrill",
+      "evidence": ["SPF include:spf.mandrillapp.com"]
+    },
+    {
+      "id": "help-scout",
+      "evidence": ["SPF include:helpscoutemail.com"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS sara.ns.cloudflare.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ],
+  "notes": "The site's own pages are built with Hugo; the Ghost product is not running on ghost.org's home page."
+}

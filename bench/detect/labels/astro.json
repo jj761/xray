@@ -1,0 +1,35 @@
+{
+  "site": "astro",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "astro",
+      "evidence": ["meta generator=Astro v7.4.14", "scripts /_astro/"]
+    },
+    {
+      "id": "tailwind-css",
+      "evidence": ["stylesheet /_astro/tailwind.DHJAH5Zx.css"]
+    },
+    {
+      "id": "preact",
+      "evidence": ["global preact"]
+    },
+    {
+      "id": "fathom",
+      "evidence": ["script cdn.usefathom.com/script.js", "global fathom"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS kara.ns.cloudflare.com, felicity.ns.cloudflare.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    }
+  ],
+  "unsure": []
+}

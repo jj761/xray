@@ -1,0 +1,87 @@
+{
+  "site": "razorpay",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "framer",
+      "evidence": [
+        "meta generator=Framer 18ca687",
+        "scripts framerusercontent.com/sites/.../script_main.mjs",
+        "selector [data-framer-hydrate-v2]"
+      ]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["header server: CloudFront", "header x-amz-cf-id"]
+    },
+    {
+      "id": "segment",
+      "evidence": [
+        "requests cdn.segment.com/analytics.js/v1/...",
+        "global analytics.VERSION=1.84.4",
+        "cookie ajs_anonymous_id"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "scripts googleads.g.doubleclick.net/pagead/viewthroughconversion/928471290/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/collect", "cookies _ga, _ga_F42RZ69DW8"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "script scripts.clarity.ms/.../clarity.js",
+        "global clarity",
+        "cookies _clck, _clsk"
+      ]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": [
+        "script snap.licdn.com/li.lms-analytics/insight.min.js",
+        "global lintrk",
+        "request px.ads.linkedin.com/collect"
+      ]
+    },
+    {
+      "id": "sentry",
+      "evidence": [
+        "script browser.sentry-cdn.com/10.32.1/bundle.tracing.min.js",
+        "global Sentry.SDK_VERSION=10.32.1",
+        "request ingest.sentry.io"
+      ]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["font requests fonts.gstatic.com/s/lato/"]
+    },
+    {
+      "id": "styled-components",
+      "evidence": ["selector [data-styled]"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-74.awsdns-09.com and three more awsdns servers"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady, no request to YouTube"
+    }
+  ]
+}

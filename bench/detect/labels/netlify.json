@@ -1,0 +1,97 @@
+{
+  "site": "netlify",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "astro",
+      "evidence": ["meta generator=Astro v7.3.8", "global Astro", "selector astro-island"]
+    },
+    {
+      "id": "netlify",
+      "evidence": [
+        "header server: Netlify",
+        "header x-nf-request-id",
+        "header cache-status: \"Netlify Edge\""
+      ]
+    },
+    {
+      "id": "netlify-dns",
+      "evidence": ["NS ns01.netlifydns.com and three more"]
+    },
+    {
+      "id": "ns1",
+      "evidence": ["NS dns1.p04.nsone.net and three more"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": ["scripts cdn.cookielaw.org/.../OtAutoBlock.js, otSDKStub.js", "global OneTrust"]
+    },
+    {
+      "id": "segment",
+      "evidence": [
+        "script cdn.segment.com/analytics.js/v1/<key>/...",
+        "global analytics.VERSION=1.84.4",
+        "request api.segment.io"
+      ]
+    },
+    {
+      "id": "amplitude",
+      "evidence": [
+        "script cdn.segment.com/next-integrations/actions/amplitude-plugins/... (Segment destination)"
+      ]
+    },
+    {
+      "id": "hubspot",
+      "evidence": [
+        "scripts js.hs-scripts.com/7477936.js, js.hs-analytics.net/...",
+        "globals _hsq, hbspt",
+        "cookies __hstc, hubspotutk",
+        "SPF include:7477936.spf06.hubspotemail.net"
+      ]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["requests analytics.google.com, stats.g.doubleclick.net", "cookie _ga"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "script googleads.g.doubleclick.net/pagead/viewthroughconversion/957669464/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js", "global rdt"]
+    },
+    {
+      "id": "recaptcha",
+      "evidence": ["script www.google.com/recaptcha/enterprise.js", "global grecaptcha"]
+    },
+    {
+      "id": "datadog-rum",
+      "evidence": ["global DD_RUM", "request rum.browser-intake-datadoghq.com", "cookie _dd_s"]
+    },
+    {
+      "id": "partnerstack",
+      "evidence": ["requests partnerlinks.io, grsm.io"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-ses",
+      "evidence": ["SPF include:amazonses.com"]
+    }
+  ],
+  "unsure": []
+}

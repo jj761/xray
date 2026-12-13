@@ -1,0 +1,126 @@
+{
+  "site": "nike",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": ["global next.version=15.5.11", "global __NEXT_DATA__", "selector #__next"]
+    },
+    {
+      "id": "react",
+      "evidence": ["global React.version=18.3.1"]
+    },
+    {
+      "id": "emotion",
+      "evidence": ["selectors [data-emotion], style[data-emotion]"]
+    },
+    {
+      "id": "lodash",
+      "evidence": ["global _.VERSION=4.17.21"]
+    },
+    {
+      "id": "akamai",
+      "evidence": [
+        "header akamai-grn",
+        "header x-akamai-transformed",
+        "CNAME www.nike.com-v1.edgekey.net"
+      ]
+    },
+    {
+      "id": "akamai-mpulse",
+      "evidence": ["script s.go-mpulse.net/boomerang/...", "global BOOMR"]
+    },
+    {
+      "id": "kasada",
+      "evidence": ["cookies KP_UIDz, KP_UIDz-ssn", "script api.nike.com/<uuid>/<uuid>/p.js path"]
+    },
+    {
+      "id": "new-relic",
+      "evidence": ["globals NREUM, newrelic", "request js-agent.newrelic.com/nr-spa-1.324.1.min.js"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request collect.nike.com/g/collect (server-side tagging)"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": ["request googleads.g.doubleclick.net/pagead/viewthroughconversion/947143981/"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js"]
+    },
+    {
+      "id": "tiktok-pixel",
+      "evidence": ["scripts analytics.tiktok.com/i18n/pixel/static/..."]
+    },
+    {
+      "id": "pinterest-tag",
+      "evidence": [
+        "scripts s.pinimg.com/ct/core.js, s.pinimg.com/ct/lib/main.*.js",
+        "request ct.pinterest.com/user/"
+      ]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js"]
+    },
+    {
+      "id": "snapchat-pixel",
+      "evidence": ["script sc-static.net/scevent.min.js", "requests tr.snapchat.com"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js"]
+    },
+    {
+      "id": "amazon-ads",
+      "evidence": ["script c.amazon-adsystem.com/aat/amzn.js"]
+    },
+    {
+      "id": "the-trade-desk",
+      "evidence": ["script js.adsrvr.org/up_loader.1.1.0.js"]
+    },
+    {
+      "id": "singular",
+      "evidence": [
+        "script web-sdk-cdn.singular.net/singular-sdk/latest/singular-sdk.js",
+        "requests sdk-api-v1.singular.net"
+      ]
+    },
+    {
+      "id": "salesforce-embedded-service",
+      "evidence": [
+        "scripts nikeconsumerservices.my.site.com/ESWWebEnglishUSGuest.../assets/js/",
+        "request nikeconsumerservices.my.salesforce-scrt.com/embeddedservice/v1/businesshours"
+      ]
+    },
+    {
+      "id": "proofpoint",
+      "evidence": ["MX mxa-001b6002.gslb.pphosted.com"]
+    },
+    {
+      "id": "adobe-experience-platform",
+      "evidence": ["cookie kndctr_<org>_AdobeOrg_identity (Adobe Web SDK)"]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["script /_next/static/chunks/webpack-<hash>.js"]
+    },
+    {
+      "id": "akamai-bot-manager",
+      "evidence": ["cookies ak_bmsc, bm_sv"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "bootstrap",
+      "why": "bootstrap.min.js and bootstrap.min.css load only inside the Salesforce chat frame on my.site.com"
+    }
+  ],
+  "notes": "Not labeled: s.c8.io and bzrcdn.openai.com tags (unidentified), Tapad and Rubicon sync requests."
+}

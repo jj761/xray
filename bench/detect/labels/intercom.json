@@ -1,0 +1,94 @@
+{
+  "site": "intercom",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "global next.version=16.4.6",
+        "header x-powered-by: Next.js",
+        "scripts /_next/static/"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "vercel",
+      "evidence": ["header server: Vercel", "header x-vercel-id"]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["header via: ... cloudfront.net (CloudFront)", "header x-amz-cf-pop"]
+    },
+    {
+      "id": "intercom",
+      "evidence": [
+        "script widget.intercom.io/widget/tx2p130c",
+        "globals Intercom, intercomSettings"
+      ]
+    },
+    {
+      "id": "aws-waf",
+      "evidence": [
+        "script 380ce6d4f3e0.edge.sdk.awswaf.com/.../challenge.js",
+        "cookie aws-waf-token"
+      ]
+    },
+    {
+      "id": "datadog-rum",
+      "evidence": [
+        "global DD_RUM",
+        "request browser-intake-datadoghq.com/api/v2/rum",
+        "cookie _dd_s"
+      ]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__"]
+    },
+    {
+      "id": "sanity",
+      "evidence": ["images cdn.sanity.io/images/4bgok82s/"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": ["request cdn.cookielaw.org/scripttemplates/otSDKStub.js"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:servers.mcsv.net"]
+    },
+    {
+      "id": "mandrill",
+      "evidence": ["SPF include:spf.mandrillapp.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-895.awsdns-47.net and three more"]
+    },
+    {
+      "id": "amazon-ses",
+      "evidence": ["SPF include:amazonses.com"]
+    },
+    {
+      "id": "marketo",
+      "evidence": ["SPF include:mktomail.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ]
+}

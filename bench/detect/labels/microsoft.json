@@ -1,0 +1,93 @@
+{
+  "site": "microsoft",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "adobe-experience-manager",
+      "evidence": ["meta awa-cms=AEM", "scripts /echo/etc.clientlibs/"]
+    },
+    {
+      "id": "azure-front-door",
+      "evidence": ["header x-azure-ref", "request uhf-exp-fd-...b02.azurefd.net"]
+    },
+    {
+      "id": "akamai",
+      "evidence": ["CNAME www.microsoft.com-c-3.edgekey.net", "header x-edgescape-location"]
+    },
+    {
+      "id": "akamai-bot-manager",
+      "evidence": ["cookie ak_bmsc"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.5.1"]
+    },
+    {
+      "id": "lit",
+      "evidence": ["globals litElementVersions, litHtmlVersions"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": ["request googleads.g.doubleclick.net/pagead/viewthroughconversion/923371515/"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global UET", "cookies _uetsid, _uetvid"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": ["script scripts.clarity.ms/0.8.82-beta/clarity.js", "cookies _clck, _clsk"]
+    },
+    {
+      "id": "hotjar",
+      "evidence": ["script static.hj.contentsquare.net/c/hotjar-6627002.js", "global _hjSettings"]
+    },
+    {
+      "id": "contentsquare",
+      "evidence": ["script cdnssl.clicktale.net/www32/ptc/...js", "cookies _cs_id, _cs_s"]
+    },
+    {
+      "id": "adobe-launch",
+      "evidence": ["global _satellite"]
+    },
+    {
+      "id": "adobe-target",
+      "evidence": ["request target.microsoft.com/rest/v1/delivery", "cookies at_check, mbox"]
+    },
+    {
+      "id": "adobe-audience-manager",
+      "evidence": ["request dpm.demdex.net/id"]
+    },
+    {
+      "id": "microsoft-365",
+      "evidence": ["MX microsoft-com.mail.protection.outlook.com"]
+    },
+    {
+      "id": "azure-dns",
+      "evidence": ["NS ns1-39.azure-dns.com and two more"]
+    },
+    {
+      "id": "aspnet",
+      "evidence": ["cookie .AspNetCore.OpenIdConnect.Nonce.* (ASP.NET Core sign-in)"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "heap",
+      "why": "only the global heap, no Heap script request"
+    },
+    {
+      "id": "linkedin-insight",
+      "why": "only px.ads.linkedin.com/collect and sync cookies, no Insight Tag script"
+    },
+    {
+      "id": "google-analytics",
+      "why": "only gtag.js, no collect request or _ga cookie"
+    },
+    {
+      "id": "ant-design",
+      "why": "only class names containing ant-"
+    }
+  ],
+  "notes": "Adobe's RUM script (rum.hlx.page) and Microsoft's own collectors were not labeled."
+}

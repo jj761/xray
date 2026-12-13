@@ -1,0 +1,39 @@
+{
+  "site": "vuejs",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "vitepress",
+      "evidence": ["meta generator=VitePress v2.0.0-alpha.17", "stylesheet /vp-icons.css"]
+    },
+    {
+      "id": "vue",
+      "evidence": ["global __VUE__", "selector #app"]
+    },
+    {
+      "id": "netlify",
+      "evidence": ["header server: Netlify", "header cache-status: \"Netlify Edge\""]
+    },
+    {
+      "id": "fathom",
+      "evidence": ["script cdn.usefathom.com/script.js", "global fathom"]
+    },
+    {
+      "id": "algolia-docsearch",
+      "evidence": ["global docsearch", "selector .DocSearch"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS pat.ns.cloudflare.com, lee.ns.cloudflare.com"]
+    }
+  ],
+  "unsure": []
+}

@@ -1,0 +1,48 @@
+{
+  "site": "vercel",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "global next.version=16.6.0-canary.10",
+        "header x-powered-by: Next.js, Payload",
+        "header x-nextjs-prerender"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "vercel",
+      "evidence": ["header server: Vercel", "header x-vercel-id", "header x-vercel-cache"]
+    },
+    {
+      "id": "payload-cms",
+      "evidence": ["header x-powered-by: Next.js, Payload"]
+    },
+    {
+      "id": "vercel-analytics",
+      "evidence": ["globals va, vaq, si"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__", "request o205439.ingest.us.sentry.io/api/.../envelope/"]
+    },
+    {
+      "id": "vercel-dns",
+      "evidence": ["NS ns1.vercel-dns.com, ns2.vercel-dns.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ]
+}

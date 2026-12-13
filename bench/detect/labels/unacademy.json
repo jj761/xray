@@ -1,0 +1,112 @@
+{
+  "site": "unacademy",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": ["global __NEXT_DATA__", "global next.version=13.1.2", "header x-nextjs-cache"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["header via: ... cloudfront.net (CloudFront)", "header x-amz-cf-id"]
+    },
+    {
+      "id": "nginx",
+      "evidence": ["header x-nginx-cache-status"]
+    },
+    {
+      "id": "emotion",
+      "evidence": ["selector style[data-emotion]"]
+    },
+    {
+      "id": "material-ui",
+      "evidence": ["class names starting with Mui"]
+    },
+    {
+      "id": "lodash",
+      "evidence": ["global _.VERSION=4.17.21"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "script www.google-analytics.com/analytics.js",
+        "request analytics.google.com/g/collect",
+        "cookie _ga"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "scripts googleads.g.doubleclick.net/pagead/viewthroughconversion/10852057838/",
+        "requests www.googleadservices.com/pagead/conversion/"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": [
+        "script connect.facebook.net/signals/config/1633249020241087",
+        "request connect.facebook.net/en_US/fbevents.js",
+        "global fbq"
+      ]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "amplitude",
+      "evidence": [
+        "scripts cdn.amplitude.com/libs/analytics-browser-gtm-2.33.4-min.js.gz",
+        "global amplitude",
+        "request api2.amplitude.com"
+      ]
+    },
+    {
+      "id": "webengage",
+      "evidence": ["script ssl.widgets.webengage.com/js/webengage-min-v-6.0.js", "global webengage"]
+    },
+    {
+      "id": "segment",
+      "evidence": ["request api.segment.io/v1/track", "global analytics"]
+    },
+    {
+      "id": "youtube",
+      "evidence": [
+        "selector iframe[src*=\"youtube.com/embed\"]",
+        "requests www.youtube.com/s/player/",
+        "cookies YSC on .youtube.com"
+      ]
+    },
+    {
+      "id": "vercel-analytics",
+      "evidence": ["request vitals.vercel-insights.com/v1/vitals"]
+    },
+    {
+      "id": "partytown",
+      "evidence": ["global partytown", "selector script[type=\"text/partytown\"]"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-22.awsdns-02.com and three more awsdns servers"]
+    },
+    {
+      "id": "webpack",
+      "evidence": [
+        "script static.uacdn.net/production/_next/static/chunks/webpack-474a12b1a0908576.js"
+      ]
+    }
+  ],
+  "unsure": []
+}

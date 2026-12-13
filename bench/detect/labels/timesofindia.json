@@ -1,0 +1,95 @@
+{
+  "site": "timesofindia",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "akamai",
+      "evidence": [
+        "header akamai-timesinternet-grn",
+        "DNS CNAME timesofindia.indiatimes.com-v1.edgekey.net"
+      ]
+    },
+    {
+      "id": "akamai-bot-manager",
+      "evidence": ["cookies _abck, bm_sz"]
+    },
+    {
+      "id": "akamai-dns",
+      "evidence": ["NS a2-65.akam.net and four more akam.net servers"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["requests www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/collect", "cookies _ga, _ga_FCN624MN68"]
+    },
+    {
+      "id": "google-ad-manager",
+      "evidence": ["script securepubads.g.doubleclick.net/tag/js/gpt.js", "global googletag"]
+    },
+    {
+      "id": "prebid",
+      "evidence": [
+        "global pbjs.version=v11.19.0",
+        "script assets.toiimg.com/assets/prebid/js/til_prebid_new.js"
+      ]
+    },
+    {
+      "id": "amazon-publisher-services",
+      "evidence": ["script c.amazon-adsystem.com/aax2/apstag.js", "global apstag"]
+    },
+    {
+      "id": "google-funding-choices",
+      "evidence": ["scripts fundingchoicesmessages.google.com", "global __tcfapi", "cookie FCCDCF"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": ["script www.clarity.ms/tag/omgopi914d", "global clarity"]
+    },
+    {
+      "id": "netcore",
+      "evidence": ["scripts cdnt.netcoresmartech.com, osjs.netcoresmartech.com", "global smartech"]
+    },
+    {
+      "id": "comscore",
+      "evidence": ["global _comscore", "script /video_comscore_api/version-3.cms"]
+    },
+    {
+      "id": "mgid",
+      "evidence": ["script a.mgid.com/mgsensor.js", "cookies MgidSensorHref, MgidSensorNVis"]
+    },
+    {
+      "id": "colombia",
+      "evidence": ["script static.clmbtech.com/ad/commons/js/2658/toi/colombia_v2.js"]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "react",
+      "evidence": ["selector [data-reactroot]"]
+    },
+    {
+      "id": "pubmatic",
+      "evidence": ["script ads.pubmatic.com/AdServer/js/google-esp.js"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["fonts fonts.gstatic.com/s/rethinksans/"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "taboola",
+      "why": "global _taboola, but only prebid sync frames from cdn.taboola.com, no Taboola loader"
+    },
+    {
+      "id": "slick",
+      "why": "only the class .slick-slider"
+    }
+  ],
+  "notes": "Redirected to the Gulf edition at /gcc."
+}

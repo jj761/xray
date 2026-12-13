@@ -1,0 +1,60 @@
+{
+  "site": "mygov",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "drupal",
+      "evidence": [
+        "globals Drupal, drupalSettings",
+        "header x-drupal-dynamic-cache",
+        "scripts /core/misc/drupal.js"
+      ]
+    },
+    {
+      "id": "jquery",
+      "evidence": [
+        "global jQuery.fn.jquery=3.7.1",
+        "script /core/assets/vendor/jquery/jquery.min.js"
+      ]
+    },
+    {
+      "id": "owl-carousel",
+      "evidence": ["script .../assets/js/owl.carousel.min.js", "selector .owl-carousel"]
+    },
+    {
+      "id": "akamai",
+      "evidence": ["CNAME www.mygov.in.akamaized.net"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect", "cookies _ga, _ga_GQNNN9RDK4"]
+    },
+    {
+      "id": "facebook-sdk",
+      "evidence": ["scripts connect.facebook.net/en_US/sdk.js", "global FB"]
+    },
+    {
+      "id": "twitter-widgets",
+      "evidence": [
+        "script platform.twitter.com/widgets.js",
+        "global twttr",
+        "selector .twitter-tweet"
+      ]
+    },
+    {
+      "id": "instagram-embed",
+      "evidence": [
+        "script www.instagram.com/embed.js",
+        "global instgrm",
+        "selector .instagram-media"
+      ]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "linkedin-insight",
+      "why": "only static.licdn.com requests and LinkedIn cookies from an embed, no Insight Tag"
+    }
+  ],
+  "notes": "Not labeled: the AlteonP cookie (Radware load balancer), the government's own DNS and mail hosts, js-cookie and once."
+}

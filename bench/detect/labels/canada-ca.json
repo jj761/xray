@@ -1,0 +1,72 @@
+{
+  "site": "canada-ca",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "akamai",
+      "evidence": [
+        "header akamai-grn",
+        "header x-akamai-transformed",
+        "CNAME www.canada.ca.edgekey.net"
+      ]
+    },
+    {
+      "id": "apache",
+      "evidence": ["header server: Apache"]
+    },
+    {
+      "id": "adobe-experience-manager",
+      "evidence": ["header x-dispatcher", "header x-vhost: publish", "paths /etc/designs/canada/"]
+    },
+    {
+      "id": "adobe-launch",
+      "evidence": ["scripts assets.adobedtm.com/.../launch-*.min.js", "global _satellite"]
+    },
+    {
+      "id": "adobe-analytics",
+      "evidence": ["global AppMeasurement", "request canada.sc.omtrdc.net/b/ss/..."]
+    },
+    {
+      "id": "adobe-target",
+      "evidence": ["request canada.tt.omtrdc.net/rest/v1/delivery", "cookie at_check"]
+    },
+    {
+      "id": "adobe-audience-manager",
+      "evidence": ["requests dpm.demdex.net/id, canada.demdex.net/dest5.html"]
+    },
+    {
+      "id": "akamai-mpulse",
+      "evidence": ["request s.go-mpulse.net/boomerang/...", "global BOOMR"]
+    },
+    {
+      "id": "jquery",
+      "evidence": [
+        "global jQuery.fn.jquery=2.1.1",
+        "script ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"
+      ]
+    },
+    {
+      "id": "modernizr",
+      "evidence": ["global Modernizr._version=2.8.3"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["fonts fonts.gstatic.com/s/notosans/"]
+    },
+    {
+      "id": "microsoft-365",
+      "evidence": ["MX canada-ca.mail.protection.outlook.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "bootstrap",
+      "why": "only the grid selector .row > [class*=\"col-\"] (the toolkit is built on Bootstrap 3)"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ],
+  "notes": "The Web Experience Toolkit (wet-boew), the Government of Canada's own framework, was not labeled."
+}

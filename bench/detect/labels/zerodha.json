@@ -1,0 +1,23 @@
+{
+  "site": "zerodha",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray", "cookie __cf_bm"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS ken.ns.cloudflare.com, kara.ns.cloudflare.com"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css", "font fonts.gstatic.com/s/inter/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    }
+  ],
+  "unsure": []
+}

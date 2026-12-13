@@ -1,0 +1,123 @@
+{
+  "site": "bluetokai",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "shopify",
+      "evidence": [
+        "global Shopify.shop=blue-tokai-coffee-roasters.myshopify.com",
+        "scripts cdn.shopify.com/shopifycloud/"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header cf-ray"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.6.4"]
+    },
+    {
+      "id": "slick",
+      "evidence": ["stylesheet /cdn/shop/t/82/assets/slick.css", "selector .slick-slider"]
+    },
+    {
+      "id": "flickity",
+      "evidence": ["global Flickity"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["requests www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/collect", "cookies _ga, _ga_8M0H88DR2V"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "script googleads.g.doubleclick.net/pagead/viewthroughconversion/999580821/",
+        "request www.googleadservices.com/pagead/conversion/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global uetq"]
+    },
+    {
+      "id": "twitter-ads",
+      "evidence": ["script static.ads-twitter.com/uwt.js", "global twq"]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "quora-pixel",
+      "evidence": ["script a.quora.com/qevents.js", "global qp"]
+    },
+    {
+      "id": "hotjar",
+      "evidence": ["script static.hotjar.com/c/hotjar-3023378.js", "global hj"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": ["scripts www.clarity.ms/tag/...", "global clarity", "cookie _clck"]
+    },
+    {
+      "id": "kissmetrics",
+      "evidence": ["script scripts.kissmetrics.com/....2.js", "global _kmq"]
+    },
+    {
+      "id": "clevertap",
+      "evidence": ["request wzrkt.com/a", "global clevertap", "cookie WZRK_S_6KK-8K6-476Z"]
+    },
+    {
+      "id": "razorpay",
+      "evidence": [
+        "script checkout.razorpay.com/v1/magic-checkout.js",
+        "scripts magic-plugins.razorpay.com",
+        "global Razorpay"
+      ]
+    },
+    {
+      "id": "limechat",
+      "evidence": [
+        "script s3.ap-south-1.amazonaws.com/cdn.limechat.ai/packs/js/LC_sdk/v1/sdk.js",
+        "request app.limechat.ai/widget_config"
+      ]
+    },
+    {
+      "id": "chatwoot",
+      "evidence": ["globals chatwootSDK, $chatwoot"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2", "font fonts.gstatic.com/s/cormorant/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-1883.awsdns-43.co.uk and three more awsdns servers"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "svelte",
+      "why": "only the global __svelte"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ],
+  "notes": "Small scripts from pidge.in, nitrocommerce.ai, bikayi.app and makehook.ws were not labeled."
+}

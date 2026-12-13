@@ -1,0 +1,72 @@
+{
+  "site": "netflix",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "envoy",
+      "evidence": ["header server: envoy", "header x-envoy-upstream-service-time"]
+    },
+    {
+      "id": "lodash",
+      "evidence": ["global _.VERSION=4.17.21"]
+    },
+    {
+      "id": "emotion",
+      "evidence": ["selectors [data-emotion], style[data-emotion]", "meta emotion-insertion-point"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": [
+        "scripts help.nflxext.com/helpcenter/OneTrust/... (self-hosted)",
+        "global OneTrust",
+        "selector #onetrust-consent-sdk"
+      ]
+    },
+    {
+      "id": "recaptcha",
+      "evidence": [
+        "script www.google.com/recaptcha/enterprise.js",
+        "global grecaptcha",
+        "selector .grecaptcha-badge"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "requests googleads.g.doubleclick.net, www.googleadservices.com",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["request connect.facebook.net/en_US/fbevents.js"]
+    },
+    {
+      "id": "snapchat-pixel",
+      "evidence": ["request sc-static.net/scevent.min.js", "requests tr.snapchat.com"]
+    },
+    {
+      "id": "tiktok-pixel",
+      "evidence": ["requests analytics.tiktok.com", "cookie _ttp"]
+    },
+    {
+      "id": "the-trade-desk",
+      "evidence": ["requests js.adsrvr.org"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-1984.awsdns-56.co.uk and three more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "google-analytics",
+      "why": "only gtag/js, no collect request or _ga cookie"
+    }
+  ],
+  "notes": "Not labeled: Netflix's own edge (nflxvideo.net, nflxso.net), logging hosts, Tapad and Rubicon sync requests."
+}

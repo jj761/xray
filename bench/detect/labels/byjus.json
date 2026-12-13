@@ -1,0 +1,95 @@
+{
+  "site": "byjus",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "wordpress",
+      "evidence": ["scripts /wp-content/themes/html5blank-stable/...", "header link to /wp-json/"]
+    },
+    {
+      "id": "apache",
+      "evidence": ["header server: Apache/2.4.71 (Amazon Linux) OpenSSL/3.5.8"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.3.1"]
+    },
+    {
+      "id": "bootstrap",
+      "evidence": ["script cdn1.byjus.com/byjusweb/lib/bootstrap/js/bootstrap.min.js"]
+    },
+    {
+      "id": "slick",
+      "evidence": [
+        "stylesheet cdn1.byjus.com/byjusweb/lib/slick/slick.min.css",
+        "selector .slick-slider"
+      ]
+    },
+    {
+      "id": "youtube",
+      "evidence": ["script www.youtube.com/iframe_api", "global YT", "cookies YSC on .youtube.com"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["requests www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["script www.google-analytics.com/analytics.js", "cookies _ga, _gid"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": ["cookie _gcl_au", "request ad.doubleclick.net/ccm/s/collect"]
+    },
+    {
+      "id": "google-adsense",
+      "evidence": [
+        "script pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+        "global adsbygoogle"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "script scripts.clarity.ms/.../clarity.js",
+        "global clarity",
+        "cookies _clck, _clsk"
+      ]
+    },
+    {
+      "id": "fullstory",
+      "evidence": ["script edge.fullstory.com/s/fs.js", "global FS"]
+    },
+    {
+      "id": "clevertap",
+      "evidence": ["script d2r1yp2w7bby2u.cloudfront.net/js/clevertap.min.js", "global clevertap"]
+    },
+    {
+      "id": "razorpay",
+      "evidence": ["global Razorpay"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "sendgrid",
+      "evidence": ["SPF include:sendgrid.net"]
+    },
+    {
+      "id": "font-awesome",
+      "evidence": [
+        "stylesheet cdn1.byjus.com/byjusweb/fonts/font-awesome-4.7.0/css/font-awesome.min.css"
+      ]
+    },
+    {
+      "id": "aos",
+      "evidence": ["script /wp-content/themes/html5blank-stable/js/home/aos.js"]
+    }
+  ],
+  "unsure": []
+}

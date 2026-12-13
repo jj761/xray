@@ -1,0 +1,63 @@
+{
+  "site": "iitb",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "drupal",
+      "evidence": ["meta generator=Drupal 10", "header x-drupal-cache", "global Drupal"]
+    },
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx"]
+    },
+    {
+      "id": "varnish",
+      "evidence": ["header via: 1.1 varnish (Varnish/7.1)"]
+    },
+    {
+      "id": "jquery",
+      "evidence": [
+        "script /core/assets/vendor/jquery/jquery.min.js",
+        "global jQuery.fn.jquery=3.7.1"
+      ]
+    },
+    {
+      "id": "jquery-ui",
+      "evidence": ["stylesheets /core/assets/vendor/jquery.ui/themes/base/"]
+    },
+    {
+      "id": "bootstrap",
+      "evidence": [
+        "script cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js",
+        "global bootstrap.Tooltip.VERSION=5.3.8"
+      ]
+    },
+    {
+      "id": "slick",
+      "evidence": [
+        "script cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js",
+        "selector .slick-slider"
+      ]
+    },
+    {
+      "id": "font-awesome",
+      "evidence": [
+        "request cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css",
+        "selectors .fas, .fab"
+      ]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2"]
+    },
+    {
+      "id": "gtranslate",
+      "evidence": ["script cdn.gtranslate.net/widgets/latest/dropdown.js"]
+    },
+    {
+      "id": "php",
+      "evidence": ["header x-powered-by: PHP/8.4.27"]
+    }
+  ],
+  "unsure": []
+}

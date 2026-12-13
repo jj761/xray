@@ -1,0 +1,104 @@
+{
+  "site": "who",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "sitefinity",
+      "evidence": [
+        "header x-instance-name: SFCMS-WHORG-WHO",
+        "headers sf-cache-status, sf-cache-key",
+        "scripts /Frontend-Assembly/Telerik.Sitefinity.Frontend..."
+      ]
+    },
+    {
+      "id": "aspnet",
+      "evidence": ["scripts /ScriptResource.axd, /WebResource.axd"]
+    },
+    {
+      "id": "azure-application-insights",
+      "evidence": ["header request-context: appId=cid-v1:..."]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.7.1"]
+    },
+    {
+      "id": "gsap",
+      "evidence": [
+        "global gsap.version=3.11.4",
+        "script cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"
+      ]
+    },
+    {
+      "id": "cdnjs",
+      "evidence": ["scripts cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/..."]
+    },
+    {
+      "id": "kendo-ui",
+      "evidence": ["scripts kendo.cdn.telerik.com/2021.1.119/js/kendo.all.min.js"]
+    },
+    {
+      "id": "modernizr",
+      "evidence": ["global Modernizr._version=3.6.0"]
+    },
+    {
+      "id": "select2",
+      "evidence": ["script .../scripts/lib/select2.full.min.js"]
+    },
+    {
+      "id": "font-awesome",
+      "evidence": ["stylesheet use.fontawesome.com", "selectors .fa, .fas"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["script www.google-analytics.com/analytics.js", "cookies _ga, _gid"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": ["cookie _gcl_au"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "scripts www.clarity.ms/tag/ekg7xazin3, scripts.clarity.ms/0.8.82-beta/clarity.js",
+        "cookies _clck, _clsk"
+      ]
+    },
+    {
+      "id": "monsido",
+      "evidence": [
+        "scripts app-script.monsido.com/v2/monsido-script.js, heatmaps.monsido.com/v1/heatmaps.js"
+      ]
+    },
+    {
+      "id": "fundraise-up",
+      "evidence": [
+        "scripts cdn.fundraiseup.com/widget/AMEEWKFZ, static.fundraiseup.com/...",
+        "cookies fundraiseup_cid"
+      ]
+    },
+    {
+      "id": "microsoft-365",
+      "evidence": ["MX who-int.mail.protection.outlook.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "bootstrap",
+      "why": "only the grid selector .row > [class*=\"col-\"]"
+    }
+  ],
+  "notes": "Not labeled: slicknav, picturefill and other small scripts, the organization's own DNS."
+}

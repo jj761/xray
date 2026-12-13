@@ -1,0 +1,48 @@
+{
+  "site": "europa",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "drupal",
+      "evidence": [
+        "meta generator=Drupal 11",
+        "globals Drupal, drupalSettings",
+        "selector [data-drupal-selector]"
+      ]
+    },
+    {
+      "id": "jquery",
+      "evidence": [
+        "global jQuery.fn.jquery=4.0.0",
+        "script /core/assets/vendor/jquery/jquery.min.js"
+      ]
+    },
+    {
+      "id": "moment",
+      "evidence": ["global moment.version=2.29.4"]
+    },
+    {
+      "id": "piwik-pro",
+      "evidence": [
+        "script www.webanalytics.europa.eu/ppms.js",
+        "global _paq",
+        "cookies _pk_id.*, _pk_ses.*"
+      ]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["header via: ... cloudfront.net (CloudFront)", "header x-amz-cf-id"]
+    },
+    {
+      "id": "proofpoint",
+      "evidence": ["MX mxa-00244802.gslb.pphosted.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "matomo",
+      "why": "globals _paq and Piwik and _pk_ cookies are shared by Matomo and Piwik PRO; the script is Piwik PRO's ppms.js"
+    }
+  ],
+  "notes": "The Commission's own web tools (webtools.europa.eu) and survey scripts were not labeled. The Duet web components were not labeled."
+}

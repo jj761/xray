@@ -1,0 +1,111 @@
+{
+  "site": "allbirds",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "shopify",
+      "evidence": [
+        "header powered-by: Shopify",
+        "global Shopify.shop=weareallbirds.myshopify.com",
+        "CNAME shops.myshopify.com",
+        "scripts cdn.shopify.com/shopifycloud/..."
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "vue",
+      "evidence": ["global __VUE__", "selector [data-v-app]"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["cookie _ga, _ga_KB1068K0E6"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "scripts googleads.g.doubleclick.net/pagead/viewthroughconversion/786649265/ and two more",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq.version=2.9.445"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "scripts www.clarity.ms/tag/yrlg0i3snv, scripts.clarity.ms/0.8.78/clarity-extended.js",
+        "cookies _clck, _clsk"
+      ]
+    },
+    {
+      "id": "attentive",
+      "evidence": [
+        "scripts cdn.attn.tv/allbirds/dtag.js",
+        "global __attentive",
+        "cookies __attentive_id, __attentive_session_id"
+      ]
+    },
+    {
+      "id": "impact",
+      "evidence": ["script utt.impactcdn.com/A2840043-...js"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": [
+        "script cdn.cookielaw.org/consent/undefined/OtAutoBlock.js",
+        "global OptanonWrapper"
+      ]
+    },
+    {
+      "id": "redo",
+      "evidence": ["script shopify-extension.getredo.com/v/2.321387/main.js"]
+    },
+    {
+      "id": "govx",
+      "evidence": ["script id-shop.govx.com/app/weareallbirds.myshopify.com/govx.js"]
+    },
+    {
+      "id": "elevar",
+      "evidence": ["request shopify-gtm-suite.getelevar.com/configs/<id>/config.js"]
+    },
+    {
+      "id": "microsoft-365",
+      "evidence": ["MX allbirds-com.mail.protection.outlook.com"]
+    },
+    {
+      "id": "markmonitor-dns",
+      "evidence": ["NS ns1.markmonitor.com and two more"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com/css2", "fonts fonts.gstatic.com/s/barlow/"]
+    },
+    {
+      "id": "swiper",
+      "evidence": ["script /cdn/shop/t/4159/assets/swiper.js", "selector .swiper"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "reddit-pixel",
+      "why": "only the cookie _rdt_uuid, no Reddit script"
+    },
+    {
+      "id": "datadog-rum",
+      "why": "only the global DD_LOGS (Datadog browser logs), no RUM"
+    },
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ],
+  "notes": "The x-dc header names Shopify's serving region and was not labeled."
+}

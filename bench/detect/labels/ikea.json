@@ -1,0 +1,44 @@
+{
+  "site": "ikea",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "astro",
+      "evidence": ["global Astro", "selectors astro-island, script[src*=\"/_astro/\"]"]
+    },
+    {
+      "id": "svelte",
+      "evidence": ["global __svelte"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": [
+        "header server: cloudflare",
+        "header cf-ray",
+        "CNAME www.ikea.com.cdn.cloudflare.net"
+      ]
+    },
+    {
+      "id": "onetrust",
+      "evidence": [
+        "scripts cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+        "global OneTrust",
+        "selector #onetrust-consent-sdk"
+      ]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["script browser.sentry-cdn.com/9.12.0/bundle.tracing.min.js"]
+    },
+    {
+      "id": "microsoft-365",
+      "evidence": ["MX ikea-com.i-v1.mx.microsoft"]
+    },
+    {
+      "id": "csc-dns",
+      "evidence": ["NS udns1.cscdns.net, udns2.cscdns.uk"]
+    }
+  ],
+  "unsure": [],
+  "notes": "Cloudflare Workers (x-proxy-worker header) and IKEA's own ESI fragments were not labeled."
+}

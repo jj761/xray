@@ -1,0 +1,60 @@
+{
+  "site": "gatsby",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "gatsby",
+      "evidence": ["meta generator=Gatsby 4.24.6", "global ___gatsby", "selector #___gatsby"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Gatsby"]
+    },
+    {
+      "id": "emotion",
+      "evidence": ["selectors [data-emotion], style[data-emotion]"]
+    },
+    {
+      "id": "netlify",
+      "evidence": [
+        "header server: Netlify",
+        "header x-nf-request-id",
+        "CNAME netlify.netlifyglobalcdn.com"
+      ]
+    },
+    {
+      "id": "contentful",
+      "evidence": ["images images.ctfassets.net/vkdbses00qqt/..."]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global Sentry.SDK_VERSION=7.14.0"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "google-cloud-dns",
+      "evidence": ["NS ns-cloud-c1.googledomains.com and three more"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "marketo",
+      "why": "the page asked for /js/forms2/js/forms2.min.js on a host named \"undefined\", so the script never loaded"
+    },
+    {
+      "id": "segment",
+      "why": "only a global named analytics"
+    }
+  ]
+}

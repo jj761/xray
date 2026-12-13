@@ -1,0 +1,105 @@
+{
+  "site": "squarespace",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "squarespace",
+      "evidence": [
+        "header server: Squarespace",
+        "global Static.SQUARESPACE_CONTEXT",
+        "scripts assets.squarespace.com"
+      ]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__", "request o109687.ingest.sentry.io"]
+    },
+    {
+      "id": "aws-elb",
+      "evidence": ["cookie AWSALBCORS"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/s/collect"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq.version=2.9.445"]
+    },
+    {
+      "id": "pinterest-tag",
+      "evidence": ["scripts s.pinimg.com/ct/core.js", "global pintrk"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global UET"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js", "global rdt"]
+    },
+    {
+      "id": "amazon-ads",
+      "evidence": ["script c.amazon-adsystem.com/aat/amzn.js"]
+    },
+    {
+      "id": "the-trade-desk",
+      "evidence": ["script js.adsrvr.org/up_loader.3.0.0.js"]
+    },
+    {
+      "id": "impact",
+      "evidence": ["script utt.impactcdn.com/A1325362-...js", "cookie IR_9084"]
+    },
+    {
+      "id": "teads",
+      "evidence": ["script p.teads.tv/teads-fellow.js"]
+    },
+    {
+      "id": "podsights",
+      "evidence": ["script pixel.byspotify.com/ping.min.js", "cookie __spdt"]
+    },
+    {
+      "id": "podscribe",
+      "evidence": ["requests ipv4.pdscrb.com, verifi.pdscrb.com"]
+    },
+    {
+      "id": "magellan-ai",
+      "evidence": ["script cdn.mgln.ai/pixel.min.js", "requests mgln.ai/init, mgln.ai/view"]
+    },
+    {
+      "id": "horizon-next",
+      "evidence": ["script c.hrzn-nxt.com/js/v2.12.0/connect.min.js"]
+    },
+    {
+      "id": "saasquatch",
+      "evidence": ["script fast.ssqt.io/squatch-js@2"]
+    },
+    {
+      "id": "trustarc",
+      "evidence": ["script consent.trustarc.com/notice", "cookie notice_behavior"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "ns1",
+      "evidence": ["NS dns1.p06.nsone.net and three more"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "react",
+      "why": "only chunk file names under react-pages/, no React global or marker"
+    }
+  ],
+  "notes": "Not labeled: unidentified tags (d34r8q7sht0t9k.cloudfront.net, pointmediatracker, syuh.net), the bzrcdn.openai.com tag, sync requests (Tapad, Rubicon, BidSwitch, PubMatic). SPF includes for registrar and relay services are not sending services of the site."
+}

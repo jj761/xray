@@ -1,0 +1,32 @@
+{
+  "site": "theguardian",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "svelte",
+      "evidence": ["global __svelte"]
+    },
+    {
+      "id": "emotion",
+      "evidence": ["selectors [data-emotion], style[data-emotion]"]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header x-timer", "CNAME dualstack.guardian.map.fastly.net"]
+    },
+    {
+      "id": "sourcepoint",
+      "evidence": ["scripts sourcepoint.theguardian.com/unified/... (self-hosted Sourcepoint)"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "ns1",
+      "evidence": ["NS dns1.p04.nsone.net and three more"]
+    }
+  ],
+  "unsure": [],
+  "notes": "The Guardian's own analytics (ophan) and polyfill bundle were not labeled."
+}

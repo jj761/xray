@@ -1,0 +1,99 @@
+{
+  "site": "chargebee",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nuxt",
+      "evidence": [
+        "selector #__nuxt",
+        "selector script#__NUXT_DATA__",
+        "global useNuxtApp",
+        "script /_nuxt4/CblQrxLA.js"
+      ]
+    },
+    {
+      "id": "vue",
+      "evidence": ["implied by Nuxt", "global __VUE__"]
+    },
+    {
+      "id": "amazon-s3",
+      "evidence": ["header server: AmazonS3", "header x-amz-server-side-encryption"]
+    },
+    {
+      "id": "amazon-cloudfront",
+      "evidence": ["header via: ... cloudfront.net (CloudFront)", "header x-amz-cf-id"]
+    },
+    {
+      "id": "vwo",
+      "evidence": [
+        "scripts dev.visualwebsiteoptimizer.com/tag/21063.js",
+        "global VWO",
+        "cookie _vwo_consent"
+      ]
+    },
+    {
+      "id": "marketo",
+      "evidence": ["script go.chargebee.com/js/forms2/js/forms2.min.js", "path /rs/463-NSB-124/"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js"]
+    },
+    {
+      "id": "accessibe",
+      "evidence": [
+        "script acsbapp.com/apps/app/dist/js/app.js",
+        "request cdn.acsbapp.com/config/..."
+      ]
+    },
+    {
+      "id": "chili-piper",
+      "evidence": ["script chargebee.chilipiper.com/concierge-js/cjs/concierge.js"]
+    },
+    {
+      "id": "ahrefs-analytics",
+      "evidence": ["request analytics.ahrefs.com/analytics.js"]
+    },
+    {
+      "id": "consentmanager",
+      "evidence": ["request cdn.consentmanager.net/delivery/customcmp/99969.js"]
+    },
+    {
+      "id": "tailwind-css",
+      "evidence": [
+        "stylesheet webstatic.chargebee.com/.../styles/tailwind-preflight.css",
+        "utility classes sm:, md:, lg:"
+      ]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["request ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-319.awsdns-39.com and three more awsdns servers"]
+    },
+    {
+      "id": "f5-big-ip",
+      "evidence": ["cookie BIGipServer..."]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "splide",
+      "why": "only the class .splide"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "site": "getbootstrap",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "bootstrap",
+      "evidence": [
+        "stylesheet /docs/6.0/dist/css/bootstrap.min.css",
+        "selector .row > [class*=\"col-\"]"
+      ]
+    },
+    {
+      "id": "astro",
+      "evidence": [
+        "meta generator=Astro v7.4.8",
+        "scripts /docs/6.0/assets/*.astro_astro_type_script_*"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "github-pages",
+      "evidence": ["header x-github-request-id", "header x-github-edge-region"]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header x-fastly-request-id", "header x-served-by: cache-xxx"]
+    },
+    {
+      "id": "fathom",
+      "evidence": ["script cdn.usefathom.com/script.js", "global fathom"]
+    },
+    {
+      "id": "carbon-ads",
+      "evidence": ["script cdn.carbonads.com/carbon.js", "request srv.carbonads.net/ads/"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com/css2", "fonts fonts.gstatic.com/s/geistmono/"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS iris.ns.cloudflare.com, tom.ns.cloudflare.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    }
+  ],
+  "unsure": [],
+  "notes": "The Carbon Ads script set the adsrvr, bidr and yahoo pixels; those were not labeled."
+}

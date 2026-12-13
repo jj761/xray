@@ -1,0 +1,81 @@
+{
+  "site": "du",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cms-made-simple",
+      "evidence": [
+        "meta generator=CMS Made Simple",
+        "cookie CMSSESSIDbf0c3eb7c5c3",
+        "stylesheets /tmp/cache/stylesheet_combined_*.css"
+      ]
+    },
+    {
+      "id": "jquery",
+      "evidence": [
+        "scripts ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js",
+        "global jQuery.fn.jquery=1.11.3"
+      ]
+    },
+    {
+      "id": "bootstrap",
+      "evidence": [
+        "script /uploads/du/vendor/bootstrap/js/bootstrap.bundle.min.js",
+        "global bootstrap.Tooltip.VERSION=4.3.1"
+      ]
+    },
+    {
+      "id": "aos",
+      "evidence": [
+        "script unpkg.com/aos@next/dist/aos.js",
+        "stylesheet unpkg.com/aos@next/dist/aos.css"
+      ]
+    },
+    {
+      "id": "hotjar",
+      "evidence": ["script static.hotjar.com/c/hotjar-2186781.js", "global hj"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["requests www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect", "cookies _ga, _ga_L4SCCDN38V"]
+    },
+    {
+      "id": "facebook-sdk",
+      "evidence": ["script connect.facebook.net/en_GB/sdk.js", "global FB"]
+    },
+    {
+      "id": "twitter-widgets",
+      "evidence": [
+        "script platform.twitter.com/widgets.js",
+        "global twttr",
+        "selector .twitter-tweet"
+      ]
+    },
+    {
+      "id": "font-awesome",
+      "evidence": ["stylesheet /uploads/du/fonts/fontawesome/css/all.css", "selectors .fa, .fab"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com/css", "font fonts.gstatic.com/s/poppins/"]
+    },
+    {
+      "id": "google-cloud",
+      "evidence": ["header via: 1.1 google"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX ASPMX.L.GOOGLE.COM"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ]
+}

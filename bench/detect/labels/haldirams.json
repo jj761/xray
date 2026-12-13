@@ -1,0 +1,76 @@
+{
+  "site": "haldirams",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": ["global next.version=16.2.9", "scripts /_next/static/chunks/"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header cf-ray", "header nel with cf-nel"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS liz.ns.cloudflare.com, sage.ns.cloudflare.com"]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "evidence": ["script static.cloudflareinsights.com/beacon.min.js", "global __cfBeacon"]
+    },
+    {
+      "id": "shopify",
+      "evidence": [
+        "requests haldiramsindia.myshopify.com/api/2026-01/graphql.json",
+        "images cdn.shopify.com/s/files/",
+        "cookies _shopify_y, _shopify_s"
+      ]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "recaptcha",
+      "evidence": [
+        "script www.google.com/recaptcha/enterprise.js",
+        "global grecaptcha",
+        "selector .grecaptcha-badge"
+      ]
+    },
+    {
+      "id": "shiprocket",
+      "evidence": [
+        "script sr-cdn.shiprocket.in/sr-promise/static/uc.js",
+        "script fastrr-boost-ui.pickrr.com/assets/js/channels/shopify.js"
+      ]
+    },
+    {
+      "id": "otpless",
+      "evidence": ["script otpless.com/v3/ancestorsCommunication.js"]
+    },
+    {
+      "id": "trackier",
+      "evidence": ["requests static-cdn.trackier.com/rtg/....js"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "swiper",
+      "why": "only the class .swiper"
+    },
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    }
+  ],
+  "notes": "Scripts from floatboolean.com, dripdealz.com and blutrk.click were not identified."
+}

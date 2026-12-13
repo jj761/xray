@@ -1,0 +1,34 @@
+{
+  "site": "remix",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "remix",
+      "evidence": [
+        "requests /assets/npm/.pnpm/@remix-run+.../",
+        "script /assets/app/actions/public/entry.*.ts"
+      ]
+    },
+    {
+      "id": "fly-io",
+      "evidence": ["header server: Fly/96f5d6a5", "header fly-request-id", "header via: 1.1 fly.io"]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header via: 1.1 varnish", "header x-served-by: cache-xxx", "header x-timer"]
+    },
+    {
+      "id": "fathom",
+      "evidence": ["script cdn.usefathom.com/script.js", "global fathom"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS anirban.ns.cloudflare.com, aron.ns.cloudflare.com"]
+    }
+  ],
+  "unsure": []
+}

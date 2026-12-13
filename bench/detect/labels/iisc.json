@@ -1,0 +1,53 @@
+{
+  "site": "iisc",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "wordpress",
+      "evidence": ["scripts /wp-includes/js/jquery/jquery.min.js", "links /wp-content/themes/iisc/"]
+    },
+    {
+      "id": "apache",
+      "evidence": ["header server: Apache"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.7.1"]
+    },
+    {
+      "id": "jquery-ui",
+      "evidence": [
+        "scripts /wp-includes/js/jquery/ui/core.min.js",
+        "script code.jquery.com/ui/1.12.1/jquery-ui.js"
+      ]
+    },
+    {
+      "id": "wpml",
+      "evidence": [
+        "meta generator=WPML ver:5.1.0",
+        "script /wp-content/plugins/sitepress-multilingual-cms/"
+      ]
+    },
+    {
+      "id": "recaptcha",
+      "evidence": ["script www.google.com/recaptcha/api.js", "global grecaptcha"]
+    },
+    {
+      "id": "google-custom-search",
+      "evidence": ["script cse.google.com/cse.js"]
+    },
+    {
+      "id": "bootstrap",
+      "evidence": ["request maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css", "font fonts.gstatic.com/s/sourcesanspro/"]
+    },
+    {
+      "id": "microsoft-365",
+      "evidence": ["MX iisc-ac-in.mail.protection.outlook.com"]
+    }
+  ],
+  "unsure": []
+}

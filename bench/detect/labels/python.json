@@ -1,0 +1,58 @@
+{
+  "site": "python",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx"]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header x-served-by: cache-iad-...", "CNAME dualstack.python.map.fastly.net"]
+    },
+    {
+      "id": "jquery",
+      "evidence": [
+        "global jQuery.fn.jquery=1.8.2",
+        "script ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"
+      ]
+    },
+    {
+      "id": "jquery-ui",
+      "evidence": ["script ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"]
+    },
+    {
+      "id": "modernizr",
+      "evidence": ["global Modernizr._version=2.6.2", "script /static/js/libs/modernizr.js"]
+    },
+    {
+      "id": "masonry",
+      "evidence": ["script /static/js/libs/masonry.pkgd.min.js"]
+    },
+    {
+      "id": "font-awesome",
+      "evidence": ["stylesheet /static/stylesheets/font-awesome.*.css", "selector .fa"]
+    },
+    {
+      "id": "plausible",
+      "evidence": [
+        "global plausible",
+        "script analytics.python.org/js/script.file-downloads.outbound-links.js"
+      ]
+    },
+    {
+      "id": "atlassian-statuspage",
+      "evidence": ["request 2p66nmmycsj3.statuspage.io/api/v2/status.json"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-981.awsdns-58.net and three more"]
+    },
+    {
+      "id": "mailgun",
+      "evidence": ["SPF include:mailgun.org"]
+    }
+  ],
+  "unsure": [],
+  "notes": "analytics.python.org serves a self-hosted Plausible script."
+}

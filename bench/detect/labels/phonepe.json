@@ -1,0 +1,75 @@
+{
+  "site": "phonepe",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": [
+        "header server: cloudflare",
+        "header cf-ray",
+        "DNS CNAME www.phonepe.com.cdn.cloudflare.net"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "evidence": ["meta generator=Gatsby 4.25.4", "global ___gatsby", "selector #___gatsby"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Gatsby"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global Sentry.SDK_VERSION=7.53.1", "global __SENTRY__"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["requests www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["script www.google-analytics.com/analytics.js", "cookies _ga, _gid"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "script googleads.g.doubleclick.net/pagead/viewthroughconversion/842514865/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "twitter-ads",
+      "evidence": [
+        "script static.ads-twitter.com/uwt.js",
+        "global twq",
+        "request analytics.twitter.com/1/i/adsct"
+      ]
+    },
+    {
+      "id": "react-helmet",
+      "evidence": ["selector [data-react-helmet]"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-ses",
+      "evidence": ["SPF include:amazonses.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-163.awsdns-20.com and three more awsdns servers"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "slick",
+      "why": "only the class .slick-slider, no slick file by name"
+    }
+  ]
+}

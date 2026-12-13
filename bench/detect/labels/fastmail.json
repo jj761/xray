@@ -1,0 +1,27 @@
+{
+  "site": "fastmail",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "cloudflare-pages",
+      "evidence": ["CNAME www-4nv.pages.dev"]
+    },
+    {
+      "id": "eleventy",
+      "evidence": ["meta eleventy:path=./source/pages/home.liquid"]
+    },
+    {
+      "id": "fastmail",
+      "evidence": ["MX in1-smtp.messagingengine.com, in2-smtp.messagingengine.com"]
+    },
+    {
+      "id": "fastmail-dns",
+      "evidence": ["NS fmns1.messagingengine.com, fmns2.messagingengine.com"]
+    }
+  ],
+  "unsure": []
+}

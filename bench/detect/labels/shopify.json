@@ -1,0 +1,80 @@
+{
+  "site": "shopify",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray", "header nel with cf-nel"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS gold.foundationdns.net, gold.foundationdns.com, gold.foundationdns.org"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": [
+        "script www.googletagmanager.com/gtm.js",
+        "scripts gtm.shopify.com/gtm.js",
+        "global google_tag_manager"
+      ]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/s/collect", "cookies _ga, _ga_W6NECZNE63"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "request googleads.g.doubleclick.net/pagead/viewthroughconversion/974897256/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": [
+        "scripts connect.facebook.net/signals/config/...",
+        "request connect.facebook.net/en_US/fbevents.js",
+        "global fbq",
+        "cookie _fbp"
+      ]
+    },
+    {
+      "id": "tiktok-pixel",
+      "evidence": [
+        "scripts analytics.tiktok.com/i18n/pixel/static/...",
+        "global ttq",
+        "cookie _ttp"
+      ]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    },
+    {
+      "id": "sendgrid",
+      "evidence": ["SPF include:sendgrid.net"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tealium",
+      "why": "only the global utag, no Tealium script request"
+    },
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (sm:, md:, lg:, w-full)"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ]
+}

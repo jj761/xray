@@ -1,0 +1,98 @@
+{
+  "site": "thewire",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header cf-ray", "header nel with cf-nel"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS uma.ns.cloudflare.com, paul.ns.cloudflare.com"]
+    },
+    {
+      "id": "google-ad-manager",
+      "evidence": ["script securepubads.g.doubleclick.net/tag/js/gpt.js", "global googletag"]
+    },
+    {
+      "id": "adpushup",
+      "evidence": ["scripts cdn.adpushup.com/46414/adpushup.js, cdn.adpushup.com/dor.js"]
+    },
+    {
+      "id": "prebid",
+      "evidence": [
+        "script cdn.adpushup.com/prebid/pb.46414.*.js",
+        "requests to prebid bidders (prebidjs)"
+      ]
+    },
+    {
+      "id": "amazon-publisher-services",
+      "evidence": ["script c.amazon-adsystem.com/aax2/apstag.js", "global apstag"]
+    },
+    {
+      "id": "quantcast",
+      "evidence": ["script secure.quantserve.com/quant.js", "global quantserve"]
+    },
+    {
+      "id": "google-funding-choices",
+      "evidence": ["scripts fundingchoicesmessages.google.com", "global __tcfapi", "cookie FCCDCF"]
+    },
+    {
+      "id": "google-ima",
+      "evidence": ["script imasdk.googleapis.com/js/sdkloader/ima3.js"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["script code.jquery.com/jquery-3.6.1.slim.min.js", "global jQuery"]
+    },
+    {
+      "id": "clerk",
+      "evidence": [
+        "request clerk.thewire.in/npm/@clerk/clerk-js@4/dist/clerk.browser.js",
+        "global Clerk"
+      ]
+    },
+    {
+      "id": "materialize",
+      "evidence": ["stylesheet /vendor/materialize-css/dist/css/materialize.min.css"]
+    },
+    {
+      "id": "react-helmet",
+      "evidence": ["selector [data-react-helmet]"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by React Helmet", "selector #root"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/collect"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["request fonts.googleapis.com/css2", "font fonts.gstatic.com/s/sourcesans3/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "brevo",
+      "evidence": ["SPF include:spf.sendinblue.com"]
+    },
+    {
+      "id": "google-cloud",
+      "evidence": ["header via: 1.1 google"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "wordpress",
+      "why": "images from cms.thewire.in/wp-content/uploads, a separate CMS host"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ]
+}

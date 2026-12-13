@@ -1,0 +1,48 @@
+{
+  "site": "zoho",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": [
+        "header server: cloudflare",
+        "header cf-ray",
+        "DNS CNAME www.zoho.com.cdn.cloudflare.net"
+      ]
+    },
+    {
+      "id": "drupal",
+      "evidence": ["global Drupal", "global drupalSettings"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.6.0"]
+    },
+    {
+      "id": "zoho-salesiq",
+      "evidence": [
+        "global $zoho.salesiq",
+        "request salesiq.zohocorppublic.in/widget",
+        "selector #zsiq_float"
+      ]
+    },
+    {
+      "id": "zoho-pagesense",
+      "evidence": [
+        "scripts cdn-in.pagesense.io/js/7nbagtjv/...",
+        "script static.zohocdn.com/pagesense/tracking/...",
+        "requests pagesense-collect.zoho.in"
+      ]
+    },
+    {
+      "id": "zoho-mail",
+      "evidence": ["MX smtpin.zoho.com"]
+    },
+    {
+      "id": "ultradns",
+      "evidence": ["NS pdns90.ultradns.com, pdns90.ultradns.net, pdns90.ultradns.biz"]
+    }
+  ],
+  "unsure": [],
+  "notes": "Redirected to the Arabic edition at /ar/."
+}

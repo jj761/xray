@@ -75,9 +75,43 @@ These go under `unsure` when they are the only evidence.
 ## Implied technologies
 
 Label an implied technology only when the parent guarantees it by definition, and say so in the
-evidence: Next.js and Gatsby imply React, Nuxt implies Vue, SvelteKit implies Svelte, WooCommerce
+evidence: Next.js, Gatsby and React Helmet imply React, Nuxt implies Vue, SvelteKit implies Svelte, WooCommerce
 implies WordPress, Shopify's storefront implies Shopify's CDN only when the CDN requests appear.
 Do not label something because it is common alongside another (React does not imply webpack).
+
+## Conventions for common services
+
+Decided while labeling the first sites, then applied to all:
+
+- Google Tag Manager: the `gtm.js` container was loaded. The Google tag alone (`gtag/js`) is not
+  Tag Manager, even though it is served from googletagmanager.com.
+- Google Analytics: `analytics.js`, `ga.js`, or collection requests (`/g/collect`, `/collect`)
+  to google-analytics.com or analytics.google.com, or the `_ga` cookie.
+- Google Ads: conversion or remarketing requests (`googleads.g.doubleclick.net/pagead/`,
+  `/pagead/conversion`), or the `_gcl_au` cookie.
+- Meta Pixel: `fbevents.js` or the `fbq` global. The Facebook SDK (`sdk.js`, the `FB` global)
+  is a separate technology.
+- Advertising: label the ad platforms whose own script the page loads (Google Ad Manager's
+  `gpt.js`, Amazon's `apstag.js`, Prebid.js, an ad network's widget script). Bidder requests,
+  user ID modules, encrypted signal providers and cookie sync pixels that the ad stack pulls in
+  are not labeled one by one: they change from visit to visit and say nothing about the site.
+- A third party's own CDN (a vendor script served from a cloudfront.net host) does not make that
+  CDN a technology of the site.
+- A CDN can also be labeled from the site's own DNS: a CNAME to `edgekey.net` or `akamaiedge.net`
+  is Akamai, to `cloudfront.net` CloudFront, to `fastly.net` Fastly.
+
+- Script libraries: frameworks, UI libraries and well known general libraries are labeled
+  (jQuery, jQuery UI, Lodash, Underscore, Moment, core-js, Modernizr, RequireJS, carousels like
+  Swiper and slick). Tiny utilities with no global or DOM trace of their own (UA parsers,
+  web-vitals, crypto helpers, polyfill bundles) are not.
+- webpack: labeled when its runtime is visible, as a `webpack-<hash>.js` runtime chunk (Next.js
+  serves one at `/_next/static/chunks/`) or the `webpackJsonp` global. Never inferred from the
+  framework alone.
+- A library that loads only inside a third party's frame (a chat widget served from the
+  vendor's own domain) is not the site's: it goes under `unsure`.
+- Mail senders: after the first labels, the SPF record of every site was read again in full and
+  each sending service it includes was labeled. An early display cut long records short, and the
+  recheck is what made SPF labels consistent across sites.
 
 ## Hosting, CDN and servers
 
@@ -98,6 +132,20 @@ Do not label something because it is common alongside another (React does not im
 
 The category comes from `technologies.json`, from the closed list in `docs/rules-schema.md`.
 Each technology has one category, the one that best answers "what does the site use it for".
+
+## Order of work and corrections
+
+Most sites were labeled before rules existed for them. When a run on the dev split disagreed
+with a label, the evidence was read again and the side that was wrong was fixed: the rule when
+it matched something the conventions above exclude, the label when it had missed a technology
+the evidence shows. Labels were never changed to agree with a rule without that evidence.
+
+The sites captured last were labeled blind, before any rule ran on them, so the first run on
+their dev half is a score on sites the rules had never seen. `docs/benchmark.md` gives that
+score next to the tuned one, and lists the label corrections made after it.
+
+Test split labels are written the same way but are never compared with rule output until the
+final evaluation.
 
 ## Owner spot check
 

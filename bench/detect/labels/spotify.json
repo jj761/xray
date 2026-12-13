@@ -1,0 +1,84 @@
+{
+  "site": "spotify",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "envoy",
+      "evidence": ["header server: envoy", "header x-envoy-upstream-service-time"]
+    },
+    {
+      "id": "fastly",
+      "evidence": [
+        "header x-served-by: cache-xxx",
+        "header x-timer",
+        "CNAME atc.spotify.map.fastly.net"
+      ]
+    },
+    {
+      "id": "google-cloud",
+      "evidence": ["header via: ... 1.1 google"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "script www.google-analytics.com/analytics.js",
+        "requests analytics.google.com, stats.g.doubleclick.net",
+        "cookies _ga, _gid"
+      ]
+    },
+    {
+      "id": "styled-components",
+      "evidence": ["selector [data-styled]"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": ["scripts cdn.cookielaw.org/scripttemplates/otSDKStub.js", "global OneTrust"]
+    },
+    {
+      "id": "recaptcha",
+      "evidence": ["script www.google.com/recaptcha/enterprise.js", "global grecaptcha"]
+    },
+    {
+      "id": "comscore",
+      "evidence": ["script sb.scorecardresearch.com/c2/15654041/cs.js"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__", "request o22381.ingest.sentry.io"]
+    },
+    {
+      "id": "fastly-insights",
+      "evidence": ["script www.fastly-insights.com/insights.js"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "google-cloud-dns",
+      "evidence": ["NS ns-cloud-a1.googledomains.com and three more"]
+    },
+    {
+      "id": "ns1",
+      "evidence": ["NS dns1.p07.nsone.net and three more"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:servers.mcsv.net"]
+    },
+    {
+      "id": "salesforce",
+      "evidence": ["SPF include:_spf.salesforce.com"]
+    },
+    {
+      "id": "hubspot",
+      "evidence": ["SPF include:21894833.spf06.hubspotemail.net"]
+    }
+  ],
+  "unsure": [],
+  "notes": "Not labeled: Google Cast sender, Spotify's own clients and CDN hosts, the netigate.se SPF include, and the global ko (possibly Knockout, no file seen)."
+}

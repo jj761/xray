@@ -1,0 +1,45 @@
+{
+  "site": "stripe",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "global __NEXT_DATA__",
+        "global next.version=14.2.32",
+        "scripts b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-705.awsdns-24.net and three more awsdns servers"]
+    },
+    {
+      "id": "webpack",
+      "evidence": [
+        "script b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/webpack-0713658ae54c2052.js"
+      ]
+    }
+  ],
+  "unsure": []
+}

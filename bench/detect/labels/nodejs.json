@@ -1,0 +1,39 @@
+{
+  "site": "nodejs",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "global next.version=16.4.6",
+        "header x-powered-by: Next.js",
+        "scripts /_next/static/"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "vercel",
+      "evidence": ["header x-vercel-id", "header x-vercel-cache"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "vercel-analytics",
+      "evidence": ["globals va, si"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS meera.ns.cloudflare.com, pablo.ns.cloudflare.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    }
+  ],
+  "unsure": []
+}

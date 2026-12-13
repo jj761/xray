@@ -1,0 +1,131 @@
+{
+  "site": "livemint",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "header x-powered-by: Next.js",
+        "global next.version=15.5.29",
+        "selector #__next"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["script /_next/static/chunks/webpack-18e807d63fe2a7b2.js"]
+    },
+    {
+      "id": "akamai",
+      "evidence": ["header akamai-grn", "header akamai-cache-status"]
+    },
+    {
+      "id": "akamai-dns",
+      "evidence": ["NS a1-232.akam.net and two more"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "requests analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect",
+        "cookie _ga"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "requests googleads.g.doubleclick.net/pagead/viewthroughconversion/916305918/, www.googleadservices.com/pagead/conversion/916305918/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "google-ad-manager",
+      "evidence": ["script securepubads.g.doubleclick.net/tag/js/gpt.js", "global googletag"]
+    },
+    {
+      "id": "google-adsense",
+      "evidence": ["script pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]
+    },
+    {
+      "id": "google-funding-choices",
+      "evidence": ["scripts fundingchoicesmessages.google.com/i/1055314"]
+    },
+    {
+      "id": "amazon-publisher-services",
+      "evidence": ["script c.amazon-adsystem.com/aax2/apstag.js", "global apstag"]
+    },
+    {
+      "id": "prebid",
+      "evidence": ["script assets.clients.bidcliq.com/sites/<id>/prebid.js"]
+    },
+    {
+      "id": "magnite",
+      "evidence": ["script link.rubiconproject.com/magnite/17094.js"]
+    },
+    {
+      "id": "taboola",
+      "evidence": ["script cdn.taboola.com/libtrc/hindustantimes-display/loader.js"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq"]
+    },
+    {
+      "id": "twitter-ads",
+      "evidence": ["script static.ads-twitter.com/uwt.js", "global twq"]
+    },
+    {
+      "id": "chartbeat",
+      "evidence": [
+        "scripts static.chartbeat.com/js/chartbeat.js, chartbeat_mab.js",
+        "global _sf_async_config",
+        "cookie _chartbeat2"
+      ]
+    },
+    {
+      "id": "comscore",
+      "evidence": ["script sb.scorecardresearch.com/cs/6035286/beacon.js", "global COMSCORE"]
+    },
+    {
+      "id": "moengage",
+      "evidence": ["script cdn.moengage.com/webpush/moe_webSdk.min.latest.js", "global Moengage"]
+    },
+    {
+      "id": "snowplow",
+      "evidence": ["cookies _sp_id.9d0c, _sp_ses.9d0c"]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com/css", "fonts fonts.gstatic.com/s/inter/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "swiper",
+      "why": "only the selectors .swiper, .swiper-container; no Swiper global or file"
+    },
+    {
+      "id": "webengage",
+      "why": "only the global webengage, no WebEngage script"
+    },
+    {
+      "id": "twitter-widgets",
+      "why": "only the global twttr, which uwt.js also defines"
+    }
+  ],
+  "notes": "Not labeled: bidders, sync pixels, ID modules (ID5, SharedID, Yahoo ConnectID, Lotame sync), encrypted signal providers, and the ccgateway and htmedia hosts of the publisher group. SPF include via godmarc.io is DMARC management."
+}

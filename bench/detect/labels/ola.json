@@ -1,0 +1,85 @@
+{
+  "site": "ola",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "magento",
+      "evidence": [
+        "scripts /static/frontend/Ola/Cabs/en_US/mage/requirejs/mixins.js",
+        "selector [data-mage-init]",
+        "stylesheets Magezon_Core"
+      ]
+    },
+    {
+      "id": "requirejs",
+      "evidence": ["script .../requirejs/require.js", "global require.version=2.3.6"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.7.1"]
+    },
+    {
+      "id": "underscore",
+      "evidence": ["global _.VERSION=1.13.8"]
+    },
+    {
+      "id": "php",
+      "evidence": ["cookie PHPSESSID"]
+    },
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx/1.18.0 (Ubuntu)"]
+    },
+    {
+      "id": "akamai",
+      "evidence": [
+        "header akamai-grn",
+        "header x-akamai-transformed",
+        "DNS CNAME www.olacabs.com.edgekey.net"
+      ]
+    },
+    {
+      "id": "akamai-mpulse",
+      "evidence": ["script s.go-mpulse.net/boomerang/...", "global BOOMR"]
+    },
+    {
+      "id": "new-relic",
+      "evidence": ["request js-agent.newrelic.com/nr-spa-1.278.3.min.js", "globals newrelic, NREUM"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "script www.google-analytics.com/analytics.js",
+        "request analytics.google.com/g/collect",
+        "cookies _ga, _gid"
+      ]
+    },
+    {
+      "id": "akamai-dns",
+      "evidence": ["NS a22-66.akam.net and five more akam.net servers"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "font-awesome",
+      "evidence": ["stylesheet /static/frontend/Ola/Cabs/en_US/Magezon_Core/css/fontawesome5.css"]
+    },
+    {
+      "id": "moment",
+      "evidence": ["script /static/frontend/Ola/Cabs/en_US/moment.js"]
+    },
+    {
+      "id": "slick",
+      "evidence": [
+        "script /static/frontend/Ola/Cabs/en_US/Magento_PageBuilder/js/resource/slick/slick.js"
+      ]
+    }
+  ],
+  "unsure": []
+}

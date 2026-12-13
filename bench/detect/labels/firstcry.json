@@ -1,0 +1,74 @@
+{
+  "site": "firstcry",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "apache",
+      "evidence": ["header server: Apache"]
+    },
+    {
+      "id": "akamai",
+      "evidence": [
+        "header x-akamai-transformed",
+        "header server-timing ak_p",
+        "DNS CNAME www.firstcrynew.com.edgekey.net"
+      ]
+    },
+    {
+      "id": "akamai-mpulse",
+      "evidence": ["script s.go-mpulse.net/boomerang/...", "global BOOMR"]
+    },
+    {
+      "id": "jquery",
+      "evidence": [
+        "script cdn.fcglcdn.com/brainbees/php/js/jquery.2.0.0.min.js",
+        "global jQuery.fn.jquery=2.0.0"
+      ]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "script www.google-analytics.com/analytics.js",
+        "request analytics.google.com/g/collect",
+        "cookie _ga"
+      ]
+    },
+    {
+      "id": "google-ad-manager",
+      "evidence": [
+        "script www.googletagservices.com/tag/js/gpt.js",
+        "requests securepubads.g.doubleclick.net",
+        "global googletag"
+      ]
+    },
+    {
+      "id": "google-funding-choices",
+      "evidence": ["requests fundingchoicesmessages.google.com", "global __tcfapi"]
+    },
+    {
+      "id": "facebook-sdk",
+      "evidence": ["script connect.facebook.net/en_US/sdk.js", "global FB"]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "lit",
+      "evidence": ["globals litElementVersions, litHtmlVersions"]
+    },
+    {
+      "id": "microsoft-365",
+      "evidence": ["MX firstcry-com.mail.protection.outlook.com"]
+    },
+    {
+      "id": "amazon-ses",
+      "evidence": ["SPF include:amazonses.com"]
+    },
+    {
+      "id": "godaddy-dns",
+      "evidence": ["NS pdns07.domaincontrol.com, pdns08.domaincontrol.com"]
+    }
+  ],
+  "unsure": []
+}

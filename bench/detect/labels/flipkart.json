@@ -1,0 +1,48 @@
+{
+  "site": "flipkart",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "akamai",
+      "evidence": [
+        "header ak-grn",
+        "header x-akamai-transformed",
+        "DNS CNAME www.flipkart.com.edgekey.net"
+      ]
+    },
+    {
+      "id": "akamai-bot-manager",
+      "evidence": ["cookies bm_s, bm_so, bm_lso"]
+    },
+    {
+      "id": "new-relic",
+      "evidence": [
+        "request js-agent.newrelic.com/nr-spa-1.317.0.min.js",
+        "requests bam.nr-data.net",
+        "globals newrelic, NREUM"
+      ]
+    },
+    {
+      "id": "lodash",
+      "evidence": ["global _.VERSION=4.18.1"]
+    },
+    {
+      "id": "mimecast",
+      "evidence": ["MX eu-smtp-inbound-1.mimecast.com"]
+    },
+    {
+      "id": "ultradns",
+      "evidence": ["NS sdns14.ultradns.net and three more ultradns servers"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "emotion",
+      "why": "only class names matching css-*, no data-emotion style tag"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady, no request to YouTube"
+    }
+  ]
+}

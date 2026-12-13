@@ -1,0 +1,49 @@
+{
+  "site": "joespizza",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "squarespace",
+      "evidence": [
+        "header server: Squarespace",
+        "global Static.SQUARESPACE_CONTEXT",
+        "scripts assets.squarespace.com, static1.squarespace.com",
+        "selector .sqs-block"
+      ]
+    },
+    {
+      "id": "yui",
+      "evidence": ["global YUI"]
+    },
+    {
+      "id": "modernizr",
+      "evidence": ["global Modernizr._version=2.8.3"]
+    },
+    {
+      "id": "adobe-fonts",
+      "evidence": [
+        "script use.typekit.net/ik/...",
+        "global Typekit",
+        "selector link[href*=\"use.typekit.net\"]"
+      ]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "ns1",
+      "evidence": ["NS dns1.p01.nsone.net and two more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "bootstrap",
+      "why": "only the grid selector .row > [class*=\"col-\"]"
+    },
+    {
+      "id": "stimulus",
+      "why": "only the selector [data-controller]"
+    }
+  ]
+}

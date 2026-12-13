@@ -1,0 +1,11 @@
+{
+  "site": "google",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "google-workspace",
+      "evidence": ["MX smtp.google.com"]
+    }
+  ],
+  "unsure": []
+}

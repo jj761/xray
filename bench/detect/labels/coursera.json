@@ -1,0 +1,74 @@
+{
+  "site": "coursera",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "amazon-cloudfront",
+      "evidence": [
+        "header via: ... cloudfront.net (CloudFront)",
+        "header x-amz-cf-pop",
+        "scripts d3njjcbhbojbot.cloudfront.net"
+      ]
+    },
+    {
+      "id": "envoy",
+      "evidence": ["header server: envoy", "header x-envoy-upstream-service-time"]
+    },
+    {
+      "id": "express",
+      "evidence": ["header x-powered-by: Express"]
+    },
+    {
+      "id": "react-helmet",
+      "evidence": ["selector [data-rh]"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by React Helmet"]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["global webpackJsonp"]
+    },
+    {
+      "id": "emotion",
+      "evidence": ["selectors [data-emotion], style[data-emotion]"]
+    },
+    {
+      "id": "sentry",
+      "evidence": [
+        "global Sentry.SDK_VERSION=7.116.0",
+        "script browser.sentry-cdn.com/7.116.0/bundle.tracing.min.js"
+      ]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "contentful",
+      "evidence": [
+        "images via an image proxy from images.ctfassets.net",
+        "selector img[src*=\"images.ctfassets.net\"]"
+      ]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-258.awsdns-32.com and two more"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "google-analytics",
+      "why": "only the legacy global _gaq"
+    },
+    {
+      "id": "amazon-s3",
+      "why": "S3 URLs appear only as arguments to Coursera's image proxy on CloudFront"
+    }
+  ]
+}

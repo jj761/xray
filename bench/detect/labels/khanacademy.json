@@ -1,0 +1,41 @@
+{
+  "site": "khanacademy",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "fastly",
+      "evidence": ["CNAME prod.khan.map.fastly.net"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-125.awsdns-15.com and two more"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    },
+    {
+      "id": "sendgrid",
+      "evidence": ["SPF include:sendgrid.net"]
+    },
+    {
+      "id": "sailthru",
+      "evidence": ["SPF include:aspmx.sailthru.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "varnish",
+      "why": "header x-varnish on a Fastly site, which runs Varnish itself"
+    }
+  ],
+  "notes": "SPF include mg-spf.greenhouse.io is a recruiting system, not labeled."
+}

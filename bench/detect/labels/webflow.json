@@ -1,0 +1,183 @@
+{
+  "site": "webflow",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "webflow",
+      "evidence": [
+        "meta generator=Webflow",
+        "global Webflow",
+        "selectors html[data-wf-site], html[data-wf-page]",
+        "scripts cdn.prod.website-files.com"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header cf-ray", "header cf-cache-status"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.5.1"]
+    },
+    {
+      "id": "gsap",
+      "evidence": [
+        "global gsap.version=3.15.0",
+        "scripts cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js"
+      ]
+    },
+    {
+      "id": "three-js",
+      "evidence": [
+        "global THREE.REVISION=128",
+        "script cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+      ]
+    },
+    {
+      "id": "swiper",
+      "evidence": ["global Swiper", "script cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["global webpackChunk"]
+    },
+    {
+      "id": "webfont-loader",
+      "evidence": [
+        "script ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+        "global WebFont"
+      ]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": [
+        "stylesheet fonts.googleapis.com",
+        "selector link[href*=\"fonts.googleapis.com\"]"
+      ]
+    },
+    {
+      "id": "cdnjs",
+      "evidence": ["script cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["requests analytics.google.com, stats.g.doubleclick.net", "cookie _ga"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "scripts googleads.g.doubleclick.net/pagead/viewthroughconversion/643005196/ and two more",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq.version=2.9.445"]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global UET"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js", "global rdt"]
+    },
+    {
+      "id": "marketo",
+      "evidence": [
+        "scripts munchkin.marketo.net/munchkin.js, go.webflow.com/js/forms2/js/forms2.min.js",
+        "global Munchkin",
+        "cookie _mkto_trk"
+      ]
+    },
+    {
+      "id": "recaptcha",
+      "evidence": ["script www.google.com/recaptcha/api.js", "global grecaptcha"]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "intellimize",
+      "evidence": ["script cdn.intellimize.co/snippet/117761985.js"]
+    },
+    {
+      "id": "jetboost",
+      "evidence": ["script cdn.jetboost.io/jetboost.js"]
+    },
+    {
+      "id": "qualified",
+      "evidence": ["script js.qualified.com/qualified.js"]
+    },
+    {
+      "id": "clearbit",
+      "evidence": [
+        "script tag.clearbitscripts.com/v1/<key>/tags.js",
+        "cookies cb_anonymous_id, cb_user_id"
+      ]
+    },
+    {
+      "id": "stackadapt",
+      "evidence": ["script tags.srv.stackadapt.com/events.js", "cookie sa-user-id"]
+    },
+    {
+      "id": "transcend",
+      "evidence": ["script transcend-cdn.com/cm/<id>/airgap.js"]
+    },
+    {
+      "id": "partnerstack",
+      "evidence": [
+        "script snippet.growsumo.com/growsumo.min.js",
+        "requests grsm.io, partnerlinks.io"
+      ]
+    },
+    {
+      "id": "common-room",
+      "evidence": ["script cdn.cr-relay.com/v1/site/<id>/signals.js"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-958.awsdns-55.net and three more"]
+    },
+    {
+      "id": "mailjet",
+      "evidence": ["SPF include:spf.mailjet.com"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    },
+    {
+      "id": "salesforce",
+      "evidence": ["SPF include:_spf.salesforce.com"]
+    },
+    {
+      "id": "mailgun",
+      "evidence": ["SPF include:mailgun.org"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "ant-design",
+      "why": "only class names containing ant-"
+    },
+    {
+      "id": "bootstrap",
+      "why": "only the grid selector .row > [class*=\"col-\"]"
+    }
+  ],
+  "notes": "Not labeled: claydar.com and kit-ads.com tags, Webflow's own brand scripts on jsDelivr, the Meta CAPI helper on S3, the Lambda header."
+}

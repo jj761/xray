@@ -1,0 +1,42 @@
+{
+  "site": "go-dev",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "google-cloud",
+      "evidence": ["header server: Google Frontend", "header x-cloud-trace-context"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.6.0", "script /js/jquery.js"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "script www.google-analytics.com/analytics.js",
+        "cookies _ga, _gid, _gat_UA-141356704-1"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": ["cookie _gcl_au"]
+    },
+    {
+      "id": "google-fonts",
+      "evidence": ["stylesheet fonts.googleapis.com/css", "font fonts.gstatic.com/s/materialicons/"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "google-cloud-dns",
+      "evidence": ["NS ns-cloud-e1.googledomains.com and three more"]
+    }
+  ],
+  "unsure": []
+}

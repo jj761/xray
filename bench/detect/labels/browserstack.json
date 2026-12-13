@@ -1,0 +1,117 @@
+{
+  "site": "browserstack",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header cf-ray", "header nel with cf-nel", "cookie _cfuvid"]
+    },
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx"]
+    },
+    {
+      "id": "kinsta",
+      "evidence": [
+        "scripts and styles from bstackprod.kinsta.cloud",
+        "headers ki-edge, ki-cache-type"
+      ]
+    },
+    {
+      "id": "wordpress",
+      "evidence": [
+        "scripts bstackprod.kinsta.cloud/wp-content/themes/browserstack/...",
+        "selector link[href*=\"wp-content\"]"
+      ]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["requests www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/collect", "cookies _ga, _ga_BBS5LEDVRG"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "script googleads.g.doubleclick.net/pagead/viewthroughconversion/821610605/",
+        "request www.googleadservices.com/pagead/conversion/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "linkedin-insight",
+      "evidence": ["script snap.licdn.com/li.lms-analytics/insight.min.js", "global lintrk"]
+    },
+    {
+      "id": "microsoft-advertising",
+      "evidence": ["script bat.bing.com/bat.js", "global uetq", "cookies _uetsid, _uetvid"]
+    },
+    {
+      "id": "reddit-pixel",
+      "evidence": ["script www.redditstatic.com/ads/pixel.js", "global rdt", "cookies _rdt_uuid"]
+    },
+    {
+      "id": "amplitude",
+      "evidence": [
+        "script cdn.amplitude.com/libs/session-replay-browser-1.30.0-min.js.gz",
+        "global amplitude",
+        "request api.amplitude.com"
+      ]
+    },
+    {
+      "id": "appcues",
+      "evidence": ["scripts fast.appcues.com/...", "global Appcues"]
+    },
+    {
+      "id": "zoominfo",
+      "evidence": [
+        "script js.zi-scripts.com/zi-tag.js",
+        "script ws-assets.zoominfo.com/formcomplete.js"
+      ]
+    },
+    {
+      "id": "salesloft",
+      "evidence": ["script scout-cdn.salesloft.com/sl.js", "request scout.salesloft.com/r"]
+    },
+    {
+      "id": "factors-ai",
+      "evidence": ["script app.factors.ai/assets/factors.js", "requests api.factors.ai"]
+    },
+    {
+      "id": "trustarc",
+      "evidence": ["script consent.trustarc.com/v2/notice/gufq6p"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["script js.sentry-cdn.com/....min.js", "global Sentry"]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX smtp.google.com"]
+    },
+    {
+      "id": "amazon-ses",
+      "evidence": ["SPF include:amazonses.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-1417.awsdns-49.org and three more awsdns servers"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "fastly",
+      "why": "DNS CNAME x.sni.global.fastly.net, but the response came through Cloudflare"
+    }
+  ]
+}

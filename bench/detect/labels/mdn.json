@@ -1,0 +1,31 @@
+{
+  "site": "mdn",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "google-cloud",
+      "evidence": [
+        "header server: Google Frontend",
+        "header via: 1.1 google",
+        "headers x-goog-generation, x-goog-storage-class (Cloud Storage)"
+      ]
+    },
+    {
+      "id": "fastly",
+      "evidence": ["header x-served-by: cache-sin-...", "CNAME mozilla.map.fastly.net"]
+    },
+    {
+      "id": "lit",
+      "evidence": ["globals litElementVersions, litHtmlVersions"]
+    },
+    {
+      "id": "akamai-dns",
+      "evidence": ["NS ns1-240.akam.net and three more"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    }
+  ],
+  "unsure": []
+}

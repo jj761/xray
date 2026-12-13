@@ -1,0 +1,51 @@
+{
+  "site": "wordpress-org",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "wordpress",
+      "evidence": [
+        "meta generator=WordPress 7.3-alpha-65979",
+        "stylesheets /wp-includes/css/dashicons.min.css",
+        "scripts /wp-content/"
+      ]
+    },
+    {
+      "id": "gutenberg",
+      "evidence": [
+        "scripts /wp-content/plugins/gutenberg/build/...",
+        "selector [class*=\"wp-block-\"]"
+      ]
+    },
+    {
+      "id": "nginx",
+      "evidence": ["header server: nginx"]
+    },
+    {
+      "id": "jetpack",
+      "evidence": [
+        "script stats.wp.com/e-202650.js",
+        "request pixel.wp.com/g.gif",
+        "images i0.wp.com"
+      ]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request analytics.google.com/g/collect", "cookies _ga, _ga_CG6GJ50G8J"]
+    },
+    {
+      "id": "help-scout",
+      "evidence": ["SPF include:helpscoutemail.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady"
+    }
+  ]
+}

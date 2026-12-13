@@ -1,1 +1,1342 @@
-{}
+{
+  "accessibe": {
+    "name": "accessiBe",
+    "category": "misc"
+  },
+  "addtoany": {
+    "name": "AddToAny",
+    "category": "misc"
+  },
+  "adobe-analytics": {
+    "name": "Adobe Analytics",
+    "category": "analytics"
+  },
+  "adobe-audience-manager": {
+    "name": "Adobe Audience Manager",
+    "category": "advertising"
+  },
+  "adobe-experience-manager": {
+    "name": "Adobe Experience Manager",
+    "category": "cms"
+  },
+  "adobe-experience-platform": {
+    "name": "Adobe Experience Platform Web SDK",
+    "category": "analytics"
+  },
+  "adobe-fonts": {
+    "name": "Adobe Fonts",
+    "category": "fonts"
+  },
+  "adobe-launch": {
+    "name": "Adobe Experience Platform Tags (Launch)",
+    "category": "tag-manager"
+  },
+  "adobe-target": {
+    "name": "Adobe Target",
+    "category": "ab-testing"
+  },
+  "adpushup": {
+    "name": "AdPushup",
+    "category": "advertising"
+  },
+  "ahrefs-analytics": {
+    "name": "Ahrefs Web Analytics",
+    "category": "analytics"
+  },
+  "akamai": {
+    "name": "Akamai",
+    "category": "cdn"
+  },
+  "akamai-bot-manager": {
+    "name": "Akamai Bot Manager",
+    "category": "security"
+  },
+  "akamai-dns": {
+    "name": "Akamai Edge DNS",
+    "category": "dns-provider"
+  },
+  "akamai-mpulse": {
+    "name": "Akamai mPulse",
+    "category": "monitoring"
+  },
+  "algolia": {
+    "name": "Algolia",
+    "category": "search"
+  },
+  "algolia-docsearch": {
+    "name": "Algolia DocSearch",
+    "category": "search"
+  },
+  "alpinejs": {
+    "name": "Alpine.js",
+    "category": "js-framework"
+  },
+  "amazon-ads": {
+    "name": "Amazon Ads",
+    "category": "advertising"
+  },
+  "amazon-cloudfront": {
+    "name": "Amazon CloudFront",
+    "category": "cdn"
+  },
+  "amazon-publisher-services": {
+    "name": "Amazon Publisher Services",
+    "category": "advertising"
+  },
+  "amazon-route-53": {
+    "name": "Amazon Route 53",
+    "category": "dns-provider"
+  },
+  "amazon-s3": {
+    "name": "Amazon S3",
+    "category": "hosting"
+  },
+  "amazon-ses": {
+    "name": "Amazon SES",
+    "category": "email"
+  },
+  "amplitude": {
+    "name": "Amplitude",
+    "category": "analytics"
+  },
+  "angular": {
+    "name": "Angular",
+    "category": "js-framework"
+  },
+  "ant-design": {
+    "name": "Ant Design",
+    "category": "ui-library"
+  },
+  "aos": {
+    "name": "AOS",
+    "category": "js-library"
+  },
+  "apache": {
+    "name": "Apache HTTP Server",
+    "category": "server"
+  },
+  "apache-traffic-server": {
+    "name": "Apache Traffic Server",
+    "category": "server"
+  },
+  "appcues": {
+    "name": "Appcues",
+    "category": "misc"
+  },
+  "applovin": {
+    "name": "AppLovin Axon",
+    "category": "advertising"
+  },
+  "appsflyer": {
+    "name": "AppsFlyer",
+    "category": "analytics"
+  },
+  "aspnet": {
+    "name": "ASP.NET",
+    "category": "language"
+  },
+  "astro": {
+    "name": "Astro",
+    "category": "js-framework"
+  },
+  "atlassian-statuspage": {
+    "name": "Atlassian Statuspage",
+    "category": "misc"
+  },
+  "attentive": {
+    "name": "Attentive",
+    "category": "misc"
+  },
+  "aws-elb": {
+    "name": "AWS Elastic Load Balancing",
+    "category": "hosting"
+  },
+  "aws-waf": {
+    "name": "AWS WAF",
+    "category": "security"
+  },
+  "azure-application-insights": {
+    "name": "Azure Application Insights",
+    "category": "monitoring"
+  },
+  "azure-dns": {
+    "name": "Azure DNS",
+    "category": "dns-provider"
+  },
+  "azure-front-door": {
+    "name": "Azure Front Door",
+    "category": "cdn"
+  },
+  "beehiiv-ad-network": {
+    "name": "beehiiv Ad Network",
+    "category": "advertising"
+  },
+  "bootstrap": {
+    "name": "Bootstrap",
+    "category": "ui-library"
+  },
+  "branch": {
+    "name": "Branch",
+    "category": "misc"
+  },
+  "breeze": {
+    "name": "Breeze",
+    "category": "payments"
+  },
+  "brevo": {
+    "name": "Brevo",
+    "category": "email"
+  },
+  "brightedge": {
+    "name": "BrightEdge",
+    "category": "misc"
+  },
+  "bunny-dns": {
+    "name": "Bunny DNS",
+    "category": "dns-provider"
+  },
+  "bunnycdn": {
+    "name": "BunnyCDN",
+    "category": "cdn"
+  },
+  "campaign-monitor": {
+    "name": "Campaign Monitor",
+    "category": "email"
+  },
+  "carbon-ads": {
+    "name": "Carbon Ads",
+    "category": "advertising"
+  },
+  "cdnjs": {
+    "name": "cdnjs",
+    "category": "cdn"
+  },
+  "chartbeat": {
+    "name": "Chartbeat",
+    "category": "analytics"
+  },
+  "chatwoot": {
+    "name": "Chatwoot",
+    "category": "chat"
+  },
+  "chili-piper": {
+    "name": "Chili Piper",
+    "category": "misc"
+  },
+  "cisco-secure-email": {
+    "name": "Cisco Secure Email",
+    "category": "email"
+  },
+  "clearbit": {
+    "name": "Clearbit",
+    "category": "analytics"
+  },
+  "clerk": {
+    "name": "Clerk",
+    "category": "auth"
+  },
+  "clevertap": {
+    "name": "CleverTap",
+    "category": "analytics"
+  },
+  "cloud-gov": {
+    "name": "cloud.gov",
+    "category": "paas"
+  },
+  "cloudflare": {
+    "name": "Cloudflare",
+    "category": "cdn"
+  },
+  "cloudflare-dns": {
+    "name": "Cloudflare DNS",
+    "category": "dns-provider"
+  },
+  "cloudflare-email-routing": {
+    "name": "Cloudflare Email Routing",
+    "category": "email"
+  },
+  "cloudflare-email-security": {
+    "name": "Cloudflare Email Security",
+    "category": "email"
+  },
+  "cloudflare-pages": {
+    "name": "Cloudflare Pages",
+    "category": "paas"
+  },
+  "cloudflare-web-analytics": {
+    "name": "Cloudflare Web Analytics",
+    "category": "analytics"
+  },
+  "cloudflare-zaraz": {
+    "name": "Cloudflare Zaraz",
+    "category": "tag-manager"
+  },
+  "cloudinary": {
+    "name": "Cloudinary",
+    "category": "cdn"
+  },
+  "cms-made-simple": {
+    "name": "CMS Made Simple",
+    "category": "cms"
+  },
+  "colombia": {
+    "name": "Colombia",
+    "category": "advertising"
+  },
+  "common-room": {
+    "name": "Common Room",
+    "category": "analytics"
+  },
+  "comscore": {
+    "name": "Comscore",
+    "category": "analytics"
+  },
+  "consentmanager": {
+    "name": "consentmanager",
+    "category": "consent"
+  },
+  "constellix": {
+    "name": "Constellix",
+    "category": "dns-provider"
+  },
+  "contentful": {
+    "name": "Contentful",
+    "category": "cms"
+  },
+  "contentsquare": {
+    "name": "Contentsquare",
+    "category": "session-replay"
+  },
+  "contlo": {
+    "name": "Contlo",
+    "category": "misc"
+  },
+  "core-js": {
+    "name": "core-js",
+    "category": "js-library"
+  },
+  "crazy-egg": {
+    "name": "Crazy Egg",
+    "category": "session-replay"
+  },
+  "criteo": {
+    "name": "Criteo",
+    "category": "advertising"
+  },
+  "csc-dns": {
+    "name": "CSC DNS",
+    "category": "dns-provider"
+  },
+  "dap": {
+    "name": "Digital Analytics Program",
+    "category": "analytics"
+  },
+  "datadog-rum": {
+    "name": "Datadog RUM",
+    "category": "monitoring"
+  },
+  "demandbase": {
+    "name": "Demandbase",
+    "category": "analytics"
+  },
+  "digitalocean-spaces": {
+    "name": "DigitalOcean Spaces",
+    "category": "hosting"
+  },
+  "dns-made-easy": {
+    "name": "DNS Made Easy",
+    "category": "dns-provider"
+  },
+  "drupal": {
+    "name": "Drupal",
+    "category": "cms"
+  },
+  "dub": {
+    "name": "Dub",
+    "category": "analytics"
+  },
+  "dynamic-yield": {
+    "name": "Dynamic Yield",
+    "category": "ab-testing"
+  },
+  "dynatrace": {
+    "name": "Dynatrace",
+    "category": "monitoring"
+  },
+  "elastic-email": {
+    "name": "Elastic Email",
+    "category": "email"
+  },
+  "elevar": {
+    "name": "Elevar",
+    "category": "tag-manager"
+  },
+  "eleventy": {
+    "name": "Eleventy",
+    "category": "cms"
+  },
+  "emotion": {
+    "name": "Emotion",
+    "category": "ui-library"
+  },
+  "envoy": {
+    "name": "Envoy",
+    "category": "server"
+  },
+  "express": {
+    "name": "Express",
+    "category": "language"
+  },
+  "f5-big-ip": {
+    "name": "F5 BIG-IP",
+    "category": "security"
+  },
+  "facebook-sdk": {
+    "name": "Facebook SDK for JavaScript",
+    "category": "misc"
+  },
+  "factors-ai": {
+    "name": "Factors.ai",
+    "category": "analytics"
+  },
+  "fastly": {
+    "name": "Fastly",
+    "category": "cdn"
+  },
+  "fastly-insights": {
+    "name": "Fastly Insights",
+    "category": "monitoring"
+  },
+  "fastmail": {
+    "name": "Fastmail",
+    "category": "email"
+  },
+  "fastmail-dns": {
+    "name": "Fastmail DNS",
+    "category": "dns-provider"
+  },
+  "fathom": {
+    "name": "Fathom Analytics",
+    "category": "analytics"
+  },
+  "firebase": {
+    "name": "Firebase",
+    "category": "misc"
+  },
+  "firebase-hosting": {
+    "name": "Firebase Hosting",
+    "category": "paas"
+  },
+  "firstpromoter": {
+    "name": "FirstPromoter",
+    "category": "misc"
+  },
+  "flickity": {
+    "name": "Flickity",
+    "category": "js-library"
+  },
+  "fly-io": {
+    "name": "Fly.io",
+    "category": "paas"
+  },
+  "font-awesome": {
+    "name": "Font Awesome",
+    "category": "fonts"
+  },
+  "forward-email": {
+    "name": "Forward Email",
+    "category": "email"
+  },
+  "framer": {
+    "name": "Framer",
+    "category": "site-builder"
+  },
+  "fullstory": {
+    "name": "FullStory",
+    "category": "session-replay"
+  },
+  "fundraise-up": {
+    "name": "Fundraise Up",
+    "category": "payments"
+  },
+  "gatsby": {
+    "name": "Gatsby",
+    "category": "js-framework"
+  },
+  "github-pages": {
+    "name": "GitHub Pages",
+    "category": "paas"
+  },
+  "godaddy-dns": {
+    "name": "GoDaddy DNS",
+    "category": "dns-provider"
+  },
+  "godaddy-email": {
+    "name": "GoDaddy Email",
+    "category": "email"
+  },
+  "gokwik": {
+    "name": "GoKwik",
+    "category": "payments"
+  },
+  "google-ad-manager": {
+    "name": "Google Ad Manager",
+    "category": "advertising"
+  },
+  "google-ads": {
+    "name": "Google Ads",
+    "category": "advertising"
+  },
+  "google-adsense": {
+    "name": "Google AdSense",
+    "category": "advertising"
+  },
+  "google-analytics": {
+    "name": "Google Analytics",
+    "category": "analytics"
+  },
+  "google-campaign-manager": {
+    "name": "Google Campaign Manager 360",
+    "category": "advertising"
+  },
+  "google-cloud": {
+    "name": "Google Cloud",
+    "category": "hosting"
+  },
+  "google-cloud-dns": {
+    "name": "Google Cloud DNS",
+    "category": "dns-provider"
+  },
+  "google-custom-search": {
+    "name": "Google Programmable Search",
+    "category": "search"
+  },
+  "google-fonts": {
+    "name": "Google Fonts",
+    "category": "fonts"
+  },
+  "google-funding-choices": {
+    "name": "Google Funding Choices",
+    "category": "consent"
+  },
+  "google-identity-services": {
+    "name": "Sign in with Google",
+    "category": "auth"
+  },
+  "google-ima": {
+    "name": "Google IMA SDK",
+    "category": "video"
+  },
+  "google-tag-manager": {
+    "name": "Google Tag Manager",
+    "category": "tag-manager"
+  },
+  "google-workspace": {
+    "name": "Google Workspace",
+    "category": "email"
+  },
+  "govx": {
+    "name": "GovX ID",
+    "category": "ecommerce"
+  },
+  "grafana-faro": {
+    "name": "Grafana Faro",
+    "category": "monitoring"
+  },
+  "gsap": {
+    "name": "GSAP",
+    "category": "js-library"
+  },
+  "gtranslate": {
+    "name": "GTranslate",
+    "category": "misc"
+  },
+  "gutenberg": {
+    "name": "Gutenberg",
+    "category": "cms"
+  },
+  "heap": {
+    "name": "Heap",
+    "category": "analytics"
+  },
+  "help-scout": {
+    "name": "Help Scout",
+    "category": "chat"
+  },
+  "hey": {
+    "name": "HEY",
+    "category": "email"
+  },
+  "highlightjs": {
+    "name": "highlight.js",
+    "category": "js-library"
+  },
+  "horizon-next": {
+    "name": "Horizon Next",
+    "category": "advertising"
+  },
+  "hotjar": {
+    "name": "Hotjar",
+    "category": "session-replay"
+  },
+  "hotwire-turbo": {
+    "name": "Hotwire Turbo",
+    "category": "js-library"
+  },
+  "hubspot": {
+    "name": "HubSpot Analytics",
+    "category": "analytics"
+  },
+  "hubspot-chat": {
+    "name": "HubSpot Chat",
+    "category": "chat"
+  },
+  "hubspot-cms": {
+    "name": "HubSpot CMS",
+    "category": "cms"
+  },
+  "hugo": {
+    "name": "Hugo",
+    "category": "cms"
+  },
+  "impact": {
+    "name": "Impact",
+    "category": "advertising"
+  },
+  "infinity-tracking": {
+    "name": "Infinity",
+    "category": "analytics"
+  },
+  "influ2": {
+    "name": "Influ2",
+    "category": "advertising"
+  },
+  "instagram-embed": {
+    "name": "Instagram Embed",
+    "category": "misc"
+  },
+  "intellimize": {
+    "name": "Intellimize",
+    "category": "ab-testing"
+  },
+  "intercom": {
+    "name": "Intercom",
+    "category": "chat"
+  },
+  "jekyll": {
+    "name": "Jekyll",
+    "category": "cms"
+  },
+  "jetboost": {
+    "name": "Jetboost",
+    "category": "misc"
+  },
+  "jetpack": {
+    "name": "Jetpack",
+    "category": "misc"
+  },
+  "jquery": {
+    "name": "jQuery",
+    "category": "js-library"
+  },
+  "jquery-ui": {
+    "name": "jQuery UI",
+    "category": "js-library"
+  },
+  "juspay": {
+    "name": "Juspay",
+    "category": "payments"
+  },
+  "jw-player": {
+    "name": "JW Player",
+    "category": "video"
+  },
+  "kasada": {
+    "name": "Kasada",
+    "category": "security"
+  },
+  "kendo-ui": {
+    "name": "Kendo UI",
+    "category": "ui-library"
+  },
+  "kinsta": {
+    "name": "Kinsta",
+    "category": "hosting"
+  },
+  "kissmetrics": {
+    "name": "Kissmetrics",
+    "category": "analytics"
+  },
+  "limechat": {
+    "name": "LimeChat",
+    "category": "chat"
+  },
+  "linkedin-insight": {
+    "name": "LinkedIn Insight Tag",
+    "category": "advertising"
+  },
+  "lit": {
+    "name": "Lit",
+    "category": "js-library"
+  },
+  "livechat": {
+    "name": "LiveChat",
+    "category": "chat"
+  },
+  "liveperson": {
+    "name": "LivePerson",
+    "category": "chat"
+  },
+  "lodash": {
+    "name": "Lodash",
+    "category": "js-library"
+  },
+  "magellan-ai": {
+    "name": "Magellan AI",
+    "category": "advertising"
+  },
+  "magento": {
+    "name": "Magento",
+    "category": "ecommerce"
+  },
+  "magnite": {
+    "name": "Magnite",
+    "category": "advertising"
+  },
+  "mailchimp": {
+    "name": "Mailchimp",
+    "category": "email"
+  },
+  "mailersend": {
+    "name": "MailerSend",
+    "category": "email"
+  },
+  "mailgun": {
+    "name": "Mailgun",
+    "category": "email"
+  },
+  "mailjet": {
+    "name": "Mailjet",
+    "category": "email"
+  },
+  "mandrill": {
+    "name": "Mailchimp Transactional (Mandrill)",
+    "category": "email"
+  },
+  "marketo": {
+    "name": "Marketo",
+    "category": "misc"
+  },
+  "marketo-measure": {
+    "name": "Marketo Measure (Bizible)",
+    "category": "analytics"
+  },
+  "markmonitor-dns": {
+    "name": "MarkMonitor DNS",
+    "category": "dns-provider"
+  },
+  "masonry": {
+    "name": "Masonry",
+    "category": "js-library"
+  },
+  "material-ui": {
+    "name": "Material UI",
+    "category": "ui-library"
+  },
+  "materialize": {
+    "name": "Materialize",
+    "category": "ui-library"
+  },
+  "matomo": {
+    "name": "Matomo",
+    "category": "analytics"
+  },
+  "meta-pixel": {
+    "name": "Meta Pixel",
+    "category": "advertising"
+  },
+  "metadata-io": {
+    "name": "Metadata.io",
+    "category": "advertising"
+  },
+  "mgid": {
+    "name": "MGID",
+    "category": "advertising"
+  },
+  "microsoft-365": {
+    "name": "Microsoft 365",
+    "category": "email"
+  },
+  "microsoft-advertising": {
+    "name": "Microsoft Advertising",
+    "category": "advertising"
+  },
+  "microsoft-clarity": {
+    "name": "Microsoft Clarity",
+    "category": "session-replay"
+  },
+  "mimecast": {
+    "name": "Mimecast",
+    "category": "email"
+  },
+  "mixpanel": {
+    "name": "Mixpanel",
+    "category": "analytics"
+  },
+  "mntn": {
+    "name": "MNTN",
+    "category": "advertising"
+  },
+  "modernizr": {
+    "name": "Modernizr",
+    "category": "js-library"
+  },
+  "moengage": {
+    "name": "MoEngage",
+    "category": "misc"
+  },
+  "moment": {
+    "name": "Moment.js",
+    "category": "js-library"
+  },
+  "monsido": {
+    "name": "Monsido",
+    "category": "analytics"
+  },
+  "mparticle": {
+    "name": "mParticle",
+    "category": "analytics"
+  },
+  "naver-analytics": {
+    "name": "Naver Analytics",
+    "category": "analytics"
+  },
+  "netcore": {
+    "name": "Netcore Smartech",
+    "category": "analytics"
+  },
+  "netlify": {
+    "name": "Netlify",
+    "category": "paas"
+  },
+  "netlify-dns": {
+    "name": "Netlify DNS",
+    "category": "dns-provider"
+  },
+  "netsuite": {
+    "name": "NetSuite",
+    "category": "misc"
+  },
+  "new-relic": {
+    "name": "New Relic",
+    "category": "monitoring"
+  },
+  "nextjs": {
+    "name": "Next.js",
+    "category": "js-framework"
+  },
+  "nginx": {
+    "name": "nginx",
+    "category": "server"
+  },
+  "ns1": {
+    "name": "NS1",
+    "category": "dns-provider"
+  },
+  "nuxt": {
+    "name": "Nuxt",
+    "category": "js-framework"
+  },
+  "onetrust": {
+    "name": "OneTrust",
+    "category": "consent"
+  },
+  "opennext": {
+    "name": "OpenNext",
+    "category": "build-tool"
+  },
+  "opinary": {
+    "name": "Opinary",
+    "category": "misc"
+  },
+  "optimizely": {
+    "name": "Optimizely",
+    "category": "ab-testing"
+  },
+  "oracle-eloqua": {
+    "name": "Oracle Eloqua",
+    "category": "misc"
+  },
+  "otpless": {
+    "name": "OTPless",
+    "category": "auth"
+  },
+  "owl-carousel": {
+    "name": "Owl Carousel",
+    "category": "js-library"
+  },
+  "pantheon": {
+    "name": "Pantheon",
+    "category": "paas"
+  },
+  "partnerstack": {
+    "name": "PartnerStack",
+    "category": "advertising"
+  },
+  "partytown": {
+    "name": "Partytown",
+    "category": "js-library"
+  },
+  "payload-cms": {
+    "name": "Payload",
+    "category": "cms"
+  },
+  "php": {
+    "name": "PHP",
+    "category": "language"
+  },
+  "piano": {
+    "name": "Piano",
+    "category": "misc"
+  },
+  "pinterest-tag": {
+    "name": "Pinterest Tag",
+    "category": "advertising"
+  },
+  "piwik-pro": {
+    "name": "Piwik PRO",
+    "category": "analytics"
+  },
+  "plausible": {
+    "name": "Plausible Analytics",
+    "category": "analytics"
+  },
+  "podscribe": {
+    "name": "Podscribe",
+    "category": "advertising"
+  },
+  "podsights": {
+    "name": "Podsights",
+    "category": "advertising"
+  },
+  "polymer": {
+    "name": "Polymer",
+    "category": "js-framework"
+  },
+  "posthog": {
+    "name": "PostHog",
+    "category": "analytics"
+  },
+  "preact": {
+    "name": "Preact",
+    "category": "js-framework"
+  },
+  "prebid": {
+    "name": "Prebid.js",
+    "category": "advertising"
+  },
+  "primer": {
+    "name": "Primer",
+    "category": "ui-library"
+  },
+  "proofpoint": {
+    "name": "Proofpoint",
+    "category": "email"
+  },
+  "pubmatic": {
+    "name": "PubMatic",
+    "category": "advertising"
+  },
+  "qualified": {
+    "name": "Qualified",
+    "category": "chat"
+  },
+  "qualtrics": {
+    "name": "Qualtrics",
+    "category": "misc"
+  },
+  "quantcast": {
+    "name": "Quantcast",
+    "category": "analytics"
+  },
+  "quora-pixel": {
+    "name": "Quora Pixel",
+    "category": "advertising"
+  },
+  "razorpay": {
+    "name": "Razorpay",
+    "category": "payments"
+  },
+  "react": {
+    "name": "React",
+    "category": "js-framework"
+  },
+  "react-helmet": {
+    "name": "React Helmet",
+    "category": "js-library"
+  },
+  "recaptcha": {
+    "name": "reCAPTCHA",
+    "category": "security"
+  },
+  "redacto": {
+    "name": "Redacto",
+    "category": "consent"
+  },
+  "reddit-pixel": {
+    "name": "Reddit Pixel",
+    "category": "advertising"
+  },
+  "redo": {
+    "name": "Redo",
+    "category": "ecommerce"
+  },
+  "remix": {
+    "name": "Remix",
+    "category": "js-framework"
+  },
+  "requirejs": {
+    "name": "RequireJS",
+    "category": "js-library"
+  },
+  "rtb-house": {
+    "name": "RTB House",
+    "category": "advertising"
+  },
+  "ruby-on-rails": {
+    "name": "Ruby on Rails",
+    "category": "language"
+  },
+  "saasquatch": {
+    "name": "SaaSquatch",
+    "category": "misc"
+  },
+  "sailthru": {
+    "name": "Sailthru",
+    "category": "email"
+  },
+  "salesforce": {
+    "name": "Salesforce",
+    "category": "misc"
+  },
+  "salesforce-embedded-service": {
+    "name": "Salesforce Embedded Service",
+    "category": "chat"
+  },
+  "salesloft": {
+    "name": "Salesloft",
+    "category": "misc"
+  },
+  "sanity": {
+    "name": "Sanity",
+    "category": "cms"
+  },
+  "segment": {
+    "name": "Segment",
+    "category": "tag-manager"
+  },
+  "select2": {
+    "name": "Select2",
+    "category": "js-library"
+  },
+  "sendgrid": {
+    "name": "SendGrid",
+    "category": "email"
+  },
+  "sentry": {
+    "name": "Sentry",
+    "category": "monitoring"
+  },
+  "shiprocket": {
+    "name": "Shiprocket",
+    "category": "misc"
+  },
+  "shopflo": {
+    "name": "Shopflo",
+    "category": "payments"
+  },
+  "shopify": {
+    "name": "Shopify",
+    "category": "ecommerce"
+  },
+  "singular": {
+    "name": "Singular",
+    "category": "analytics"
+  },
+  "sitefinity": {
+    "name": "Sitefinity",
+    "category": "cms"
+  },
+  "siteimprove": {
+    "name": "Siteimprove Analytics",
+    "category": "analytics"
+  },
+  "sixsense": {
+    "name": "6sense",
+    "category": "advertising"
+  },
+  "slick": {
+    "name": "slick carousel",
+    "category": "js-library"
+  },
+  "snapchat-pixel": {
+    "name": "Snap Pixel",
+    "category": "advertising"
+  },
+  "snowplow": {
+    "name": "Snowplow",
+    "category": "analytics"
+  },
+  "sourcepoint": {
+    "name": "Sourcepoint",
+    "category": "consent"
+  },
+  "speedcurve": {
+    "name": "SpeedCurve LUX",
+    "category": "monitoring"
+  },
+  "splide": {
+    "name": "Splide",
+    "category": "js-library"
+  },
+  "splunk": {
+    "name": "Splunk",
+    "category": "monitoring"
+  },
+  "spotify-pixel": {
+    "name": "Spotify Pixel",
+    "category": "advertising"
+  },
+  "squarespace": {
+    "name": "Squarespace",
+    "category": "site-builder"
+  },
+  "stackadapt": {
+    "name": "StackAdapt",
+    "category": "advertising"
+  },
+  "statsig": {
+    "name": "Statsig",
+    "category": "analytics"
+  },
+  "stimulus": {
+    "name": "Stimulus",
+    "category": "js-framework"
+  },
+  "storyblok": {
+    "name": "Storyblok",
+    "category": "cms"
+  },
+  "stripe": {
+    "name": "Stripe",
+    "category": "payments"
+  },
+  "styled-components": {
+    "name": "styled-components",
+    "category": "ui-library"
+  },
+  "svelte": {
+    "name": "Svelte",
+    "category": "js-framework"
+  },
+  "sveltekit": {
+    "name": "SvelteKit",
+    "category": "js-framework"
+  },
+  "swiper": {
+    "name": "Swiper",
+    "category": "js-library"
+  },
+  "symantec-email-security": {
+    "name": "Symantec Email Security.cloud",
+    "category": "email"
+  },
+  "taboola": {
+    "name": "Taboola",
+    "category": "advertising"
+  },
+  "tailor": {
+    "name": "Tailor",
+    "category": "advertising"
+  },
+  "tailwind-css": {
+    "name": "Tailwind CSS",
+    "category": "ui-library"
+  },
+  "tapad": {
+    "name": "Tapad",
+    "category": "advertising"
+  },
+  "teads": {
+    "name": "Teads",
+    "category": "advertising"
+  },
+  "tealium": {
+    "name": "Tealium iQ",
+    "category": "tag-manager"
+  },
+  "techtarget": {
+    "name": "TechTarget Priority Engine",
+    "category": "advertising"
+  },
+  "the-trade-desk": {
+    "name": "The Trade Desk",
+    "category": "advertising"
+  },
+  "three-js": {
+    "name": "three.js",
+    "category": "js-library"
+  },
+  "tiktok-pixel": {
+    "name": "TikTok Pixel",
+    "category": "advertising"
+  },
+  "trackier": {
+    "name": "Trackier",
+    "category": "advertising"
+  },
+  "transcend": {
+    "name": "Transcend",
+    "category": "consent"
+  },
+  "trustarc": {
+    "name": "TrustArc",
+    "category": "consent"
+  },
+  "turbopack": {
+    "name": "Turbopack",
+    "category": "build-tool"
+  },
+  "tvsquared": {
+    "name": "TVSquared",
+    "category": "advertising"
+  },
+  "twitter-ads": {
+    "name": "X (Twitter) Ads",
+    "category": "advertising"
+  },
+  "twitter-widgets": {
+    "name": "X (Twitter) embeds",
+    "category": "misc"
+  },
+  "typesense": {
+    "name": "Typesense",
+    "category": "search"
+  },
+  "ultradns": {
+    "name": "UltraDNS",
+    "category": "dns-provider"
+  },
+  "underscore": {
+    "name": "Underscore.js",
+    "category": "js-library"
+  },
+  "unleash": {
+    "name": "Unleash",
+    "category": "ab-testing"
+  },
+  "varnish": {
+    "name": "Varnish",
+    "category": "server"
+  },
+  "vector": {
+    "name": "Vector",
+    "category": "advertising"
+  },
+  "vercel": {
+    "name": "Vercel",
+    "category": "paas"
+  },
+  "vercel-analytics": {
+    "name": "Vercel Web Analytics",
+    "category": "analytics"
+  },
+  "vercel-dns": {
+    "name": "Vercel DNS",
+    "category": "dns-provider"
+  },
+  "videojs": {
+    "name": "Video.js",
+    "category": "video"
+  },
+  "vimeo": {
+    "name": "Vimeo",
+    "category": "video"
+  },
+  "vitepress": {
+    "name": "VitePress",
+    "category": "cms"
+  },
+  "vue": {
+    "name": "Vue.js",
+    "category": "js-framework"
+  },
+  "vwo": {
+    "name": "VWO",
+    "category": "ab-testing"
+  },
+  "webengage": {
+    "name": "WebEngage",
+    "category": "misc"
+  },
+  "webflow": {
+    "name": "Webflow",
+    "category": "site-builder"
+  },
+  "webfont-loader": {
+    "name": "Web Font Loader",
+    "category": "fonts"
+  },
+  "webpack": {
+    "name": "webpack",
+    "category": "build-tool"
+  },
+  "wix": {
+    "name": "Wix",
+    "category": "site-builder"
+  },
+  "wordpress": {
+    "name": "WordPress",
+    "category": "cms"
+  },
+  "wpml": {
+    "name": "WPML",
+    "category": "misc"
+  },
+  "yahoo-dot": {
+    "name": "Yahoo DOT",
+    "category": "advertising"
+  },
+  "yahoo-japan-ads": {
+    "name": "Yahoo! JAPAN Ads",
+    "category": "advertising"
+  },
+  "youtube": {
+    "name": "YouTube",
+    "category": "video"
+  },
+  "yui": {
+    "name": "YUI",
+    "category": "js-library"
+  },
+  "zendesk": {
+    "name": "Zendesk",
+    "category": "chat"
+  },
+  "zoho-mail": {
+    "name": "Zoho Mail",
+    "category": "email"
+  },
+  "zoho-pagesense": {
+    "name": "Zoho PageSense",
+    "category": "ab-testing"
+  },
+  "zoho-salesiq": {
+    "name": "Zoho SalesIQ",
+    "category": "chat"
+  },
+  "zoominfo": {
+    "name": "ZoomInfo",
+    "category": "analytics"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "site": "jquery",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "wordpress",
+      "evidence": ["meta generator=WordPress 7.1", "scripts /wp-content/themes/jquery/"]
+    },
+    {
+      "id": "php",
+      "evidence": ["header x-powered-by: PHP/8.4.28"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=4.1.0", "script code.jquery.com/jquery-4.1.0.min.js"]
+    },
+    {
+      "id": "typesense",
+      "evidence": ["scripts /wp-content/themes/jquery/lib/typesense-minibar/"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS lara.ns.cloudflare.com, george.ns.cloudflare.com"]
+    },
+    {
+      "id": "forward-email",
+      "evidence": ["MX mx1.forwardemail.net, mx2.forwardemail.net"]
+    }
+  ],
+  "unsure": []
+}

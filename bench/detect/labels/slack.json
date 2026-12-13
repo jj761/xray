@@ -1,0 +1,73 @@
+{
+  "site": "slack",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "apache",
+      "evidence": ["header server: Apache"]
+    },
+    {
+      "id": "envoy",
+      "evidence": ["header x-envoy-upstream-service-time", "header x-edge-backend: envoy-www"]
+    },
+    {
+      "id": "jquery",
+      "evidence": ["global jQuery.fn.jquery=3.6.3"]
+    },
+    {
+      "id": "swiper",
+      "evidence": ["global Swiper", "script a.slack-edge.com/.../swiper.*.js", "selector .swiper"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "onetrust",
+      "evidence": ["scripts cdn.cookielaw.org/scripttemplates/otSDKStub.js", "global OneTrust"]
+    },
+    {
+      "id": "contentsquare",
+      "evidence": ["script t.contentsquare.net/uxa/eaf9ce4ae4903.js"]
+    },
+    {
+      "id": "clearbit",
+      "evidence": ["script reveal.clearbit.com/v1/companies/reveal"]
+    },
+    {
+      "id": "youtube",
+      "evidence": ["scripts www.youtube.com/iframe_api, www-widgetapi.js", "global YT"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-1901.awsdns-45.co.uk and three more"]
+    },
+    {
+      "id": "zendesk",
+      "evidence": ["SPF include:mail.zendesk.com"]
+    },
+    {
+      "id": "qualtrics",
+      "evidence": ["SPF include:_spf.qualtrics.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "optimizely",
+      "why": "only the global optimizely, no Optimizely script"
+    },
+    {
+      "id": "google-analytics",
+      "why": "only gtag/js, no collect request or _ga cookie"
+    },
+    {
+      "id": "amazon-cloudfront",
+      "why": "only images from d34u8crftukxnk.cloudfront.net"
+    }
+  ],
+  "notes": "Not labeled: Slack's HHVM backend (x-server), Schema App, Yext search page bundle, YouTube cookies set by the embed domain."
+}

@@ -1,0 +1,94 @@
+{
+  "site": "groww",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": ["global next.version=15.5.29", "global __NEXT_DATA__", "selector #__next"]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["script .../_next/static/chunks/webpack-63c10d8af81f4260.js"]
+    },
+    {
+      "id": "core-js",
+      "evidence": ["script groww.in/polyfills/core-js.min.js"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": [
+        "header server: cloudflare",
+        "header cf-ray",
+        "request /cdn-cgi/scripts/.../email-decode.min.js"
+      ]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "evidence": [
+        "script static.cloudflareinsights.com/beacon.min.js",
+        "selector script[data-cf-beacon]"
+      ]
+    },
+    {
+      "id": "google-cloud",
+      "evidence": ["header via: 1.1 google"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["request www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": [
+        "requests analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect",
+        "cookie _ga"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "request googleads.g.doubleclick.net/pagead/viewthroughconversion/860464209/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "google-identity-services",
+      "evidence": ["script accounts.google.com/gsi/client", "global google.accounts"]
+    },
+    {
+      "id": "sentry",
+      "evidence": ["global __SENTRY__", "request o1121657.ingest.sentry.io/api/6308048/envelope/"]
+    },
+    {
+      "id": "cloudflare-email-security",
+      "evidence": ["MX mailstream-bom.mxrecord.mx and two more"]
+    },
+    {
+      "id": "amazon-ses",
+      "evidence": ["SPF include:amazonses.com"]
+    },
+    {
+      "id": "netcore",
+      "evidence": ["SPF include:ncapp02.com"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS nicole.ns.cloudflare.com, norm.ns.cloudflare.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX smtp.google.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "wordpress",
+      "why": "only images under wp-asset.groww.in/wp-content/uploads/, a separate WordPress host; the page itself is Next.js"
+    }
+  ],
+  "notes": "Groww's own telemetry and pixel hosts were not labeled."
+}

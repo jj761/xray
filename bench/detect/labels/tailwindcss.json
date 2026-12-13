@@ -1,0 +1,44 @@
+{
+  "site": "tailwindcss",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "global next.version=16.2.6",
+        "header x-powered-by: Next.js",
+        "scripts /_next/static/chunks/"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js"]
+    },
+    {
+      "id": "vercel",
+      "evidence": ["header x-vercel-id", "header x-vercel-cache"]
+    },
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect", "cookies _ga, _ga_TMR96VNVMT"]
+    },
+    {
+      "id": "fastmail",
+      "evidence": ["MX in1-smtp.messagingengine.com, in2-smtp.messagingengine.com"]
+    },
+    {
+      "id": "cloudflare-dns",
+      "evidence": ["NS roxy.ns.cloudflare.com, anuj.ns.cloudflare.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "tailwind-css",
+      "why": "the site is Tailwind's own, but the page shows only utility class names, which the other labels do not count"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "site": "bewakoof",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "nextjs",
+      "evidence": [
+        "header x-powered-by: Next.js",
+        "global __NEXT_DATA__",
+        "global next.version=14.2.35"
+      ]
+    },
+    {
+      "id": "react",
+      "evidence": ["implied by Next.js", "script /_next/static/chunks/framework-*.js"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect", "cookies _ga, _ga_F5TF0XY73D"]
+    },
+    {
+      "id": "meta-pixel",
+      "evidence": ["script connect.facebook.net/en_US/fbevents.js", "global fbq", "cookie _fbp"]
+    },
+    {
+      "id": "microsoft-clarity",
+      "evidence": [
+        "script scripts.clarity.ms/.../clarity.js",
+        "global clarity",
+        "cookies _clck, _clsk"
+      ]
+    },
+    {
+      "id": "snapchat-pixel",
+      "evidence": [
+        "script sc-static.net/scevent.min.js",
+        "requests tr.snapchat.com",
+        "global snaptr"
+      ]
+    },
+    {
+      "id": "taboola",
+      "evidence": ["script cdn.taboola.com/libtrc/unip/1814224/tfa.js", "global _taboola"]
+    },
+    {
+      "id": "clevertap",
+      "evidence": ["script clevertap.min.js", "request eu1.clevertap-prod.com", "global clevertap"]
+    },
+    {
+      "id": "branch",
+      "evidence": [
+        "script cdn.branch.io/branch-latest.min.js",
+        "requests api2.branch.io",
+        "global branch"
+      ]
+    },
+    {
+      "id": "gokwik",
+      "evidence": [
+        "script sdk.gokwik.co/sdk/latest/gokwik-sdk.min.js",
+        "global gokwikSdk",
+        "requests gkx.gokwik.co"
+      ]
+    },
+    {
+      "id": "firebase",
+      "evidence": [
+        "scripts www.gstatic.com/firebasejs/7.15.5/firebase-app.js",
+        "global firebase.SDK_VERSION=7.15.5"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "request googleads.g.doubleclick.net/pagead/viewthroughconversion/935781221/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "snowplow",
+      "evidence": [
+        "cookies _sp_id.fd8c, _sp_ses.fd8c on www.bewakoof.com",
+        "request .../com.snowplowanalytics.snowplow/tp2"
+      ]
+    },
+    {
+      "id": "akamai",
+      "evidence": ["DNS CNAME www.bewakoof.com.edgekey.net"]
+    },
+    {
+      "id": "akamai-dns",
+      "evidence": ["NS a1-92.akam.net and five more akam.net servers"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "emotion",
+      "evidence": ["selector style[data-emotion]", "selector [class*=\"css-\"]"]
+    },
+    {
+      "id": "styled-components",
+      "evidence": ["selector [data-styled]"]
+    },
+    {
+      "id": "webpack",
+      "evidence": ["script /_next/static/chunks/webpack-b87a8efad7c2774c.js"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:servers.mcsv.net"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "svelte",
+      "why": "only the global __svelte, probably from a third party widget"
+    },
+    {
+      "id": "tailwind-css",
+      "why": "only utility class names (lg:, w-full, flex items-center), no Tailwind file"
+    },
+    {
+      "id": "swiper",
+      "why": "only the class .swiper, no Swiper script by name"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady, no request to YouTube"
+    },
+    {
+      "id": "tapad",
+      "why": "only ID sync requests (pixel.tapad.com/idsync) and cookies, which the conventions do not count"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "site": "paytm",
+  "source": "snapshot",
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "evidence": ["header server: cloudflare", "header cf-ray", "cookie cf_clearance"]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "evidence": ["script static.cloudflareinsights.com/beacon.min.js", "global __cfBeacon"]
+    },
+    {
+      "id": "google-tag-manager",
+      "evidence": ["script www.googletagmanager.com/gtm.js", "global google_tag_manager"]
+    },
+    {
+      "id": "google-analytics",
+      "evidence": ["request www.google-analytics.com/g/collect", "cookies _ga, _ga_9C45298BC8"]
+    },
+    {
+      "id": "google-ads",
+      "evidence": [
+        "scripts googleads.g.doubleclick.net/pagead/viewthroughconversion/11065085588/",
+        "cookie _gcl_au"
+      ]
+    },
+    {
+      "id": "appsflyer",
+      "evidence": ["script websdk.appsflyersdk.com", "global AF"]
+    },
+    {
+      "id": "lodash",
+      "evidence": ["global _.VERSION=4.18.1"]
+    },
+    {
+      "id": "core-js",
+      "evidence": ["global core"]
+    },
+    {
+      "id": "express",
+      "evidence": ["cookie connect.sid on paytm.com"]
+    },
+    {
+      "id": "google-workspace",
+      "evidence": ["MX aspmx.l.google.com"]
+    },
+    {
+      "id": "amazon-route-53",
+      "evidence": ["NS ns-1112.awsdns-11.org and three more awsdns servers"]
+    },
+    {
+      "id": "mailchimp",
+      "evidence": ["SPF include:servers.mcsv.net"]
+    },
+    {
+      "id": "amazon-ses",
+      "evidence": ["SPF include:amazonses.com"]
+    }
+  ],
+  "unsure": [
+    {
+      "id": "aws-elb",
+      "why": "AWSALB cookies come from an API call to travel.paytm.com, not from the page's own host"
+    },
+    {
+      "id": "youtube",
+      "why": "only the global onYouTubeIframeAPIReady, no request to YouTube"
+    }
+  ]
+}
