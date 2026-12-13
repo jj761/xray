@@ -1,0 +1,30 @@
+# Lighthouse variance study sites (PLAN.md section 9.2). Chosen before any run; do not edit
+# after the study starts. One URL per line, grouped by kind.
+
+# Fast static sites
+https://www.python.org/
+https://go.dev/
+https://www.rust-lang.org/
+https://svelte.dev/
+https://plausible.io/
+
+# News
+https://www.bbc.com/
+https://www.theguardian.com/international
+https://www.thehindu.com/
+https://www.livemint.com/
+https://timesofindia.indiatimes.com/
+
+# E-commerce
+https://www.allbirds.com/
+https://www.ikea.com/
+https://www.flipkart.com/
+https://www.lenskart.com/
+https://www.gymshark.com/
+
+# Government and public service
+https://www.gov.uk/
+https://www.usa.gov/
+https://www.canada.ca/en.html
+https://www.incometax.gov.in/
+https://www.who.int/
