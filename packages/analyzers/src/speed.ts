@@ -6,8 +6,11 @@ import type {
   SpeedSection,
   WeightType,
 } from '@xray/shared';
-import { getEntity } from 'third-party-web/nostats-subset.js';
+import thirdPartyWeb from 'third-party-web/nostats-subset.js';
 import { siteOf } from './page.js';
+
+// third-party-web is a CommonJS module: Node gives it to ESM code as a default export only.
+const { getEntity } = thirdPartyWeb;
 
 // The parts of the Speed section that come from the recording pass (PLAN.md section 9.3):
 // waterfall, page weight, heaviest resources, unused JS and CSS, and third-party cost.
