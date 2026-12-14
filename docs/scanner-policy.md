@@ -10,6 +10,8 @@ Requests made directly by the scanner send `XRayScanner/1.0 (+https://<our domai
 Requests made by the headless browser send the browser's own User-Agent (it names
 `HeadlessChrome`) with the same `XRayScanner/1.0 (+https://<our domain>/scanner)` at the end, so
 the page renders as it would for that browser and the scanner is still easy to recognize.
+Lighthouse runs send Lighthouse's own phone User-Agent (an Android Moto G phone with Chrome),
+again with `XRayScanner/1.0 (+https://<our domain>/scanner)` at the end.
 
 ## What one scan does
 
@@ -19,11 +21,14 @@ the page renders as it would for that browser and the scanner is still easy to r
 - It loads the page in a headless browser twice: once at desktop size to record what the page
   loads, and once at phone size for a screenshot. These loads also fetch the page's images,
   scripts and styles.
-- From a later version it also runs Lighthouse on the page, which adds 1 or 3 more loads.
+- It runs Lighthouse on the page three times, each with a fresh browser, to measure speed. If
+  one run fails (the page does not load or takes longer than 45 seconds), the others are
+  skipped.
 
-So one scan is **3 or 5 loads of the page** (2 browser loads, plus 1 or 3 Lighthouse runs),
-plus the direct requests for the page itself and `robots.txt`. Until Lighthouse is added it is
-2 browser loads.
+So one scan is **at most 5 loads of the page** (2 browser loads and up to 3 Lighthouse runs),
+plus the direct requests for the page itself and `robots.txt`. Three Lighthouse runs, rather
+than one, because a single run's score moves by more than 10 points too often to be trusted
+(see the variance study in `docs/benchmark.md`).
 
 The browser does not keep cookies or storage between scans, does not register service workers,
 and never contacts private or internal addresses: every request it makes goes through the same

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-14",
+  "cpusetEffective": "2-3",
+  "cpusVisible": 11,
+  "cpuModel": "12th Gen Intel(R) Core(TM) i7-1255U",
+  "memoryBytes": 11485523968,
+  "chrome": "Google Chrome for Testing 159.0.8154.6",
+  "lighthouse": "13.8.0",
+  "node": "v26.14.0",
+  "runsPerSite": 5,
+  "minGapMs": 60000
+}

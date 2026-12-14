@@ -109,6 +109,25 @@ services:
     volumes:
       - ../bench/detect/fixtures:/app/bench/detect/fixtures
 
+  # Lighthouse variance study (pnpm bench:lighthouse): the worker image on the Lighthouse
+  # worker's cores, writing results back into the repository.
+  bench-lighthouse:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+      target: test
+    profiles: ['bench']
+    init: true
+    ipc: host
+    cpuset: '2,3'
+    security_opt:
+      - seccomp=./seccomp/chrome.json
+    environment:
+      NODE_ENV: development
+    command: ['pnpm', 'exec', 'tsx', 'bench/lighthouse-variance/run.ts']
+    volumes:
+      - ../results:/app/results
+
 volumes:
   pgdata:
   s3data:

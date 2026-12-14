@@ -1,0 +1,884 @@
+{
+  "sites": [
+    {
+      "site": "python.org",
+      "url": "https://www.python.org/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 78,
+          "min": 68,
+          "max": 83,
+          "iqr": 9
+        },
+        "fcpMs": {
+          "median": 2163.199,
+          "min": 2036.4685000000002,
+          "max": 2221.817,
+          "iqr": 73.08399999999983
+        },
+        "lcpMs": {
+          "median": 4102.128000000001,
+          "min": 3907.5155000000004,
+          "max": 4259.634000000002,
+          "iqr": 210.55000000000018
+        },
+        "tbtMs": {
+          "median": 306.00000000000045,
+          "min": 192,
+          "max": 619.3265000000001,
+          "iqr": 232.50000000000023
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0.0001194012630594528,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 2163.199,
+          "min": 2036.4685000000002,
+          "max": 2436.5729610194826,
+          "iqr": 73.08399999999983
+        }
+      },
+      "scoreRange": 15
+    },
+    {
+      "site": "go.dev",
+      "url": "https://go.dev/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 69,
+          "min": 56,
+          "max": 78,
+          "iqr": 15
+        },
+        "fcpMs": {
+          "median": 2066.614,
+          "min": 2013.9519999999998,
+          "max": 3025.12,
+          "iqr": 56.07699999999977
+        },
+        "lcpMs": {
+          "median": 2955.486,
+          "min": 2700.9366,
+          "max": 3882.2589999999996,
+          "iqr": 194.3810000000003
+        },
+        "tbtMs": {
+          "median": 1212,
+          "min": 624,
+          "max": 3211.1866499999996,
+          "iqr": 571.375
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 2762.012642635473,
+          "min": 2677.618862700162,
+          "max": 4757.454011974959,
+          "iqr": 388.409606389303
+        }
+      },
+      "scoreRange": 22
+    },
+    {
+      "site": "rust-lang.org",
+      "url": "https://www.rust-lang.org/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 99,
+          "min": 95,
+          "max": 99,
+          "iqr": 1
+        },
+        "fcpMs": {
+          "median": 1716.5365000000002,
+          "min": 1660.9425,
+          "max": 1842.526,
+          "iqr": 12.20049999999992
+        },
+        "lcpMs": {
+          "median": 1716.5365000000002,
+          "min": 1660.9425,
+          "max": 1842.526,
+          "iqr": 12.20049999999992
+        },
+        "tbtMs": {
+          "median": 70,
+          "min": 0,
+          "max": 230,
+          "iqr": 100.5
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0.0013722232503580202,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 1716.5365000000002,
+          "min": 1660.9425,
+          "max": 1950.7173911077211,
+          "iqr": 12.20049999999992
+        }
+      },
+      "scoreRange": 4
+    },
+    {
+      "site": "svelte.dev",
+      "url": "https://svelte.dev/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 93,
+          "min": 45,
+          "max": 100,
+          "iqr": 27
+        },
+        "fcpMs": {
+          "median": 1117.5684999999999,
+          "min": 1103.1345000000001,
+          "max": 1415.103,
+          "iqr": 63.79549999999995
+        },
+        "lcpMs": {
+          "median": 1117.5684999999999,
+          "min": 1103.1345000000001,
+          "max": 4479.103,
+          "iqr": 63.79549999999995
+        },
+        "tbtMs": {
+          "median": 314,
+          "min": 63,
+          "max": 9827,
+          "iqr": 1853.5000000000002
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 1837.6779798779198,
+          "min": 1339.475486686697,
+          "max": 10508.321653414234,
+          "iqr": 1795.2824395039306
+        }
+      },
+      "scoreRange": 55
+    },
+    {
+      "site": "plausible.io",
+      "url": "https://plausible.io/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 97,
+          "min": 80,
+          "max": 100,
+          "iqr": 5
+        },
+        "fcpMs": {
+          "median": 1080,
+          "min": 1050.473,
+          "max": 1400.2015000000001,
+          "iqr": 244.36950000000002
+        },
+        "lcpMs": {
+          "median": 1218.5,
+          "min": 1125.473,
+          "max": 1639.2015000000001,
+          "iqr": 329.3695
+        },
+        "tbtMs": {
+          "median": 188.5,
+          "min": 43.5,
+          "max": 842,
+          "iqr": 159.5
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 1080,
+          "min": 1050.473,
+          "max": 1531.4765407884631,
+          "iqr": 244.36950000000002
+        }
+      },
+      "scoreRange": 20
+    },
+    {
+      "site": "bbc.com",
+      "url": "https://www.bbc.com/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 38,
+          "min": 36,
+          "max": 42,
+          "iqr": 3
+        },
+        "fcpMs": {
+          "median": 1525.5562,
+          "min": 1392.5878,
+          "max": 1655.4922,
+          "iqr": 135.20800000000008
+        },
+        "lcpMs": {
+          "median": 6141.539150000003,
+          "min": 5149.817499999999,
+          "max": 7000.934899999995,
+          "iqr": 1090.6501000000044
+        },
+        "tbtMs": {
+          "median": 19226.812599999983,
+          "min": 8893.999999999998,
+          "max": 21457.500000000015,
+          "iqr": 2892.4033000000236
+        },
+        "cls": {
+          "median": 0.04901606161850445,
+          "min": 0.04901606161850445,
+          "max": 0.04901606161850445,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 10919.76789056939,
+          "min": 8225.170676925416,
+          "max": 12013.113902576988,
+          "iqr": 759.4530809301832
+        }
+      },
+      "scoreRange": 6
+    },
+    {
+      "site": "theguardian.com",
+      "url": "https://www.theguardian.com/international",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 60,
+          "min": 56,
+          "max": 66,
+          "iqr": 6
+        },
+        "fcpMs": {
+          "median": 1670.3470000000002,
+          "min": 1621.0250000000005,
+          "max": 2368.4374000000003,
+          "iqr": 433.18094999999994
+        },
+        "lcpMs": {
+          "median": 3163.3450000000003,
+          "min": 3121.1270999999997,
+          "max": 3782.1937500000004,
+          "iqr": 262.7348999999999
+        },
+        "tbtMs": {
+          "median": 2003.500000000001,
+          "min": 1506,
+          "max": 3122.494199999999,
+          "iqr": 1214.7359999999994
+        },
+        "cls": {
+          "median": 0.015254504255486,
+          "min": 0.002684503145454102,
+          "max": 0.015254504255486,
+          "iqr": 0.0125700011100319
+        },
+        "speedIndexMs": {
+          "median": 4467.1377096303495,
+          "min": 3455.412401868107,
+          "max": 5236.21461367587,
+          "iqr": 1016.5136943604748
+        }
+      },
+      "scoreRange": 10
+    },
+    {
+      "site": "thehindu.com",
+      "url": "https://www.thehindu.com/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 58,
+          "min": 53,
+          "max": 58,
+          "iqr": 0
+        },
+        "fcpMs": {
+          "median": 1284.1419999999998,
+          "min": 1270.2136,
+          "max": 1297.9578,
+          "iqr": 10.125800000000027
+        },
+        "lcpMs": {
+          "median": 2692.21585,
+          "min": 2455.81495,
+          "max": 3282.86485,
+          "iqr": 84.08000000000084
+        },
+        "tbtMs": {
+          "median": 14911.483000000007,
+          "min": 9589.500000000004,
+          "max": 24133.136950000033,
+          "iqr": 6362.341749999987
+        },
+        "cls": {
+          "median": 0.01106022002157045,
+          "min": 0,
+          "max": 0.01106022002157045,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 9270.58605541374,
+          "min": 8034.922628303812,
+          "max": 9871.045053254004,
+          "iqr": 1320.9196214656658
+        }
+      },
+      "scoreRange": 5
+    },
+    {
+      "site": "livemint.com",
+      "url": "https://www.livemint.com/",
+      "completed": 0,
+      "failures": [
+        "timeout: Lighthouse ran past 45000 ms",
+        "timeout: Lighthouse ran past 45000 ms",
+        "timeout: Lighthouse ran past 45000 ms",
+        "timeout: Lighthouse ran past 45000 ms",
+        "page_failed: CHROME_INTERSTITIAL_ERROR"
+      ],
+      "counted": false,
+      "metrics": {},
+      "scoreRange": null
+    },
+    {
+      "site": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/",
+      "completed": 3,
+      "failures": [
+        "timeout: Lighthouse ran past 45000 ms",
+        "timeout: Lighthouse ran past 45000 ms"
+      ],
+      "counted": false,
+      "metrics": {
+        "score": {
+          "median": 56,
+          "min": 54,
+          "max": 57,
+          "iqr": 1.5
+        },
+        "fcpMs": {
+          "median": 1587.082,
+          "min": 1562.6560000000002,
+          "max": 1677.2579999999998,
+          "iqr": 57.30099999999993
+        },
+        "lcpMs": {
+          "median": 2781.642500000001,
+          "min": 2596.7885,
+          "max": 3018.3557499999997,
+          "iqr": 210.78362500000003
+        },
+        "tbtMs": {
+          "median": 21028.499999999996,
+          "min": 15671.440999999995,
+          "max": 23432.54072924802,
+          "iqr": 3880.549864624012
+        },
+        "cls": {
+          "median": 0.01201188787132989,
+          "min": 0.01201188787132989,
+          "max": 0.01238885400903753,
+          "iqr": 0.00018848306885381992
+        },
+        "speedIndexMs": {
+          "median": 11868.113872052088,
+          "min": 11090.88591635136,
+          "max": 14633.346824769575,
+          "iqr": 1771.230454209106
+        }
+      },
+      "scoreRange": null
+    },
+    {
+      "site": "allbirds.com",
+      "url": "https://www.allbirds.com/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 35,
+          "min": 34,
+          "max": 35,
+          "iqr": 0
+        },
+        "fcpMs": {
+          "median": 1594.5815999999998,
+          "min": 1459.013,
+          "max": 1624.8276,
+          "iqr": 30.509158093261703
+        },
+        "lcpMs": {
+          "median": 10784.479400000002,
+          "min": 9290.462499999998,
+          "max": 11738.530400000001,
+          "iqr": 1672.5852000000032
+        },
+        "tbtMs": {
+          "median": 11943.737358093267,
+          "min": 6212.000000000004,
+          "max": 21144.7344,
+          "iqr": 6379.500000000002
+        },
+        "cls": {
+          "median": 0.005126017046368898,
+          "min": 0.005126017046368898,
+          "max": 0.005126017046368898,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 12350.061217087969,
+          "min": 11017.15967620545,
+          "max": 17514.862449155575,
+          "iqr": 2160.4373836891446
+        }
+      },
+      "scoreRange": 1
+    },
+    {
+      "site": "ikea.com",
+      "url": "https://www.ikea.com/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 70,
+          "min": 60,
+          "max": 79,
+          "iqr": 5
+        },
+        "fcpMs": {
+          "median": 1308.3804999999998,
+          "min": 1300.295,
+          "max": 1378.2744999999998,
+          "iqr": 52.02650000000017
+        },
+        "lcpMs": {
+          "median": 4697.120000000001,
+          "min": 4435.955,
+          "max": 4929.744999999999,
+          "iqr": 277.90699999999924
+        },
+        "tbtMs": {
+          "median": 510.5,
+          "min": 229.50000000000045,
+          "max": 977.4999999999991,
+          "iqr": 99.22474999999895
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 2594.5550388296615,
+          "min": 2152.8154634053053,
+          "max": 3323.240551595272,
+          "iqr": 537.385445058771
+        }
+      },
+      "scoreRange": 19
+    },
+    {
+      "site": "flipkart.com",
+      "url": "https://www.flipkart.com/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 44,
+          "min": 28,
+          "max": 58,
+          "iqr": 26
+        },
+        "fcpMs": {
+          "median": 2237.0449999999996,
+          "min": 1862.624,
+          "max": 6721.003499999999,
+          "iqr": 4615.084999999998
+        },
+        "lcpMs": {
+          "median": 4640.655000000001,
+          "min": 2833.9474999999993,
+          "max": 7771.8195,
+          "iqr": 4597.5909999999985
+        },
+        "tbtMs": {
+          "median": 4495.000000000003,
+          "min": 3229.0000000000027,
+          "max": 11424.355999999996,
+          "iqr": 1552.0485000000044
+        },
+        "cls": {
+          "median": 0.00002476890702911911,
+          "min": 0.00002476890702911911,
+          "max": 0.00002476890702911911,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 8048.907408658339,
+          "min": 6654.690720226021,
+          "max": 9380.650094690638,
+          "iqr": 870.679277417994
+        }
+      },
+      "scoreRange": 30
+    },
+    {
+      "site": "lenskart.com",
+      "url": "https://www.lenskart.com/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 34,
+          "min": 32,
+          "max": 43,
+          "iqr": 1
+        },
+        "fcpMs": {
+          "median": 1530.1492,
+          "min": 1496.4047999999998,
+          "max": 2253.0968,
+          "iqr": 137.9666000000002
+        },
+        "lcpMs": {
+          "median": 28649.168549999966,
+          "min": 27938.68,
+          "max": 34969.902,
+          "iqr": 778.077950000039
+        },
+        "tbtMs": {
+          "median": 13737.997650000001,
+          "min": 1080,
+          "max": 17338,
+          "iqr": 6797.125199999999
+        },
+        "cls": {
+          "median": 0.05114205947183718,
+          "min": 0,
+          "max": 0.05114205947183718,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 13821.632002858532,
+          "min": 9327.168303679751,
+          "max": 14369.3037801635,
+          "iqr": 3197.899848703153
+        }
+      },
+      "scoreRange": 11
+    },
+    {
+      "site": "gymshark.com",
+      "url": "https://www.gymshark.com/",
+      "completed": 0,
+      "failures": [
+        "timeout: Lighthouse ran past 45000 ms",
+        "timeout: Lighthouse ran past 45000 ms",
+        "timeout: Lighthouse ran past 45000 ms",
+        "timeout: Lighthouse ran past 45000 ms",
+        "timeout: Lighthouse ran past 45000 ms"
+      ],
+      "counted": false,
+      "metrics": {},
+      "scoreRange": null
+    },
+    {
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 75,
+          "min": 71,
+          "max": 100,
+          "iqr": 14
+        },
+        "fcpMs": {
+          "median": 782,
+          "min": 759.497,
+          "max": 939,
+          "iqr": 91.59900000000005
+        },
+        "lcpMs": {
+          "median": 1791,
+          "min": 1767.6100000000001,
+          "max": 1840.4969999999998,
+          "iqr": 48.79099999999994
+        },
+        "tbtMs": {
+          "median": 188,
+          "min": 61,
+          "max": 419,
+          "iqr": 129.9999999999999
+        },
+        "cls": {
+          "median": 0.5650060753341434,
+          "min": 0,
+          "max": 0.5650060753341434,
+          "iqr": 0.5650060753341434
+        },
+        "speedIndexMs": {
+          "median": 1110.2718140000245,
+          "min": 1027.5855382179113,
+          "max": 1748.6821301845416,
+          "iqr": 71.91954266640687
+        }
+      },
+      "scoreRange": 29
+    },
+    {
+      "site": "usa.gov",
+      "url": "https://www.usa.gov/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 76,
+          "min": 63,
+          "max": 79,
+          "iqr": 9
+        },
+        "fcpMs": {
+          "median": 1859.6200000000001,
+          "min": 1631.367,
+          "max": 3063.222,
+          "iqr": 194.77299999999968
+        },
+        "lcpMs": {
+          "median": 2163.4755,
+          "min": 1703.1425000000004,
+          "max": 3063.222,
+          "iqr": 278.0779999999995
+        },
+        "tbtMs": {
+          "median": 932.0000000000009,
+          "min": 708.5,
+          "max": 3068.062,
+          "iqr": 268.74800000000005
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0.02853040751359635,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 3132.278552193028,
+          "min": 2932.601701320637,
+          "max": 3976.8795140315633,
+          "iqr": 297.0333421549144
+        }
+      },
+      "scoreRange": 16
+    },
+    {
+      "site": "canada.ca",
+      "url": "https://www.canada.ca/en.html",
+      "completed": 4,
+      "failures": [
+        "page_failed: CHROME_INTERSTITIAL_ERROR"
+      ],
+      "counted": false,
+      "metrics": {
+        "score": {
+          "median": 48.5,
+          "min": 35,
+          "max": 61,
+          "iqr": 7.25
+        },
+        "fcpMs": {
+          "median": 5064.0055,
+          "min": 4358.4310000000005,
+          "max": 5700.403000000001,
+          "iqr": 1189.5997499999994
+        },
+        "lcpMs": {
+          "median": 5809.417000000001,
+          "min": 4494.601000000001,
+          "max": 8685.03,
+          "iqr": 1211.1282499999998
+        },
+        "tbtMs": {
+          "median": 512.7500000000002,
+          "min": 0,
+          "max": 1236.999999999999,
+          "iqr": 558.6250000000001
+        },
+        "cls": {
+          "median": 0.0017906454536990078,
+          "min": 0.00003593498259375092,
+          "max": 0.003558692124108937,
+          "iqr": 0.003512754992036682
+        },
+        "speedIndexMs": {
+          "median": 11053.061017571574,
+          "min": 9696.607020000161,
+          "max": 13558.311595901843,
+          "iqr": 1442.2364763104579
+        }
+      },
+      "scoreRange": null
+    },
+    {
+      "site": "incometax.gov.in",
+      "url": "https://www.incometax.gov.in/",
+      "completed": 4,
+      "failures": [
+        "page_failed: CHROME_INTERSTITIAL_ERROR"
+      ],
+      "counted": false,
+      "metrics": {
+        "score": {
+          "median": 41,
+          "min": 36,
+          "max": 65,
+          "iqr": 11.75
+        },
+        "fcpMs": {
+          "median": 3875.8565,
+          "min": 3688.374,
+          "max": 4249.0455,
+          "iqr": 185.80162500000006
+        },
+        "lcpMs": {
+          "median": 6965.21075,
+          "min": 4992.2755,
+          "max": 11014.059000000001,
+          "iqr": 3911.567
+        },
+        "tbtMs": {
+          "median": 1276.0000000000002,
+          "min": 214.5,
+          "max": 1727.500000000001,
+          "iqr": 488.50000000000045
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 5659.773305214384,
+          "min": 5419.767527613203,
+          "max": 6232.471785746373,
+          "iqr": 405.58311953680186
+        }
+      },
+      "scoreRange": null
+    },
+    {
+      "site": "who.int",
+      "url": "https://www.who.int/",
+      "completed": 5,
+      "failures": [],
+      "counted": true,
+      "metrics": {
+        "score": {
+          "median": 28,
+          "min": 27,
+          "max": 29,
+          "iqr": 0
+        },
+        "fcpMs": {
+          "median": 5016.373100000001,
+          "min": 4967.116099999999,
+          "max": 5136.216445970414,
+          "iqr": 45.7515999999996
+        },
+        "lcpMs": {
+          "median": 10761.5093,
+          "min": 10521.450099999995,
+          "max": 11936.81205,
+          "iqr": 412.3414525068383
+        },
+        "tbtMs": {
+          "median": 6594.499999999996,
+          "min": 4659.443999999998,
+          "max": 6838.336463180578,
+          "iqr": 1972.0634000000027
+        },
+        "cls": {
+          "median": 0.01545275920822462,
+          "min": 0.013064738426366263,
+          "max": 0.01545275920822462,
+          "iqr": 0
+        },
+        "speedIndexMs": {
+          "median": 8534.812612299798,
+          "min": 7117.71562958429,
+          "max": 10048.246574595376,
+          "iqr": 485.15787174174875
+        }
+      },
+      "scoreRange": 2
+    }
+  ],
+  "countedSites": 15,
+  "unstableSites": [
+    "python.org",
+    "go.dev",
+    "svelte.dev",
+    "plausible.io",
+    "ikea.com",
+    "flipkart.com",
+    "lenskart.com",
+    "gov.uk",
+    "usa.gov"
+  ],
+  "unstableShare": 0.6,
+  "runsPerScan": 3,
+  "typicalRange": 15
+}
