@@ -48,7 +48,7 @@ Only `packages/netguard` may open outbound connections. An ESLint rule bans `nod
 | D10 | The test policy cannot exist in production                                                         | `context.ts`                          | done            | `packages/netguard/test/ssrf.test.ts > SSRF: production refuses the test policy`                                                                     |
 | D11 | Chrome runs sandboxed as a non root user under a seccomp profile                                   | `apps/worker/Dockerfile`              | done (M0 check) | `pnpm worker:chrome` prints the sandbox status                                                                                                       |
 | D12 | Browser requests through the proxy, interception as a second layer, service workers off            | `record.ts`, `browser/route-guard.ts` | done            | `apps/worker/test/browser-egress.browser.test.ts > SSRF: browser egress`                                                                             |
-| D13 | Lighthouse through the proxy, no Node side network calls                                           | `apps/worker/src/lighthouse/`         | code done       | `apps/worker/test/browser-egress.test.ts > SSRF: lighthouse egress`                                                                                  |
+| D13 | Lighthouse through the proxy, no Node side network calls                                           | `apps/worker/src/lighthouse/`         | done            | `apps/worker/test/lighthouse-egress.browser.test.ts > SSRF: lighthouse egress`                                                                       |
 | D14 | Worker network isolation and host firewall rules                                                   | infra                                 | planned M9      | production verification in `results/prod-check/`                                                                                                     |
 | D15 | Every scan ends within its budget and leaves no browser context or Chrome process behind (rule S2) | `browser/pool.ts`                     | done            | `apps/worker/test/pool.browser.test.ts > hang`, `apps/worker/test/pool.browser.test.ts > crash`, `apps/worker/test/pool.browser.test.ts > cleanup`   |
 | D16 | Watchdog closes orphaned contexts and kills leftover processes of its own launches only            | `browser/pool.ts`                     | done            | `apps/worker/test/pool.browser.test.ts > watchdog`                                                                                                   |
@@ -97,9 +97,12 @@ calls made from Node rather than from Chrome:
 - No other runtime dependency of Lighthouse opens connections from Node; the library detector's
   `fetch` runs inside the page.
 
-Only the performance category runs. The code reading covers the version installed; the run of
-the hostile page with the worker's own network closed except Redis and the proxy (D13) checks
-it in practice, and repeats with every Lighthouse upgrade.
+Only the performance category runs. The code reading covers the version installed; the D13
+test checks it in practice. It runs the hostile page, with bait that Lighthouse itself follows
+(source maps and a web manifest on internal addresses), through the real Lighthouse runner,
+records every TCP connection the Node process opens during the run, and allows only the egress
+proxy and Chrome's own debugging port. Closing the worker container's network except Redis and
+the proxy is the host firewall's job (D14, M9). The test repeats with every Lighthouse upgrade.
 
 **Chrome UX Report.** Real-user data comes from Google's API. The request goes through
 `guardedFetch` like every other outbound request, as a POST that never follows redirects, and
