@@ -8,6 +8,7 @@
   "references": [
     { "path": "../../packages/shared" },
     { "path": "../../packages/netguard" },
+    { "path": "../../packages/analyzers" },
     { "path": "../../apps/api" },
     { "path": "../../apps/worker" }
   ]

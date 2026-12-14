@@ -1,3 +1,4 @@
+import { LIGHTHOUSE_RUN_TIMEOUT_MS } from '@xray/shared';
 import { CHROME_FLAGS } from '../browser/flags.js';
 
 // Lighthouse settings (PLAN.md section 9.1) and the guards from the review of Node-side network
@@ -11,7 +12,7 @@ import { CHROME_FLAGS } from '../browser/flags.js';
 // - The only other Node connections are to Chrome's own debugging port on loopback.
 
 /** Hard limit for one run, enforced with SIGKILL on the Chrome process tree. */
-export const LIGHTHOUSE_TIMEOUT_MS = 45_000;
+export const LIGHTHOUSE_TIMEOUT_MS = LIGHTHOUSE_RUN_TIMEOUT_MS;
 
 /** Lighthouse's own waits, kept inside the hard limit so it can report a page error itself. */
 export const LIGHTHOUSE_MAX_WAIT_FOR_LOAD_MS = 30_000;

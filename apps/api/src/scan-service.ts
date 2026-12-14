@@ -1,5 +1,14 @@
 import { createHash, randomBytes } from 'node:crypto';
-import { DENYLIST_KEY, DURATIONS_KEY, SCAN_QUEUE, newScanId, type ScanJob } from '@xray/shared';
+import {
+  DENYLIST_KEY,
+  DURATIONS_KEY,
+  LIGHTHOUSE_DURATIONS_KEY,
+  LIGHTHOUSE_MAX_QUEUE_WAIT_MS,
+  SCAN_QUEUE,
+  newScanId,
+  type LighthouseJob,
+  type ScanJob,
+} from '@xray/shared';
 import { parseScanUrl, type ParseOptions } from '@xray/netguard';
 import type { Queue } from 'bullmq';
 import type { FastifyBaseLogger } from 'fastify';
@@ -17,6 +26,8 @@ const CACHE_MAX_AGE_MS = DAY_MS;
 const COOLDOWN_SECONDS = 60;
 const FORCE_COOLDOWN_SECONDS = 3600;
 const INFLIGHT_SECONDS = 600;
+/** Assumed length of one Lighthouse job until real durations have been recorded. */
+const DEFAULT_LIGHTHOUSE_JOB_MS = 20_000;
 
 export type SubmitResult =
   | { kind: 'rejected'; reason: string }
@@ -33,6 +44,8 @@ export interface ScanServiceDeps {
   redis: Redis;
   db: Db;
   queue: Queue<ScanJob>;
+  /** The Lighthouse queue, for admission control on its single worker (P1). */
+  lighthouseQueue?: Queue<LighthouseJob>;
   finalizer: Finalizer;
   log: FastifyBaseLogger;
   /** Extra intake options. Only tests pass extraAllowedPorts. */
@@ -125,6 +138,21 @@ export class ScanService {
       };
     }
 
+    // 5b. The same for Lighthouse: one run at a time, so a scan accepted now would wait for
+    // every Lighthouse job already queued plus the one each waiting scan will add. Beyond the
+    // longest wait a scan accepts, refuse now instead of reporting Speed as "busy" later.
+    const lighthouseWaitMs = await this.estimateLighthouseWaitMs(waiting);
+    if (lighthouseWaitMs > LIGHTHOUSE_MAX_QUEUE_WAIT_MS) {
+      return {
+        kind: 'unavailable',
+        reason: 'busy',
+        retryAfterSec: Math.min(
+          300,
+          Math.max(5, Math.ceil((lighthouseWaitMs - LIGHTHOUSE_MAX_QUEUE_WAIT_MS) / 1000)),
+        ),
+      };
+    }
+
     // 6. Rate limits: per visitor (10 minutes and a day) and for the whole site (a day).
     const ipHash = await this.hashClientIp(input.clientIp, now);
     const verdict = await this.limiter.consume(
@@ -179,6 +207,32 @@ export class ScanService {
     }
     this.deps.finalizer.track(scanId);
     return { kind: 'accepted', scanId };
+  }
+
+  /**
+   * Expected wait before a new scan's Lighthouse job starts: the Lighthouse jobs waiting or
+   * running, plus one for each scan waiting ahead, times the recent median job length.
+   */
+  async estimateLighthouseWaitMs(scansWaiting: number): Promise<number> {
+    const queue = this.deps.lighthouseQueue;
+    if (!queue) return 0;
+    const counts = await queue.getJobCounts('waiting', 'active', 'prioritized', 'delayed');
+    const ahead =
+      (counts.waiting ?? 0) +
+      (counts.active ?? 0) +
+      (counts.prioritized ?? 0) +
+      (counts.delayed ?? 0) +
+      scansWaiting;
+    if (ahead === 0) return 0;
+    const recent = (await this.deps.redis.lrange(LIGHTHOUSE_DURATIONS_KEY, 0, 49))
+      .map(Number)
+      .filter(Number.isFinite);
+    const sorted = [...recent].sort((a, b) => a - b);
+    const medianMs =
+      sorted.length > 0
+        ? (sorted[Math.floor(sorted.length / 2)] as number)
+        : DEFAULT_LIGHTHOUSE_JOB_MS;
+    return ahead * medianMs;
   }
 
   /** Seconds a rejected visitor should wait: recent median scan time times the work ahead. */

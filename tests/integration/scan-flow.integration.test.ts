@@ -1,11 +1,15 @@
 import { createNetContext } from '@xray/netguard';
 import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
+import { CRUX_NOT_CONFIGURED, cruxMissing } from '@xray/analyzers';
 import {
+  LIGHTHOUSE_QUEUE,
   SCAN_QUEUE,
   ScanJobSchema,
   newScanId,
   scanStreamKey,
   screenshotKey,
+  type LighthouseJob,
+  type LighthouseRun,
   type ScanEvent,
   type ScanJob,
 } from '@xray/shared';
@@ -28,7 +32,8 @@ import {
 } from '../../apps/api/src/storage.js';
 import { appendEvent } from '../../apps/api/src/stream.js';
 import type { RecordResult } from '../../apps/worker/src/record.js';
-import { runScan } from '../../apps/worker/src/scan.js';
+import { lighthouseQueueClient } from '../../apps/worker/src/lighthouse/queue-client.js';
+import { runScan, type SpeedDeps } from '../../apps/worker/src/scan.js';
 
 // The API, the finalizer and a worker run in this process against a real Redis (database 1),
 // a real Postgres (xray_test) and real object storage (SeaweedFS, bucket xray-test). The
@@ -116,7 +121,8 @@ let nextHost = 0;
 const host = () => `site${nextHost++}.example`;
 const target = (h: string, path = '/') => `http://${h}:${origin.port}${path}`;
 
-async function startWorker(): Promise<void> {
+/** Starts the scan worker; with speed, scans queue real Lighthouse jobs on Redis. */
+async function startWorker(speed?: SpeedDeps): Promise<void> {
   worker = new Worker<ScanJob>(
     SCAN_QUEUE,
     async (bullJob) => {
@@ -143,6 +149,7 @@ async function startWorker(): Promise<void> {
           if (withheld.has(name)) return;
           await redis.set(screenshotKey(scanId, name), image, 'EX', 3600);
         },
+        ...(speed ? { speed } : {}),
       });
     },
     { connection: redis.duplicate({ maxRetriesPerRequest: null }), concurrency: 2 },
@@ -704,5 +711,105 @@ describe('screenshots', () => {
   ])('answers 404 for %s', async (_label, id, name) => {
     const res = await fetch(shotUrl(id, name));
     expect(res.status).toBe(404);
+  });
+});
+
+describe('the Speed section', () => {
+  const run = (score: number): LighthouseRun => ({
+    ok: true,
+    score,
+    metrics: { fcpMs: 800, lcpMs: 1500, tbtMs: 40, cls: 0, speedIndexMs: 1200 },
+    opportunities: [],
+    durationMs: 9000,
+    lighthouseVersion: '13.8.0',
+  });
+
+  it('queues a Lighthouse job, waits for its worker and stores Speed with its grade', async () => {
+    const jobs: LighthouseJob[] = [];
+    const client = lighthouseQueueClient(redis.duplicate({ maxRetriesPerRequest: null }));
+    await client.queue.obliterate({ force: true });
+    const lighthouseWorker = new Worker<LighthouseJob>(
+      LIGHTHOUSE_QUEUE,
+      async (job) => {
+        jobs.push(job.data);
+        return [run(94)];
+      },
+      { connection: redis.duplicate({ maxRetriesPerRequest: null }), concurrency: 1 },
+    );
+    try {
+      await startWorker({
+        runsPerScan: 1,
+        lighthouse: client.lighthouse,
+        crux: async () => cruxMissing(CRUX_NOT_CONFIGURED),
+      });
+      const h = host();
+      const accepted = await post({ url: target(h, '/fast') });
+      const scanId = accepted.body.scanId as string;
+      const frames = await readStream(scanId);
+      expect(frames.at(-2)?.event).toMatchObject({
+        type: 'section',
+        section: 'speed',
+        status: 'ok',
+      });
+      expect(jobs).toEqual([{ scanId, url: target(h, '/fast'), runs: 1 }]);
+
+      await settle();
+      const report = (await (await fetch(`${baseUrl}/api/reports/${scanId}`)).json()) as {
+        sections: { speed: { status: string; data: { lighthouse: { score: number } } } };
+        grades: Record<string, string>;
+      };
+      expect(report.sections.speed.data.lighthouse.score).toBe(94);
+      expect(report.grades).toEqual({ speed: 'A' });
+    } finally {
+      await lighthouseWorker.close(true);
+      await client.queue.obliterate({ force: true });
+      await client.queue.close();
+    }
+  });
+
+  it('answers 503 busy when the wait for Lighthouse would be too long', async () => {
+    const lighthouseQueue = new Queue<LighthouseJob>(LIGHTHOUSE_QUEUE, {
+      connection: redis.duplicate({ maxRetriesPerRequest: null }),
+    });
+    try {
+      await lighthouseQueue.obliterate({ force: true });
+      await app.close();
+      service = new ScanService({
+        config,
+        redis,
+        db,
+        queue,
+        lighthouseQueue,
+        finalizer,
+        log,
+        parseOptions: { extraAllowedPorts: [origin.port] },
+      });
+      app = await buildApp({
+        config,
+        redis,
+        db,
+        service,
+        finalizer,
+        logger: log,
+        queueWaiting: () => queue.getWaitingCount(),
+      });
+      baseUrl = await app.listen({ port: 0, host: '127.0.0.1' });
+
+      // Recent jobs took 30 s; 2 waiting jobs is 60 s, under the 90 s limit.
+      await redis.lpush('stats:lighthouse_durations', '30000', '30000', '30000');
+      for (let i = 0; i < 2; i++) {
+        await lighthouseQueue.add('run', { scanId: `x${i}`, url: 'https://a.example/', runs: 1 });
+      }
+      expect((await post({ url: target(host()) })).status).toBe(202);
+      // Now 2 jobs plus the waiting scan's future job, plus one more: 4 x 30 s = 120 s.
+      await lighthouseQueue.add('run', { scanId: 'x2', url: 'https://a.example/', runs: 1 });
+      const refused = await post({ url: target(host()) });
+      expect(refused.status).toBe(503);
+      expect(refused.body.reason).toBe('busy');
+      expect(Number(refused.headers.get('retry-after'))).toBe(30);
+    } finally {
+      await lighthouseQueue.obliterate({ force: true });
+      await lighthouseQueue.close();
+    }
   });
 });

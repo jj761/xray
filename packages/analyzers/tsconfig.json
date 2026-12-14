@@ -11,6 +11,9 @@
     },
     {
       "path": "../detect"
+    },
+    {
+      "path": "../scoring"
     }
   ]
 }

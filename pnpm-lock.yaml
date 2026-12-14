@@ -150,6 +150,9 @@ importers:
       '@xray/detect':
         specifier: workspace:*
         version: link:../detect
+      '@xray/scoring':
+        specifier: workspace:*
+        version: link:../scoring
       '@xray/shared':
         specifier: workspace:*
         version: link:../shared
@@ -193,6 +196,9 @@ importers:
       '@aws-sdk/client-s3':
         specifier: ^3.1188.0
         version: 3.1188.0
+      '@xray/analyzers':
+        specifier: workspace:*
+        version: link:../../packages/analyzers
       '@xray/netguard':
         specifier: workspace:*
         version: link:../../packages/netguard

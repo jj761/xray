@@ -6,3 +6,4 @@ export * from './page.js';
 export * from './tech.js';
 export * from './speed.js';
 export * from './crux.js';
+export * from './speed-section.js';

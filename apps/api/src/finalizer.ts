@@ -24,7 +24,20 @@ import { appendEvent, readEntries } from './stream.js';
 // If the API restarts mid scan, recover() re-attaches to scans that were still running; the
 // stream is replayed from its first entry, so nothing is lost.
 
-const SCAN_DEADLINE_MS = 5 * 60_000;
+// The longest a scan can run: 60 s scan deadline, 90 s wait for a Lighthouse slot and 3 runs
+// of up to 55 s each (P1), with room to spare.
+const SCAN_DEADLINE_MS = 6 * 60_000;
+
+/**
+ * The report's grade per section, read from the sections that carry one (Speed from M5).
+ * Overview and Tech have no grade; a section without a grade is left out (H3).
+ */
+export function gradesOf(sections: ReportSections): Record<string, string> {
+  const grades: Record<string, string> = {};
+  const speed = sections.speed?.data as { grade?: { grade?: unknown } } | undefined;
+  if (typeof speed?.grade?.grade === 'string') grades.speed = speed.grade.grade;
+  return grades;
+}
 const READ_BLOCK_MS = 5_000;
 
 export interface FinalizerDeps {
@@ -214,7 +227,7 @@ export class Finalizer {
             scan_id: scanId,
             schema_version: REPORT_SCHEMA_VERSION,
             sections: JSON.stringify(outcome.sections),
-            grades: JSON.stringify({}),
+            grades: JSON.stringify(gradesOf(outcome.sections)),
             ruleset_version: '',
           })
           .execute();

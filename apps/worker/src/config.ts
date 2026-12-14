@@ -28,6 +28,15 @@ const EnvSchema = z.object({
     .string()
     .optional()
     .transform((v) => (v ? v : undefined)),
+  /**
+   * Lighthouse runs per scan. 3 from the variance study (docs/benchmark.md): scores moved by more
+   * than 10 points between runs on 60% of the sites.
+   */
+  LIGHTHOUSE_RUNS: z.coerce
+    .number()
+    .int()
+    .refine((n) => n === 1 || n === 3, 'must be 1 or 3')
+    .default(3),
   /** Shown in the scanner User-Agent so site owners can find the policy page. */
   SCANNER_DOMAIN: z.string().default('localhost'),
 });

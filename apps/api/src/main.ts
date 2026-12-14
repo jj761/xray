@@ -1,4 +1,10 @@
-import { DENYLIST_KEY, SCAN_QUEUE, type ScanJob } from '@xray/shared';
+import {
+  DENYLIST_KEY,
+  SCAN_QUEUE,
+  type ScanJob,
+  LIGHTHOUSE_QUEUE,
+  type LighthouseJob,
+} from '@xray/shared';
 import { assertNoRelaxedPolicyInProduction } from '@xray/netguard';
 import { Queue } from 'bullmq';
 import { Redis } from 'ioredis';
@@ -20,6 +26,7 @@ const pool = createPool(config.DATABASE_URL);
 const db = createDb(pool);
 const redis = new Redis(config.REDIS_URL);
 const queue = new Queue<ScanJob>(SCAN_QUEUE, { connection: redis });
+const lighthouseQueue = new Queue<LighthouseJob>(LIGHTHOUSE_QUEUE, { connection: redis });
 
 // Migrations run on every start (PLAN.md section 15.3).
 const applied = await runMigrations(pool);
@@ -33,7 +40,15 @@ const store = createS3Store(config);
 await store.ensureBucket();
 
 const finalizer = new Finalizer({ redis, db, log: logger, store });
-const service = new ScanService({ config, redis, db, queue, finalizer, log: logger });
+const service = new ScanService({
+  config,
+  redis,
+  db,
+  queue,
+  lighthouseQueue,
+  finalizer,
+  log: logger,
+});
 const app = await buildApp({
   config,
   redis,
@@ -51,6 +66,7 @@ logger.info({ migrationsApplied: applied, scansResumed: resumed }, 'api starting
 const shutdown = async () => {
   await app.close();
   await queue.close();
+  await lighthouseQueue.close();
   await redis.quit();
   await pool.end();
 };

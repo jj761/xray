@@ -1,11 +1,19 @@
 import { loadRules } from '@xray/detect';
 import { createNetContext, FakeDnsRecordReader } from '@xray/netguard';
 import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
-import { decodeEvent, type ScanEvent, type ScanJob } from '@xray/shared';
+import { CRUX_NO_DATA, cruxMissing } from '@xray/analyzers';
+import {
+  decodeEvent,
+  SpeedSectionSchema,
+  type LighthouseRun,
+  type ScanEvent,
+  type ScanJob,
+  type SpeedSection,
+} from '@xray/shared';
 import { sampleCapture } from '@xray/shared/testing';
 import type { RecordResult } from '../src/record.js';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { runScan, type ScanDeps } from '../src/scan.js';
+import { runScan, type ScanDeps, type SpeedDeps } from '../src/scan.js';
 
 let origin: Origin;
 let events: ScanEvent[];
@@ -499,5 +507,150 @@ describe('runScan: the Tech section', () => {
   it('sends no Tech section without rules', async () => {
     await runScan(job(), deps());
     expect(tech()).toBeUndefined();
+  });
+});
+
+describe('runScan: the Speed section', () => {
+  const recordedOk = (capture = sampleCapture()): RecordResult => ({
+    ok: true,
+    capture,
+    screenshots: { desktop: null, phone: null, missingReason: 'not_taken' },
+  });
+  const run = (score: number): LighthouseRun => ({
+    ok: true,
+    score,
+    metrics: { fcpMs: 900, lcpMs: 1800, tbtMs: 50, cls: 0, speedIndexMs: 1500 },
+    opportunities: [],
+    durationMs: 12_000,
+    lighthouseVersion: '13.8.0',
+  });
+  const speedEvent = () =>
+    events.find(
+      (e): e is Extract<ScanEvent, { type: 'section' }> =>
+        e.type === 'section' && e.section === 'speed',
+    );
+  const speedDeps = (over: Partial<SpeedDeps> = {}): SpeedDeps => ({
+    runsPerScan: 1,
+    lighthouse: async () => ({ kind: 'done', runs: [run(93)] }),
+    crux: async () => cruxMissing(CRUX_NO_DATA),
+    ...over,
+  });
+
+  it('runs Lighthouse on the recorded final URL and sends Speed before done', async () => {
+    const asked: Array<[string, string, number]> = [];
+    await runScan(
+      job(),
+      deps({
+        record: async () => recordedOk(),
+        storeScreenshot: async () => {},
+        speed: speedDeps({
+          lighthouse: async (scanId, url, runs) => {
+            asked.push([scanId, url, runs]);
+            return { kind: 'done', runs: [run(93)] };
+          },
+        }),
+      }),
+    );
+    expect(asked).toEqual([['abcdefghij', 'https://www.example.com/', 1]]);
+    // Lighthouse starts before Overview and Tech go out; Speed is the last section.
+    expect(types().indexOf('status:lighthouse')).toBeLessThan(
+      events.indexOf(overview() as ScanEvent),
+    );
+    expect(events.at(-2)).toBe(speedEvent());
+    expect(events.at(-1)?.type).toBe('done');
+    expect(speedEvent()?.status).toBe('ok');
+    const data = speedEvent()?.data as SpeedSection;
+    expect(SpeedSectionSchema.safeParse(data).success).toBe(true);
+    expect(data.grade.grade).toBe('A');
+    expect(data.crux.missingReason).toBe(CRUX_NO_DATA);
+    for (const event of events) expect(decodeEvent(JSON.stringify(event))?.problem).toBeUndefined();
+  });
+
+  it('does not count the wait for Lighthouse against the scan deadline', async () => {
+    await runScan(
+      job(),
+      deps({
+        deadlineMs: 1000,
+        record: async () => recordedOk(),
+        storeScreenshot: async () => {},
+        speed: speedDeps({
+          lighthouse: async () => {
+            await new Promise((r) => setTimeout(r, 1500));
+            return { kind: 'done', runs: [run(70)] };
+          },
+        }),
+      }),
+    );
+    expect(events.at(-1)?.type).toBe('done');
+    expect(speedEvent()?.status).toBe('ok');
+  });
+
+  it('marks Speed partial with the reason when Lighthouse could not get a slot', async () => {
+    await runScan(
+      job(),
+      deps({
+        record: async () => recordedOk(),
+        storeScreenshot: async () => {},
+        speed: speedDeps({ lighthouse: async () => ({ kind: 'queue_timeout' }) }),
+      }),
+    );
+    const data = speedEvent()?.data as SpeedSection;
+    expect(speedEvent()?.status).toBe('partial');
+    expect(data.lighthouse.missingReason).toBe('Lighthouse was busy and did not start in time.');
+    expect(data.grade.grade).toBeNull();
+    expect(data.weight.totalBytes).toBeGreaterThan(0);
+  });
+
+  it('runs no Lighthouse for a bot challenge or a failed recording, and fails Speed with the reason', async () => {
+    const capture = sampleCapture();
+    capture.document = {
+      ...capture.document,
+      status: 403,
+      headers: { 'cf-mitigated': 'challenge' },
+    };
+    let calls = 0;
+    const lighthouse = async () => {
+      calls++;
+      return { kind: 'done' as const, runs: [run(50)] };
+    };
+    await runScan(
+      job(),
+      deps({
+        record: async () => recordedOk(capture),
+        storeScreenshot: async () => {},
+        speed: speedDeps({ lighthouse }),
+      }),
+    );
+    expect(speedEvent()).toMatchObject({ status: 'failed', reason: 'blocked_by_site' });
+
+    events = [];
+    await runScan(
+      job(),
+      deps({
+        record: async () => ({ ok: false, reason: 'timeout' }) as RecordResult,
+        speed: speedDeps({ lighthouse }),
+      }),
+    );
+    expect(speedEvent()).toMatchObject({ status: 'failed', reason: 'timeout' });
+    expect(calls).toBe(0);
+    expect(events.at(-1)?.type).toBe('done');
+  });
+
+  it('fails Speed with the quick check reason when the page could not be fetched', async () => {
+    await runScan({ ...job(), url: 'http://nothere.example/' }, deps({ speed: speedDeps() }));
+    expect(speedEvent()).toMatchObject({ status: 'failed', reason: 'dns_nxdomain' });
+  });
+
+  it('turns a crash in the Speed sources into a failed section instead of a crashed scan', async () => {
+    await runScan(
+      job(),
+      deps({
+        record: async () => recordedOk(),
+        storeScreenshot: async () => {},
+        speed: speedDeps({ lighthouse: async () => Promise.reject(new Error('redis down')) }),
+      }),
+    );
+    expect(speedEvent()).toMatchObject({ status: 'failed', reason: 'internal_error' });
+    expect(events.at(-1)?.type).toBe('done');
   });
 });

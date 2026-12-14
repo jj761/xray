@@ -2,10 +2,15 @@ import {
   buildOverview,
   buildTech,
   checkRobots,
+  LIGHTHOUSE_QUEUE_TIMEOUT,
+  lighthousePart,
   siteOf,
+  speedFromCapture,
+  speedSection,
   snapshotFromCapture,
   snapshotFromHeaders,
   type BrowserOutcome,
+  type CruxPart,
   type OverviewInput,
 } from '@xray/analyzers';
 import type { RuleSet } from '@xray/detect';
@@ -17,6 +22,7 @@ import {
   type NetContext,
 } from '@xray/netguard';
 import {
+  FAIL_REASONS,
   SCREENSHOT_NAMES,
   screenshotPath,
   type CapturedDnsRecord,
@@ -27,11 +33,24 @@ import {
   type TechSection,
 } from '@xray/shared';
 import { toFailReason } from './failures.js';
+import type { AwaitOutcome } from './lighthouse/await.js';
 import type { RecordResult } from './record.js';
 
 // One scan (PLAN.md section 7.1): A intake, then B quick checks and C the recording pass in
 // parallel. Overview is sent as soon as B has it (page data marked pending) and again when C
-// finishes. Lighthouse (D) joins in M5.
+// finishes. D, Lighthouse, starts when C is done and runs in its own worker; Overview and Tech
+// go out while it runs, and Speed follows (IMPLEMENTATION_PLAN P1: the scan deadline covers
+// everything except the wait for Lighthouse, which has its own limits).
+
+/** The Speed section's sources besides the recording. */
+export interface SpeedDeps {
+  /** Lighthouse runs per scan (1 or 3, from the variance study). */
+  runsPerScan: number;
+  /** Queues a Lighthouse job for the URL and waits for it under its own limits. */
+  lighthouse: (scanId: string, url: string, runs: number) => Promise<AwaitOutcome>;
+  /** Real-user data from the Chrome UX Report. Never throws. */
+  crux: (url: string, ctx: NetContext) => Promise<CruxPart>;
+}
 
 export interface ScanDeps {
   /** Sends an event to the scan's stream. */
@@ -47,6 +66,8 @@ export interface ScanDeps {
   storeScreenshot?: (scanId: string, name: ScreenshotName, image: Buffer) => Promise<void>;
   /** Technology detection. Without it no Tech section is sent. */
   tech?: { rules: RuleSet & { version: string; count: number }; dns: DnsRecordReader };
+  /** Speed section. Without it no Speed section is sent. */
+  speed?: SpeedDeps;
   now?: () => number;
   log?: { warn: (obj: object, msg: string) => void };
 }
@@ -84,10 +105,14 @@ export async function runScan(job: ScanJob, deps: ScanDeps): Promise<void> {
   };
 
   try {
-    await withDeadline(pipeline(job, ctx, emit, started, now, deps), deps.deadlineMs, () => {
+    const result = await withDeadline(pipeline(job, ctx, emit, deps), deps.deadlineMs, () => {
       // Stop any request still in flight so the scan's sockets are released.
       void ctx.destroy();
     });
+    // Outside the scan deadline: Lighthouse has its own limits (see awaitLighthouse).
+    if (result.ended) return;
+    if (result.speed) await emit(await result.speed);
+    await emit({ type: 'done', reportId: job.scanId, durationMs: now() - started });
   } catch (error) {
     if (error instanceof DeadlineError) {
       await emit({ type: 'error', reason: 'timeout' }).catch(() => undefined);
@@ -105,14 +130,19 @@ type Emit = (event: ScanEvent) => Promise<void>;
 type QuickResult =
   { ok: true; input: Omit<OverviewInput, 'browser'> } | { ok: false; reason: FailReason };
 
+/**
+ * Stages A to C. `ended` when the scan already ended with an error; otherwise the Speed section
+ * still to come, if any, after which the scan is done. The promise is wrapped in an object so
+ * that returning it from this async function does not make the function wait for it.
+ */
+type PipelineResult = { ended: true } | { ended: false; speed: Promise<ScanEvent> | undefined };
+
 async function pipeline(
   job: ScanJob,
   ctx: NetContext,
   emit: Emit,
-  started: number,
-  now: () => number,
   deps: ScanDeps,
-): Promise<void> {
+): Promise<PipelineResult> {
   // A. Intake. The API already validated the URL; it is checked again here because the queue
   // is a trust boundary and the denylist may have changed while the scan waited.
   await emit({ type: 'status', stage: 'intake' });
@@ -122,13 +152,13 @@ async function pipeline(
       type: 'error',
       reason: parsed.error === 'denylisted' ? 'denylisted' : 'unsafe_target',
     });
-    return;
+    return { ended: true };
   }
   const target = parsed.value;
   const robots = await checkRobotsTxt(target.url, ctx);
   if (robots === 'disallowed') {
     await emit({ type: 'error', reason: 'robots_disallowed' });
-    return;
+    return { ended: true };
   }
 
   // B and C in parallel. C is the only stage that loads the page in a browser, and it starts
@@ -162,10 +192,22 @@ async function pipeline(
   await quick;
 
   const q = quickResult as QuickResult;
+  let speed: Promise<ScanEvent> | undefined;
   if (!q.ok) {
     await emit({ type: 'section', section: 'overview', status: 'failed', reason: q.reason });
+    if (deps.speed) {
+      speed = Promise.resolve({
+        type: 'section',
+        section: 'speed',
+        status: 'failed',
+        reason: q.reason,
+      });
+    }
   } else {
     const overview = buildOverview({ ...q.input, browser });
+    // Lighthouse starts now, before the sections below are built and sent.
+    if (deps.speed)
+      speed = startSpeed(job, browser, overview.blockedBySite !== null, ctx, emit, deps.speed);
     // Partial: the quick checks worked but the page data is missing (browser failed or the
     // site served a bot challenge). The reason is inside the section (page.missingReason).
     const status = overview.page.missingReason === null ? 'ok' : 'partial';
@@ -189,7 +231,63 @@ async function pipeline(
   if (!q.ok && deps.tech) {
     await emit({ type: 'section', section: 'tech', status: 'failed', reason: q.reason });
   }
-  await emit({ type: 'done', reportId: job.scanId, durationMs: now() - started });
+  return { ended: false, speed };
+}
+
+const failReasonOf = (reason: string): FailReason =>
+  (FAIL_REASONS as readonly string[]).includes(reason) ? (reason as FailReason) : 'internal_error';
+
+/**
+ * D. Queues Lighthouse and the real-user lookup for the recorded page and returns the Speed
+ * section they will produce. A page the browser could not record, or a bot challenge, gets no
+ * Lighthouse run: Speed fails with the same reason.
+ */
+function startSpeed(
+  job: ScanJob,
+  browser: BrowserOutcome,
+  blocked: boolean,
+  ctx: NetContext,
+  emit: Emit,
+  speed: SpeedDeps,
+): Promise<ScanEvent> {
+  if (browser.state !== 'ok' || blocked) {
+    const reason = blocked
+      ? 'blocked_by_site'
+      : failReasonOf(browser.state === 'failed' ? browser.reason : '');
+    return Promise.resolve({ type: 'section', section: 'speed', status: 'failed', reason });
+  }
+  const url = browser.capture.finalUrl;
+  const parts = speedFromCapture(browser.capture);
+  const crux = speed.crux(url, ctx);
+  const lighthouse = emit({ type: 'status', stage: 'lighthouse' }).then(() =>
+    speed.lighthouse(job.scanId, url, speed.runsPerScan),
+  );
+  return (
+    Promise.all([lighthouse, crux])
+      .then(([outcome, cruxPart]): ScanEvent => {
+        const lh =
+          outcome.kind === 'done'
+            ? lighthousePart(outcome.runs, speed.runsPerScan)
+            : lighthousePart(
+                [],
+                speed.runsPerScan,
+                outcome.kind === 'queue_timeout'
+                  ? LIGHTHOUSE_QUEUE_TIMEOUT
+                  : outcome.kind === 'run_timeout'
+                    ? 'Lighthouse did not finish in time.'
+                    : 'Lighthouse failed on our side.',
+              );
+        const section = speedSection(parts, lh, cruxPart);
+        return { type: 'section', section: 'speed', status: section.status, data: section.data };
+      })
+      // Never rejects: if the scan already ended on its deadline nobody awaits this promise.
+      .catch((): ScanEvent => ({
+        type: 'section',
+        section: 'speed',
+        status: 'failed',
+        reason: 'internal_error',
+      }))
+  );
 }
 
 /**

@@ -19,7 +19,19 @@ Run the API and a worker (settings and defaults are in `.env.example`):
 ```
 pnpm dev:api
 pnpm dev:worker
+pnpm dev:lighthouse
 ```
+
+The Lighthouse worker runs one Lighthouse job at a time; scans wait for it and show the Speed
+section last.
+
+## Speed measurements
+
+Each scan runs Lighthouse 3 times and shows the median score with the range. A study of 20 sites
+found that a single run's score moved by more than 10 points on 60% of them
+(`docs/benchmark.md`). Three runs take about a minute, so one Lighthouse worker handles about
+one scan per minute; when the wait for Lighthouse would pass 90 seconds the site answers
+"busy" and says when to retry.
 
 Then open http://127.0.0.1:3001/dev/raw, a bare page that starts a scan and shows its raw events.
 

@@ -42,10 +42,19 @@ export const DURATIONS_KEY = 'stats:durations';
 /** Lighthouse runs have their own queue and worker, one run at a time (PLAN.md section 9.1). */
 export const LIGHTHOUSE_QUEUE = 'lighthouse';
 
+/** Hard limit for one Lighthouse run, enforced with SIGKILL on Chrome (PLAN.md section 9.1). */
+export const LIGHTHOUSE_RUN_TIMEOUT_MS = 45_000;
+/** Longest a scan waits for its Lighthouse job to start; the API refuses scans beyond it. */
+export const LIGHTHOUSE_MAX_QUEUE_WAIT_MS = 90_000;
+/** Recent Lighthouse job durations (milliseconds), newest first, for the API's wait estimate. */
+export const LIGHTHOUSE_DURATIONS_KEY = 'stats:lighthouse_durations';
+
 export const LighthouseJobSchema = z.object({
   scanId: z.string(),
   /** Final URL of the recording pass, already checked by URL intake and the egress rules. */
   url: z.string(),
+  /** Runs in a row, each with a fresh Chrome (1 or 3, from the variance study). */
+  runs: z.number().int().min(1).max(3),
 });
 export type LighthouseJob = z.infer<typeof LighthouseJobSchema>;
 
@@ -92,3 +101,7 @@ export const LighthouseRunSchema = z.discriminatedUnion('ok', [
   }),
 ]);
 export type LighthouseRun = z.infer<typeof LighthouseRunSchema>;
+
+/** What a Lighthouse job returns: one record per run, in order. */
+export const LighthouseResultSchema = z.array(LighthouseRunSchema).min(1).max(3);
+export type LighthouseResult = z.infer<typeof LighthouseResultSchema>;

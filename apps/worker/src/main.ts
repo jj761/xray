@@ -24,6 +24,8 @@ import { pino } from 'pino';
 import { scannerSuffix } from './browser/flags.js';
 import { BrowserPool } from './browser/pool.js';
 import { loadWorkerConfig } from './config.js';
+import { cruxPost, fetchCrux } from './crux.js';
+import { lighthouseQueueClient } from './lighthouse/queue-client.js';
 import { recordPage } from './record.js';
 import { runScan } from './scan.js';
 
@@ -38,6 +40,8 @@ const userAgent = scannerSuffix(config.SCANNER_DOMAIN);
 // Rules are read once at start; a bad rule stops the worker here instead of failing scans.
 const rules = loadRuleDir();
 const dnsReader = new SystemDnsRecordReader();
+// Lighthouse runs in its own worker; scans queue jobs for it (PLAN.md section 9.1).
+const lighthouseClient = lighthouseQueueClient(redis);
 
 // One browser for this process, shared by SCAN_CONCURRENCY scans on separate contexts.
 const pool = new BrowserPool({
@@ -81,6 +85,11 @@ const worker = new Worker(
           probe: { paths: rules.probePaths, selectors: rules.probeSelectors },
         }),
       tech: { rules, dns: dnsReader },
+      speed: {
+        runsPerScan: config.LIGHTHOUSE_RUNS,
+        lighthouse: lighthouseClient.lighthouse,
+        crux: (url, ctx) => fetchCrux(url, { apiKey: config.CRUX_API_KEY, post: cruxPost(ctx) }),
+      },
       // Screenshots wait in Redis until the API moves them to object storage.
       storeScreenshot: async (scanId, name, image) => {
         await redis.set(screenshotKey(scanId, name), image, 'EX', STREAM_TTL_SECONDS);
@@ -112,6 +121,7 @@ log.info(
 
 const shutdown = async () => {
   await worker.close();
+  await lighthouseClient.queue.close();
   await pool.close();
   await redis.quit();
 };
