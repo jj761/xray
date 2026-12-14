@@ -18,6 +18,10 @@ again with `XRayScanner/1.0 (+https://<our domain>/scanner)` at the end.
 - It fetches `/robots.txt` once.
 - If allowed, it fetches the page the visitor asked for, following up to 5 redirects.
 - It opens one TLS connection to read the certificate and the negotiated protocol.
+- For an HTTPS page, it requests the site's `http://` address once to see whether it redirects
+  to HTTPS (following up to 5 redirects; at most 512 KB of the answer is read).
+- It looks up the site's DNS records (MX, TXT, NS, the host's CNAME, and the DMARC record at
+  `_dmarc`). These are questions to DNS servers, not connections to the site.
 - It loads the page in a headless browser twice: once at desktop size to record what the page
   loads, and once at phone size for a screenshot. These loads also fetch the page's images,
   scripts and styles.
@@ -26,7 +30,7 @@ again with `XRayScanner/1.0 (+https://<our domain>/scanner)` at the end.
   skipped.
 
 So one scan is **at most 5 loads of the page** (2 browser loads and up to 3 Lighthouse runs),
-plus the direct requests for the page itself and `robots.txt`. Three Lighthouse runs, rather
+plus the direct requests for the page itself, its `http://` address and `robots.txt`. Three Lighthouse runs, rather
 than one, because a single run's score moves by more than 10 points too often to be trusted
 (see the variance study in `docs/benchmark.md`).
 

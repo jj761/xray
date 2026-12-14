@@ -9,6 +9,7 @@
     { "path": "../../packages/shared" },
     { "path": "../../packages/netguard" },
     { "path": "../../packages/analyzers" },
+    { "path": "../../packages/geo" },
     { "path": "../../apps/api" },
     { "path": "../../apps/worker" }
   ]

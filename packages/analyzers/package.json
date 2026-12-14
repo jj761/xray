@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@xray/detect": "workspace:*",
+    "@xray/geo": "workspace:*",
     "@xray/scoring": "workspace:*",
     "@xray/shared": "workspace:*",
     "third-party-web": "^0.30.0",

@@ -119,6 +119,50 @@ describe('buildOverview', () => {
     expect(o.blockedBySite).toBeNull();
   });
 
+  it('fills hosting from the geo lookups, with a location only off a CDN (H2)', () => {
+    const lookup = (edge: 'cdn' | 'origin-host' | 'unknown') => ({
+      hasDatabases: true,
+      lookup: (ip: string) => ({
+        ip,
+        edge,
+        cdn: edge === 'cdn' ? 'Cloudflare' : null,
+        asn: edge === 'unknown' ? null : 64500,
+        organization: edge === 'unknown' ? null : 'Example Net',
+        location:
+          edge === 'origin-host'
+            ? { city: 'Mumbai', country: 'IN', latitude: 19.1, longitude: 72.9 }
+            : null,
+      }),
+    });
+    expect(buildOverview({ ...base(), geo: lookup('cdn') }).hosting).toEqual({
+      ip: '93.184.216.35',
+      edge: 'cdn',
+      asn: 64500,
+      organization: 'Example Net',
+      location: null,
+      missingReason: null,
+    });
+    expect(buildOverview({ ...base(), geo: lookup('origin-host') }).hosting).toMatchObject({
+      edge: 'origin',
+      location: 'Mumbai, IN',
+      missingReason: null,
+    });
+    expect(buildOverview({ ...base(), geo: lookup('unknown') }).hosting).toMatchObject({
+      edge: 'unknown',
+      missingReason: 'ip_not_in_database',
+    });
+    const noDb = { ...lookup('unknown'), hasDatabases: false };
+    expect(buildOverview({ ...base(), geo: noDb }).hosting.missingReason).toBe(
+      'ip_database_not_loaded',
+    );
+    const noIp = base();
+    noIp.fetch.chain = [{ url: noIp.fetch.finalUrl }];
+    expect(buildOverview({ ...noIp, geo: lookup('cdn') }).hosting).toMatchObject({
+      ip: null,
+      missingReason: 'no_address',
+    });
+  });
+
   it('fills page numbers and screenshots from a finished recording pass', () => {
     const shots = { desktop: '/d.webp', phone: '/p.webp', missingReason: null };
     const o = buildOverview({

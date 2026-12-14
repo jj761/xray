@@ -1,3 +1,4 @@
+import { type Geo, locationLabel } from '@xray/geo';
 import type { Hop, OverviewSection, RawCapture } from '@xray/shared';
 import { detectBlockedBySite, type BlockVerdict } from './blocked.js';
 import { summarizePage } from './page.js';
@@ -20,6 +21,8 @@ export interface OverviewInput {
   robots: { checked: boolean; wildcardDisallowsPath: boolean };
   /** Stage C. Missing while the browser has not finished. */
   browser?: BrowserOutcome;
+  /** Network, CDN and location lookups (packages/geo). Without it hosting stays unknown. */
+  geo?: Pick<Geo, 'lookup' | 'hasDatabases'>;
 }
 
 export type BrowserOutcome =
@@ -132,16 +135,26 @@ export function buildOverview(input: OverviewInput): OverviewSection {
       documentBytes: fetch.documentBytes,
       documentTruncated: fetch.truncated,
     },
-    hosting: {
-      ip: finalIp,
-      edge: 'unknown',
-      asn: null,
-      organization: null,
-      location: null,
-      missingReason: 'ip_database_not_loaded',
-    },
+    hosting: hostingOf(finalIp, input.geo),
     ...pageParts,
     blockedBySite,
     robots: input.robots,
+  };
+}
+
+/** Hosting of the final address. A location only for an address that is not a CDN edge (H2). */
+function hostingOf(ip: string | null, geo: OverviewInput['geo']): OverviewSection['hosting'] {
+  const empty = { ip, edge: 'unknown' as const, asn: null, organization: null, location: null };
+  if (ip === null) return { ...empty, missingReason: 'no_address' };
+  if (!geo) return { ...empty, missingReason: 'ip_database_not_loaded' };
+  const info = geo.lookup(ip);
+  const base = { ip, asn: info.asn, organization: info.organization?.slice(0, 200) ?? null };
+  if (info.edge === 'cdn') return { ...base, edge: 'cdn', location: null, missingReason: null };
+  if (info.edge === 'origin-host') {
+    return { ...base, edge: 'origin', location: locationLabel(info.location), missingReason: null };
+  }
+  return {
+    ...empty,
+    missingReason: geo.hasDatabases ? 'ip_not_in_database' : 'ip_database_not_loaded',
   };
 }

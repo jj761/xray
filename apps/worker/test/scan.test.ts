@@ -2,18 +2,21 @@ import { loadRules } from '@xray/detect';
 import { createNetContext, FakeDnsRecordReader } from '@xray/netguard';
 import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
 import { CRUX_NO_DATA, cruxMissing } from '@xray/analyzers';
+import { createGeo, loadCdnLists } from '@xray/geo';
 import {
   decodeEvent,
+  SecuritySectionSchema,
   SpeedSectionSchema,
   type LighthouseRun,
   type ScanEvent,
   type ScanJob,
+  type SecuritySection,
   type SpeedSection,
 } from '@xray/shared';
 import { sampleCapture } from '@xray/shared/testing';
 import type { RecordResult } from '../src/record.js';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { runScan, type ScanDeps, type SpeedDeps } from '../src/scan.js';
+import { httpRedirectOf, runScan, type ScanDeps, type SpeedDeps } from '../src/scan.js';
 
 let origin: Origin;
 let events: ScanEvent[];
@@ -652,5 +655,123 @@ describe('runScan: the Speed section', () => {
     );
     expect(speedEvent()).toMatchObject({ status: 'failed', reason: 'internal_error' });
     expect(events.at(-1)?.type).toBe('done');
+  });
+});
+
+describe('runScan: the Security section', () => {
+  const geo = createGeo(loadCdnLists(), {
+    asn: (ip) => (ip === '203.0.113.5' ? { asn: 64500, organization: 'Example Hosting' } : null),
+    city: () => ({ city: 'Mumbai', country: 'IN', latitude: 19.07, longitude: 72.88 }),
+  });
+  const dns = new FakeDnsRecordReader({
+    'site.example': [{ type: 'TXT', value: 'v=spf1 -all' }],
+    '_dmarc.site.example': [{ type: 'TXT', value: 'v=DMARC1; p=none' }],
+  });
+  const security = () =>
+    events.find(
+      (e): e is Extract<ScanEvent, { type: 'section' }> =>
+        e.type === 'section' && e.section === 'security',
+    );
+  const data = () => SecuritySectionSchema.parse(security()?.data) as SecuritySection;
+
+  it('sends headers, email, cookies and the privacy map from the recorded page', async () => {
+    const capture = sampleCapture();
+    capture.finalUrl = `http://site.example:${origin.port}/page`;
+    capture.requests = [
+      { ...capture.requests[0]!, url: capture.finalUrl },
+      {
+        ...capture.requests[0]!,
+        url: 'https://static.hotjar.com/c/hotjar.js',
+        remoteIp: '203.0.113.5',
+      },
+      { ...capture.requests[0]!, url: 'https://cdnjs.cloudflare.com/a.js', remoteIp: '104.16.1.1' },
+    ];
+    await runScan(
+      job(),
+      deps({
+        record: async () => ({
+          ok: true,
+          capture,
+          screenshots: { desktop: null, phone: null, missingReason: 'x' },
+        }),
+        security: { geo, dns },
+      }),
+    );
+    expect(security()?.status).toBe('ok');
+    const s = data();
+    expect(s.https).toMatchObject({ pageIsHttps: false, certificate: null, httpRedirect: null });
+    expect(s.email.spf).toMatchObject({ status: 'pass', all: '-all' });
+    expect(s.email.dmarc).toMatchObject({ status: 'weak', policy: 'none' });
+    expect(s.privacyMap.title).toBe(
+      'Located 1 of 2 third-party hosts; 1 is served through a CDN whose server location cannot be known.',
+    );
+    expect(s.grades.privacy).toMatchObject({ grade: 'B', trackers: 1 });
+    expect(s.blocked).toEqual({
+      count: 3,
+      message: "3 requests were blocked by the scanner's safety rules.",
+    });
+    // Security goes out before done, and every event passes the shared schemas.
+    expect(types().slice(-2)).toEqual(['section', 'done']);
+    for (const e of events) expect(decodeEvent(JSON.stringify(e))?.problem).toBeUndefined();
+  });
+
+  it('fills Overview hosting from the same lookups', async () => {
+    await runScan(job(), deps({ security: { geo, dns } }));
+    const o = overview() as Extract<ScanEvent, { type: 'section' }>;
+    // 127.0.0.1 has no network in the stand-in database.
+    expect((o.data as { hosting: { missingReason: string } }).hosting.missingReason).toBe(
+      'ip_not_in_database',
+    );
+  });
+
+  it('is partial, with the reason, when the browser could not load the page', async () => {
+    await runScan(
+      job(),
+      deps({ record: async () => ({ ok: false, reason: 'timeout' }), security: { geo, dns } }),
+    );
+    expect(security()?.status).toBe('partial');
+    expect(data().cookies.missingReason).toBe('The page could not be loaded in the browser.');
+    expect(data().grades.privacy.grade).toBeNull();
+  });
+
+  it('says the browser did not run when there is no recording stage', async () => {
+    await runScan(job(), deps({ security: { geo, dns } }));
+    expect(data().thirdParties.missingReason).toBe('The browser did not run.');
+  });
+
+  it('fails with the reason when the page could not be fetched', async () => {
+    origin.setHandler((req, res) => {
+      if (req.url === '/robots.txt') {
+        res.writeHead(404);
+        res.end();
+        return;
+      }
+      req.socket.destroy();
+    });
+    await runScan(job(), deps({ security: { geo, dns } }));
+    expect(security()).toMatchObject({ status: 'failed' });
+  });
+
+  it('sends no Security section without its lookups', async () => {
+    await runScan(job(), deps());
+    expect(security()).toBeUndefined();
+  });
+});
+
+describe('httpRedirectOf', () => {
+  const ctx = () => deps().makeContext(new Set());
+
+  it('says whether the http:// address redirects, answers, or is not served', async () => {
+    const url = `http://site.example:${origin.port}/`;
+    expect(await httpRedirectOf(url, ctx())).toBe('no_redirect');
+    origin.setHandler((_req, res) => {
+      res.writeHead(301, { location: 'https://site.example/' });
+      res.end();
+    });
+    // The HTTPS hop cannot be reached here (no port 443 allowed), so it is not checked.
+    expect(await httpRedirectOf(url, ctx())).toBeNull();
+    await origin.close();
+    expect(await httpRedirectOf(url, ctx())).toBe('not_served');
+    origin = await startOrigin();
   });
 });

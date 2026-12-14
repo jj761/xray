@@ -1,6 +1,8 @@
 import { createNetContext } from '@xray/netguard';
 import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
 import { CRUX_NOT_CONFIGURED, cruxMissing } from '@xray/analyzers';
+import { createGeo, loadCdnLists } from '@xray/geo';
+import { FakeDnsRecordReader } from '@xray/netguard';
 import {
   LIGHTHOUSE_QUEUE,
   SCAN_QUEUE,
@@ -33,7 +35,7 @@ import {
 import { appendEvent } from '../../apps/api/src/stream.js';
 import type { RecordResult } from '../../apps/worker/src/record.js';
 import { lighthouseQueueClient } from '../../apps/worker/src/lighthouse/queue-client.js';
-import { runScan, type SpeedDeps } from '../../apps/worker/src/scan.js';
+import { runScan, type ScanDeps, type SpeedDeps } from '../../apps/worker/src/scan.js';
 
 // The API, the finalizer and a worker run in this process against a real Redis (database 1),
 // a real Postgres (xray_test) and real object storage (SeaweedFS, bucket xray-test). The
@@ -122,7 +124,7 @@ const host = () => `site${nextHost++}.example`;
 const target = (h: string, path = '/') => `http://${h}:${origin.port}${path}`;
 
 /** Starts the scan worker; with speed, scans queue real Lighthouse jobs on Redis. */
-async function startWorker(speed?: SpeedDeps): Promise<void> {
+async function startWorker(speed?: SpeedDeps, security?: ScanDeps['security']): Promise<void> {
   worker = new Worker<ScanJob>(
     SCAN_QUEUE,
     async (bullJob) => {
@@ -150,6 +152,7 @@ async function startWorker(speed?: SpeedDeps): Promise<void> {
           await redis.set(screenshotKey(scanId, name), image, 'EX', 3600);
         },
         ...(speed ? { speed } : {}),
+        ...(security ? { security } : {}),
       });
     },
     { connection: redis.duplicate({ maxRetriesPerRequest: null }), concurrency: 2 },
@@ -811,5 +814,27 @@ describe('the Speed section', () => {
       await lighthouseQueue.obliterate({ force: true });
       await lighthouseQueue.close();
     }
+  });
+});
+
+describe('the Security section', () => {
+  it('stores Security with the security and privacy grades', async () => {
+    await startWorker(undefined, {
+      geo: createGeo(loadCdnLists(), null),
+      dns: new FakeDnsRecordReader({}),
+    });
+    const accepted = await post({ url: target(host(), '/secure') });
+    const scanId = accepted.body.scanId as string;
+    const frames = await readStream(scanId);
+    expect(frames.at(-2)?.event).toMatchObject({ type: 'section', section: 'security' });
+
+    await settle();
+    const report = (await (await fetch(`${baseUrl}/api/reports/${scanId}`)).json()) as {
+      sections: { security: { status: string; data: { privacyMap: { title: string } } } };
+      grades: Record<string, string>;
+    };
+    expect(report.sections.security.status).toBe('ok');
+    expect(report.sections.security.data.privacyMap.title).toMatch(/^Located|^No third-party/);
+    expect(Object.keys(report.grades).sort()).toEqual(['privacy', 'security']);
   });
 });

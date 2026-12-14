@@ -47,3 +47,18 @@ Browser worker smoke check (starts Chromium with its sandbox on, inside the work
 ```
 docker compose -f infra/docker-compose.yml --profile worker run --rm worker
 ```
+
+## Data sources
+
+- IP geolocation by [DB-IP](https://db-ip.com) (IP to ASN Lite and IP to City Lite, CC BY 4.0).
+  The databases are not in the repository: `pnpm geo:download` fetches them into
+  `packages/geo/data/dbip/`.
+- Third-party companies and categories from
+  [third-party-web](https://github.com/patrickhulce/third-party-web) (MIT).
+- CDN address ranges published by Cloudflare, Fastly and Amazon CloudFront, in
+  `packages/geo/data/cdn-ranges/` with the source and fetch date in each file
+  (`pnpm geo:refresh`).
+
+Locations are approximate (city level, often wrong by hundreds of kilometers) and are never shown
+for an address that belongs to a CDN, because that is the location of the CDN edge, not of the
+server. An address that is not on the CDN lists may still be anycast.

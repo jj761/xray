@@ -268,8 +268,160 @@ export const SpeedSectionSchema = z.object({
 export type SpeedSection = z.infer<typeof SpeedSectionSchema>;
 
 /** Data schema for every section that exists. Sections not listed here cannot carry data yet. */
+/** Pass, weak or missing, with a one-line reason (PLAN.md section 12.2). */
+export const CheckStatusSchema = z.enum(['pass', 'weak', 'missing']);
+export type CheckStatus = z.infer<typeof CheckStatusSchema>;
+
+const check = z.object({
+  status: CheckStatusSchema,
+  /** The header or record as the site sent it (truncated), or null when missing. */
+  value: z.string().max(300).nullable(),
+  reason: z.string().max(200),
+});
+
+/** Third-party categories shown in the report, from third-party-web's categories. */
+export const THIRD_PARTY_CATEGORIES = [
+  'advertising',
+  'analytics',
+  'social',
+  'customer success',
+  'cdn',
+  'hosting',
+  'other',
+] as const;
+export const ThirdPartyCategorySchema = z.enum(THIRD_PARTY_CATEGORIES);
+export type ThirdPartyCategory = z.infer<typeof ThirdPartyCategorySchema>;
+
+export const LocationSchema = z.object({
+  city: z.string().max(80).nullable(),
+  country: z.string().max(2).nullable(),
+  latitude: z.number().min(-90).max(90).nullable(),
+  longitude: z.number().min(-180).max(180).nullable(),
+});
+
+/**
+ * Security and privacy section (PLAN.md section 12.2). A null count means "not measured", with
+ * the reason in the group's missingReason (H3).
+ */
+export const SecuritySectionSchema = z.object({
+  schemaVersion: z.literal(1),
+  https: z.object({
+    pageIsHttps: z.boolean(),
+    certificate: z
+      .object({
+        valid: z.boolean(),
+        /** Why it is not valid, in words, or null. */
+        problem: z.string().max(200).nullable(),
+        protocol: z.string().max(20).nullable(),
+        cipher: z.string().max(80).nullable(),
+        issuer: z.string().max(200).nullable(),
+        subject: z.string().max(200).nullable(),
+        altNames: z.array(z.string().max(200)).max(20),
+        validFrom: z.string().max(40).nullable(),
+        validTo: z.string().max(40).nullable(),
+        daysToExpiry: z.number().int().nullable(),
+      })
+      .nullable(),
+    /** What the http:// address does: redirect to HTTPS, answer without redirecting, or not
+     * answer at all. Null when it could not be checked. */
+    httpRedirect: z.enum(['redirects', 'no_redirect', 'not_served']).nullable(),
+    missingReason: z.string().max(200).nullable(),
+  }),
+  headers: z.array(check.extend({ name: z.string().max(40) })).max(10),
+  cookies: z.object({
+    count: z.number().int().nonnegative().nullable(),
+    firstParty: z.number().int().nonnegative().nullable(),
+    thirdParty: z.number().int().nonnegative().nullable(),
+    /** Names and flags only; values are never read. */
+    list: z
+      .array(
+        z.object({
+          name: z.string().max(100),
+          domain: z.string().max(200),
+          party: z.enum(['first', 'third']),
+          secure: z.boolean(),
+          httpOnly: z.boolean(),
+          sameSite: z.enum(['Strict', 'Lax', 'None']).nullable(),
+          session: z.boolean(),
+        }),
+      )
+      .max(100),
+    missingReason: z.string().max(200).nullable(),
+  }),
+  mixedContent: z.object({
+    count: z.number().int().nonnegative().nullable(),
+    urls: z.array(shortUrl).max(50),
+    missingReason: z.string().max(200).nullable(),
+  }),
+  email: z.object({
+    /** Null when DNS could not be read. */
+    spf: check.extend({ all: z.enum(['-all', '~all', '?all', '+all']).nullable() }).nullable(),
+    dmarc: check.extend({ policy: z.enum(['none', 'quarantine', 'reject']).nullable() }).nullable(),
+    missingReason: z.string().max(200).nullable(),
+  }),
+  /** Companies contacted before any interaction, from third-party-web, else by domain. */
+  thirdParties: z.object({
+    companies: z
+      .array(
+        z.object({
+          name: z.string().max(80),
+          category: ThirdPartyCategorySchema,
+          hosts: z.array(z.string().max(200)).max(20),
+          requests: z.number().int().nonnegative(),
+        }),
+      )
+      .max(100),
+    missingReason: z.string().max(200).nullable(),
+  }),
+  /**
+   * Where the third-party hosts are (H2): a location only for an address that is not a CDN edge.
+   * The title says how many could be placed, built from the counts.
+   */
+  privacyMap: z.object({
+    hosts: z
+      .array(
+        z.object({
+          host: z.string().max(200),
+          company: z.string().max(80).nullable(),
+          ip: z.string().max(45).nullable(),
+          edge: z.enum(['cdn', 'origin-host', 'unknown']),
+          cdn: z.string().max(80).nullable(),
+          asn: z.number().int().nullable(),
+          organization: z.string().max(200).nullable(),
+          location: LocationSchema.nullable(),
+        }),
+      )
+      .max(150),
+    total: z.number().int().nonnegative(),
+    located: z.number().int().nonnegative(),
+    cdn: z.number().int().nonnegative(),
+    title: z.string().max(300),
+    missingReason: z.string().max(200).nullable(),
+  }),
+  /** Requests the scanner's safety rules stopped. The message is null when there were none. */
+  blocked: z.object({
+    count: z.number().int().nonnegative().nullable(),
+    message: z.string().max(200).nullable(),
+  }),
+  grades: z.object({
+    security: z.object({
+      grade: z.enum(['A', 'B', 'C', 'D', 'F']),
+      points: z.number().int().nonnegative(),
+      outOf: z.number().int().nonnegative(),
+      explanation: z.string().max(400),
+    }),
+    privacy: z.object({
+      grade: z.enum(['A', 'B', 'C', 'D', 'F']).nullable(),
+      trackers: z.number().int().nonnegative().nullable(),
+      explanation: z.string().max(400),
+    }),
+  }),
+});
+export type SecuritySection = z.infer<typeof SecuritySectionSchema>;
+
 export const SECTION_DATA_SCHEMAS: Partial<Record<SectionName, z.ZodType>> = {
   overview: OverviewSectionSchema,
   tech: TechSectionSchema,
   speed: SpeedSectionSchema,
+  security: SecuritySectionSchema,
 };

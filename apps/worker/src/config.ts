@@ -37,6 +37,15 @@ const EnvSchema = z.object({
     .int()
     .refine((n) => n === 1 || n === 3, 'must be 1 or 3')
     .default(3),
+  /**
+   * Folder with the DB-IP Lite databases (pnpm geo:download). Empty: packages/geo/data/dbip.
+   * Without them, addresses are still checked against the CDN lists but get no network or
+   * location.
+   */
+  GEO_DB_DIR: z
+    .string()
+    .optional()
+    .transform((v) => (v ? v : undefined)),
   /** Shown in the scanner User-Agent so site owners can find the policy page. */
   SCANNER_DOMAIN: z.string().default('localhost'),
 });

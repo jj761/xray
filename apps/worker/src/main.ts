@@ -1,4 +1,5 @@
 import { loadRuleDir } from '@xray/detect';
+import { createGeo, loadCdnLists, openDbip } from '@xray/geo';
 import {
   assertNoRelaxedPolicyInProduction,
   createNetContext,
@@ -40,6 +41,10 @@ const userAgent = scannerSuffix(config.SCANNER_DOMAIN);
 // Rules are read once at start; a bad rule stops the worker here instead of failing scans.
 const rules = loadRuleDir();
 const dnsReader = new SystemDnsRecordReader();
+// Address lookups for hosting and the privacy map. The city database is large (about 125 MB in
+// memory), so it is read once per process.
+const databases = config.GEO_DB_DIR ? openDbip(config.GEO_DB_DIR) : openDbip();
+const geo = createGeo(loadCdnLists(), databases);
 // Lighthouse runs in its own worker; scans queue jobs for it (PLAN.md section 9.1).
 const lighthouseClient = lighthouseQueueClient(redis);
 
@@ -85,6 +90,7 @@ const worker = new Worker(
           probe: { paths: rules.probePaths, selectors: rules.probeSelectors },
         }),
       tech: { rules, dns: dnsReader },
+      security: { geo, dns: dnsReader },
       speed: {
         runsPerScan: config.LIGHTHOUSE_RUNS,
         lighthouse: lighthouseClient.lighthouse,
@@ -115,9 +121,17 @@ worker.on('failed', (bullJob, error) => {
 worker.on('error', (error) => log.error({ err: error }, 'worker error'));
 
 log.info(
-  { concurrency: config.SCAN_CONCURRENCY, rules: rules.count, rulesetVersion: rules.version },
+  {
+    concurrency: config.SCAN_CONCURRENCY,
+    rules: rules.count,
+    rulesetVersion: rules.version,
+    ipDatabases: geo.hasDatabases,
+  },
   'worker started',
 );
+if (!geo.hasDatabases) {
+  log.warn('DB-IP databases not found (run pnpm geo:download): no network or location lookups');
+}
 
 const shutdown = async () => {
   await worker.close();

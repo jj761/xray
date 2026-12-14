@@ -17,6 +17,9 @@
     },
     {
       "path": "../../packages/detect"
+    },
+    {
+      "path": "../../packages/geo"
     }
   ]
 }

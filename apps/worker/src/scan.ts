@@ -4,6 +4,7 @@ import {
   checkRobots,
   LIGHTHOUSE_QUEUE_TIMEOUT,
   lighthousePart,
+  securitySection,
   siteOf,
   speedFromCapture,
   speedSection,
@@ -12,8 +13,10 @@ import {
   type BrowserOutcome,
   type CruxPart,
   type OverviewInput,
+  type SecurityInput,
 } from '@xray/analyzers';
 import type { RuleSet } from '@xray/detect';
+import type { Geo } from '@xray/geo';
 import {
   guardedFetch,
   SMALL_BODY_CAP,
@@ -68,6 +71,11 @@ export interface ScanDeps {
   tech?: { rules: RuleSet & { version: string; count: number }; dns: DnsRecordReader };
   /** Speed section. Without it no Speed section is sent. */
   speed?: SpeedDeps;
+  /**
+   * Security and privacy section: address lookups (CDN, network, location) and DNS for SPF and
+   * DMARC. Without it no Security section is sent and Overview hosting stays unknown.
+   */
+  security?: { geo: Geo; dns: DnsRecordReader };
   now?: () => number;
   log?: { warn: (obj: object, msg: string) => void };
 }
@@ -127,8 +135,15 @@ export async function runScan(job: ScanJob, deps: ScanDeps): Promise<void> {
 
 type Emit = (event: ScanEvent) => Promise<void>;
 
+/** What the quick checks found for the Security section. */
+interface QuickSecurity {
+  tls: SecurityInput['tls'];
+  httpRedirect: SecurityInput['httpRedirect'];
+}
+
 type QuickResult =
-  { ok: true; input: Omit<OverviewInput, 'browser'> } | { ok: false; reason: FailReason };
+  | { ok: true; input: Omit<OverviewInput, 'browser'>; security: QuickSecurity }
+  | { ok: false; reason: FailReason };
 
 /**
  * Stages A to C. `ended` when the scan already ended with an error; otherwise the Speed section
@@ -166,26 +181,34 @@ async function pipeline(
   await emit({ type: 'status', stage: 'quick' });
   let quickResult: QuickResult | undefined;
   let browserDone = false;
-  const quick = quickChecks(target.url, ctx, robots).then(async (q) => {
-    quickResult = q;
-    // Overview goes out now if the browser is still busy, so the redirect chain and headers
-    // appear before the browser has finished.
-    if (q.ok && !browserDone) {
-      await emit({
-        type: 'section',
-        section: 'overview',
-        status: 'ok',
-        data: buildOverview(q.input),
-      });
-    }
-  });
+  const geo = deps.security?.geo;
+  const quick = quickChecks(target.url, ctx, robots, deps.security !== undefined).then(
+    async (q) => {
+      quickResult = q;
+      // Overview goes out now if the browser is still busy, so the redirect chain and headers
+      // appear before the browser has finished.
+      if (q.ok && !browserDone) {
+        await emit({
+          type: 'section',
+          section: 'overview',
+          status: 'ok',
+          data: buildOverview({ ...q.input, ...(geo ? { geo } : {}) }),
+        });
+      }
+    },
+  );
   const recording = deps.record
     ? emit({ type: 'status', stage: 'recording' }).then(() =>
         recordStage(job, target.url, ctx, deps),
       )
     : Promise.resolve<BrowserOutcome>({ state: 'failed', reason: 'browser_not_run' });
-  // DNS records for the Tech rules (mail and DNS providers), read while the page loads.
-  const dnsRecords = deps.tech ? readDns(deps.tech.dns, target.url) : Promise.resolve([]);
+  // DNS records for the Tech rules (mail and DNS providers) and for SPF and DMARC, read while
+  // the page loads.
+  const dnsReader = deps.tech?.dns ?? deps.security?.dns;
+  const dnsRecords = dnsReader ? readDns(dnsReader, target.url) : Promise.resolve([]);
+  const dmarcRecords = deps.security
+    ? deps.security.dns.dmarc(siteOf(target.url) ?? new URL(target.url).hostname).catch(() => [])
+    : Promise.resolve([]);
   const browser = await recording.finally(() => {
     browserDone = true;
   });
@@ -204,7 +227,7 @@ async function pipeline(
       });
     }
   } else {
-    const overview = buildOverview({ ...q.input, browser });
+    const overview = buildOverview({ ...q.input, browser, ...(geo ? { geo } : {}) });
     // Lighthouse starts now, before the sections below are built and sent.
     if (deps.speed)
       speed = startSpeed(job, browser, overview.blockedBySite !== null, ctx, emit, deps.speed);
@@ -227,9 +250,39 @@ async function pipeline(
         data: tech,
       });
     }
+    if (deps.security) {
+      const blocked = overview.blockedBySite !== null;
+      const records = await dnsRecords;
+      const security = securitySection({
+        finalUrl: q.input.fetch.finalUrl,
+        headers: q.input.fetch.headers,
+        tls: q.security.tls,
+        httpRedirect: q.security.httpRedirect,
+        dns: {
+          txt: records.filter((r) => r.type === 'TXT').map((r) => r.value),
+          dmarc: await dmarcRecords,
+        },
+        capture: browser.state === 'ok' && !blocked ? browser.capture : null,
+        captureMissingReason: blocked
+          ? 'The site blocks automated visitors, so the page was not recorded.'
+          : browser.state === 'failed' && browser.reason === 'browser_not_run'
+            ? 'The browser did not run.'
+            : 'The page could not be loaded in the browser.',
+        lookup: deps.security.geo.lookup,
+      });
+      await emit({
+        type: 'section',
+        section: 'security',
+        status: security.cookies.count === null ? 'partial' : 'ok',
+        data: security,
+      });
+    }
   }
   if (!q.ok && deps.tech) {
     await emit({ type: 'section', section: 'tech', status: 'failed', reason: q.reason });
+  }
+  if (!q.ok && deps.security) {
+    await emit({ type: 'section', section: 'security', status: 'failed', reason: q.reason });
   }
   return { ended: false, speed };
 }
@@ -320,14 +373,25 @@ async function quickChecks(
   url: string,
   ctx: NetContext,
   robots: OverviewInput['robots'],
+  forSecurity: boolean,
 ): Promise<QuickResult> {
   const page = await guardedFetch(url, ctx);
   if (!page.ok) return { ok: false, reason: toFailReason(page.error) };
   const final = new URL(page.value.finalUrl);
   let tls: { alpn: string | null } | null = null;
+  const security: QuickSecurity = { tls: null, httpRedirect: null };
   if (final.protocol === 'https:') {
-    const info = await tlsInfo(final.hostname, final.port === '' ? 443 : Number(final.port), ctx);
-    if (info.ok) tls = { alpn: info.value.alpn };
+    const [info, redirect] = await Promise.all([
+      tlsInfo(final.hostname, final.port === '' ? 443 : Number(final.port), ctx),
+      forSecurity ? httpRedirectOf(`http://${final.hostname}/`, ctx) : Promise.resolve(null),
+    ]);
+    if (info.ok) {
+      tls = { alpn: info.value.alpn };
+      security.tls = { ok: true, facts: info.value };
+    } else {
+      security.tls = { ok: false, reason: info.error.reason };
+    }
+    security.httpRedirect = redirect;
   }
   return {
     ok: true,
@@ -345,7 +409,22 @@ async function quickChecks(
       tls,
       robots,
     },
+    security,
   };
+}
+
+/**
+ * What the http:// address of an HTTPS site does: redirect to HTTPS (possibly through more
+ * http:// hops), answer without redirecting, or refuse the connection. A timeout or any other
+ * failure is "not checked" (null), because it does not show the address is not served.
+ */
+export async function httpRedirectOf(
+  httpUrl: string,
+  ctx: NetContext,
+): Promise<SecurityInput['httpRedirect']> {
+  const res = await guardedFetch(httpUrl, ctx, { maxBodyBytes: SMALL_BODY_CAP });
+  if (!res.ok) return res.error.reason === 'connect_error' ? 'not_served' : null;
+  return new URL(res.value.finalUrl).protocol === 'https:' ? 'redirects' : 'no_redirect';
 }
 
 /** C. The recording pass, with its screenshots handed to the API. */

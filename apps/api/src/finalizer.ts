@@ -36,6 +36,14 @@ export function gradesOf(sections: ReportSections): Record<string, string> {
   const grades: Record<string, string> = {};
   const speed = sections.speed?.data as { grade?: { grade?: unknown } } | undefined;
   if (typeof speed?.grade?.grade === 'string') grades.speed = speed.grade.grade;
+  const security = sections.security?.data as
+    { grades?: { security?: { grade?: unknown }; privacy?: { grade?: unknown } } } | undefined;
+  if (typeof security?.grades?.security?.grade === 'string') {
+    grades.security = security.grades.security.grade;
+  }
+  if (typeof security?.grades?.privacy?.grade === 'string') {
+    grades.privacy = security.grades.privacy.grade;
+  }
   return grades;
 }
 const READ_BLOCK_MS = 5_000;
