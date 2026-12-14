@@ -30,7 +30,9 @@
     "bench:capture": "docker compose -f infra/docker-compose.yml --profile bench run --rm --build bench-capture",
     "bench:detect": "tsx bench/detect/run.ts",
     "bench:lighthouse": "docker compose -f infra/docker-compose.yml --profile bench run --rm --build bench-lighthouse",
-    "bench:lighthouse:summary": "tsx bench/lighthouse-variance/summary.ts"
+    "bench:lighthouse:summary": "tsx bench/lighthouse-variance/summary.ts",
+    "geo:refresh": "tsx scripts/geo-refresh.ts",
+    "geo:download": "tsx scripts/geo-download.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

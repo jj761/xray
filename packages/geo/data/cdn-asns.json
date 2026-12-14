@@ -1,0 +1,27 @@
+{
+  "note": "Networks whose addresses are CDN edges or anycast front ends, so a location looked up for them is the edge, not the server. The name is the AS name in the DB-IP ASN database; the source is the network's public registry page. A provider's cloud hosting network is not listed (for example Akamai's Linode network, AS63949, and Amazon's AS16509, whose CloudFront edges come from the range list instead).",
+  "asns": [
+    { "asn": 13335, "provider": "Cloudflare", "source": "https://bgp.he.net/AS13335" },
+    { "asn": 209242, "provider": "Cloudflare", "source": "https://bgp.he.net/AS209242" },
+    { "asn": 54113, "provider": "Fastly", "source": "https://bgp.he.net/AS54113" },
+    { "asn": 20940, "provider": "Akamai", "source": "https://bgp.he.net/AS20940" },
+    { "asn": 16625, "provider": "Akamai", "source": "https://bgp.he.net/AS16625" },
+    { "asn": 16702, "provider": "Akamai", "source": "https://bgp.he.net/AS16702" },
+    { "asn": 21342, "provider": "Akamai", "source": "https://bgp.he.net/AS21342" },
+    { "asn": 15169, "provider": "Google", "source": "https://bgp.he.net/AS15169" },
+    {
+      "asn": 8075,
+      "provider": "Microsoft (Azure Front Door)",
+      "source": "https://bgp.he.net/AS8075"
+    },
+    { "asn": 32934, "provider": "Meta", "source": "https://bgp.he.net/AS32934" },
+    { "asn": 200325, "provider": "Bunny", "source": "https://bgp.he.net/AS200325" },
+    { "asn": 33438, "provider": "StackPath", "source": "https://bgp.he.net/AS33438" },
+    { "asn": 12989, "provider": "StackPath (Highwinds)", "source": "https://bgp.he.net/AS12989" },
+    { "asn": 19551, "provider": "Imperva", "source": "https://bgp.he.net/AS19551" },
+    { "asn": 30148, "provider": "Sucuri", "source": "https://bgp.he.net/AS30148" },
+    { "asn": 22822, "provider": "Edgio", "source": "https://bgp.he.net/AS22822" },
+    { "asn": 60068, "provider": "CDN77", "source": "https://bgp.he.net/AS60068" },
+    { "asn": 199524, "provider": "Gcore", "source": "https://bgp.he.net/AS199524" }
+  ]
+}

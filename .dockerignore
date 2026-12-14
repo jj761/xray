@@ -11,3 +11,4 @@ docs/PROGRESS.md
 docs/DECISIONS.md
 docs/HUMAN_STEPS.md
 .env
+packages/geo/data/dbip

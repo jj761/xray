@@ -8,3 +8,4 @@ coverage/
 results/tmp/
 bench/compare-wappalyzer/rules-cache/
 *.log
+packages/geo/data/dbip/

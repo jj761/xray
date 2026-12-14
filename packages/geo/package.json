@@ -9,5 +9,11 @@
       "types": "./src/index.ts",
       "default": "./src/index.ts"
     }
+  },
+  "dependencies": {
+    "mmdb-lib": "3.0.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
   }
 }

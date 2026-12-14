@@ -89,6 +89,9 @@ importers:
       '@xray/detect':
         specifier: workspace:*
         version: link:../../packages/detect
+      '@xray/geo':
+        specifier: workspace:*
+        version: link:../../packages/geo
       '@xray/netguard':
         specifier: workspace:*
         version: link:../../packages/netguard
@@ -150,6 +153,9 @@ importers:
       '@xray/detect':
         specifier: workspace:*
         version: link:../detect
+      '@xray/geo':
+        specifier: workspace:*
+        version: link:../geo
       '@xray/scoring':
         specifier: workspace:*
         version: link:../scoring
@@ -172,7 +178,15 @@ importers:
         specifier: ^4.6.7
         version: 4.6.7
 
-  packages/geo: {}
+  packages/geo:
+    dependencies:
+      mmdb-lib:
+        specifier: 3.0.5
+        version: 3.0.5
+    devDependencies:
+      tsx:
+        specifier: ^4.23.15
+        version: 4.23.15
 
   packages/netguard:
     dependencies:
@@ -199,6 +213,9 @@ importers:
       '@xray/analyzers':
         specifier: workspace:*
         version: link:../../packages/analyzers
+      '@xray/geo':
+        specifier: workspace:*
+        version: link:../../packages/geo
       '@xray/netguard':
         specifier: workspace:*
         version: link:../../packages/netguard
@@ -1425,6 +1442,10 @@ packages:
 
   mitt@3.0.1:
     resolution: {integrity: sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==}
+
+  mmdb-lib@3.0.5:
+    resolution: {integrity: sha512-fBhq5SQHKXwL4dPwF4/Xesw6Ai5nsPlft7RWQwBOm5fhfrQs0r1dR7FbLCaaKH9pkub2s4BKrHAeZUjq+KrX7g==}
+    engines: {node: '>=10', npm: '>=6'}
 
   modern-tar@0.8.7:
     resolution: {integrity: sha512-q17gyzLiCw2wf/Rcl5c3EA5ynB2hOHb5+qMpbaILOQBaTiBx9bumfXC5sMk0wQrVoLtlBhW77dJTnLArlczsGg==}
@@ -3140,6 +3161,8 @@ snapshots:
       brace-expansion: 5.1.4
 
   mitt@3.0.1: {}
+
+  mmdb-lib@3.0.5: {}
 
   modern-tar@0.8.7: {}
 
