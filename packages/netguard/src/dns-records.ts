@@ -15,6 +15,8 @@ export interface DnsRecordValue {
 export interface DnsRecordReader {
   /** Records for the page's host and its registrable domain. Never throws. */
   read(host: string, domain: string): Promise<DnsRecordValue[]>;
+  /** TXT records at _dmarc.<domain>, the domain's DMARC policy. Never throws. */
+  dmarc(domain: string): Promise<string[]>;
 }
 
 export const DNS_RECORD_LIMITS = { perType: 20, valueChars: 300 } as const;
@@ -60,11 +62,19 @@ export class SystemDnsRecordReader implements DnsRecordReader {
       ...take(cname).map((v) => ({ type: 'CNAME' as const, value: clip(v) })),
     ];
   }
+
+  async dmarc(domain: string): Promise<string[]> {
+    const txt = await this.dns.resolveTxt(`_dmarc.${domain}`).catch(() => [] as string[][]);
+    return txt.slice(0, DNS_RECORD_LIMITS.perType).map((chunks) => clip(chunks.join('')));
+  }
 }
 
-/** For tests: fixed answers per name. */
+/** For tests: fixed answers per name. DMARC answers are TXT records under `_dmarc.<domain>`. */
 export class FakeDnsRecordReader implements DnsRecordReader {
   constructor(private readonly records: Record<string, DnsRecordValue[]>) {}
+  async dmarc(domain: string): Promise<string[]> {
+    return (this.records[`_dmarc.${domain}`] ?? []).map((r) => r.value);
+  }
   async read(host: string, domain: string): Promise<DnsRecordValue[]> {
     return [
       ...(this.records[domain] ?? []),

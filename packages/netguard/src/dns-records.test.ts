@@ -67,6 +67,23 @@ describe('SystemDnsRecordReader', () => {
     expect(records.find((r) => r.type === 'TXT')?.value).toHaveLength(DNS_RECORD_LIMITS.valueChars);
   });
 
+  it('reads the DMARC record under _dmarc and treats a failure as none', async () => {
+    const asked: string[] = [];
+    const resolver = {
+      ...lookups({}),
+      resolveTxt: (name: string) => {
+        asked.push(name);
+        return name === '_dmarc.a.example'
+          ? Promise.resolve([['v=DMARC1; ', 'p=reject']])
+          : missing();
+      },
+    } as DnsLookups;
+    const reader = new SystemDnsRecordReader({ resolver });
+    expect(await reader.dmarc('a.example')).toEqual(['v=DMARC1; p=reject']);
+    expect(await reader.dmarc('b.example')).toEqual([]);
+    expect(asked).toEqual(['_dmarc.a.example', '_dmarc.b.example']);
+  });
+
   it('builds a node resolver when none is given', () => {
     expect(
       () => new SystemDnsRecordReader({ servers: ['127.0.0.1'], timeoutMs: 100 }),
@@ -84,5 +101,13 @@ describe('FakeDnsRecordReader', () => {
     expect(await reader.read('www.example.com', 'example.com')).toHaveLength(2);
     expect(await reader.read('example.com', 'example.com')).toHaveLength(1);
     expect(await reader.read('other.org', 'other.org')).toEqual([]);
+  });
+
+  it('answers DMARC from _dmarc.<domain> entries', async () => {
+    const reader = new FakeDnsRecordReader({
+      '_dmarc.example.com': [{ type: 'TXT', value: 'v=DMARC1; p=none' }],
+    });
+    expect(await reader.dmarc('example.com')).toEqual(['v=DMARC1; p=none']);
+    expect(await reader.dmarc('other.org')).toEqual([]);
   });
 });
