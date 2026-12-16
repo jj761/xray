@@ -205,3 +205,103 @@ ends the job early, so a page that cannot be measured costs one run, not three.
   study runner should record proxy counts next time.
 - 20 sites and one day; a different mix of sites would give a different share, but the margin
   (60% against 25%) is wide.
+
+## Load test
+
+How many scans can one server run, what happens past that, and does anything leak over time?
+The test runs the real pipeline (API, scan worker, Lighthouse worker, Redis, Postgres) against a
+farm of seven synthetic sites on a private Docker network, never against real sites
+(`bench/load/`, PLAN.md section 13). Every forced request starts a new scan.
+
+**These are laptop numbers.** 12th Gen Intel Core i7-1255U, 16 GB RAM, Docker Desktop on WSL2,
+with the production limits reproduced in Docker: scan worker on CPU set 0 and 1 with 3 GB,
+Lighthouse worker on CPU set 2 and 3 with 2 GB, API 0.5 CPU and 512 MB. The test is rerun on the
+server at deploy (M9). Raw data, commands and host load are in `results/load/2026-12-16/`.
+
+Farm sites: `light` (10 requests), `heavy` (about 2 MB in 120 requests), `slow` (every response
+waits 0.5 to 2 s), `hang` (one request never completes), `huge` (asks for 800 resources),
+`crash` (allocates memory until the tab dies), `redirects` (a 5 hop chain).
+
+### Throughput (ramp)
+
+1, 2, 4, 8, 12 and 20 clients, 3 minutes each. A client submits a scan of a random farm site,
+reads its event stream to the end and starts the next; a refused client waits for Retry-After
+(at most 30 s).
+
+- **3.4 scans per minute**: 74 scans finished in the 22 minutes of the run, by the server's own
+  record (Postgres `finished_at`). Single minutes ranged from 1 to 7, depending on the sites drawn.
+- **The limit is Lighthouse.** It runs 3 times per scan, one scan at a time, on its 2 cores. Adding
+  clients beyond 4 did not add throughput; it added waiting.
+- **First refusal at 7 clients** (`503 busy`, 559 s into the run): admission control refused new
+  scans once the wait for Lighthouse would have passed its limit. No scan failed at any level.
+- 7 event streams were dropped by the test client at its own 180 s wait at 20 clients; those scans
+  finished on the server and are in the 74.
+
+| Duration (final ramp, 65 scans read to the end) | p50    | p95     |
+| ----------------------------------------------- | ------ | ------- |
+| Submit to last event, as the client saw it      | 55.1 s | 141.1 s |
+| Scan on the server (start to done)              | 25.1 s | 61.3 s  |
+| Waiting in the queue                            | 25.0 s | 105.7 s |
+| Recording pass (desktop and phone)              | 2.6 s  | 25.0 s  |
+| Lighthouse (3 runs, including its own queue)    | 29.1 s | 61.8 s  |
+
+Stage times come from the event stream ids, which are server timestamps.
+
+### Backpressure (burst)
+
+101 scan requests in 5 seconds: 8 accepted, 93 answered `503 busy` with Retry-After. The queue
+was read from `/metrics` 151 times during the burst and never held more than 6 scans (the limit
+is 20; the Lighthouse admission check refuses first). The slowest answer took 33 ms. No service
+restarted.
+
+### Leaks (soak)
+
+31.5 minutes at 2.4 scans per minute (70% of the measured 3.4), with `hang`, `crash` and `huge`
+at 10% each: 73 requests, 70 scans finished, 3 refused as busy during a Lighthouse backlog,
+0 failed. Sampled every 10 s:
+
+| Measure                             | Mean, first 5 min | Mean, last 5 min | Max       |
+| ----------------------------------- | ----------------- | ---------------- | --------- |
+| Scan worker container memory        | 464 MiB           | 433 MiB          | 1,359 MiB |
+| Scan worker process RSS             | 356 MiB           | 341 MiB          | 435 MiB   |
+| Chrome processes in the scan worker | 6.3               | 5.9              | 8         |
+| Lighthouse worker container memory  | 1,475 MiB         | 1,419 MiB        | 1,729 MiB |
+| API container memory                | 172 MiB           | 173 MiB          | 174 MiB   |
+
+The watchdog's orphan counter stayed at 0 and no container restarted or was killed for memory.
+
+### Found and fixed
+
+A page that allocates memory in a loop (`crash`) took the scan worker container to its 3 GB
+limit and held it there for minutes, squeezing the worker process (its RSS fell from about 130
+to 65 MB as the kernel reclaimed it) and the other scan in the same browser. Chrome ignored
+V8's `--max-old-space-size` for the page (checked: 4.5 GB with the flag set). The browser pool
+now kills any renderer process above 1 GiB, checked every second; that scan fails with "The page
+asked for more than the scanner allows per scan" and the browser stays in service.
+
+| Crash site scanned alone | Scan worker container peak |
+| ------------------------ | -------------------------- |
+| Before                   | 2,999 MiB (limit 3,072)    |
+| After                    | 827 MiB                    |
+
+In the final ramp the scan worker's peak was 766 MiB, against 3,071 MiB in the ramp before the
+fix. Regression test: `apps/worker/test/pool.browser.test.ts`.
+
+### Memory limits
+
+Peaks across the final ramp and the soak, against the PLAN.md section 15.2 limits, which stay:
+
+| Service           | Limit  | Peak      |
+| ----------------- | ------ | --------- |
+| Scan worker       | 3 GB   | 1,359 MiB |
+| Lighthouse worker | 2 GB   | 1,729 MiB |
+| API               | 512 MB | 174 MiB   |
+| Redis             | 256 MB | 19 MiB    |
+| Postgres          | 1 GB   | 47 MiB    |
+
+### Limits of this test
+
+- A laptop, not the server; other programs were running (host CPU load 50% before the soak).
+- The farm is one nginx on the same machine, so there is no real network latency.
+- The Lighthouse worker's peak (1,729 MiB of 2 GB) leaves the least headroom; it is the first
+  limit to watch on the server.

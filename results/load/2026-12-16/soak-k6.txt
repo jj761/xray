@@ -1,0 +1,13 @@
+ Container xray-dev-postgres-1 Running 
+ Container xray-dev-redis-1 Running 
+ Container xray-dev-load-api-1 Running 
+ Container xray-dev-s3-1 Running 
+ Container xray-dev-s3-1 Waiting 
+ Container xray-dev-postgres-1 Waiting 
+ Container xray-dev-redis-1 Waiting 
+ Container xray-dev-s3-1 Healthy 
+ Container xray-dev-redis-1 Healthy 
+ Container xray-dev-postgres-1 Healthy 
+ Container xray-dev-k6-run-478110d2325c Creating 
+ Container xray-dev-k6-run-478110d2325c Created 
+soak: 73 iterations

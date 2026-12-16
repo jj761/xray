@@ -1,0 +1,20 @@
+ Container xray-dev-load-api-1 Running 
+ Container xray-dev-postgres-1 Running 
+ Container xray-dev-redis-1 Running 
+ Container xray-dev-s3-1 Running 
+ Container xray-dev-postgres-1 Waiting 
+ Container xray-dev-s3-1 Waiting 
+ Container xray-dev-redis-1 Waiting 
+ Container xray-dev-redis-1 Healthy 
+ Container xray-dev-postgres-1 Healthy 
+ Container xray-dev-s3-1 Healthy 
+ Container xray-dev-k6-run-33f770c587e0 Creating 
+ Container xray-dev-k6-run-33f770c587e0 Created 
+time="2026-12-16T10:56:16Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-16T10:56:30Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-16T10:56:45Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-16T10:57:17Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-16T10:57:59Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-16T10:58:36Z" level=warning msg="Request Failed" error="request timeout"
+time="2026-12-16T10:58:53Z" level=warning msg="Request Failed" error="request timeout"
+ramp: 320 iterations
