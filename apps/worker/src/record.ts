@@ -594,7 +594,15 @@ export async function recordPage(url: string, options: RecordOptions): Promise<R
     );
 
     if (!desktop.ok)
-      return { ok: false, reason: desktop.reason === 'timeout' ? 'timeout' : 'internal_error' };
+      return {
+        ok: false,
+        reason:
+          desktop.reason === 'timeout'
+            ? 'timeout'
+            : desktop.reason === 'too_much_memory'
+              ? 'budget_exceeded'
+              : 'internal_error',
+      };
     if (desktop.value.failed !== null) return { ok: false, reason: desktop.value.failed };
     const { partial, shot } = desktop.value;
 

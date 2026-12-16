@@ -33,6 +33,10 @@ export interface PoolOptions {
   maxScansPerBrowser?: number;
   maxTreeRssBytes?: number;
   rssIntervalMs?: number;
+  /** One renderer process above this is killed (default 1 GiB). See guardRenderers. */
+  rendererRssLimitBytes?: number;
+  /** How often renderers are checked against that limit (default 1 s). */
+  rendererCheckIntervalMs?: number;
   watchdogIntervalMs?: number;
   closeTimeoutMs?: number;
   /** Chrome sandbox. On in production; only a test may turn it off where it cannot work. */
@@ -43,7 +47,8 @@ export interface PoolOptions {
 }
 
 export type RunOutcome<T> =
-  { ok: true; value: T } | { ok: false; reason: 'timeout' | 'crashed'; error?: unknown };
+  | { ok: true; value: T }
+  | { ok: false; reason: 'timeout' | 'crashed' | 'too_much_memory'; error?: unknown };
 
 export interface PoolStats {
   generations: number;
@@ -67,6 +72,8 @@ interface Generation {
   retiring: boolean;
   dead: boolean;
   rssBytes: number;
+  /** Renderers of this browser the memory guard has killed. */
+  memoryKills: number;
 }
 
 class TimeoutError extends Error {}
@@ -93,6 +100,8 @@ export class BrowserPool {
   private nextId = 1;
   private launches = 0;
   private orphansFound = 0;
+  private readonly rendererLimit: number;
+  private guarding = false;
   /** Profile directories of every browser this pool launched, live or not. */
   private readonly launchedProfiles = new Set<string>();
   /** Contexts seen untracked on the previous watchdog sweep. */
@@ -107,9 +116,15 @@ export class BrowserPool {
     this.sandbox = options.sandbox ?? true;
     const rssTimer = setInterval(() => void this.sampleRss(), options.rssIntervalMs ?? 5000);
     const watchdog = setInterval(() => void this.sweep(), options.watchdogIntervalMs ?? 30_000);
+    this.rendererLimit = options.rendererRssLimitBytes ?? 1024 ** 3;
+    const guard = setInterval(
+      () => void this.guardRenderers(),
+      options.rendererCheckIntervalMs ?? 1000,
+    );
     rssTimer.unref();
     watchdog.unref();
-    this.timers.push(rssTimer, watchdog);
+    guard.unref();
+    this.timers.push(rssTimer, watchdog, guard);
   }
 
   stats(): PoolStats {
@@ -157,6 +172,7 @@ export class BrowserPool {
     // The recycle limit counts scans. A scan's second load (the phone screenshot) passes
     // sameScan so one scan is counted once.
     if (!options.sameScan) gen.scans++;
+    const killsBefore = gen.memoryKills;
     let context: BrowserContext;
     try {
       context = await gen.browser.newContext(contextOptions);
@@ -192,6 +208,12 @@ export class BrowserPool {
       outcome = { ok: false, reason: timedOut ? 'timeout' : 'crashed', error };
     } finally {
       clearTimeout(timer);
+    }
+    // The memory guard killed a renderer during this run: the page, not the browser, failed.
+    // (With two scans in one browser only the one whose page crashed gets here, because a
+    // renderer serves one site.) The browser stays in service.
+    if (!outcome.ok && outcome.reason === 'crashed' && gen.memoryKills > killsBefore) {
+      outcome = { ok: false, reason: 'too_much_memory', error: outcome.error };
     }
     // A browser that crashed under a scan is not trusted again: no new scans go to it, and it
     // is closed as soon as the scans still on it finish.
@@ -322,6 +344,7 @@ export class BrowserPool {
       retiring: false,
       dead: false,
       rssBytes: 0,
+      memoryKills: 0,
     };
     browser.on('disconnected', () => {
       this.retire(gen, true);
@@ -331,6 +354,38 @@ export class BrowserPool {
     if (gen.profileDir !== null) this.launchedProfiles.add(gen.profileDir);
     this.options.log?.info?.({ generation: gen.id, pid }, 'browser launched');
     return gen;
+  }
+
+  /**
+   * Memory guard, found by the M8 load test. Two scans share one browser and one container
+   * memory limit (3 GB in production). A page that allocates in a loop took all of it before
+   * its tab died, squeezing the other scan and the worker itself, and Chrome does not hold a
+   * page to V8's heap flag. So every second, a renderer process above the limit is killed: its
+   * page crashes, its scan fails with budget_exceeded, and every other page goes on.
+   */
+  private async guardRenderers(): Promise<void> {
+    if (!HAS_PROC || this.guarding) return;
+    this.guarding = true;
+    try {
+      const all = listProcesses();
+      for (const gen of this.generations) {
+        if (gen.pid === undefined || gen.dead) continue;
+        const tree = new Set(processTree(gen.pid, all));
+        for (const p of all) {
+          if (!tree.has(p.pid) || !p.cmdline.includes('--type=renderer')) continue;
+          const rss = await rssOf([p.pid]);
+          if (rss <= this.rendererLimit) continue;
+          killPids([p.pid]);
+          gen.memoryKills++;
+          this.options.log?.warn(
+            { generation: gen.id, rendererPid: p.pid, rssBytes: rss },
+            'renderer over the memory limit, killed',
+          );
+        }
+      }
+    } finally {
+      this.guarding = false;
+    }
   }
 
   private async sampleRss(): Promise<void> {

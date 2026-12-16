@@ -9,6 +9,7 @@ import {
   listProcesses,
   processesWith,
   processTree,
+  rssOf,
 } from '../src/browser/processes.js';
 import { recordPage } from '../src/record.js';
 import { SANDBOX, SUFFIX, scanContext } from './helpers.js';
@@ -36,6 +37,14 @@ beforeAll(async () => {
       // A renderer that never yields: load never fires and the page cannot run anything else.
       res.writeHead(200, { 'content-type': 'text/html' });
       res.end('<html><body><script>while (true) {}</script></body></html>');
+      return;
+    }
+    if (req.url === '/allocate') {
+      // The load test's crash site: allocates memory in a loop until the tab dies.
+      res.writeHead(200, { 'content-type': 'text/html' });
+      res.end(
+        '<html><body><script>const hold = []; for (;;) hold.push(new Array(1e6).fill(hold.length));</script></body></html>',
+      );
       return;
     }
     if (req.url === '/commit-then-slow') {
@@ -118,6 +127,34 @@ describe('crash', () => {
       const next = await record(pool, '/fine');
       expect(next.ok).toBe(true);
     },
+  );
+
+  it.skipIf(!HAS_PROC)(
+    'kills a page that allocates without end at the renderer limit, fails its scan as over budget, and scans again',
+    async () => {
+      const pool = newPool();
+      const browserPid = await pool.browserPid();
+      let peak = 0;
+      const sampler = setInterval(() => {
+        void rssOf(processTree(browserPid!)).then((rss) => {
+          peak = Math.max(peak, rss);
+        });
+      }, 200);
+      let result: Awaited<ReturnType<typeof record>>;
+      try {
+        result = await record(pool, '/allocate', 20_000);
+      } finally {
+        clearInterval(sampler);
+      }
+      expect(result).toMatchObject({ ok: false, reason: 'budget_exceeded' });
+      // Without the guard the browser reached 4.5 GB here, and the worker container its 3 GB limit
+      // in the load test.
+      expect(peak).toBeGreaterThan(0);
+      expect(peak).toBeLessThan(1.8 * 1024 ** 3);
+      const next = await record(pool, '/fine');
+      expect(next.ok).toBe(true);
+    },
+    60_000,
   );
 
   it('relaunches after the browser process is killed mid scan, and the next scan succeeds', async () => {
