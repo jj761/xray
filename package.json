@@ -22,6 +22,8 @@
     "dev:api": "tsx watch apps/api/src/main.ts",
     "dev:worker": "tsx watch apps/worker/src/main.ts",
     "dev:lighthouse": "tsx watch apps/worker/src/lighthouse-main.ts",
+    "dev:web": "pnpm --filter @xray/web dev",
+    "test:e2e": "pnpm --filter @xray/web e2e",
     "test:browser": "vitest run --config vitest.browser.config.ts",
     "test:browser:docker": "docker compose -f infra/docker-compose.yml --profile test run --rm --build worker-test",
     "rules:schema": "tsx packages/detect/src/write-schema.ts",

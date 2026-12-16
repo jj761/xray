@@ -25,6 +25,22 @@ pnpm dev:lighthouse
 The Lighthouse worker runs one Lighthouse job at a time; scans wait for it and show the Speed
 section last.
 
+Run the site (Vite on port 5173, with `/api` sent to the API on port 3001):
+
+```
+pnpm dev:web
+```
+
+`/r/sample` shows a built-in sample report, so the report screen can be worked on without the
+API. Browser tests of the site (keyboard use, axe checks in light and dark mode, timeline labels
+at several widths, failure states) run against the production build with the API stubbed:
+
+```
+pnpm test:e2e
+```
+
+Set `VITE_CONTACT_EMAIL` at build time to show the address site owners write to for an opt out.
+
 ## Speed measurements
 
 Each scan runs Lighthouse 3 times and shows the median score with the range. A study of 20 sites
