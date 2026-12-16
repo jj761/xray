@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createNetContext } from './context.js';
+import { benchAllowFromEnv, createNetContext, parseBenchNetwork } from './context.js';
 import { resolvePinned } from './pin.js';
 import type { Resolver } from './resolver.js';
 import { FakeResolver } from './testing/fake-resolver.js';
@@ -83,6 +83,44 @@ describe('resolvePinned', () => {
     expect((await resolvePinned('local.example', 5555, ctx)).ok).toBe(true);
     expect((await resolvePinned('local.example', 5556, ctx)).ok).toBe(false);
     expect(ctx.parseOptions().extraAllowedPorts).toEqual([5555]);
+  });
+
+  it('lets the bench network through on port 80 only, and nothing outside it', async () => {
+    const resolver = new FakeResolver({
+      'light.farm.test': ['172.31.250.10'],
+      'next.farm.test': ['172.31.251.10'],
+      'redis.farm.test': ['172.31.250.20'],
+      'loop.farm.test': ['127.0.0.1'],
+    });
+    const ctx = createNetContext({
+      resolver,
+      benchAllow: { network: '172.31.250.0/24' },
+      env: { NODE_ENV: 'test' },
+    });
+    expect((await resolvePinned('light.farm.test', 80, ctx)).ok).toBe(true);
+    // Another service on the same network, on its own port: still blocked.
+    expect((await resolvePinned('redis.farm.test', 6379, ctx)).ok).toBe(false);
+    expect((await resolvePinned('light.farm.test', 443, ctx)).ok).toBe(false);
+    expect((await resolvePinned('next.farm.test', 80, ctx)).ok).toBe(false);
+    expect((await resolvePinned('loop.farm.test', 80, ctx)).ok).toBe(false);
+  });
+
+  it('accepts only a narrow private IPv4 network as the bench network', () => {
+    expect(parseBenchNetwork('172.31.250.0/24')[1]).toBe(24);
+    expect(() => parseBenchNetwork('172.16.0.0/12')).toThrow(/24/);
+    expect(() => parseBenchNetwork('127.0.0.0/24')).toThrow(/inside/);
+    expect(() => parseBenchNetwork('169.254.169.0/24')).toThrow(/inside/);
+    expect(() => parseBenchNetwork('93.184.216.0/24')).toThrow(/inside/);
+    expect(() => parseBenchNetwork('fd00::/120')).toThrow(/IPv4/);
+    expect(() => parseBenchNetwork('farm')).toThrow(/CIDR/);
+  });
+
+  it('reads the bench network from the environment only when it is set', () => {
+    expect(benchAllowFromEnv({ NODE_ENV: 'development' })).toBeUndefined();
+    expect(benchAllowFromEnv({ NODE_ENV: 'development', XRAY_BENCH_POLICY: '' })).toBeUndefined();
+    expect(
+      benchAllowFromEnv({ NODE_ENV: 'development', XRAY_BENCH_POLICY: '10.9.8.0/24' }),
+    ).toEqual({ network: '10.9.8.0/24' });
   });
 
   it('keeps one answer per name, so a changed DNS answer is never seen', async () => {

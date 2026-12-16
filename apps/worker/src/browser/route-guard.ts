@@ -40,8 +40,7 @@ export function checkBrowserUrl(raw: string, ctx: NetContext): BrowserUrlVerdict
   // WHATWG URL hostnames are normalized: IPv4 is dotted, IPv6 is in brackets.
   if (isIpLiteralHost(url.hostname)) {
     const host = url.hostname.replace(/^\[|\]$/g, '');
-    const isTestTarget = ctx.testAllow?.address === host && ctx.testAllow.port === port;
-    if (!isTestTarget) {
+    if (!ctx.isRelaxedTarget(host, port)) {
       const verdict = isPublicAddress(host);
       if (!verdict.ok) return { ok: false, reason: 'blocked_address' };
     }

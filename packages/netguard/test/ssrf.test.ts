@@ -3,6 +3,7 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
   assertNoRelaxedPolicyInProduction,
+  benchAllowFromEnv,
   createNetContext,
   guardedFetch,
   parseScanUrl,
@@ -271,6 +272,19 @@ describe('SSRF: production refuses the test policy', () => {
     expect(() =>
       assertNoRelaxedPolicyInProduction({ NODE_ENV: 'production', XRAY_BENCH_POLICY: '1' }),
     ).toThrow();
+  });
+
+  it('refuses the bench policy in production, from the environment or passed directly', () => {
+    expect(() =>
+      benchAllowFromEnv({ NODE_ENV: 'production', XRAY_BENCH_POLICY: '172.31.250.0/24' }),
+    ).toThrow(/production/);
+    expect(() =>
+      createNetContext({
+        resolver,
+        benchAllow: { network: '172.31.250.0/24' },
+        env: { NODE_ENV: 'production' },
+      }),
+    ).toThrow(/production/);
   });
 
   it('starts in production with no relaxed policy and allows them outside production', () => {

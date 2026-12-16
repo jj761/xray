@@ -56,6 +56,27 @@ describe('checkBrowserUrl (defense layer 1)', () => {
     expect(checkBrowserUrl('http://127.0.0.1:45678/', c).ok).toBe(true);
     expect(checkBrowserUrl('http://127.0.0.1/', c).ok).toBe(false);
   });
+
+  it('lets a bench farm address through on port 80 only', () => {
+    const c = createNetContext({
+      resolver: new FakeResolver({}),
+      benchAllow: { network: '172.31.250.0/24' },
+      env: { NODE_ENV: 'test' },
+    });
+    expect(checkBrowserUrl('http://172.31.250.10/', c).ok).toBe(true);
+    expect(checkBrowserUrl('https://172.31.250.10/', c)).toEqual({
+      ok: false,
+      reason: 'blocked_address',
+    });
+    expect(checkBrowserUrl('http://172.31.251.10/', c)).toEqual({
+      ok: false,
+      reason: 'blocked_address',
+    });
+    expect(checkBrowserUrl('http://127.0.0.1/', c)).toEqual({
+      ok: false,
+      reason: 'blocked_address',
+    });
+  });
 });
 
 describe('remoteIpFor', () => {

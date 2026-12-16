@@ -1,5 +1,6 @@
 import {
   assertNoRelaxedPolicyInProduction,
+  benchAllowFromEnv,
   createNetContext,
   SystemResolver,
 } from '@xray/netguard';
@@ -34,6 +35,8 @@ const config = loadWorkerConfig();
 const log = pino({ level: config.LOG_LEVEL });
 const redis = new Redis(config.REDIS_URL, { maxRetriesPerRequest: null });
 const resolver = new SystemResolver();
+// Load test only (PLAN.md section 13.1): the target farm's network counts as public on port 80.
+const benchAllow = benchAllowFromEnv();
 const userAgentSuffix = scannerSuffix(config.SCANNER_DOMAIN);
 const chromePath = lighthouseChromePath();
 const deps = realLighthouseDeps();
@@ -44,7 +47,12 @@ const worker = new Worker(
     const job = LighthouseJobSchema.parse(bullJob.data);
     const denylist = new Set(await redis.smembers(DENYLIST_KEY));
     // One network context per job, like one per scan: each name is resolved and checked once.
-    const ctx = createNetContext({ resolver, denylist, userAgent: userAgentSuffix });
+    const ctx = createNetContext({
+      resolver,
+      denylist,
+      benchAllow,
+      userAgent: userAgentSuffix,
+    });
     const started = Date.now();
     const runs: LighthouseRun[] = [];
     try {

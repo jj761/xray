@@ -54,8 +54,7 @@ export async function resolvePinned(
   if (answers.length === 0) return err({ reason: 'dns_failed', detail: `${host}: no addresses` });
 
   for (const ip of answers) {
-    const isTestTarget = ctx.testAllow?.address === ip && ctx.testAllow.port === port;
-    if (isTestTarget) continue;
+    if (ctx.isRelaxedTarget(ip, port)) continue;
     const verdict = isPublicAddress(ip);
     if (!verdict.ok) {
       return err({ reason: 'blocked_address', detail: `${host} -> ${verdict.reason}` });

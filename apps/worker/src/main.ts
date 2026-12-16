@@ -2,6 +2,7 @@ import { loadRuleDir } from '@xray/detect';
 import { createGeo, loadCdnLists, openDbip } from '@xray/geo';
 import {
   assertNoRelaxedPolicyInProduction,
+  benchAllowFromEnv,
   createNetContext,
   SystemDnsRecordReader,
   SystemResolver,
@@ -37,6 +38,8 @@ const log = pino({ level: config.LOG_LEVEL });
 // BullMQ's blocking commands need unlimited retries on the connection.
 const redis = new Redis(config.REDIS_URL, { maxRetriesPerRequest: null });
 const resolver = new SystemResolver();
+// Load test only (PLAN.md section 13.1): the target farm's network counts as public on port 80.
+const benchAllow = benchAllowFromEnv();
 const userAgent = scannerSuffix(config.SCANNER_DOMAIN);
 // Rules are read once at start; a bad rule stops the worker here instead of failing scans.
 const rules = loadRuleDir();
@@ -78,7 +81,7 @@ const worker = new Worker(
     const job = ScanJobSchema.parse(bullJob.data);
     await runScan(job, {
       emit: (event) => publish(job.scanId, event),
-      makeContext: (denylist) => createNetContext({ resolver, denylist, userAgent }),
+      makeContext: (denylist) => createNetContext({ resolver, denylist, benchAllow, userAgent }),
       denylist: async () => new Set(await redis.smembers(DENYLIST_KEY)),
       deadlineMs: config.SCAN_DEADLINE_MS,
       record: (url, ctx) =>
