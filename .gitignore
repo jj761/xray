@@ -9,3 +9,5 @@ results/tmp/
 bench/compare-wappalyzer/rules-cache/
 *.log
 packages/geo/data/dbip/
+test-results/
+playwright-report/

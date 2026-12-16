@@ -1,0 +1,269 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens (see apps/web/DESIGN.md). One accent colour. Grades are shown as a letter in a
+ * box, never by colour alone. Every text colour passes 4.5:1 on every background it is used on,
+ * in both themes.
+ */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --panel: #fafafb;
+  --ink: #16181c;
+  --ink-2: #3c4048;
+  --muted: #5a5f68;
+  --faint: #6b7079;
+  --line: #d4d6da;
+  --line-soft: #e6e7ea;
+  --line-strong: #9ea3ab;
+  --accent: #0b5e5a;
+  --accent-hover: #063f3c;
+  --on-accent: #ffffff;
+  --tint: #eef5f4;
+  --shot: #eef0f2;
+  /* Waterfall phases, from lightest to darkest; "wait" is also striped. */
+  --p1: #cfe0df;
+  --p2: #8fb9b6;
+  --p3: #4e8f8a;
+  --p4: #1e5e59;
+  --p5: #0e3633;
+  --font-sans: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121416;
+    --panel: #181b1e;
+    --ink: #e6e8eb;
+    --ink-2: #c9cdd3;
+    --muted: #a4abb4;
+    --faint: #8c939c;
+    --line: #33383e;
+    --line-soft: #262a2e;
+    --line-strong: #5a6068;
+    --accent: #5cc2ba;
+    --accent-hover: #8ad6cf;
+    --on-accent: #0b1f1d;
+    --tint: #16302d;
+    --shot: #1d2124;
+    --p1: #2a4644;
+    --p2: #3f6f6b;
+    --p3: #5e9a95;
+    --p4: #8cc9c3;
+    --p5: #cdebe8;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-tint: var(--tint);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+  /* Links are underlined, so they never differ from text by colour alone. */
+  a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  a:hover {
+    color: var(--accent-hover);
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  h1,
+  h2,
+  h3 {
+    font-weight: 600;
+    line-height: 1.3;
+  }
+}
+
+@layer components {
+  .mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+  .btn {
+    font: inherit;
+    font-size: 0.8125rem;
+    background: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    border-radius: 3px;
+    padding: 0.3rem 0.65rem;
+    min-height: 2rem;
+    cursor: pointer;
+  }
+  .btn:hover {
+    border-color: var(--ink);
+  }
+  .btn[aria-pressed='true'] {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  .btn:disabled {
+    color: var(--muted);
+    border-color: var(--line);
+    cursor: not-allowed;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+    font-weight: 500;
+  }
+  .btn-primary:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+  }
+  .input {
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    color: var(--ink);
+    background: var(--bg);
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--faint);
+    border-radius: 3px;
+    min-height: 2.75rem;
+    box-sizing: border-box;
+  }
+  .input[aria-invalid='true'] {
+    border: 2px solid var(--ink);
+  }
+  /* Data tables: dense, ruled, left aligned. */
+  .tbl {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+  .tbl th,
+  .tbl td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.35rem 0.6rem 0.35rem 0;
+    border-bottom: 1px solid var(--line-soft);
+    font-size: 0.8125rem;
+  }
+  .tbl thead th {
+    font-weight: 500;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line-strong);
+  }
+  .tbl tbody th {
+    font-weight: 400;
+  }
+  .grade {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.5rem;
+    height: 1.4rem;
+    font-family: var(--font-mono);
+    font-weight: 500;
+    border: 1px solid var(--ink);
+    border-radius: 2px;
+  }
+  .grade-none {
+    border-style: dashed;
+    border-color: var(--faint);
+    color: var(--muted);
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .note {
+    color: var(--muted);
+    font-size: 0.8125rem;
+  }
+  .sample-tag {
+    font-size: 0.8125rem;
+    background: var(--ink);
+    color: var(--bg);
+    border-radius: 2px;
+    padding: 0 0.4rem;
+  }
+}
+
+/* Waterfall phase fills. Wait is striped so it differs by pattern, not only by lightness. */
+.ph-dns {
+  background: var(--p1);
+}
+.ph-connect {
+  background: var(--p2);
+}
+.ph-tls {
+  background: var(--p3);
+}
+.ph-wait {
+  background: repeating-linear-gradient(135deg, var(--p4) 0 2px, var(--bg) 2px 4px);
+  box-shadow: inset 0 0 0 1px var(--p4);
+}
+.ph-download {
+  background: var(--p5);
+}
+
+/* The one authored motion: a section settles into place when it arrives during a scan. */
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.settle {
+  animation: settle 240ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .settle {
+    animation: none;
+  }
+}
+
+/* Scroll boxes hold their visually hidden text too, so it cannot widen the page. */
+.overflow-x-auto {
+  position: relative;
+}
+/* On narrow screens a wide table scrolls inside itself instead of widening the page. */
+@media (max-width: 640px) {
+  .tbl {
+    display: block;
+    position: relative;
+    overflow-x: auto;
+  }
+}
