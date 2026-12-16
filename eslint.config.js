@@ -75,4 +75,16 @@ export default tseslint.config(
       'no-restricted-properties': 'off',
     },
   },
+  {
+    // The farm's njs and page scripts run in nginx and in the scanned browser.
+    files: ['bench/load/farm/**/*.js'],
+    languageOptions: { globals: { setTimeout: 'readonly', document: 'readonly' } },
+  },
+  {
+    // k6 scenarios run inside k6, which provides these globals.
+    files: ['bench/load/*.js'],
+    languageOptions: {
+      globals: { __ENV: 'readonly', __ITER: 'readonly', __VU: 'readonly' },
+    },
+  },
 );

@@ -51,6 +51,8 @@ services:
     ipc: host
     # Production CPU split (PLAN.md section 9.1): scans on cores 0 and 1, Lighthouse on 2 and 3.
     cpuset: '0,1'
+    # Production memory limit, checked by the M8 load test (docs/benchmark.md).
+    mem_limit: 3g
     security_opt:
       - seccomp=./seccomp/chrome.json
     depends_on:
@@ -68,6 +70,7 @@ services:
     init: true
     ipc: host
     cpuset: '2,3'
+    mem_limit: 2g
     security_opt:
       - seccomp=./seccomp/chrome.json
     depends_on:
@@ -127,6 +130,126 @@ services:
     command: ['pnpm', 'exec', 'tsx', 'bench/lighthouse-variance/run.ts']
     volumes:
       - ../results:/app/results
+
+  # ---- Load test (PLAN.md section 13), profile "load". Never part of production. ----
+  # docker compose -f infra/docker-compose.yml --profile load up -d --build
+  # Services carry the production limits from PLAN.md section 15.2, so the numbers describe
+  # that machine's split, scaled to this one's cores.
+
+  # The target farm: seven synthetic sites on one nginx, reachable only on the farm network.
+  farm:
+    image: nginx:1.27-alpine
+    profiles: ['load']
+    command:
+      - sh
+      - -c
+      - head -c 17000 /dev/urandom > /srv/blob.bin && exec nginx -c /etc/nginx/farm/nginx.conf -g 'daemon off;'
+    volumes: ['../bench/load/farm:/etc/nginx/farm:ro']
+    networks:
+      farm:
+        ipv4_address: 172.31.250.10
+        aliases:
+          - light.farm.test
+          - heavy.farm.test
+          - slow.farm.test
+          - hang.farm.test
+          - huge.farm.test
+          - crash.farm.test
+          - redirects.farm.test
+
+  # The API, from the test image (the whole workspace), with the production limits.
+  load-api:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+      target: test
+    profiles: ['load']
+    init: true
+    command: ['pnpm', 'exec', 'tsx', 'apps/api/src/main.ts']
+    cpus: 0.5
+    mem_limit: 512m
+    restart: unless-stopped
+    environment:
+      <<: &load-env
+        NODE_ENV: development
+        REDIS_URL: redis://redis:6379
+        LOG_LEVEL: warn
+        # The bench policy: the farm network counts as public on port 80. Refused in production.
+        XRAY_BENCH_POLICY: 172.31.250.0/24
+      HOST: 0.0.0.0
+      PORT: '3001'
+      DATABASE_URL: postgres://xray:xray_dev_only@postgres:5432/xray
+      S3_ENDPOINT: http://s3:8333
+      # One client address sends every request, so the per-visitor limits are lifted here.
+      IP_LIMIT_10MIN: '100000'
+      IP_LIMIT_DAY: '100000'
+      DAILY_GLOBAL_LIMIT: '100000'
+    ports: ['127.0.0.1:3101:3001']
+    depends_on:
+      redis: { condition: service_healthy }
+      postgres: { condition: service_healthy }
+      s3: { condition: service_healthy }
+
+  load-worker:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+      target: runtime
+    profiles: ['load']
+    init: true
+    ipc: host
+    cpuset: '0,1'
+    mem_limit: 3g
+    restart: unless-stopped
+    security_opt:
+      - seccomp=./seccomp/chrome.json
+    # Redis only, like production: the worker never gets database or storage settings.
+    environment:
+      <<: *load-env
+      SCAN_CONCURRENCY: '2'
+      GEO_DB_DIR: /geo
+    volumes: ['../packages/geo/data/dbip:/geo:ro']
+    networks: [default, farm]
+    depends_on:
+      redis: { condition: service_healthy }
+
+  load-lighthouse:
+    build:
+      context: ..
+      dockerfile: apps/worker/Dockerfile
+      target: runtime
+    profiles: ['load']
+    command: ['pnpm', 'exec', 'tsx', 'src/lighthouse-main.ts']
+    init: true
+    ipc: host
+    cpuset: '2,3'
+    mem_limit: 2g
+    restart: unless-stopped
+    security_opt:
+      - seccomp=./seccomp/chrome.json
+    environment: *load-env
+    networks: [default, farm]
+    depends_on:
+      redis: { condition: service_healthy }
+
+  # k6 runs the scenarios in bench/load and writes summaries to results/load.
+  # docker compose -f infra/docker-compose.yml --profile load run --rm k6 run /scripts/ramp.js
+  k6:
+    image: grafana/k6:latest
+    profiles: ['load']
+    environment:
+      API_URL: http://load-api:3001
+    volumes:
+      - ../bench/load:/scripts:ro
+      - ../results/load:/results
+    depends_on: [load-api]
+
+networks:
+  # The farm's private network. Its subnet is the bench policy's network above.
+  farm:
+    ipam:
+      config:
+        - subnet: 172.31.250.0/24
 
 volumes:
   pgdata:

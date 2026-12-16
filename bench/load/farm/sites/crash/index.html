@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Crash farm page</title>
+  </head>
+  <body>
+    <h1>Crash farm page</h1>
+    <script>
+      // Allocates memory in a loop until the renderer runs out and the tab dies.
+      const hold = [];
+      for (;;) hold.push(new Array(1e6).fill(hold.length));
+    </script>
+  </body>
+</html>
