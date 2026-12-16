@@ -5,6 +5,21 @@ import { finishedScanEvents, mockApi, SCAN_ID } from './api.js';
 const PAGES = ['/', '/r/sample', '/methodology', '/scanner', '/privacy', '/no-such-page'];
 
 async function noAxeViolations(page: Page) {
+  // Contrast is judged on what a reader sees, so wait until no arrival fade is running
+  // (a live scan that reconnects can start new ones), checked twice 300 ms apart.
+  const fading = () =>
+    page.evaluate(
+      () =>
+        document
+          .getAnimations()
+          .filter((a) => a.playState === 'running' && a.effect?.getTiming().iterations !== Infinity)
+          .length,
+    );
+  await expect
+    .poll(async () => (await fading()) + (await page.waitForTimeout(300), await fading()), {
+      timeout: 5000,
+    })
+    .toBe(0);
   const result = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
     .analyze();
