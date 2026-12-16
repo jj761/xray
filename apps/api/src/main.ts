@@ -5,7 +5,7 @@ import {
   LIGHTHOUSE_QUEUE,
   type LighthouseJob,
 } from '@xray/shared';
-import { assertNoRelaxedPolicyInProduction } from '@xray/netguard';
+import { assertNoRelaxedPolicyInProduction, benchAllowFromEnv } from '@xray/netguard';
 import { Queue } from 'bullmq';
 import { Redis } from 'ioredis';
 import { pino } from 'pino';
@@ -48,6 +48,8 @@ const service = new ScanService({
   lighthouseQueue,
   finalizer,
   log: logger,
+  // Load test only; benchAllowFromEnv refuses it in production as well.
+  bench: benchAllowFromEnv() !== undefined,
 });
 const app = await buildApp({
   config,

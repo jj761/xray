@@ -483,6 +483,44 @@ describe('refusals', () => {
     expect(second.body.reason).toBe('domain_cooldown');
   });
 
+  it('in bench mode, scans the same page again on every forced request and has no domain cooldown', async () => {
+    await app.close();
+    service = new ScanService({
+      config,
+      redis,
+      db,
+      queue,
+      finalizer,
+      log,
+      bench: true,
+      parseOptions: { extraAllowedPorts: [origin.port] },
+    });
+    app = await buildApp({
+      config,
+      redis,
+      db,
+      service,
+      finalizer,
+      logger: log,
+      queueWaiting: () => queue.getWaitingCount(),
+    });
+    baseUrl = await app.listen({ port: 0, host: '127.0.0.1' });
+    await startWorker();
+
+    const h = host();
+    const url = target(h, '/again');
+    const ids: unknown[] = [];
+    for (let i = 0; i < 3; i++) {
+      const res = await post({ url, force: true });
+      expect(res.status).toBe(202);
+      ids.push(res.body.scanId);
+      await readStream(res.body.scanId as string);
+      await settle();
+    }
+    expect(new Set(ids).size).toBe(3);
+    expect((await post({ url: target(h, '/other') })).status).toBe(202);
+  });
+
   it('rejects bad input with 400 and a reason', async () => {
     expect((await post({ url: 'file:///etc/passwd' })).status).toBe(400);
     expect((await post({ url: 'http://169.254.169.254/' })).status).toBe(400);

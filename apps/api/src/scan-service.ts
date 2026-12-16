@@ -48,6 +48,13 @@ export interface ScanServiceDeps {
   lighthouseQueue?: Queue<LighthouseJob>;
   finalizer: Finalizer;
   log: FastifyBaseLogger;
+  /**
+   * Load test only (PLAN.md section 13): a forced request always starts a new scan (no cache, no
+   * sharing a running scan, no hourly limit) and the per-domain cooldown is off, so a farm of 7
+   * synthetic sites can carry 20 real scans at once.
+   * Set from XRAY_BENCH_POLICY, which production refuses to start with.
+   */
+  bench?: boolean;
   /** Extra intake options. Only tests pass extraAllowedPorts. */
   parseOptions?: Pick<ParseOptions, 'extraAllowedPorts'>;
   now?: () => number;
@@ -113,16 +120,18 @@ export class ScanService {
       latest?.finished_at != null && now - latest.finished_at.getTime() < CACHE_MAX_AGE_MS;
     const forceAllowed =
       input.force &&
-      (await redis.set(`force:${kh}`, '1', 'EX', FORCE_COOLDOWN_SECONDS, 'NX')) === 'OK';
+      (this.deps.bench === true ||
+        (await redis.set(`force:${kh}`, '1', 'EX', FORCE_COOLDOWN_SECONDS, 'NX')) === 'OK');
     if (latest && fresh && !forceAllowed) return { kind: 'cached', scanId: latest.id };
 
     // 3. The same page is already being scanned: share that scan.
     const inflight = await redis.get(`inflight:${kh}`);
-    if (inflight) return { kind: 'accepted', scanId: inflight };
+    const benchForce = this.deps.bench === true && input.force;
+    if (inflight && !benchForce) return { kind: 'accepted', scanId: inflight };
 
     // 4. At most one fresh scan per registrable domain per minute, across all visitors.
     const domain = getDomain(target.hostname) ?? target.hostname;
-    const cooldownLeft = await redis.ttl(`cooldown:${domain}`);
+    const cooldownLeft = this.deps.bench === true ? 0 : await redis.ttl(`cooldown:${domain}`);
     if (cooldownLeft > 0) {
       if (latest) return { kind: 'cached', scanId: latest.id };
       return { kind: 'limited', reason: 'domain_cooldown', retryAfterSec: cooldownLeft };
