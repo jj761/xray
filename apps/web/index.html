@@ -1,18 +1,985 @@
 <!doctype html>
-<html lang="en">
+<html
+  lang="en"
+  data-type="software"
+  data-radius="sharp"
+  data-ground="sky"
+  data-buttons="tonal"
+  data-motion
+>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>X-Ray: website inspection for any public page</title>
     <meta
       name="description"
-      content="Inspect a public web page: what it runs on, how fast it loads, how it is secured and who it talks to."
+      content="Paste an address and get the page's tech stack, load timeline, security headers and the ad and analytics companies it contacts, each grade with its evidence."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="X-Ray: website inspection for any public page" />
+    <meta
+      property="og:description"
+      content="Tech stack, load timeline, security headers and third-party companies of any public page, each grade with its evidence."
+    />
+    <meta property="og:image" content="/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <title>X-Ray</title>
+    <meta name="theme-color" content="#dfdedb" />
+    <!-- <link rel="canonical" href="https://the-final-domain/"> once the domain is known (M9) -->
+    <meta name="site-kind" content="software" />
+    <meta name="page-type" content="software" />
+    <!-- the design kit, its fragments and the page CSS, bundled into one file -->
+    <link rel="stylesheet" href="/src/landing.css" />
+    <!-- the kit's fragment script adds these unless they are present; their rules are in the bundle above -->
+    <link rel="stylesheet" href="/assets/ui/base.css" disabled />
+    <link rel="stylesheet" href="/assets/ui/window/fragment.css" disabled />
+    <link rel="stylesheet" href="/assets/ui/doc/fragment.css" disabled />
+    <link rel="stylesheet" href="/assets/ui/notify/fragment.css" disabled />
+    <link rel="stylesheet" href="/assets/ui/checklist/fragment.css" disabled />
+    <link rel="stylesheet" href="/assets/ui/stat/fragment.css" disabled />
+    <!-- html:root, so the palette wins over the kit's defaults whichever order the build puts the two in -->
+    <style>
+      html:root {
+        --p-bg: #dfdedb;
+        --p-surface: #d3d9de;
+        --p-ink: #26251e;
+        --p-muted: #5a5850;
+        --p-accent: #34568f;
+        --p-accent-ink: #ffffff;
+        --p-action: #46648f;
+        --p-action-ink: #f4f2ec;
+        --p-inv-bg: #26251e;
+        --p-inv-surface: #313029;
+        --p-inv-ink: #dfdedb;
+        --p-inv-muted: #9e9d99;
+        --p-inv-accent: #a9bde3;
+        --p-inv-accent-ink: #1c2433;
+        --p-inv-action: #dfdedb;
+        --p-inv-action-ink: #26251e;
+        --font-display: 'Funnel Display', system-ui, sans-serif;
+        --font-text: 'Funnel Sans', system-ui, sans-serif;
+        --font-mono: 'DM Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+        --display-weight: 400;
+        --display-tracking: -0.03em;
+        --display-tracking-xl: -0.04em;
+        --ly-scale: 0.98;
+      }
+    </style>
+    <script>
+      document.documentElement.classList.add('m-enter');
+      setTimeout(() => document.documentElement.classList.add('m-enter-done'), 700);
+    </script>
+    <script src="/assets/backgrounds/backgrounds.js"></script>
+    <script>
+      document.documentElement.classList.add('mo-js');
+      setTimeout(() => document.documentElement.classList.add('mo-safe'), 2500);
+    </script>
+    <link rel="modulepreload" href="/assets/moments/moments.js" />
+    <link rel="modulepreload" href="/assets/moments/lib.js" />
+    <link rel="modulepreload" href="/assets/moments/pinned-chapters/moment.js" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <!-- type: software (a web page inspection tool, site-kind software)
+     deal: hero split, nav nav-centre, close close-type, footer footer-columns, rhythm surface-pairs,
+     buttons tonal, mark wordmark, ground sky; palette stone-blueprint, type funnel, radius sharp
+     effect: fluted-glass in the one [data-visual] frame (#privacy); card grounds: silk-folds (#parts)
+     moments: pinned-chapters in #how (the three stages of a scan, in order) -->
+
+    <header class="nav nav--centre">
+      <div class="wrap nav__bar">
+        <a class="skip-link" href="#top">Skip to content</a>
+        <a class="nav__logo" href="#top">X-Ray</a>
+        <nav class="nav__links" aria-label="Main">
+          <div class="nav__item"><a class="nav__link" href="#report">Findings</a></div>
+          <div class="nav__item"><a class="nav__link" href="#how">Scanner</a></div>
+          <div class="nav__item"><a class="nav__link" href="#privacy">Privacy</a></div>
+          <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+        </nav>
+        <div class="nav__actions">
+          <a class="btn btn--primary" href="#scan"
+            >Scan a page<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
+              <path class="m-arrow__stem" d="M1 6h8" />
+              <path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" /></svg
+          ></a>
+        </div>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+            <path
+              d="M2 5h14M2 13h14"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+        <div class="wrap">
+          <div class="hero-text grid hero__grid">
+            <div class="hero__text span-5">
+              <h1 id="hero-h">Website inspection for any public page</h1>
+              <p class="hero__lead">
+                X-Ray loads it in Chrome, records every request and runs Lighthouse 3 times. Each
+                grade shows its evidence.
+              </p>
+              <form class="scan" id="scan" action="/api/scans" method="post" novalidate>
+                <div class="field">
+                  <label for="url">Page address</label>
+                  <input
+                    id="url"
+                    name="url"
+                    type="url"
+                    inputmode="url"
+                    autocomplete="url"
+                    spellcheck="false"
+                    placeholder="example.com/a-page"
+                    aria-describedby="url-err url-note"
+                    required
+                  />
+                  <p class="field__error" id="url-err" role="alert" hidden></p>
+                </div>
+                <div class="btn-row">
+                  <button class="btn btn--primary" type="submit">
+                    Scan a page<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
+                      <path class="m-arrow__stem" d="M1 6h8" />
+                      <path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
+                    </svg>
+                  </button>
+                  <a class="link" href="/r/sample">See a finished report</a>
+                </div>
+                <p class="scan__note" id="url-note">
+                  Public http and https pages only. A page scanned in the last 24 hours opens its
+                  stored report.
+                </p>
+                <p class="form__status" role="status" data-scan-status></p>
+              </form>
+            </div>
+            <div class="hero__media span-6 start-7">
+              <div class="stage stage--fade-b">
+                <div class="at-corner to-edge" style="--ax: 40px; --ay: 40px; right: 0">
+                  <div
+                    class="ui ui-panel rp"
+                    role="img"
+                    aria-label="The top of a report: the load timeline with 14 advertising and analytics companies contacted in the first 3.4 seconds, and the grades for privacy, security and speed"
+                  >
+                    <div class="rp__bar">
+                      <span class="rp__host">harbourline-outfitters.example</span
+                      ><span class="rp__when">10 Dec 2026, 09:14 UTC</span>
+                    </div>
+                    <div class="rp__head">
+                      <span>The first 7 seconds, before any interaction</span
+                      ><span>140 requests</span>
+                    </div>
+                    <div class="rp__axis" aria-hidden="true">
+                      <span>0 s</span><span>1</span><span>2</span><span>3</span><span>4</span
+                      ><span>5</span><span>6</span><span>7 s</span>
+                    </div>
+                    <div class="rp__lane">
+                      <span class="rp__name">Your site</span
+                      ><span class="rp__ticks rp__ticks--site"></span>
+                    </div>
+                    <div class="rp__lane rp__lane--ads">
+                      <span class="rp__name">Advertising</span
+                      ><span class="rp__count">10 companies, the first at 0.70 s</span>
+                      <span class="rp__labels">
+                        <i style="--x: 10%">Facebook</i><i style="--x: 18.5%">Pinterest Ads</i
+                        ><i style="--x: 16%">Criteo</i><i style="--x: 20.7%">TikTok</i>
+                        <i style="--x: 32.8%">Taboola</i
+                        ><i style="--x: 37.1%">Google/Doubleclick Ads</i
+                        ><i style="--x: 41%">Amazon Ads</i><i style="--x: 44%">Bing Ads</i
+                        ><i style="--x: 46%">Rakuten Advertising</i
+                        ><i style="--x: 48.6%">Yahoo Advertising</i>
+                      </span>
+                    </div>
+                    <div class="rp__lane rp__lane--an">
+                      <span class="rp__name">Analytics</span
+                      ><span class="rp__count">4 companies, the first at 0.76 s</span>
+                      <span class="rp__labels"
+                        ><i style="--x: 10.9%">Hotjar</i><i style="--x: 14%">Google Analytics</i
+                        ><i style="--x: 25%">Klaviyo</i
+                        ><i style="--x: 30%">Microsoft Clarity</i></span
+                      >
+                    </div>
+                    <div class="rp__mark" style="--x: 48.6%" aria-hidden="true">
+                      <span>All 14 in by 3.4 s</span>
+                    </div>
+                    <div class="rp__grades">
+                      <div>
+                        <b class="rp__g">F</b
+                        ><span
+                          ><strong>Privacy</strong>14 ad and analytics companies before any
+                          click</span
+                        >
+                      </div>
+                      <div>
+                        <b class="rp__g">C</b><span><strong>Security</strong>65 of 100 points</span>
+                      </div>
+                      <div>
+                        <b class="rp__g rp__g--none">?</b
+                        ><span><strong>Speed</strong>No grade: Lighthouse did not finish</span>
+                      </div>
+                    </div>
+                    <div class="rp__find">
+                      <div class="rp__find-h">Findings, most serious first</div>
+                      <ul>
+                        <li>
+                          <span>Fails</span>14 ad and analytics companies before any click<em
+                            >grade F</em
+                          >
+                        </li>
+                        <li>
+                          <span>Weak</span>HTTPS is enforced for too short a time<em>15 points</em>
+                        </li>
+                        <li>
+                          <span>Weak</span>2 of 6 first-party cookies are sent without Secure<em
+                            >10 points</em
+                          >
+                        </li>
+                        <li>
+                          <span>Weak</span>The content security policy lets inline scripts run<em
+                            >5 points</em
+                          >
+                        </li>
+                        <li><span>Missing</span>No referrer policy<em>5 points</em></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="ly-float">
+                <div class="ly-float__row">
+                  <span class="ly-live">Privacy</span><span>Grade F</span>
+                </div>
+                <div class="ly-float__title">Facebook first, at 0.70 s, before any click</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="report" aria-labelledby="report-h">
+        <div class="wrap">
+          <div class="grid grid--top">
+            <h2 id="report-h" class="span-5">11 findings, each beside its evidence</h2>
+            <p class="span-6 start-7 t-lead">
+              Findings are sorted by how much they cost a grade. Open one and the header, cookie or
+              request that caused it sits next to it, with the points it took.
+              <a class="link" href="/methodology">Read how grades are worked out</a>
+            </p>
+          </div>
+          <div
+            class="ui app fill"
+            role="img"
+            aria-label="The report window: eleven findings listed on the left, the open one on the right showing the Strict-Transport-Security header with max-age=86400 marked as too short"
+            data-ui-pause-host
+          >
+            <div class="app__pane app__pane--list">
+              <div class="ui ui-panel ui-win" data-ui="window">
+                <div class="ui-win__bar">
+                  <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="ui-win__crumb"
+                    ><svg class="ui-brand" aria-hidden="true" viewBox="0 0 16 16">
+                      <path
+                        d="M4 4l8 8M12 4l-8 8"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      /></svg
+                    ><span>harbourline-outfitters.example</span></span
+                  >
+                  <span class="ui-spacer"></span>
+                  <span class="ui-win__search" aria-hidden="true"
+                    ><span class="ui-win__ph">11 findings</span></span
+                  >
+                </div>
+                <div class="ui-win__body">
+                  <nav class="ui-win__side" aria-hidden="true">
+                    <span class="ui-win__nav is-on">All<em>11</em></span>
+                    <span class="ui-win__nav">Privacy<em>1</em></span>
+                    <span class="ui-win__nav">Security<em>7</em></span>
+                    <span class="ui-win__nav">Speed<em>3</em></span>
+                    <span class="ui-win__label">Grades</span>
+                    <span class="ui-win__nav"><span class="ui-win__hash">F</span>Privacy</span>
+                    <span class="ui-win__nav"><span class="ui-win__hash">C</span>Security</span>
+                  </nav>
+                  <div class="ui-win__main">
+                    <div class="ui-win__cols" aria-hidden="true">
+                      <span>Section</span><span>Finding</span><span>Result</span><span>Effect</span>
+                    </div>
+                    <ul class="ui-win__rows">
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="2">F</span
+                        ><span class="ui-win__who">Privacy</span
+                        ><span class="ui-win__sub"
+                          >14 ad and analytics companies before any click</span
+                        ><span class="ui-win__st is-you" data-st>Fails</span
+                        ><span class="ui-win__age">grade F</span>
+                      </li>
+                      <li class="ui-win__row is-on" data-row>
+                        <span class="ui-avatar" data-tone="1">C</span
+                        ><span class="ui-win__who">Security</span
+                        ><span class="ui-win__sub">HTTPS enforced for too short a time</span
+                        ><span class="ui-win__st" data-st>Weak</span
+                        ><span class="ui-win__age">15 pts</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="1">C</span
+                        ><span class="ui-win__who">Security</span
+                        ><span class="ui-win__sub">2 of 6 first-party cookies without Secure</span
+                        ><span class="ui-win__st" data-st>Weak</span
+                        ><span class="ui-win__age">10 pts</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="1">C</span
+                        ><span class="ui-win__who">Security</span
+                        ><span class="ui-win__sub"
+                          >Content security policy lets inline scripts run</span
+                        ><span class="ui-win__st" data-st>Weak</span
+                        ><span class="ui-win__age">5 pts</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="1">C</span
+                        ><span class="ui-win__who">Security</span
+                        ><span class="ui-win__sub">No referrer policy</span
+                        ><span class="ui-win__st" data-st>Missing</span
+                        ><span class="ui-win__age">5 pts</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="4">?</span
+                        ><span class="ui-win__who">Speed</span
+                        ><span class="ui-win__sub">Lighthouse did not finish</span
+                        ><span class="ui-win__st" data-st>Not run</span
+                        ><span class="ui-win__age">no grade</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="4">?</span
+                        ><span class="ui-win__who">Speed</span
+                        ><span class="ui-win__sub">No real-user data in the Chrome UX Report</span
+                        ><span class="ui-win__st" data-st>No data</span
+                        ><span class="ui-win__age">not used</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="1">C</span
+                        ><span class="ui-win__who">Security</span
+                        ><span class="ui-win__sub">No Permissions-Policy</span
+                        ><span class="ui-win__st" data-st>Missing</span
+                        ><span class="ui-win__age">not scored</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="1">C</span
+                        ><span class="ui-win__who">Security</span
+                        ><span class="ui-win__sub">No Cross-Origin-Opener-Policy</span
+                        ><span class="ui-win__st" data-st>Missing</span
+                        ><span class="ui-win__age">not scored</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="1">C</span
+                        ><span class="ui-win__who">Security</span
+                        ><span class="ui-win__sub">DMARC only asks for reports (p=none)</span
+                        ><span class="ui-win__st" data-st>Weak</span
+                        ><span class="ui-win__age">not scored</span>
+                      </li>
+                      <li class="ui-win__row" data-row>
+                        <span class="ui-avatar" data-tone="4">?</span
+                        ><span class="ui-win__who">Speed</span
+                        ><span class="ui-win__sub">1.1 MB of 2.0 MB JavaScript never ran</span
+                        ><span class="ui-win__st" data-st>Weak</span
+                        ><span class="ui-win__age">not scored</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="app__pane app__pane--open" data-ui-loop>
+              <div class="ui ui-doc" data-ui="doc">
+                <article class="ui-doc__page">
+                  <div class="ui-doc__label">Finding 2 of 11, Security</div>
+                  <div class="ui-doc__title">HTTPS is enforced for too short a time</div>
+                  <div class="ui-doc__text">
+                    The server sends
+                    <code
+                      >strict-transport-security:
+                      <mark class="ui-doc__mark is-on">max-age=86400</mark></code
+                    >, so browsers remember to use HTTPS for one day and then may try plain http
+                    again.
+                  </div>
+                  <div class="ui-doc__text">
+                    The rule asks for at least 180 days. This check is worth 15 of the 100 security
+                    points, and all 15 are lost.
+                  </div>
+                  <div class="ui-doc__text">
+                    The policy sent with the page is
+                    <code
+                      >script-src 'self'
+                      <mark
+                        class="ui-doc__mark"
+                        data-kind="Weak"
+                        data-msg="Inline scripts can run, so the extra 5 points are lost."
+                        data-where="Content-Security-Policy header"
+                        >'unsafe-inline'</mark
+                      >
+                      https://*.googletagmanager.com</code
+                    >.
+                  </div>
+                  <div class="ui-doc__text">
+                    Seen on the first response, 200 OK, from harbourline-outfitters.example after 2
+                    redirects from the address you entered.
+                  </div>
+                  <div class="ui-doc__text">
+                    Points in this section: HTTPS 25 of 25, HSTS 0 of 15, CSP 15 of 15, scripts in
+                    CSP 0 of 5, nosniff 10 of 10, framing 10 of 10, referrer 0 of 5, cookies 0 of
+                    10, mixed content 5 of 5.
+                  </div>
+                  <div class="ui-doc__text">Grade C, 65 of 100 points.</div>
+                </article>
+                <aside class="ui-doc__note ui-panel is-on" aria-live="off">
+                  <div class="ui-doc__kind">
+                    <span class="ui-doc__dot"></span><span data-doc-kind>Weak</span>
+                  </div>
+                  <div class="ui-doc__msg" data-doc-msg>One day. 15 points lost.</div>
+                  <div class="ui-doc__where" data-doc-where>Strict-Transport-Security header</div>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="how"
+        style="--h: 2"
+        data-moment="pinned-chapters"
+        aria-labelledby="how-h"
+      >
+        <div class="wrap mo-pc__grid">
+          <div class="mo-pc__text">
+            <h2 id="how-h">The scanner runs 3 stages, in order</h2>
+            <ol class="mo-pc__steps">
+              <li class="mo-pc__step">
+                <h3>Checks the address before anything loads</h3>
+                <p>
+                  Private addresses are refused, robots.txt is read first, and every request stops
+                  after 10 seconds or 5 redirects.
+                </p>
+                <figure class="mo-pc__visual">
+                  <div
+                    class="ui ui-panel st"
+                    role="img"
+                    aria-label="The intake checks: public address on port 443, robots.txt allows the scanner, 2 redirects of 5, 10 second limit per request"
+                  >
+                    <div class="st__head">Intake, harbourline-outfitters.example</div>
+                    <dl class="st__rows">
+                      <div>
+                        <dt>Address</dt>
+                        <dd>Public, port 443</dd>
+                      </div>
+                      <div>
+                        <dt>robots.txt</dt>
+                        <dd>Allows XRayScanner</dd>
+                      </div>
+                      <div>
+                        <dt>Redirects</dt>
+                        <dd>2 of 5 allowed</dd>
+                      </div>
+                      <div>
+                        <dt>Time limit</dt>
+                        <dd>10 s a request</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </figure>
+              </li>
+              <li class="mo-pc__step">
+                <h3>Loads the page in Chrome, desktop and phone</h3>
+                <p>
+                  Each request is recorded with its timing, size and the company behind its host.
+                  Nothing is clicked, typed or accepted.
+                </p>
+                <figure class="mo-pc__visual">
+                  <div
+                    class="ui ui-panel st"
+                    role="img"
+                    aria-label="The recording: 140 requests, 76 from the site, 14 from advertising and analytics companies, the first at 0.70 seconds"
+                  >
+                    <div class="st__head">Recording, desktop, one load</div>
+                    <dl class="st__rows">
+                      <div>
+                        <dt>Requests</dt>
+                        <dd>140</dd>
+                      </div>
+                      <div>
+                        <dt>From the site</dt>
+                        <dd>76</dd>
+                      </div>
+                      <div>
+                        <dt>Ad and analytics companies</dt>
+                        <dd>14</dd>
+                      </div>
+                      <div>
+                        <dt>First of them</dt>
+                        <dd>Facebook, 0.70 s</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </figure>
+              </li>
+              <li class="mo-pc__step">
+                <h3>Runs Lighthouse 3 times and grades</h3>
+                <p>
+                  Speed is the median of three runs. When a run fails, the grade is left out and the
+                  report says which run and why.
+                </p>
+                <figure class="mo-pc__visual">
+                  <div
+                    class="ui ui-panel st"
+                    role="img"
+                    aria-label="The Lighthouse stage: run 1 of 3 passed the 45 second limit, so speed has no grade"
+                  >
+                    <div class="st__head">Lighthouse, phone profile</div>
+                    <dl class="st__rows">
+                      <div>
+                        <dt>Run 1 of 3</dt>
+                        <dd>Passed the 45 s limit</dd>
+                      </div>
+                      <div>
+                        <dt>Runs 2 and 3</dt>
+                        <dd>Not started</dd>
+                      </div>
+                      <div>
+                        <dt>Speed grade</dt>
+                        <dd>None, with the reason</dd>
+                      </div>
+                      <div>
+                        <dt>Real-user data</dt>
+                        <dd>Not enough in CrUX</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </figure>
+              </li>
+            </ol>
+            <p><a class="link" href="/scanner">Read the scanner policy</a></p>
+          </div>
+          <div class="mo-pc__visuals frame"></div>
+        </div>
+      </section>
+
+      <section class="section g2 ground-surface" id="parts" aria-labelledby="parts-h">
+        <div class="wrap">
+          <div class="group">
+            <div class="section-head">
+              <h2 id="parts-h">
+                4 parts to every report. <span class="muted">3 of them graded A to F.</span>
+              </h2>
+            </div>
+            <div class="grid">
+              <article class="card card--row card--open m-nolift span-6">
+                <h3>Privacy: who the page calls before a click</h3>
+                <p>
+                  Each ad and analytics company is named with the time of its first request and how
+                  many it made.
+                </p>
+                <div class="panel" data-fx="silk-folds" data-fx-seed="21">
+                  <div class="stage stage--fade-b">
+                    <div
+                      class="at-rise fit"
+                      style="
+                        --fit-max: 380px;
+                        --ax: 32px;
+                        --ay: calc(100% - 180px);
+                        --ay-sm: calc(100% - 180px);
+                      "
+                    >
+                      <div
+                        class="ui ui-notify"
+                        data-ui="notify"
+                        data-ui-opts='{"items":[["<span class=\"ui-avatar ui-note__av\" data-tone=\"1\">CR</span>","Criteo","First at 1.12 s, 6 requests"],["<span class=\"ui-avatar ui-note__av\" data-tone=\"1\">PI</span>","Pinterest Ads","First at 1.30 s, 2 requests"],["<span class=\"ui-avatar ui-note__av\" data-tone=\"1\">TT</span>","TikTok","First at 1.45 s, 3 requests"]]}'
+                      >
+                        <ul class="ui-notify__list" data-notify-list>
+                          <li class="ui-note">
+                            <span class="ui-avatar ui-note__av" data-tone="2">GA</span
+                            ><span class="ui-note__text"
+                              ><span class="ui-note__title">Google Analytics</span
+                              ><span class="ui-note__body">First at 0.98 s, 5 requests</span></span
+                            >
+                          </li>
+                          <li class="ui-note">
+                            <span class="ui-avatar ui-note__av" data-tone="3">HJ</span
+                            ><span class="ui-note__text"
+                              ><span class="ui-note__title">Hotjar</span
+                              ><span class="ui-note__body">First at 0.76 s, 4 requests</span></span
+                            >
+                          </li>
+                          <li class="ui-note">
+                            <span class="ui-avatar ui-note__av" data-tone="1">FB</span
+                            ><span class="ui-note__text"
+                              ><span class="ui-note__title">Facebook</span
+                              ><span class="ui-note__body">First at 0.70 s, 3 requests</span></span
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+              <article class="card card--row card--open m-nolift span-6">
+                <h3>Security: 7 headers, as the server sent them</h3>
+                <p>
+                  Each one is marked pass, weak or missing, with the points it is worth out of 100.
+                </p>
+                <div class="panel" data-fx="silk-folds" data-fx-seed="37">
+                  <div class="stage stage--fade-b">
+                    <div
+                      class="at-rise fit"
+                      style="
+                        --fit-max: 340px;
+                        --ax: max(24px, 50% - 170px);
+                        --ay: 40px;
+                        --ay-sm: 24px;
+                      "
+                    >
+                      <div class="ui ui-panel ui-checks" data-ui="checklist">
+                        <div class="ui-checks__head">
+                          <div class="ui-title">Security headers</div>
+                          <span class="ui-spacer"></span>
+                          <div class="ui-meta" data-checks-count>2 of 7 pass</div>
+                        </div>
+                        <div class="ui-checks__bar"><i data-checks-bar style="--k: 0.29"></i></div>
+                        <ul class="ui-checks__list">
+                          <li class="ui-check is-done">
+                            <span class="ui-check__box"
+                              ><svg viewBox="0 0 16 16">
+                                <path d="m4.5 8.2 2.3 2.3 4.7-5" /></svg></span
+                            ><span class="ui-check__label">X-Content-Type-Options</span>
+                          </li>
+                          <li class="ui-check is-done">
+                            <span class="ui-check__box"
+                              ><svg viewBox="0 0 16 16">
+                                <path d="m4.5 8.2 2.3 2.3 4.7-5" /></svg></span
+                            ><span class="ui-check__label">X-Frame-Options</span>
+                          </li>
+                          <li class="ui-check">
+                            <span class="ui-check__box"
+                              ><svg viewBox="0 0 16 16">
+                                <path d="m4.5 8.2 2.3 2.3 4.7-5" /></svg></span
+                            ><span class="ui-check__label">Strict-Transport-Security, weak</span>
+                          </li>
+                          <li class="ui-check">
+                            <span class="ui-check__box"
+                              ><svg viewBox="0 0 16 16">
+                                <path d="m4.5 8.2 2.3 2.3 4.7-5" /></svg></span
+                            ><span class="ui-check__label">Content-Security-Policy, weak</span>
+                          </li>
+                          <li class="ui-check">
+                            <span class="ui-check__box"
+                              ><svg viewBox="0 0 16 16">
+                                <path d="m4.5 8.2 2.3 2.3 4.7-5" /></svg></span
+                            ><span class="ui-check__label">Referrer-Policy, missing</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="grid">
+            <article class="card card--row card--open m-nolift span-6">
+              <h3>Speed: every request, in load order</h3>
+              <p>
+                The waterfall shows all of them, split into lookup, connect, TLS, wait and download,
+                filterable by party.
+              </p>
+              <div class="panel" data-fx="silk-folds" data-fx-seed="53">
+                <div class="stage stage--fade-b">
+                  <div class="at-corner" style="--ax: 32px; --ay: 40px">
+                    <div
+                      class="ui ui-panel ui-stat"
+                      data-ui="stat"
+                      data-values="4,11,13,11,12,12,13,9,10,10,10,10,10,5"
+                      data-prev="4,11,13,11,12,12,13,9,10,10,10,10,10,5"
+                    >
+                      <div class="ui-stat__head">
+                        <div class="ui-stat__top">
+                          <span class="ui-stat__label">Requests per half second</span
+                          ><span class="ui-stat__range">Desktop load</span>
+                        </div>
+                        <div class="ui-stat__line">
+                          <span class="ui-stat__num" data-stat-num>140</span
+                          ><span class="ui-stat__sub"
+                            >requests in 7 s, 64 of them to third parties</span
+                          >
+                        </div>
+                      </div>
+                      <div class="ui-stat__chart">
+                        <svg
+                          class="ui-stat__svg"
+                          viewBox="0 0 400 120"
+                          preserveAspectRatio="none"
+                          aria-hidden="true"
+                        >
+                          <path class="ui-stat__grid" d="M0 30.5H400M0 60.5H400M0 90.5H400" />
+                          <path class="ui-stat__cover" fill-rule="evenodd" d="" />
+                          <g class="ui-stat__bars"></g>
+                        </svg>
+                        <div class="ui-stat__axis" aria-hidden="true">
+                          <span>0 s</span><span>3.5 s</span><span>7 s</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="card card--row card--open m-nolift span-6">
+              <h3>Tech stack, from 8 kinds of signal</h3>
+              <p>
+                Each technology lists the headers, cookies, scripts, tags, globals or DNS records it
+                was found by.
+              </p>
+              <div class="panel" data-fx="silk-folds" data-fx-seed="71">
+                <div class="stage stage--fade-b">
+                  <div
+                    class="at-rise fit"
+                    style="
+                      --fit-max: 380px;
+                      --ax: max(24px, 50% - 190px);
+                      --ay: 40px;
+                      --ay-sm: 24px;
+                    "
+                  >
+                    <div
+                      class="ui ui-panel tk"
+                      role="img"
+                      aria-label="Technologies found: React 18.3.1 from the React.version global, Shopify, Cloudflare, Google Tag Manager and Hotjar, each with its signals"
+                    >
+                      <div class="ui-head">
+                        <div class="ui-title">Tech stack</div>
+                        <span class="ui-spacer"></span>
+                        <div class="ui-meta">7 found</div>
+                      </div>
+                      <ul class="tk__list">
+                        <li>
+                          <span class="tk__name">React 18.3.1</span
+                          ><span class="tk__sig">React.version global</span>
+                        </li>
+                        <li>
+                          <span class="tk__name">Shopify</span
+                          ><span class="tk__sig">cdn.shopify.com scripts</span>
+                        </li>
+                        <li>
+                          <span class="tk__name">Cloudflare</span
+                          ><span class="tk__sig">cf-ray header</span>
+                        </li>
+                        <li>
+                          <span class="tk__name">Google Tag Manager</span
+                          ><span class="tk__sig">gtm.js request</span>
+                        </li>
+                        <li>
+                          <span class="tk__name">Hotjar</span
+                          ><span class="tk__sig">static.hotjar.com</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="privacy" aria-labelledby="privacy-h">
+        <div class="wrap">
+          <div class="grid grid--top">
+            <div class="span-5 split-col">
+              <h2 id="privacy-h">Privacy: hosts placed by country, never closer</h2>
+              <p class="t-lead">
+                A host behind a CDN answers from the edge nearest the scanner, so it is shown as
+                unplaced. The rest are placed by country at most.
+              </p>
+              <ul class="facts">
+                <li>58 of the 84 hosts sit behind a CDN</li>
+                <li>City-level location is never shown</li>
+                <li>IP data from DB-IP Lite, with attribution</li>
+              </ul>
+              <p class="split-col__end">
+                <a class="link" href="/methodology">Read how hosts are placed</a>
+              </p>
+            </div>
+            <div
+              class="frame frame--split span-6 start-7"
+              data-visual
+              data-fx="fluted-glass"
+              data-fx-seed="11"
+            >
+              <div class="stage stage--fade-br">
+                <div class="at-corner to-edge" style="--ax: 56px; --ay: 56px">
+                  <div
+                    class="ui ui-panel pm"
+                    role="img"
+                    aria-label="The precision table: 58 hosts behind a CDN not placed, 7 with no address, 19 placed by country, none closer than a country"
+                  >
+                    <div class="ui-head">
+                      <div class="ui-title">Where the third-party hosts are</div>
+                      <span class="ui-spacer"></span>
+                      <div class="ui-meta">84 hosts</div>
+                    </div>
+                    <table class="pm__t">
+                      <thead>
+                        <tr>
+                          <th>How precisely</th>
+                          <th>Hosts</th>
+                          <th>Where</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Behind a CDN</td>
+                          <td>58</td>
+                          <td>Not placed: the edge is near our scanner</td>
+                        </tr>
+                        <tr>
+                          <td>No address</td>
+                          <td>7</td>
+                          <td>Failed before an address was recorded</td>
+                        </tr>
+                        <tr>
+                          <td>Country</td>
+                          <td>19</td>
+                          <td>United States 9, Ireland 3, Germany 2, Netherlands 2</td>
+                        </tr>
+                        <tr>
+                          <td>City or closer</td>
+                          <td>0</td>
+                          <td>Never shown</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="questions" aria-labelledby="questions-h">
+        <div class="wrap">
+          <div class="grid grid--top">
+            <div class="span-5 stack-4">
+              <h2 id="questions-h">Questions</h2>
+              <p>Site owners can stop every scan with two lines in robots.txt.</p>
+              <div
+                class="ui ui-panel rb"
+                role="img"
+                aria-label="A robots.txt rule: User-agent XRayScanner, Disallow everything"
+              >
+                <div class="ui-head"><div class="ui-title">robots.txt</div></div>
+                <pre class="rb__code">
+User-agent: XRayScanner
+Disallow: /</pre>
+              </div>
+            </div>
+            <div class="faq span-6 start-7">
+              <div class="faq__item">
+                <h3>Who can see an X-Ray report?</h3>
+                <p>
+                  Anyone with its link, which ends in a random 10-character id. Reports are not
+                  listed anywhere.
+                </p>
+              </div>
+              <div class="faq__item">
+                <h3>Does X-Ray log in or fill forms?</h3>
+                <p>No. It loads one page and accepts nothing.</p>
+              </div>
+              <div class="faq__item">
+                <h3>Why does X-Ray give no overall score?</h3>
+                <p>
+                  Speed, security and privacy measure different things. One total would hide the one
+                  that matters to you.
+                </p>
+              </div>
+              <div class="faq__item">
+                <h3>Why can Lighthouse leave speed ungraded?</h3>
+                <p>
+                  When its runs fail, the grade is left out with the reason. A missing value never
+                  counts as zero.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer closing ground-inverse" id="contact" aria-labelledby="close-h">
+      <div class="wrap">
+        <div class="closing__cta close--type">
+          <div class="section-head">
+            <h2 id="close-h">Scan a page and read its report</h2>
+            <p>Free, for any public http or https address.</p>
+          </div>
+          <a class="btn btn--primary btn--xl btn--wide" href="#scan"
+            >Scan a page<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
+              <path class="m-arrow__stem" d="M1 6h8" />
+              <path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" /></svg
+          ></a>
+        </div>
+        <div class="closing__links">
+          <div class="grid">
+            <div class="span-4 stack-4">
+              <a class="nav__logo" href="#top">X-Ray</a>
+              <p class="footer__lede">Reports on what a public web page loads.</p>
+            </div>
+            <div class="span-2 footer__col">
+              <h3>Report</h3>
+              <ul>
+                <li><a href="#report">Findings</a></li>
+                <li><a href="/r/sample">Finished report</a></li>
+              </ul>
+            </div>
+            <div class="span-2 footer__col">
+              <h3>Scanner</h3>
+              <ul>
+                <li><a href="#how">Stages</a></li>
+                <li><a href="/scanner">Policy</a></li>
+              </ul>
+            </div>
+            <div class="span-2 footer__col">
+              <h3>Privacy</h3>
+              <ul>
+                <li><a href="#privacy">Host locations</a></li>
+                <li><a href="/privacy">What is stored</a></li>
+              </ul>
+            </div>
+            <div class="span-2 footer__col">
+              <h3>Questions</h3>
+              <ul>
+                <li><a href="#questions">Answers</a></li>
+                <li><a href="/methodology">Grading</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer__legal">
+            <span>&copy; 2026 X-Ray &nbsp; <a href="/privacy">Privacy</a></span>
+            <div class="socials"></div>
+            <span>Location data by DB-IP, CC BY 4.0</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/landing.ts"></script>
+    <script type="module" src="/assets/system.js"></script>
+    <script type="module" src="/assets/motion/motion.js"></script>
+    <script type="module" src="/assets/layout/layout.js"></script>
   </body>
 </html>

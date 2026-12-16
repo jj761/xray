@@ -1,58 +1,37 @@
 @import 'tailwindcss';
+@import './fonts.css';
 
 /*
- * Design tokens (see apps/web/DESIGN.md). One accent colour. Grades are shown as a letter in a
+ * Design tokens (see apps/web/DESIGN.md): warm stone ground, ink text, one blue accent, square
+ * corners, the same palette and faces as the landing page. One accent colour. Grades are shown as a letter in a
  * box, never by colour alone. Every text colour passes 4.5:1 on every background it is used on,
  * in both themes.
  */
 :root {
-  color-scheme: light dark;
-  --bg: #ffffff;
-  --panel: #fafafb;
-  --ink: #16181c;
-  --ink-2: #3c4048;
-  --muted: #5a5f68;
-  --faint: #6b7079;
-  --line: #d4d6da;
-  --line-soft: #e6e7ea;
-  --line-strong: #9ea3ab;
-  --accent: #0b5e5a;
-  --accent-hover: #063f3c;
+  color-scheme: light;
+  --bg: #dfdedb;
+  --panel: #e8e7e4;
+  --ink: #26251e;
+  --ink-2: #3a3932;
+  --muted: #55534b;
+  --faint: #5c5a52;
+  --line: #bdbbb5;
+  --line-soft: #cdcbc6;
+  --line-strong: #858279;
+  --accent: #34568f;
+  --accent-hover: #243e69;
   --on-accent: #ffffff;
-  --tint: #eef5f4;
-  --shot: #eef0f2;
+  --tint: #d3d9de;
+  --shot: #d3d2ce;
   /* Waterfall phases, from lightest to darkest; "wait" is also striped. */
-  --p1: #cfe0df;
-  --p2: #8fb9b6;
-  --p3: #4e8f8a;
-  --p4: #1e5e59;
-  --p5: #0e3633;
-  --font-sans: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121416;
-    --panel: #181b1e;
-    --ink: #e6e8eb;
-    --ink-2: #c9cdd3;
-    --muted: #a4abb4;
-    --faint: #8c939c;
-    --line: #33383e;
-    --line-soft: #262a2e;
-    --line-strong: #5a6068;
-    --accent: #5cc2ba;
-    --accent-hover: #8ad6cf;
-    --on-accent: #0b1f1d;
-    --tint: #16302d;
-    --shot: #1d2124;
-    --p1: #2a4644;
-    --p2: #3f6f6b;
-    --p3: #5e9a95;
-    --p4: #8cc9c3;
-    --p5: #cdebe8;
-  }
+  --p1: #c3cfe0;
+  --p2: #93a8c8;
+  --p3: #6582ad;
+  --p4: #3f5f8f;
+  --p5: #233a5e;
+  --font-sans: 'Funnel Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Funnel Display', 'Funnel Sans', system-ui, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
 }
 
 @theme inline {
@@ -100,8 +79,13 @@
   h1,
   h2,
   h3 {
-    font-weight: 600;
-    line-height: 1.3;
+    font-weight: 500;
+    line-height: 1.25;
+  }
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
   }
 }
 
@@ -116,7 +100,7 @@
     background: var(--bg);
     color: var(--ink);
     border: 1px solid var(--line-strong);
-    border-radius: 3px;
+    border-radius: 0;
     padding: 0.3rem 0.65rem;
     min-height: 2rem;
     cursor: pointer;
@@ -134,15 +118,16 @@
     border-color: var(--line);
     cursor: not-allowed;
   }
+  /* the landing page's button: dusty slate blue with soft stone text */
   .btn-primary {
-    background: var(--accent);
-    color: var(--on-accent);
-    border-color: var(--accent);
+    background: #46648f;
+    color: #f4f2ec;
+    border-color: #46648f;
     font-weight: 500;
   }
   .btn-primary:hover {
-    background: var(--accent-hover);
-    border-color: var(--accent-hover);
+    background: #3b5579;
+    border-color: #3b5579;
   }
   .input {
     font-family: var(--font-mono);
@@ -151,7 +136,7 @@
     background: var(--bg);
     padding: 0.6rem 0.75rem;
     border: 1px solid var(--faint);
-    border-radius: 3px;
+    border-radius: 0;
     min-height: 2.75rem;
     box-sizing: border-box;
   }
@@ -189,7 +174,7 @@
     font-family: var(--font-mono);
     font-weight: 500;
     border: 1px solid var(--ink);
-    border-radius: 2px;
+    border-radius: 0;
   }
   .grade-none {
     border-style: dashed;
@@ -212,7 +197,7 @@
     font-size: 0.8125rem;
     background: var(--ink);
     color: var(--bg);
-    border-radius: 2px;
+    border-radius: 0;
     padding: 0 0.4rem;
   }
 }

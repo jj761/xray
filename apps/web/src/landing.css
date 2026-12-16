@@ -1,0 +1,488 @@
+/* Landing page CSS: the kit's stylesheets in the order the kit loads them (bundled into one file),
+   then the app-frame recipe, the scan form, and what sits inside the drawn report
+   pieces. Everything else comes from the kit in /assets. */
+
+@import '../public/assets/system.css';
+@import '../public/assets/ui/cards.css';
+@import '../public/assets/motion/motion.css';
+@import '../public/assets/backgrounds/backgrounds.css';
+@import '../public/assets/layout/layout.css';
+@import '../public/assets/icons/icon.css';
+@import '../public/assets/ui/base.css';
+@import '../public/assets/ui/window/fragment.css';
+@import '../public/assets/ui/doc/fragment.css';
+@import '../public/assets/ui/notify/fragment.css';
+@import '../public/assets/ui/checklist/fragment.css';
+@import '../public/assets/ui/stat/fragment.css';
+@import './fonts.css';
+
+/* ---- the scan form in the hero */
+.scan {
+  display: grid;
+  gap: var(--s-4);
+  margin-top: var(--s-6);
+  max-width: 519px;
+}
+.scan .field input {
+  font-family: var(--font-mono);
+}
+.scan__note {
+  font-size: var(--t-small);
+  max-width: 52ch;
+}
+@media (max-width: 639px) {
+  .scan {
+    margin-top: var(--s-5);
+  }
+  /* on a phone the hero keeps one action; the finished report is linked in the footer */
+  .scan .btn-row > .link {
+    display: none;
+  }
+}
+.scan .form__status:empty {
+  display: none;
+}
+
+/* ---- the report window in the hero (rp) */
+.hero--split .hero__media {
+  background: var(--ground-bg);
+}
+.rp {
+  --rp-lab: 96px;
+  font-size: 13px;
+  padding: 0 0 var(--s-5);
+  width: 100%;
+}
+/* On a narrow screen, or when the names would need more rows than the lane has, each lane says how
+   many companies it holds instead of naming them. */
+.rp__count {
+  display: none;
+}
+@media (max-width: 639px) {
+  .rp__labels {
+    display: none;
+  }
+  .rp__count {
+    display: block;
+  }
+  .rp__axis,
+  .rp__mark {
+    display: none;
+  }
+  /* the grades lead on a phone, where the frame shows only the top of the window */
+  .rp {
+    display: flex;
+    flex-direction: column;
+  }
+  .rp > * {
+    order: 2;
+  }
+  .rp > .rp__bar {
+    order: 0;
+  }
+  .rp > .rp__grades {
+    order: 1;
+    grid-template-columns: 1fr;
+    margin: 0 var(--s-5) var(--s-4);
+    padding-top: var(--s-4);
+    border-top: 0;
+  }
+  .hero__media > .ly-float {
+    display: none;
+  }
+  .rp__find li {
+    grid-template-columns: 56px 1fr;
+  }
+  .rp__find li > em {
+    display: none;
+  }
+}
+.rp__labels.is-unplaced {
+  display: none;
+}
+.rp__labels.is-unplaced + .rp__count,
+.rp__lane:has(.rp__labels.is-unplaced) .rp__count {
+  display: block;
+}
+.hero__media > .ly-float {
+  left: 56px;
+}
+.scan__note,
+.hero__lead {
+  color: var(--ink);
+}
+#parts .card > p {
+  color: var(--ink);
+}
+.rb {
+  width: 100%;
+  max-width: 420px;
+}
+.rb__code {
+  margin: 0;
+  padding: var(--s-4) var(--s-5) var(--s-5);
+  font: 14px/1.7 var(--font-mono);
+}
+.rp__bar {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: var(--s-3) var(--s-5);
+  border-bottom: 1px solid var(--u-line);
+}
+.rp__host {
+  font: 500 14px/1.4 var(--font-mono);
+}
+.rp__when,
+.rp__head > span + span {
+  color: var(--u-muted, var(--muted));
+}
+.rp__head {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--s-4) var(--s-5) var(--s-2);
+  font-weight: 500;
+}
+.rp__axis,
+.rp__lane {
+  display: grid;
+  grid-template-columns: var(--rp-lab) 1fr;
+  padding: 0 var(--s-5);
+}
+.rp__axis {
+  grid-template-columns: var(--rp-lab) repeat(7, 1fr) auto;
+  font: 12px/1 var(--font-mono);
+  color: var(--u-muted, var(--muted));
+  padding-bottom: var(--s-2);
+}
+.rp__axis > :first-child {
+  grid-column: 2;
+}
+.rp__lane {
+  align-items: start;
+  border-top: 1px solid var(--u-line);
+  min-height: 34px;
+  padding-block: var(--s-2);
+}
+.rp__name {
+  color: var(--u-muted, var(--muted));
+}
+.rp__ticks--site {
+  height: 16px;
+  background: repeating-linear-gradient(
+    to right,
+    var(--u-ink, var(--ink)) 0 1px,
+    transparent 1px 9px,
+    var(--u-ink, var(--ink)) 9px 10px,
+    transparent 10px 23px
+  );
+  opacity: 0.55;
+}
+.rp__labels {
+  position: relative;
+  height: calc(var(--rows, 1) * 18px);
+}
+.rp__labels > i {
+  position: absolute;
+  left: var(--left, var(--x));
+  top: calc(var(--r, 0) * 18px);
+  font-style: normal;
+  white-space: nowrap;
+  padding-left: 5px;
+  border-left: 1px solid currentColor;
+  line-height: 16px;
+}
+.rp__lane--ads,
+.rp__lane--an {
+  background: color-mix(in oklab, var(--accent) 9%, transparent);
+}
+.rp__mark {
+  position: relative;
+  height: 0;
+  margin-left: calc(var(--s-5) + var(--rp-lab));
+  margin-right: var(--s-5);
+}
+.rp__mark > span {
+  position: absolute;
+  left: var(--x);
+  top: 4px;
+  white-space: nowrap;
+  color: var(--accent);
+  font-weight: 500;
+  transform: translateX(-50%);
+}
+.rp__grades {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-4);
+  margin: calc(var(--s-6) + 8px) var(--s-5) 0;
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--u-line);
+}
+.rp__grades > div > span {
+  min-width: 0;
+}
+.rp__grades > div {
+  display: flex;
+  gap: var(--s-3);
+  align-items: start;
+}
+.rp__grades strong {
+  display: block;
+  font-weight: 500;
+}
+.rp__grades span {
+  color: var(--u-muted, var(--muted));
+}
+.rp__grades strong {
+  color: var(--u-ink, var(--ink));
+}
+.rp__g {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--u-ink, var(--ink));
+  font: 500 15px/1 var(--font-mono);
+}
+.rp__g--none {
+  border-style: dashed;
+}
+
+/* ---- the app frame (sections-library.md, app-frame) */
+.app.ui {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  margin-top: var(--s-7);
+  background: var(--u-bg);
+  border: 1px solid var(--u-border);
+  border-radius: var(--u-r);
+  box-shadow: var(--u-shadow);
+}
+.app > .app__pane {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.app > .app__pane + .app__pane {
+  border-left: 1px solid var(--u-line);
+}
+.app > .app__pane > .ui-panel {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.app > .app__pane::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 64px;
+  background: linear-gradient(transparent, var(--u-bg));
+  pointer-events: none;
+}
+.app .ui-doc {
+  width: 100%;
+  padding-right: 232px;
+}
+@media (max-width: 639px) {
+  .app .ui-doc {
+    padding-right: 0;
+  }
+  .app .ui-doc__note {
+    display: none;
+  }
+}
+.app .ui-doc code {
+  font: 13px/1.5 var(--font-mono);
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .app.ui {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  }
+}
+@media (max-width: 1023px) {
+  .app.ui {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .app > .app__pane--list {
+    max-height: 252px;
+  }
+  .app > .app__pane--list::after {
+    display: none;
+  }
+  .app .ui-win__side {
+    display: none;
+  }
+  .app .ui-win__body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .app > .app__pane + .app__pane {
+    border-left: 0;
+    border-top: 1px solid var(--u-line);
+  }
+}
+@media (max-width: 639px) {
+  .app.ui {
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .app > .app__pane--list {
+    display: none;
+  }
+  .app > .app__pane + .app__pane {
+    border-top: 0;
+  }
+}
+
+/* ---- the stage pieces in #how (st), the tech list (tk) and the precision table (pm) */
+.st {
+  width: 100%;
+  font-size: 14px;
+}
+.st__head {
+  padding: var(--s-4) var(--s-5);
+  border-bottom: 1px solid var(--u-line);
+  font: 500 13px/1.4 var(--font-mono);
+}
+.st__rows {
+  margin: 0;
+  padding: var(--s-2) var(--s-5) var(--s-4);
+}
+.st__rows > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--u-line);
+}
+.st__rows > div:last-child {
+  border-bottom: 0;
+}
+.st__rows dt {
+  color: var(--u-muted, var(--muted));
+}
+.st__rows dd {
+  margin: 0;
+  font-weight: 500;
+  text-align: right;
+}
+.tk__list {
+  list-style: none;
+  margin: 0;
+  padding: 0 var(--s-4) var(--s-3);
+}
+.tk__list > li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: 10px 0;
+  border-top: 1px solid var(--u-line);
+  font-size: 13px;
+}
+.tk__name {
+  font-weight: 500;
+}
+.tk__sig {
+  font: 12px/1.5 var(--font-mono);
+  color: var(--u-muted, var(--muted));
+}
+.pm {
+  width: 560px;
+}
+.pm__t {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.pm__t th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--u-muted, var(--muted));
+  padding: var(--s-2) var(--s-4);
+}
+.pm__t td {
+  padding: 10px var(--s-4);
+  border-top: 1px solid var(--u-line);
+  vertical-align: top;
+}
+.pm__t td:nth-child(2) {
+  font-family: var(--font-mono);
+}
+.facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-2);
+}
+.facts > li {
+  padding-top: var(--s-2);
+  border-top: 1px solid var(--line);
+}
+
+.rp__labels > i.is-flipped {
+  padding-left: 0;
+  padding-right: 5px;
+  border-left: 0;
+  border-right: 1px solid currentColor;
+}
+.rp__find {
+  margin: var(--s-5) var(--s-5) 0;
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--u-line);
+}
+.rp__find-h {
+  font-weight: 500;
+  margin-bottom: var(--s-2);
+}
+.rp__find ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rp__find li {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  gap: var(--s-3);
+  padding: 8px 0;
+  border-top: 1px solid var(--u-line);
+}
+.rp__find li > span,
+.rp__find li > em {
+  font-style: normal;
+  color: var(--u-muted, var(--muted));
+}
+.rp__find li > em {
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+/* On a phone the scan stages are a plain list that runs past one screen: hold the section to two whole
+   screens so the next section never peeks into the second, and spread the room between the steps so
+   the space under the last one matches every other section's. */
+@media (max-width: 639px) {
+  main > #how[data-moment]:not(.is-live) {
+    min-height: 200vh;
+    min-height: 200lvh;
+  }
+  #how:not(.is-live) > .wrap,
+  #how:not(.is-live) .mo-pc__text,
+  #how:not(.is-live) .mo-pc__steps {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+  }
+  #how:not(.is-live) .mo-pc__steps {
+    justify-content: space-between;
+  }
+}
+
+/* The one primary button: a dusty slate blue from the same family as the hero frame and the mist
+   band, soft stone text, the arrow after the label (it draws its stem on hover). On the dark closing
+   band it is stone on ink. */
+:root .btn.btn--primary:hover {
+  background-color: color-mix(in oklab, var(--action) 88%, var(--ink));
+}

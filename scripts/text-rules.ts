@@ -69,6 +69,8 @@ export function isCheckedFile(file: string): boolean {
   if (file.endsWith('pnpm-lock.yaml')) return false;
   // Benchmark fixtures hold what real sites sent (titles, header values); their text is data.
   if (file.startsWith('bench/detect/fixtures/')) return false;
+  // The vendored design kit the landing page loads (MIT, see its LICENSE) keeps its own text.
+  if (file.startsWith('apps/web/public/assets/')) return false;
   const dot = file.lastIndexOf('.');
   return dot !== -1 && TEXT_EXTENSIONS.has(file.slice(dot));
 }

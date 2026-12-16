@@ -15,7 +15,18 @@ const bannedModules = [
 ];
 
 export default tseslint.config(
-  { ignores: ['**/dist/**', '**/node_modules/**', '**/coverage/**', 'results/**'] },
+  {
+    ignores: [
+      '**/dist/**',
+      '**/node_modules/**',
+      '**/coverage/**',
+      'results/**',
+      // Local tool folders (dot folders) hold no source.
+      '**/.*/**',
+      // The vendored design kit the landing page loads (MIT, see its LICENSE).
+      'apps/web/public/assets/**',
+    ],
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

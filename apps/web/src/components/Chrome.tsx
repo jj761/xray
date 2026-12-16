@@ -1,13 +1,14 @@
 import type { ReactNode } from 'react';
+import { useEffect } from 'react';
 import { Link } from 'react-router';
 
 /** The thin site bar on every page. */
 export function SiteBar() {
   return (
     <header className="flex flex-wrap items-center gap-x-5 gap-y-1 border-b border-line px-5 py-2">
-      <Link to="/" className="text-[15px] font-semibold text-ink no-underline">
+      <a href="/" className="text-[15px] font-semibold text-ink no-underline">
         X-Ray
-      </Link>
+      </a>
       <nav aria-label="Site" className="ml-auto flex flex-wrap gap-x-4 text-[13px]">
         <Link to="/methodology">How it works</Link>
         <Link to="/scanner">About the scanner</Link>
@@ -67,4 +68,12 @@ export function CopyLink({ path }: { path: string }) {
       Copy link
     </button>
   );
+}
+
+/** The landing page is a static page of its own: a route to / inside the app loads it. */
+export function ToLanding() {
+  useEffect(() => {
+    window.location.replace('/');
+  }, []);
+  return null;
 }

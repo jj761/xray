@@ -8,7 +8,7 @@ test('a scan from the landing page streams sections and ends on its report', asy
   });
   await page.goto('/');
   await page.getByLabel('Page address').fill('harbourline-outfitters.example');
-  await page.getByRole('button', { name: 'Scan', exact: true }).click();
+  await page.getByRole('button', { name: 'Scan a page' }).click();
 
   await expect(page).toHaveURL(new RegExp(`/r/${SCAN_ID}$`));
   await expect(
@@ -50,7 +50,7 @@ test('a refused address is explained under the field, which keeps focus', async 
   await page.goto('/');
   const field = page.getByLabel('Page address');
   await field.fill('http://192.168.1.20/admin');
-  await page.getByRole('button', { name: 'Scan', exact: true }).click();
+  await page.getByRole('button', { name: 'Scan a page' }).click();
   await expect(page.getByRole('alert')).toContainText('This is an IP address.');
   await expect(field).toBeFocused();
   await expect(field).toHaveAttribute('aria-invalid', 'true');
@@ -67,8 +67,8 @@ for (const [status, reason, text] of [
     await mockApi(page, { submit: { status, body: { reason, retryAfter: 240 } } });
     await page.goto('/');
     await page.getByLabel('Page address').fill('example.com');
-    await page.getByRole('button', { name: 'Scan', exact: true }).click();
-    await expect(page.getByRole('status')).toContainText(text);
+    await page.getByRole('button', { name: 'Scan a page' }).click();
+    await expect(page.locator('[data-scan-status]')).toContainText(text);
   });
 }
 

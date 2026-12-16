@@ -62,11 +62,11 @@ for (const scheme of ['light', 'dark'] as const) {
   });
 }
 
-test('dark mode follows the system setting', async ({ page }) => {
+test('the report keeps the one light theme when the system asks for dark', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' });
   await page.goto('/r/sample');
   const bg = await page.evaluate(() => getComputedStyle(document.documentElement).backgroundColor);
-  expect(bg).toBe('rgb(18, 20, 22)');
+  expect(bg).toBe('rgb(223, 222, 219)');
 });
 
 for (const [name, width, height] of [
@@ -82,6 +82,27 @@ for (const [name, width, height] of [
     await expect(page.locator('#timeline-title')).toBeVisible();
     const n = await labelsApart(page);
     if (width >= 1024) expect(n).toBeGreaterThan(10);
+  });
+
+  test(`the landing page's drawn timeline labels never touch at ${name} width`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height });
+    await page.goto('/');
+    await page.evaluate(() => document.fonts.ready);
+    const boxes = await page
+      .locator('.rp__labels > i')
+      .evaluateAll((els) => els.map((e) => e.getBoundingClientRect().toJSON() as DOMRect));
+    expect(boxes.length).toBe(14);
+    for (let i = 0; i < boxes.length; i++) {
+      for (let j = i + 1; j < boxes.length; j++) {
+        const a = boxes[i]!;
+        const b = boxes[j]!;
+        const apart =
+          a.right <= b.left || b.right <= a.left || a.bottom <= b.top || b.bottom <= a.top;
+        expect(apart, `landing labels ${i} and ${j} overlap`).toBe(true);
+      }
+    }
   });
 
   test(`no page scrolls sideways at ${name} width`, async ({ page }) => {

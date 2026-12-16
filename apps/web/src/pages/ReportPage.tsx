@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
-import { Link, useLocation, useNavigate, useParams } from 'react-router';
+import { useLocation, useNavigate, useParams } from 'react-router';
 import { CopyLink, SkipLink } from '../components/Chrome.js';
 import { ReportLayout } from '../components/ReportLayout.js';
 import { fetchReport, NotFoundError, submitScan } from '../lib/api.js';
@@ -7,6 +7,7 @@ import { formatAge, formatUtc } from '../lib/format.js';
 import { viewOf } from '../lib/report.js';
 import { NotFound } from './NotFound.js';
 import { SAMPLE_ID } from '../sample/id.js';
+import { isOwn } from '../lib/visit.js';
 
 const DAY_MS = 24 * 3_600_000;
 
@@ -14,7 +15,7 @@ export function ReportPage() {
   const { id = '' } = useParams();
   const location = useLocation();
   const navigate = useNavigate();
-  const own = (location.state as { own?: boolean } | null)?.own === true;
+  const own = (location.state as { own?: boolean } | null)?.own === true || isOwn(id);
   const query = useQuery({
     queryKey: ['report', id],
     queryFn: () => fetchReport(id),
@@ -57,24 +58,24 @@ export function ReportPage() {
       <SkipLink />
       {!own && (
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-b border-line px-5 py-2 text-[13px]">
-          <Link to="/" className="text-[15px] font-semibold text-ink no-underline">
+          <a href="/" className="text-[15px] font-semibold text-ink no-underline">
             X-Ray
-          </Link>
+          </a>
           <span className="text-ink-2">
             {sample
               ? 'A made-up report that shows every part of the layout, including missing data.'
               : 'Someone shared this report with you. X-Ray inspects public web pages and explains what it finds.'}
           </span>
-          <Link to="/" className="ml-auto">
+          <a href="/" className="ml-auto">
             Scan your own page
-          </Link>
+          </a>
         </div>
       )}
       {own && (
         <div className="flex border-b border-line px-5 py-2">
-          <Link to="/" className="text-[15px] font-semibold text-ink no-underline">
+          <a href="/" className="text-[15px] font-semibold text-ink no-underline">
             X-Ray
-          </Link>
+          </a>
         </div>
       )}
     </>

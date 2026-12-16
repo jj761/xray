@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router';
+import { recalledUrl } from '../lib/visit.js';
 import { CopyLink, SiteBar, SkipLink } from '../components/Chrome.js';
 import { ReportLayout } from '../components/ReportLayout.js';
 import { useNow } from '../components/hooks.js';
@@ -29,7 +30,10 @@ export function ScanPage() {
   const now = useNow(state.done === null && state.error === null);
   const view = viewOf(state.sections);
   const url =
-    (location.state as { url?: string } | null)?.url ?? dataOf(view.overview)?.finalUrl ?? '';
+    (location.state as { url?: string } | null)?.url ??
+    recalledUrl(id) ??
+    dataOf(view.overview)?.finalUrl ??
+    '';
 
   useEffect(() => {
     if (state.done)
@@ -173,9 +177,9 @@ function Stopped(props: { id: string; url: string; state: LiveState; elapsed: nu
               Try again
             </button>
           )}
-          <Link to="/" className="btn inline-flex min-h-10 items-center px-4 no-underline">
+          <a href="/" className="btn inline-flex min-h-10 items-center px-4 no-underline">
             Scan another page
-          </Link>
+          </a>
         </div>
         {reason === 'denylisted' && (
           <p className="note mt-3">

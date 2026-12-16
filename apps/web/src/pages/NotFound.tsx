@@ -1,4 +1,3 @@
-import { Link } from 'react-router';
 import { SiteBar, SkipLink } from '../components/Chrome.js';
 
 export function NotFound() {
@@ -12,12 +11,12 @@ export function NotFound() {
           It may have been deleted, since reports are kept for 90 days, or the link may be cut
           short.
         </p>
-        <Link
-          to="/"
+        <a
+          href="/"
           className="btn btn-primary mt-4 inline-flex min-h-10 items-center px-4 no-underline"
         >
           Scan a page
-        </Link>
+        </a>
       </main>
     </>
   );

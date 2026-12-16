@@ -1,18 +1,14 @@
-import '@fontsource/instrument-sans/latin-400.css';
-import '@fontsource/instrument-sans/latin-500.css';
-import '@fontsource/instrument-sans/latin-600.css';
-import '@fontsource/jetbrains-mono/latin-400.css';
-import '@fontsource/jetbrains-mono/latin-500.css';
 import './styles.css';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { createBrowserRouter, RouterProvider } from 'react-router';
-import { Landing } from './pages/Landing.js';
+import { ToLanding } from './components/Chrome.js';
 
-// The landing page loads first and alone; every other page is its own chunk.
+// The landing page is its own static page (index.html); a route to / inside the app leaves for it.
+// Every page is its own chunk.
 const router = createBrowserRouter([
-  { path: '/', element: <Landing /> },
+  { path: '/', element: <ToLanding /> },
   {
     path: '/scan/:id',
     lazy: async () => ({ Component: (await import('./pages/ScanPage.js')).ScanPage }),
