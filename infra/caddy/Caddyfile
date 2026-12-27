@@ -1,0 +1,64 @@
+# Production reverse proxy (PLAN.md section 15.2): TLS, the built site, and /api to the API.
+# SITE_ADDRESS is the public name, for example 203-0-113-7.sslip.io; Caddy gets and renews its
+# certificate by itself. Only /api/* and /healthz reach the API, so its /metrics and /readyz
+# endpoints stay inside the server. Caddy is the first hop: it replaces any X-Forwarded-For a
+# visitor sends with the visitor's own address, which the API reads with TRUST_PROXY=true.
+
+{$SITE_ADDRESS} {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		Cross-Origin-Opener-Policy "same-origin"
+		-Server
+	}
+	# Content-Security-Policy, with hashes of the built pages' inline scripts (scripts/csp.ts).
+	import /etc/caddy/csp.caddy
+
+	handle /api/* {
+		# Scan events must arrive one by one, never in bursts (PLAN.md P6).
+		reverse_proxy api:3001 {
+			flush_interval -1
+		}
+	}
+
+	handle /healthz {
+		reverse_proxy api:3001
+	}
+
+	handle {
+		root * /srv
+		# Hashed build output and kit files never change under the same name.
+		@immutable path /build/* /assets/*
+		header @immutable Cache-Control "public, max-age=31536000, immutable"
+		# The landing page is index.html; every other path without an extension is the app
+		# (the same rule as appPath in apps/web/vite.config.ts).
+		@app {
+			not path / /index.html
+			not path_regexp \.[A-Za-z0-9]+$
+		}
+		rewrite @app /app.html
+		@pages path / /index.html /app.html
+		header @pages Cache-Control "no-cache"
+		file_server
+	}
+
+	log {
+		output stdout
+		# Visitor addresses, headers and query strings stay out of the logs.
+		format filter {
+			wrap json
+			fields {
+				request>remote_ip delete
+				request>client_ip delete
+				request>headers delete
+				request>uri regexp \?.*$ ""
+				resp_headers delete
+			}
+		}
+	}
+}

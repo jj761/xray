@@ -1,0 +1,226 @@
+# Production stack (PLAN.md section 15.2), for one Oracle Cloud Arm server with 2 cores and
+# 12 GB (docs/DECISIONS.md, Hosting). Started by scripts/deploy.ts:
+#   docker compose -f infra/docker-compose.prod.yml --env-file /srv/openhood/.env up -d --build
+# Settings come from that env file (template: infra/env.production.example). Each service gets
+# only the settings it needs: the workers never see database or storage credentials.
+name: openhood
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: '10m', max-file: '5' }
+
+# Shared by both browser workers.
+x-browser: &browser
+  build:
+    context: ..
+    dockerfile: apps/worker/Dockerfile
+    target: runtime
+  init: true
+  restart: unless-stopped
+  logging: *logging
+  # Chrome's shared memory, instead of the host's IPC namespace that the dev setup uses.
+  shm_size: '1gb'
+  security_opt:
+    - seccomp=./seccomp/chrome.json
+  # Public resolvers: on Oracle Cloud the default resolver is 169.254.169.254, which the host
+  # firewall blocks for containers (infra/host/firewall.sh).
+  dns: [1.1.1.1, 9.9.9.9]
+  networks: [queue, egress]
+  depends_on:
+    redis: { condition: service_healthy }
+
+services:
+  caddy:
+    build:
+      context: ..
+      dockerfile: infra/caddy/Dockerfile
+      args:
+        VITE_CONTACT_EMAIL: ${VITE_CONTACT_EMAIL:-}
+    restart: unless-stopped
+    logging: *logging
+    cpus: 0.25
+    mem_limit: 128m
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    ports:
+      - '80:80'
+      - '443:443'
+      - '443:443/udp'
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS}
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [edge, web]
+    depends_on:
+      api: { condition: service_healthy }
+
+  api:
+    build:
+      context: ..
+      dockerfile: apps/api/Dockerfile
+    restart: unless-stopped
+    logging: *logging
+    cpus: 0.5
+    mem_limit: 512m
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: '3001'
+      LOG_LEVEL: info
+      TRUST_PROXY: 'true'
+      REDIS_URL: redis://redis:6379
+      DATABASE_URL: postgres://openhood:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@postgres:5432/openhood
+      MAX_WAITING: ${MAX_WAITING:-20}
+      DAILY_GLOBAL_LIMIT: ${DAILY_GLOBAL_LIMIT:-2000}
+      IP_LIMIT_10MIN: ${IP_LIMIT_10MIN:-5}
+      IP_LIMIT_DAY: ${IP_LIMIT_DAY:-30}
+      # One scan worker with one slot on the 2 core server.
+      WORKER_SLOTS: '1'
+      MAX_SSE_CLIENTS: ${MAX_SSE_CLIENTS:-500}
+      S3_ENDPOINT: ${S3_ENDPOINT:?set S3_ENDPOINT}
+      S3_REGION: auto
+      S3_BUCKET: ${S3_BUCKET:?set S3_BUCKET}
+      S3_ACCESS_KEY_ID: ${S3_ACCESS_KEY_ID:?set S3_ACCESS_KEY_ID}
+      S3_SECRET_ACCESS_KEY: ${S3_SECRET_ACCESS_KEY:?set S3_SECRET_ACCESS_KEY}
+      S3_FORCE_PATH_STYLE: 'true'
+    dns: [1.1.1.1, 9.9.9.9]
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3001/readyz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+    # web: from Caddy. data: Postgres. store: Redis. outbound: object storage.
+    networks: [web, data, store, outbound]
+    depends_on:
+      redis: { condition: service_healthy }
+      postgres: { condition: service_healthy }
+
+  worker:
+    <<: *browser
+    # PLAN.md 15.2 gives scans 2 cores and Lighthouse 2; this server has 2, so 1 each.
+    cpuset: '0'
+    mem_limit: 3g
+    environment:
+      NODE_ENV: production
+      LOG_LEVEL: info
+      REDIS_URL: redis://redis:6379
+      SCAN_CONCURRENCY: '1'
+      SCANNER_DOMAIN: ${SCANNER_DOMAIN:?set SCANNER_DOMAIN}
+      CRUX_API_KEY: ${CRUX_API_KEY:-}
+      LIGHTHOUSE_RUNS: ${LIGHTHOUSE_RUNS:-3}
+      GEO_DB_DIR: /geo
+    volumes:
+      - ${GEO_DIR:-/srv/openhood/geo}:/geo:ro
+
+  lighthouse-worker:
+    <<: *browser
+    command: ['pnpm', 'exec', 'tsx', 'src/lighthouse-main.ts']
+    cpuset: '1'
+    mem_limit: 2g
+    environment:
+      NODE_ENV: production
+      LOG_LEVEL: info
+      REDIS_URL: redis://redis:6379
+      SCANNER_DOMAIN: ${SCANNER_DOMAIN:?set SCANNER_DOMAIN}
+      CRUX_API_KEY: ${CRUX_API_KEY:-}
+      LIGHTHOUSE_RUNS: ${LIGHTHOUSE_RUNS:-3}
+
+  redis:
+    image: redis:7-alpine
+    # Streams and queues are disposable (PLAN.md 15.2): no persistence. BullMQ needs
+    # noeviction, so a full Redis refuses writes instead of dropping queued jobs.
+    command:
+      - redis-server
+      - --appendonly
+      - 'no'
+      - --save
+      - ''
+      - --maxmemory
+      - 200mb
+      - --maxmemory-policy
+      - noeviction
+    restart: unless-stopped
+    logging: *logging
+    mem_limit: 256m
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    # queue: the workers. store: the API. The workers and the API never reach each other.
+    networks: [queue, store]
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    logging: *logging
+    mem_limit: 1g
+    environment:
+      POSTGRES_USER: openhood
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: openhood
+    volumes: ['pgdata:/var/lib/postgresql/data']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U openhood -d openhood']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks: [data]
+
+  # Nightly database backup to R2 (infra/backup/backup.sh), run by the host's systemd timer:
+  #   docker compose -f infra/docker-compose.prod.yml --env-file /srv/openhood/.env run --rm backup
+  backup:
+    build: ./backup
+    profiles: ['ops']
+    logging: *logging
+    environment:
+      PGHOST: postgres
+      PGUSER: openhood
+      PGDATABASE: openhood
+      PGPASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      BACKUP_BUCKET: ${BACKUP_BUCKET:-${S3_BUCKET}}
+      RCLONE_CONFIG_R2_TYPE: s3
+      RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+      RCLONE_CONFIG_R2_ENDPOINT: ${S3_ENDPOINT}
+      RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${S3_ACCESS_KEY_ID}
+      RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${S3_SECRET_ACCESS_KEY}
+      RCLONE_CONFIG_R2_NO_CHECK_BUCKET: 'true'
+    dns: [1.1.1.1, 9.9.9.9]
+    networks: [data, outbound]
+
+# Subnets are fixed so the host firewall can tell container traffic apart (infra/host).
+# internal: true networks have no route out of the server at all.
+networks:
+  edge:
+    ipam: { config: [{ subnet: 172.30.1.0/24 }] }
+  web:
+    internal: true
+    ipam: { config: [{ subnet: 172.30.2.0/24 }] }
+  data:
+    internal: true
+    ipam: { config: [{ subnet: 172.30.3.0/24 }] }
+  queue:
+    internal: true
+    ipam: { config: [{ subnet: 172.30.4.0/24 }] }
+  store:
+    internal: true
+    ipam: { config: [{ subnet: 172.30.7.0/24 }] }
+  egress:
+    ipam: { config: [{ subnet: 172.30.5.0/24 }] }
+  outbound:
+    ipam: { config: [{ subnet: 172.30.6.0/24 }] }
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:
