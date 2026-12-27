@@ -1,0 +1,10 @@
+[Unit]
+Description=Openhood database backup to R2
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/srv/openhood/current
+ExecStart=/usr/bin/docker compose -f infra/docker-compose.prod.yml --env-file /srv/openhood/.env run --rm backup

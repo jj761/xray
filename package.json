@@ -34,7 +34,9 @@
     "bench:lighthouse": "docker compose -f infra/docker-compose.yml --profile bench run --rm --build bench-lighthouse",
     "bench:lighthouse:summary": "tsx bench/lighthouse-variance/summary.ts",
     "geo:refresh": "tsx scripts/geo-refresh.ts",
-    "geo:download": "tsx scripts/geo-download.ts"
+    "geo:download": "tsx scripts/geo-download.ts",
+    "server:setup": "tsx scripts/deploy.ts --setup",
+    "server:deploy": "tsx scripts/deploy.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

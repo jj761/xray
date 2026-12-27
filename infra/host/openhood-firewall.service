@@ -1,0 +1,13 @@
+[Unit]
+Description=Openhood container firewall (DOCKER-USER rules)
+After=docker.service
+Requires=docker.service
+PartOf=docker.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/srv/openhood/host/firewall.sh
+
+[Install]
+WantedBy=docker.service
