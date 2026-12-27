@@ -1,5 +1,6 @@
 import {
   CreateBucketCommand,
+  DeleteObjectCommand,
   GetObjectCommand,
   HeadBucketCommand,
   NoSuchKey,
@@ -16,6 +17,8 @@ export interface ObjectStore {
   put(key: string, body: Buffer, contentType: string): Promise<void>;
   /** The object's bytes, or null when there is no such object. */
   get(key: string): Promise<Buffer | null>;
+  /** Removes the object. Removing one that does not exist is not an error. */
+  delete(key: string): Promise<void>;
   /** Creates the bucket if it does not exist yet (dev and tests; R2 buckets are made by hand). */
   ensureBucket(): Promise<void>;
 }
@@ -52,6 +55,9 @@ export function createS3Store(config: Config): ObjectStore {
         throw error;
       }
     },
+    async delete(key) {
+      await client.send(new DeleteObjectCommand({ Bucket, Key: key }));
+    },
     async ensureBucket() {
       try {
         await client.send(new HeadBucketCommand({ Bucket }));
@@ -72,6 +78,9 @@ export function memoryStore(): ObjectStore & { objects: Map<string, Buffer> } {
     },
     async get(key) {
       return objects.get(key) ?? null;
+    },
+    async delete(key) {
+      objects.delete(key);
     },
     async ensureBucket() {},
   };

@@ -14,6 +14,7 @@ import { loadConfig } from './config.js';
 import { createDb, createPool } from './db.js';
 import { Finalizer } from './finalizer.js';
 import { runMigrations } from './migrate.js';
+import { scheduleRetention } from './retention.js';
 import { ScanService } from './scan-service.js';
 import { createS3Store } from './storage.js';
 
@@ -63,9 +64,12 @@ const app = await buildApp({
 });
 
 const resumed = await finalizer.recover();
+// Deletes reports older than 90 days (the privacy page promise), now and every 6 hours.
+const stopRetention = scheduleRetention({ db, store, log: logger });
 logger.info({ migrationsApplied: applied, scansResumed: resumed }, 'api starting');
 
 const shutdown = async () => {
+  stopRetention();
   await app.close();
   await queue.close();
   await lighthouseQueue.close();

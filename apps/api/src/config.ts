@@ -32,11 +32,33 @@ const EnvSchema = z.object({
 
 export type Config = z.infer<typeof EnvSchema>;
 
+/** The throwaway credentials of the dev stack (infra/docker-compose.yml). */
+const DEV_SECRET = 'xray_dev_only';
+
+/**
+ * Settings that are fine on a laptop but wrong on the server: the dev stack's credentials, and
+ * reading visitor addresses without the reverse proxy in front.
+ */
+export function productionProblems(config: Config): string[] {
+  if (config.NODE_ENV !== 'production') return [];
+  const problems: string[] = [];
+  if (config.DATABASE_URL.includes(DEV_SECRET)) problems.push('DATABASE_URL uses the dev password');
+  if (config.S3_ACCESS_KEY_ID === DEV_SECRET || config.S3_SECRET_ACCESS_KEY === DEV_SECRET) {
+    problems.push('S3 credentials are the dev ones');
+  }
+  if (!config.TRUST_PROXY) problems.push('TRUST_PROXY must be true behind the reverse proxy');
+  return problems;
+}
+
 export function loadConfig(env: Record<string, string | undefined> = process.env): Config {
   const parsed = EnvSchema.safeParse(env);
   if (!parsed.success) {
     const problems = parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; ');
     throw new Error(`Invalid configuration: ${problems}`);
+  }
+  const problems = productionProblems(parsed.data);
+  if (problems.length > 0) {
+    throw new Error(`Refusing to start in production: ${problems.join('; ')}`);
   }
   return parsed.data;
 }
