@@ -277,7 +277,10 @@ limit and held it there for minutes, squeezing the worker process (its RSS fell 
 to 65 MB as the kernel reclaimed it) and the other scan in the same browser. Chrome ignored
 V8's `--max-old-space-size` for the page (checked: 4.5 GB with the flag set). The browser pool
 now kills any renderer process above 1 GiB, checked every second; that scan fails with "The page
-asked for more than the scanner allows per scan" and the browser stays in service.
+asked for more than the scanner allows per scan" and the browser stays in service. The
+numbers below were measured with that one second check. It now runs every 250 ms: on a faster
+CI runner the page grew by almost 1 GB between two checks (browser peak 1.86 GiB in the
+regression test), so the check was made four times as frequent.
 
 | Crash site scanned alone | Scan worker container peak |
 | ------------------------ | -------------------------- |

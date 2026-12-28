@@ -35,7 +35,10 @@ export interface PoolOptions {
   rssIntervalMs?: number;
   /** One renderer process above this is killed (default 1 GiB). See guardRenderers. */
   rendererRssLimitBytes?: number;
-  /** How often renderers are checked against that limit (default 1 s). */
+  /**
+   * How often renderers are checked against that limit (default 250 ms). A page can allocate
+   * close to 1 GB a second on a fast machine, so a slower check lets it far past the limit.
+   */
   rendererCheckIntervalMs?: number;
   watchdogIntervalMs?: number;
   closeTimeoutMs?: number;
@@ -119,7 +122,7 @@ export class BrowserPool {
     this.rendererLimit = options.rendererRssLimitBytes ?? 1024 ** 3;
     const guard = setInterval(
       () => void this.guardRenderers(),
-      options.rendererCheckIntervalMs ?? 1000,
+      options.rendererCheckIntervalMs ?? 250,
     );
     rssTimer.unref();
     watchdog.unref();
@@ -360,7 +363,7 @@ export class BrowserPool {
    * Memory guard, found by the M8 load test. Two scans share one browser and one container
    * memory limit (3 GB in production). A page that allocates in a loop took all of it before
    * its tab died, squeezing the other scan and the worker itself, and Chrome does not hold a
-   * page to V8's heap flag. So every second, a renderer process above the limit is killed: its
+   * page to V8's heap flag. So four times a second, a renderer above the limit is killed: its
    * page crashes, its scan fails with budget_exceeded, and every other page goes on.
    */
   private async guardRenderers(): Promise<void> {
