@@ -4,7 +4,7 @@ import {
   STREAM_TTL_SECONDS,
   scanStreamKey,
   type ScanEvent,
-} from '@xray/shared';
+} from '@openhood/shared';
 import type { Redis } from 'ioredis';
 
 /** Adds one event to the scan's stream and refreshes the stream's expiry. Returns the entry id. */

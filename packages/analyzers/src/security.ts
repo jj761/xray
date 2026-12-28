@@ -1,18 +1,23 @@
-import type { IpInfo } from '@xray/geo';
+import type { IpInfo } from '@openhood/geo';
 import {
   HSTS_MIN_MAX_AGE,
   PRIVACY_TRACKER_CATEGORIES,
   privacyGrade,
   securityGrade,
   type SecurityChecks,
-} from '@xray/scoring';
-import type { CheckStatus, RawCapture, SecuritySection, ThirdPartyCategory } from '@xray/shared';
+} from '@openhood/scoring';
+import type {
+  CheckStatus,
+  RawCapture,
+  SecuritySection,
+  ThirdPartyCategory,
+} from '@openhood/shared';
 import thirdPartyWeb from 'third-party-web/nostats-subset.js';
 import { siteOf } from './page.js';
 import { partyOf } from './speed.js';
 
 // Security and privacy section (PLAN.md section 12.2). Every check gives pass, weak or missing
-// with a one-line reason; the grades come from @xray/scoring. Missing data stays missing (H3),
+// with a one-line reason; the grades come from @openhood/scoring. Missing data stays missing (H3),
 // and a location is given only for an address that is not a CDN edge (H2).
 
 // third-party-web is a CommonJS module: Node gives it to ESM code as a default export only.

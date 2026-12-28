@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { detect, loadRuleDir } from '@xray/detect';
+import { detect, loadRuleDir } from '@openhood/detect';
 import type { Fixture } from './capture.js';
 import { BENCH_DIR } from './sites.js';
 

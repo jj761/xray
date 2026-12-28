@@ -13,7 +13,7 @@ it('loads under plain Node', () => {
       'tsx',
       '--input-type=module',
       '-e',
-      "const g = await import('@xray/geo'); console.log(typeof g.openDbip, g.loadCdnLists().ranges.length);",
+      "const g = await import('@openhood/geo'); console.log(typeof g.openDbip, g.loadCdnLists().ranges.length);",
     ],
     { cwd: join(dirname(fileURLToPath(import.meta.url)), '..'), encoding: 'utf8' },
   );

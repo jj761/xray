@@ -64,7 +64,7 @@ async function scan() {
       showStatus(waitText(result.reason, result.retryAfter));
       return;
     case 'offline':
-      showStatus('X-Ray could not be reached. Check your connection and try again.');
+      showStatus('Openhood could not be reached. Check your connection and try again.');
   }
 }
 

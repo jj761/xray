@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { RULES_DIR } from '@xray/detect';
+import { RULES_DIR } from '@openhood/detect';
 import { describe, expect, it } from 'vitest';
 import { readVocabulary } from './labels.js';
 import { PROBE_PATHS, PROBE_SELECTORS } from './probes.js';

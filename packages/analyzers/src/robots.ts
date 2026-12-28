@@ -1,5 +1,5 @@
 // A small robots.txt reader (RFC 9309 rules for groups, Allow/Disallow, "*" and "$").
-// X-Ray checks the "XRayScanner" token only. See docs/scanner-policy.md for the policy.
+// Openhood checks the "OpenhoodScanner" token only. See docs/scanner-policy.md for the policy.
 
 export interface RobotsRule {
   allow: boolean;
@@ -32,7 +32,7 @@ export function parseRobots(text: string): RobotsGroup[] {
         current = { agents: [], rules: [] };
         groups.push(current);
       }
-      // "XRayScanner/1.0" and "XRayScanner" both name the product token "xrayscanner".
+      // "OpenhoodScanner/1.0" and "OpenhoodScanner" both name the product token "openhoodscanner".
       current.agents.push((value.split('/')[0] ?? '').trim().toLowerCase());
       lastWasAgent = true;
     } else if (field === 'allow' || field === 'disallow') {
@@ -107,14 +107,14 @@ function evaluate(groups: RobotsGroup[], agent: string, path: string): RobotsVer
 }
 
 export interface RobotsCheck {
-  /** False only when a group that names XRayScanner disallows the path. This one blocks the scan. */
+  /** False only when a group that names OpenhoodScanner disallows the path. This one blocks the scan. */
   allowedForScanner: boolean;
   /** True when the "*" group disallows the path. Reported, never blocks the scan. */
   wildcardDisallows: boolean;
 }
 
-/** Product token X-Ray identifies itself with. */
-export const SCANNER_TOKEN = 'xrayscanner';
+/** Product token Openhood identifies itself with. */
+export const SCANNER_TOKEN = 'openhoodscanner';
 
 export function checkRobots(text: string, pathWithQuery: string): RobotsCheck {
   const groups = parseRobots(text);

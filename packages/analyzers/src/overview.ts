@@ -1,5 +1,5 @@
-import { type Geo, locationLabel } from '@xray/geo';
-import type { Hop, OverviewSection, RawCapture } from '@xray/shared';
+import { type Geo, locationLabel } from '@openhood/geo';
+import type { Hop, OverviewSection, RawCapture } from '@openhood/shared';
 import { detectBlockedBySite, type BlockVerdict } from './blocked.js';
 import { summarizePage } from './page.js';
 

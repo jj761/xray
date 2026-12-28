@@ -1,15 +1,15 @@
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { checkRobots, detectBlockedBySite, siteOf, snapshotFromCapture } from '@xray/analyzers';
-import { stripQuery, type SignalSnapshot } from '@xray/detect';
+import { checkRobots, detectBlockedBySite, siteOf, snapshotFromCapture } from '@openhood/analyzers';
+import { stripQuery, type SignalSnapshot } from '@openhood/detect';
 import {
   createNetContext,
   guardedFetch,
   SMALL_BODY_CAP,
   SystemDnsRecordReader,
   SystemResolver,
-} from '@xray/netguard';
+} from '@openhood/netguard';
 import { BrowserPool } from '../../apps/worker/src/browser/pool.js';
 import { recordPage } from '../../apps/worker/src/record.js';
 import { cleanFixture } from './clean.js';
@@ -31,7 +31,7 @@ import { BENCH_DIR, readSites } from './sites.js';
 //     bench-capture pnpm exec tsx bench/detect/capture.ts --force amazon-in github
 //
 // Politeness (PLAN.md section 0.12): one site at a time, a pause between scans, robots.txt
-// rules for XRayScanner obeyed, and the scanner User-Agent on every request.
+// rules for OpenhoodScanner obeyed, and the scanner User-Agent on every request.
 
 const FIXTURES = join(BENCH_DIR, 'fixtures');
 /** The worker's default recording budget (RECORD_BUDGET_MS). */
@@ -44,7 +44,7 @@ const retryable = (file: string): boolean => {
 };
 const PAUSE_MS = 3000;
 const POLICY_URL = 'https://github.com/jj761/xray/blob/main/docs/scanner-policy.md';
-const USER_AGENT_SUFFIX = `XRayScanner/1.0 (+${POLICY_URL})`;
+const USER_AGENT_SUFFIX = `OpenhoodScanner/1.0 (+${POLICY_URL})`;
 
 /** Identifies the probe list a snapshot was captured with; a changed list needs a new capture. */
 export const PROBE_LIST_VERSION = createHash('sha256')
@@ -177,7 +177,7 @@ async function main(): Promise<void> {
   const sites = readSites().filter((s) => only.size === 0 || only.has(s.id));
   mkdirSync(FIXTURES, { recursive: true });
 
-  const pool = new BrowserPool({ sandbox: process.env.XRAY_TEST_NO_SANDBOX !== '1' });
+  const pool = new BrowserPool({ sandbox: process.env.OPENHOOD_TEST_NO_SANDBOX !== '1' });
   const dns = new SystemDnsRecordReader();
   const counts: Record<string, number> = {};
   try {

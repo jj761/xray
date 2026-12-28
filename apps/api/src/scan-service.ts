@@ -8,8 +8,8 @@ import {
   newScanId,
   type LighthouseJob,
   type ScanJob,
-} from '@xray/shared';
-import { parseScanUrl, type ParseOptions } from '@xray/netguard';
+} from '@openhood/shared';
+import { parseScanUrl, type ParseOptions } from '@openhood/netguard';
 import type { Queue } from 'bullmq';
 import type { FastifyBaseLogger } from 'fastify';
 import type { Redis } from 'ioredis';
@@ -52,7 +52,7 @@ export interface ScanServiceDeps {
    * Load test only (PLAN.md section 13): a forced request always starts a new scan (no cache, no
    * sharing a running scan, no hourly limit) and the per-domain cooldown is off, so a farm of 7
    * synthetic sites can carry 20 real scans at once.
-   * Set from XRAY_BENCH_POLICY, which production refuses to start with.
+   * Set from OPENHOOD_BENCH_POLICY, which production refuses to start with.
    */
   bench?: boolean;
   /** Extra intake options. Only tests pass extraAllowedPorts. */

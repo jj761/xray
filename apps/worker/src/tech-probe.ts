@@ -1,4 +1,4 @@
-import { CAPTURE_LIMITS, type TechProbe } from '@xray/shared';
+import { CAPTURE_LIMITS, type TechProbe } from '@openhood/shared';
 import { TECH_PROBE_SOURCE } from './dom-probe.js';
 
 // Builds the probe call and checks its answer. The answer comes from the page, so nothing in

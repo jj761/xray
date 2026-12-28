@@ -1,4 +1,4 @@
-import { LIGHTHOUSE_RUN_TIMEOUT_MS } from '@xray/shared';
+import { LIGHTHOUSE_RUN_TIMEOUT_MS } from '@openhood/shared';
 import { CHROME_FLAGS } from '../browser/flags.js';
 
 // Lighthouse settings (PLAN.md section 9.1) and the guards from the review of Node-side network

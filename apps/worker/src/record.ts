@@ -5,7 +5,7 @@ import {
   type EgressProxy,
   type GuardReason,
   type NetContext,
-} from '@xray/netguard';
+} from '@openhood/netguard';
 import {
   CAPTURE_LIMITS,
   SCREENSHOT_MAX_BYTES,
@@ -17,7 +17,7 @@ import {
   type LoadMilestones,
   type RawCapture,
   type TechProbe,
-} from '@xray/shared';
+} from '@openhood/shared';
 import type {
   BrowserContext,
   BrowserContextOptions,

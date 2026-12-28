@@ -1,8 +1,8 @@
 // The findings list: what stands out in a report, most serious first, each with why it matters
 // and the evidence it rests on. Built only from the section data; nothing here is scored again.
 
-import { SECURITY_POINTS } from '@xray/scoring';
-import type { FailReason } from '@xray/shared';
+import { SECURITY_POINTS } from '@openhood/scoring';
+import type { FailReason } from '@openhood/shared';
 import { dataOf, type ReportView } from './report.js';
 import { timelineOf, type TrackerMark } from './timeline.js';
 import { formatBytes, plural } from './format.js';

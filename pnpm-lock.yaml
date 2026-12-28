@@ -41,10 +41,10 @@ importers:
       '@aws-sdk/client-s3':
         specifier: ^3.1188.0
         version: 3.1188.0
-      '@xray/netguard':
+      '@openhood/netguard':
         specifier: workspace:*
         version: link:../../packages/netguard
-      '@xray/shared':
+      '@openhood/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       bullmq:
@@ -96,15 +96,15 @@ importers:
       '@fontsource/jetbrains-mono':
         specifier: ^5.3.1
         version: 5.3.1
+      '@openhood/scoring':
+        specifier: workspace:*
+        version: link:../../packages/scoring
+      '@openhood/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
       '@tanstack/react-query':
         specifier: ^5.108.7
         version: 5.108.7(@types/react@19.3.4)(react@19.3.1)
-      '@xray/scoring':
-        specifier: workspace:*
-        version: link:../../packages/scoring
-      '@xray/shared':
-        specifier: workspace:*
-        version: link:../../packages/shared
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -118,6 +118,9 @@ importers:
       '@axe-core/playwright':
         specifier: ^4.14.1
         version: 4.14.1(playwright-core@1.65.2)
+      '@openhood/netguard':
+        specifier: workspace:*
+        version: link:../../packages/netguard
       '@playwright/test':
         specifier: 1.65.2
         version: 1.65.2
@@ -133,9 +136,6 @@ importers:
       '@vitejs/plugin-react':
         specifier: ^6.3.1
         version: 6.3.1(vite@8.4.4(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
-      '@xray/netguard':
-        specifier: workspace:*
-        version: link:../../packages/netguard
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -145,19 +145,19 @@ importers:
 
   apps/worker:
     dependencies:
-      '@xray/analyzers':
+      '@openhood/analyzers':
         specifier: workspace:*
         version: link:../../packages/analyzers
-      '@xray/detect':
+      '@openhood/detect':
         specifier: workspace:*
         version: link:../../packages/detect
-      '@xray/geo':
+      '@openhood/geo':
         specifier: workspace:*
         version: link:../../packages/geo
-      '@xray/netguard':
+      '@openhood/netguard':
         specifier: workspace:*
         version: link:../../packages/netguard
-      '@xray/shared':
+      '@openhood/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       bullmq:
@@ -191,19 +191,19 @@ importers:
 
   bench:
     dependencies:
-      '@xray/analyzers':
+      '@openhood/analyzers':
         specifier: workspace:*
         version: link:../packages/analyzers
-      '@xray/detect':
+      '@openhood/detect':
         specifier: workspace:*
         version: link:../packages/detect
-      '@xray/netguard':
+      '@openhood/netguard':
         specifier: workspace:*
         version: link:../packages/netguard
-      '@xray/shared':
+      '@openhood/shared':
         specifier: workspace:*
         version: link:../packages/shared
-      '@xray/worker':
+      '@openhood/worker':
         specifier: workspace:*
         version: link:../apps/worker
       zod:
@@ -212,16 +212,16 @@ importers:
 
   packages/analyzers:
     dependencies:
-      '@xray/detect':
+      '@openhood/detect':
         specifier: workspace:*
         version: link:../detect
-      '@xray/geo':
+      '@openhood/geo':
         specifier: workspace:*
         version: link:../geo
-      '@xray/scoring':
+      '@openhood/scoring':
         specifier: workspace:*
         version: link:../scoring
-      '@xray/shared':
+      '@openhood/shared':
         specifier: workspace:*
         version: link:../shared
       third-party-web:
@@ -272,16 +272,16 @@ importers:
       '@aws-sdk/client-s3':
         specifier: ^3.1188.0
         version: 3.1188.0
-      '@xray/analyzers':
+      '@openhood/analyzers':
         specifier: workspace:*
         version: link:../../packages/analyzers
-      '@xray/geo':
+      '@openhood/geo':
         specifier: workspace:*
         version: link:../../packages/geo
-      '@xray/netguard':
+      '@openhood/netguard':
         specifier: workspace:*
         version: link:../../packages/netguard
-      '@xray/shared':
+      '@openhood/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       bullmq:

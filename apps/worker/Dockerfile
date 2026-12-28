@@ -37,7 +37,7 @@ CMD ["pnpm", "test:browser"]
 
 # Runtime image: the worker and the packages it needs.
 FROM base AS runtime
-RUN pnpm install --frozen-lockfile --filter @xray/worker...
+RUN pnpm install --frozen-lockfile --filter @openhood/worker...
 COPY --chown=pwuser:pwuser tsconfig.base.json ./
 COPY --chown=pwuser:pwuser apps/worker apps/worker
 COPY --chown=pwuser:pwuser packages packages

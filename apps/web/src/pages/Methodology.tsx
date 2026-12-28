@@ -4,7 +4,7 @@ import { Markdown } from '../components/Markdown.js';
 
 export function Methodology() {
   return (
-    <TextPage title="How X-Ray works">
+    <TextPage title="How Openhood works">
       <p>
         A scan loads one page in a real browser, records every request it makes, runs Lighthouse and
         reads the headers, certificate and DNS records. The report is built from that record. This
@@ -34,7 +34,7 @@ export function Methodology() {
 
       <h2>Data sources</h2>
       <ul className="pl-5">
-        <li>Speed: Lighthouse, run by X-Ray, and the Chrome UX Report API from Google.</li>
+        <li>Speed: Lighthouse, run by Openhood, and the Chrome UX Report API from Google.</li>
         <li>IP addresses to companies and approximate locations: DB-IP Lite, CC BY 4.0.</li>
         <li>Third-party companies and their categories: third-party-web, MIT.</li>
         <li>CDN address ranges: published by Cloudflare, Fastly and Amazon CloudFront.</li>

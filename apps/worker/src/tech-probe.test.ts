@@ -1,4 +1,4 @@
-import { CAPTURE_LIMITS } from '@xray/shared';
+import { CAPTURE_LIMITS } from '@openhood/shared';
 import { describe, expect, it } from 'vitest';
 import { probeExpression, sanitizeProbe } from './tech-probe.js';
 

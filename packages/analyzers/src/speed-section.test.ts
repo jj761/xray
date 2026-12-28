@@ -1,5 +1,5 @@
-import { SpeedSectionSchema, type LighthouseRun } from '@xray/shared';
-import { sampleCapture } from '@xray/shared/testing';
+import { SpeedSectionSchema, type LighthouseRun } from '@openhood/shared';
+import { sampleCapture } from '@openhood/shared/testing';
 import { describe, expect, it } from 'vitest';
 import { CRUX_NO_DATA, cruxMissing } from './crux.js';
 import { speedFromCapture } from './speed.js';

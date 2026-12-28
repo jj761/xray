@@ -1,5 +1,5 @@
-import { createNetContext } from '@xray/netguard';
-import { FakeResolver } from '@xray/netguard/testing';
+import { createNetContext } from '@openhood/netguard';
+import { FakeResolver } from '@openhood/netguard/testing';
 import { describe, expect, it } from 'vitest';
 import { phoneUserAgent, scannerSuffix } from './browser/flags.js';
 import { checkBrowserUrl } from './browser/route-guard.js';
@@ -159,11 +159,11 @@ describe('usedBytesFromRanges', () => {
 
 describe('phoneUserAgent', () => {
   it('keeps the browser version and the scanner identity', () => {
-    const desktop = `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36 ${scannerSuffix('xray.test')}`;
+    const desktop = `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36 ${scannerSuffix('openhood.test')}`;
     const phone = phoneUserAgent(desktop);
     expect(phone).toContain('Android');
     expect(phone).toContain('HeadlessChrome/159.0.8154.6 Mobile');
-    expect(phone).toMatch(/XRayScanner\/1\.0 \(\+https:\/\/xray\.test\/scanner\)$/);
+    expect(phone).toMatch(/OpenhoodScanner\/1\.0 \(\+https:\/\/openhood\.test\/scanner\)$/);
   });
 });
 

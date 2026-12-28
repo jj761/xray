@@ -1,4 +1,4 @@
-import type { LighthouseRun } from '@xray/shared';
+import type { LighthouseRun } from '@openhood/shared';
 import { describe, expect, it } from 'vitest';
 import { spread, summarize, type RunRecord } from './stats.js';
 

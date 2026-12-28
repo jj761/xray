@@ -29,7 +29,7 @@ export const CHROME_FLAGS: readonly string[] = [
 
 /** Scanner identity appended to the stock browser User-Agent (PLAN.md section 6.6). */
 export const scannerSuffix = (domain: string): string =>
-  `XRayScanner/1.0 (+https://${domain}/scanner)`;
+  `OpenhoodScanner/1.0 (+https://${domain}/scanner)`;
 
 /**
  * Phone User-Agent built from the stock desktop one: same browser product and version, in the
@@ -38,8 +38,8 @@ export const scannerSuffix = (domain: string): string =>
 export function phoneUserAgent(desktopUa: string): string {
   const m = /(HeadlessChrome|Chrome)\/([\d.]+)/.exec(desktopUa);
   const product = m ? `${m[1]}/${m[2]}` : 'Chrome/0';
-  const suffix = desktopUa.includes('XRayScanner')
-    ? desktopUa.slice(desktopUa.indexOf('XRayScanner'))
+  const suffix = desktopUa.includes('OpenhoodScanner')
+    ? desktopUa.slice(desktopUa.indexOf('OpenhoodScanner'))
     : '';
   return `Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) ${product} Mobile Safari/537.36 ${suffix}`.trim();
 }

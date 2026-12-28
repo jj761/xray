@@ -1,11 +1,11 @@
-import { stripQuery } from '@xray/detect';
+import { stripQuery } from '@openhood/detect';
 import type {
   CapturedRequest,
   CoverageEntry,
   RawCapture,
   SpeedSection,
   WeightType,
-} from '@xray/shared';
+} from '@openhood/shared';
 import thirdPartyWeb from 'third-party-web/nostats-subset.js';
 import { siteOf } from './page.js';
 

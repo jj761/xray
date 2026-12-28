@@ -6,7 +6,7 @@ export const RAW_EVENTS_PAGE = `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>X-Ray raw events</title>
+<title>Openhood raw events</title>
 <style>
   body { font: 14px/1.4 ui-monospace, monospace; margin: 2rem; max-width: 70rem; }
   input { width: 28rem; padding: .3rem; }
@@ -15,7 +15,7 @@ export const RAW_EVENTS_PAGE = `<!doctype html>
 </style>
 </head>
 <body>
-<h1>X-Ray raw events</h1>
+<h1>Openhood raw events</h1>
 <form id="f">
   <input id="url" placeholder="example.com" autofocus>
   <button>Scan</button>

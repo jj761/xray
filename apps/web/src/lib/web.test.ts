@@ -1,5 +1,5 @@
-import { FAIL_REASONS, ReportSchema, SECTION_DATA_SCHEMAS } from '@xray/shared';
-import { ALLOWED_PORTS, MAX_URL_LENGTH, type RejectReason } from '@xray/netguard';
+import { FAIL_REASONS, ReportSchema, SECTION_DATA_SCHEMAS } from '@openhood/shared';
+import { ALLOWED_PORTS, MAX_URL_LENGTH, type RejectReason } from '@openhood/netguard';
 import { describe, expect, it } from 'vitest';
 import { sampleReport } from '../sample/harbourline.js';
 import { findingsOf } from './findings.js';
@@ -9,7 +9,7 @@ import { parseInline, parseMarkdown } from './markdown.js';
 import { FAIL_TEXT, INTAKE_TEXT, failSentence, waitText } from './messages.js';
 import { gradeLines, viewOf } from './report.js';
 import { timelineOf } from './timeline.js';
-import type { SecuritySection, SpeedSection } from '@xray/shared';
+import type { SecuritySection, SpeedSection } from '@openhood/shared';
 
 describe('sample report', () => {
   it('matches the report and section schemas the API enforces', () => {
@@ -180,7 +180,7 @@ describe('markdown', () => {
         '> quoted',
         '',
         '```',
-        'User-agent: XRayScanner',
+        'User-agent: OpenhoodScanner',
         '```',
       ].join('\n'),
     );

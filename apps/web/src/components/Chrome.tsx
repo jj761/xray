@@ -7,7 +7,7 @@ export function SiteBar() {
   return (
     <header className="flex flex-wrap items-center gap-x-5 gap-y-1 border-b border-line px-5 py-2">
       <a href="/" className="text-[15px] font-semibold text-ink no-underline">
-        X-Ray
+        Openhood
       </a>
       <nav aria-label="Site" className="ml-auto flex flex-wrap gap-x-4 text-[13px]">
         <Link to="/methodology">How it works</Link>

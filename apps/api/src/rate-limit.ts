@@ -40,7 +40,7 @@ export type RateResult =
   | { allowed: false; retryAfterMs: number; limitIndex: number };
 
 type WithConsume = Redis & {
-  xrayRateLimit(
+  openhoodRateLimit(
     keyCount: number,
     ...args: Array<string | number>
   ): Promise<[number, number, number]>;
@@ -50,7 +50,7 @@ export class RateLimiter {
   private readonly redis: WithConsume;
 
   constructor(redis: Redis) {
-    redis.defineCommand('xrayRateLimit', { lua: SCRIPT });
+    redis.defineCommand('openhoodRateLimit', { lua: SCRIPT });
     this.redis = redis as WithConsume;
   }
 
@@ -58,7 +58,7 @@ export class RateLimiter {
     const member = `${nowMs}-${Math.random().toString(36).slice(2, 10)}`;
     const args: Array<string | number> = [nowMs, member];
     for (const l of limits) args.push(l.windowMs, l.limit);
-    const [ok, index, retry] = await this.redis.xrayRateLimit(
+    const [ok, index, retry] = await this.redis.openhoodRateLimit(
       limits.length,
       ...limits.map((l) => l.key),
       ...args,

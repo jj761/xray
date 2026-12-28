@@ -1,4 +1,4 @@
-export const packageName = '@xray/analyzers';
+export const packageName = '@openhood/analyzers';
 export * from './robots.js';
 export * from './overview.js';
 export * from './blocked.js';

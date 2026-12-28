@@ -1,7 +1,7 @@
 import net from 'node:net';
-import { createEgressProxy, type EgressProxy } from '@xray/netguard';
-import { startOrigin, type Origin } from '@xray/netguard/testing';
-import type { LighthouseRun } from '@xray/shared';
+import { createEgressProxy, type EgressProxy } from '@openhood/netguard';
+import { startOrigin, type Origin } from '@openhood/netguard/testing';
+import type { LighthouseRun } from '@openhood/shared';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import {
   LIGHTHOUSE_MOBILE_UA,

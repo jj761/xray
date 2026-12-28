@@ -35,7 +35,7 @@ export function burst() {
 
 export function watch() {
   const res = http.get(`${API}/metrics`, { tags: { name: 'GET /metrics' } });
-  const m = /^xray_queue_waiting (\d+)/m.exec(String(res.body));
+  const m = /^openhood_queue_waiting (\d+)/m.exec(String(res.body));
   if (m) queueWaiting.add(Number(m[1]));
 }
 

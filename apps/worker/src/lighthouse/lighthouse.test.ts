@@ -1,5 +1,5 @@
-import type { EgressProxy, NetContext } from '@xray/netguard';
-import { LighthouseRunSchema } from '@xray/shared';
+import type { EgressProxy, NetContext } from '@openhood/netguard';
+import { LighthouseRunSchema } from '@openhood/shared';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { CHROME_FLAGS } from '../browser/flags.js';
 import { runFromLhr, type LhrLike } from './extract.js';
@@ -43,12 +43,14 @@ describe('Lighthouse settings', () => {
     const flags = lighthouseFlags(
       9333,
       'Mozilla/5.0 (Linux; Android 11) Mobile',
-      'XRayScanner/1.0',
+      'OpenhoodScanner/1.0',
     );
     expect(flags.enableErrorReporting).toBe(false);
     expect(flags.onlyCategories).toEqual(['performance']);
     expect(flags.throttlingMethod).toBe('simulate');
-    expect(flags.emulatedUserAgent).toBe('Mozilla/5.0 (Linux; Android 11) Mobile XRayScanner/1.0');
+    expect(flags.emulatedUserAgent).toBe(
+      'Mozilla/5.0 (Linux; Android 11) Mobile OpenhoodScanner/1.0',
+    );
     expect(flags.maxWaitForLoad).toBeLessThan(45_000);
   });
 
@@ -133,7 +135,7 @@ describe('runLighthouse', () => {
     chromePath: '/chrome',
     sandbox: true,
     mobileUserAgent: 'UA',
-    userAgentSuffix: 'XRayScanner/1.0',
+    userAgentSuffix: 'OpenhoodScanner/1.0',
     timeoutMs: 45_000,
   };
 

@@ -1,5 +1,5 @@
 import { mkdir, writeFile } from 'node:fs/promises';
-import { startOrigin, type Origin } from '@xray/netguard/testing';
+import { startOrigin, type Origin } from '@openhood/netguard/testing';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { BrowserPool } from '../src/browser/pool.js';
 import { HAS_PROC, processTree, processesWith, rssOf } from '../src/browser/processes.js';
@@ -51,7 +51,7 @@ afterAll(async () => {
   await origin?.close();
 });
 
-describe.runIf(process.env.XRAY_SOAK === '1' && HAS_PROC)('pool memory soak', () => {
+describe.runIf(process.env.OPENHOOD_SOAK === '1' && HAS_PROC)('pool memory soak', () => {
   it(
     `runs ${SCANS} scans on one browser and records the process tree memory`,
     { timeout: 15 * 60_000 },

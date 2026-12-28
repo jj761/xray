@@ -3,6 +3,6 @@ import { packageName } from './index.js';
 
 describe('worker', () => {
   it('exports its package name', () => {
-    expect(packageName).toBe('@xray/worker');
+    expect(packageName).toBe('@openhood/worker');
   });
 });

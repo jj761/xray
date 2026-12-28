@@ -1,5 +1,5 @@
-import { detect, stripQuery, type RuleSet, type SignalSnapshot } from '@xray/detect';
-import type { CapturedDnsRecord, RawCapture, TechSection } from '@xray/shared';
+import { detect, stripQuery, type RuleSet, type SignalSnapshot } from '@openhood/detect';
+import type { CapturedDnsRecord, RawCapture, TechSection } from '@openhood/shared';
 
 // The Tech section (PLAN.md section 11): the recording pass becomes the engine's input, and the
 // engine's result becomes the section. Kept as two steps so the benchmark can store the input

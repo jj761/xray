@@ -1,17 +1,17 @@
 # Scanner policy
 
-X-Ray loads one page of a website when a visitor asks for it. This page explains what the
+Openhood loads one page of a website when a visitor asks for it. This page explains what the
 scanner does, how it identifies itself, and how a site owner can stop it.
 
 ## How the scanner identifies itself
 
-Every request carries the User-Agent token `XRayScanner`, followed by a link to this page.
-Requests made directly by the scanner send `XRayScanner/1.0 (+https://<our domain>/scanner)`.
+Every request carries the User-Agent token `OpenhoodScanner`, followed by a link to this page.
+Requests made directly by the scanner send `OpenhoodScanner/1.0 (+https://<our domain>/scanner)`.
 Requests made by the headless browser send the browser's own User-Agent (it names
-`HeadlessChrome`) with the same `XRayScanner/1.0 (+https://<our domain>/scanner)` at the end, so
+`HeadlessChrome`) with the same `OpenhoodScanner/1.0 (+https://<our domain>/scanner)` at the end, so
 the page renders as it would for that browser and the scanner is still easy to recognize.
 Lighthouse runs send Lighthouse's own phone User-Agent (an Android Moto G phone with Chrome),
-again with `XRayScanner/1.0 (+https://<our domain>/scanner)` at the end.
+again with `OpenhoodScanner/1.0 (+https://<our domain>/scanner)` at the end.
 
 ## What one scan does
 
@@ -54,17 +54,17 @@ There is no crawling: the scanner never follows links to other pages of the site
 
 The scanner reads `/robots.txt` before loading the page and follows the rules written for it:
 
-- A group that names `XRayScanner` and disallows the requested path stops the scan. The visitor
+- A group that names `OpenhoodScanner` and disallows the requested path stops the scan. The visitor
   sees "The site's robots.txt asks this scanner to stay away."
 - A disallow that applies only through `User-agent: *` does not stop the scan; the report notes it.
 
 The reason for the second rule: a scan is a single page load requested by a person, closer to
 that person opening the page than to a crawler indexing a site, and many sites disallow `*`
 broadly to keep search crawlers out of sections a person may still visit. A site owner who does
-not want X-Ray scans at all can say so precisely with:
+not want Openhood scans at all can say so precisely with:
 
 ```
-User-agent: XRayScanner
+User-agent: OpenhoodScanner
 Disallow: /
 ```
 

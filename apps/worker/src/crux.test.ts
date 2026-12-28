@@ -1,10 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CRUX_FAILED, CRUX_NO_DATA, CRUX_NOT_CONFIGURED, cruxForGrade } from '@xray/analyzers';
+import { CRUX_FAILED, CRUX_NO_DATA, CRUX_NOT_CONFIGURED, cruxForGrade } from '@openhood/analyzers';
 import { describe, expect, it } from 'vitest';
-import { createNetContext } from '@xray/netguard';
-import { FakeResolver, startOrigin } from '@xray/netguard/testing';
+import { createNetContext } from '@openhood/netguard';
+import { FakeResolver, startOrigin } from '@openhood/netguard/testing';
 import { CRUX_ENDPOINT, CRUX_FORM_FACTOR, cruxPost, fetchCrux, type CruxPost } from './crux.js';
 
 const fixtures = join(dirname(fileURLToPath(import.meta.url)), '..', 'test', 'fixtures', 'crux');

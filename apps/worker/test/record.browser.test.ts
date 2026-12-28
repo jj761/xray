@@ -1,4 +1,4 @@
-import { startOrigin, type Origin } from '@xray/netguard/testing';
+import { startOrigin, type Origin } from '@openhood/netguard/testing';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { BrowserPool } from '../src/browser/pool.js';
 import { recordPage, type RecordResult } from '../src/record.js';
@@ -130,7 +130,9 @@ describe('recording pass', () => {
 
   it('sent the scanner identity in the User-Agent', () => {
     const ua = origin.requests.find((r) => r.url === '/page')?.headers['user-agent'];
-    expect(ua).toMatch(/Chrome\/[\d.]+ .*XRayScanner\/1\.0 \(\+https:\/\/xray\.test\/scanner\)$/);
+    expect(ua).toMatch(
+      /Chrome\/[\d.]+ .*OpenhoodScanner\/1\.0 \(\+https:\/\/openhood\.test\/scanner\)$/,
+    );
   });
 
   it('never stores cookie values', () => {
@@ -196,7 +198,7 @@ describe('recording pass', () => {
       .filter((r) => r.url === '/page')
       .map((r) => r.headers['user-agent']);
     expect(uas).toHaveLength(2);
-    expect(uas.some((ua) => /Android.*Mobile.*XRayScanner/.test(String(ua)))).toBe(true);
+    expect(uas.some((ua) => /Android.*Mobile.*OpenhoodScanner/.test(String(ua)))).toBe(true);
   });
 
   it('went through the egress proxy and blocked nothing on a clean page', () => {

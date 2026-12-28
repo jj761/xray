@@ -12,7 +12,7 @@ import { dirname } from 'node:path';
 const [outArg, seconds] = process.argv.slice(2);
 if (!outArg) throw new Error('usage: sample.ts <out.csv> [seconds]');
 const out: string = outArg;
-const PROJECT = 'xray-dev';
+const PROJECT = 'openhood-dev';
 const SERVICES = ['load-worker', 'load-lighthouse', 'load-api', 'redis', 'postgres', 'farm'];
 
 const docker = (args: string[]): string =>

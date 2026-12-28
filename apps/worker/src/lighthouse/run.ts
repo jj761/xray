@@ -1,5 +1,5 @@
-import { createEgressProxy, type EgressProxy, type NetContext } from '@xray/netguard';
-import type { LighthouseRun } from '@xray/shared';
+import { createEgressProxy, type EgressProxy, type NetContext } from '@openhood/netguard';
+import type { LighthouseRun } from '@openhood/shared';
 import { killPids, processTree } from '../browser/processes.js';
 import { runFromLhr, type LhrLike } from './extract.js';
 import {

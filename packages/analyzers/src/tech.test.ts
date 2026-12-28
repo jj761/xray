@@ -1,6 +1,6 @@
-import { loadRules } from '@xray/detect';
-import { TechSectionSchema } from '@xray/shared';
-import { sampleCapture, sampleRequest } from '@xray/shared/testing';
+import { loadRules } from '@openhood/detect';
+import { TechSectionSchema } from '@openhood/shared';
+import { sampleCapture, sampleRequest } from '@openhood/shared/testing';
 import { describe, expect, it } from 'vitest';
 import {
   buildTech,

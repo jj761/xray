@@ -80,7 +80,7 @@ export function ScanPage() {
       <SiteBar />
       {connection === 'reconnecting' && (
         <p role="status" className="m-0 border-b border-l-4 border-line border-l-ink px-5 py-2.5">
-          <b className="font-semibold">Lost the connection to X-Ray.</b> Reconnecting. The scan
+          <b className="font-semibold">Lost the connection to Openhood.</b> Reconnecting. The scan
           keeps running on our side; nothing is lost.
         </p>
       )}

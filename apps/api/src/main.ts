@@ -4,8 +4,8 @@ import {
   type ScanJob,
   LIGHTHOUSE_QUEUE,
   type LighthouseJob,
-} from '@xray/shared';
-import { assertNoRelaxedPolicyInProduction, benchAllowFromEnv } from '@xray/netguard';
+} from '@openhood/shared';
+import { assertNoRelaxedPolicyInProduction, benchAllowFromEnv } from '@openhood/netguard';
 import { Queue } from 'bullmq';
 import { Redis } from 'ioredis';
 import { pino } from 'pino';

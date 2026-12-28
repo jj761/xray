@@ -1,4 +1,4 @@
-import type { SpeedSection } from '@xray/shared';
+import type { SpeedSection } from '@openhood/shared';
 
 // Chrome UX Report (PLAN.md section 9.3): real-user Core Web Vitals at the 75th percentile, for
 // the page's URL when Google has data for it, else for its origin. This file turns an API answer

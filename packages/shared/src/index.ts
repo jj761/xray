@@ -1,4 +1,4 @@
-export const packageName = '@xray/shared';
+export const packageName = '@openhood/shared';
 export * from './fail-reason.js';
 export * from './sections.js';
 export * from './events.js';

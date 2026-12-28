@@ -31,7 +31,7 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @xray/web exec playwright install --with-deps chromium
+      - run: pnpm --filter @openhood/web exec playwright install --with-deps chromium
       # keyboard, axe in both themes, label overlap at four widths, failure states
       - run: pnpm test:e2e
 
@@ -46,12 +46,12 @@ jobs:
       postgres:
         image: postgres:16-alpine
         env:
-          POSTGRES_USER: xray
-          POSTGRES_PASSWORD: xray_dev_only
-          POSTGRES_DB: xray_test
+          POSTGRES_USER: openhood
+          POSTGRES_PASSWORD: openhood_dev_only
+          POSTGRES_DB: openhood_test
         ports: ['5432:5432']
         options: >-
-          --health-cmd "pg_isready -U xray" --health-interval 5s --health-timeout 3s --health-retries 10
+          --health-cmd "pg_isready -U openhood" --health-interval 5s --health-timeout 3s --health-retries 10
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4

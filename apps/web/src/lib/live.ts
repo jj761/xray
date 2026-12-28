@@ -1,7 +1,7 @@
 // State of a running scan, built from its events. A pure reducer, so it can be tested without a
 // server; the hook in components/useScan.ts feeds it from the event stream.
 
-import type { FailReason, ReportSections, ScanEvent, Stage } from '@xray/shared';
+import type { FailReason, ReportSections, ScanEvent, Stage } from '@openhood/shared';
 
 export const STAGE_ORDER: readonly Stage[] = [
   'queued',

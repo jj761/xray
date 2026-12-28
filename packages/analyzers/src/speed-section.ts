@@ -1,5 +1,5 @@
-import { speedGrade } from '@xray/scoring';
-import type { LighthouseRun, SpeedSection } from '@xray/shared';
+import { speedGrade } from '@openhood/scoring';
+import type { LighthouseRun, SpeedSection } from '@openhood/shared';
 import { cruxForGrade, type CruxPart } from './crux.js';
 import type { CaptureSpeedParts } from './speed.js';
 

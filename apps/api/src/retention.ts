@@ -1,4 +1,4 @@
-import { SCREENSHOT_NAMES } from '@xray/shared';
+import { SCREENSHOT_NAMES } from '@openhood/shared';
 import type { FastifyBaseLogger } from 'fastify';
 import type { Db } from './db.js';
 import { screenshotObjectKey, type ObjectStore } from './storage.js';

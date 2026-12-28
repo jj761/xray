@@ -203,13 +203,13 @@ export async function createEgressProxy(
     const port = target.port === '' ? 80 : Number(target.port);
     if (target.protocol !== 'http:') {
       record({ kind: 'http', host: target.hostname, port, allowed: false, reason: 'bad_scheme' });
-      res.writeHead(403, { 'x-xray-blocked': 'bad_scheme' }).end();
+      res.writeHead(403, { 'x-openhood-blocked': 'bad_scheme' }).end();
       return;
     }
 
     const slot = await admit('http', target.hostname, port);
     if (!slot.ok) {
-      res.writeHead(403, { 'x-xray-blocked': slot.reason }).end();
+      res.writeHead(403, { 'x-openhood-blocked': slot.reason }).end();
       return;
     }
     res.once('close', slot.release);
@@ -262,7 +262,7 @@ export async function createEgressProxy(
     const slot = await admit('connect', host, port);
     if (!slot.ok) {
       client.end(
-        `HTTP/1.1 403 Forbidden\r\nx-xray-blocked: ${slot.reason}\r\nconnection: close\r\n\r\n`,
+        `HTTP/1.1 403 Forbidden\r\nx-openhood-blocked: ${slot.reason}\r\nconnection: close\r\n\r\n`,
       );
       return;
     }

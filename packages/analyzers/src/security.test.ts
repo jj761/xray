@@ -1,6 +1,6 @@
-import type { IpInfo } from '@xray/geo';
-import { type CapturedRequest, type RawCapture, SecuritySectionSchema } from '@xray/shared';
-import { sampleCapture, sampleRequest } from '@xray/shared/testing';
+import type { IpInfo } from '@openhood/geo';
+import { type CapturedRequest, type RawCapture, SecuritySectionSchema } from '@openhood/shared';
+import { sampleCapture, sampleRequest } from '@openhood/shared/testing';
 import { describe, expect, it } from 'vitest';
 import {
   blockedMessage,

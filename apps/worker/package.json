@@ -1,5 +1,5 @@
 {
-  "name": "@xray/worker",
+  "name": "@openhood/worker",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -11,11 +11,11 @@
     }
   },
   "dependencies": {
-    "@xray/analyzers": "workspace:*",
-    "@xray/detect": "workspace:*",
-    "@xray/geo": "workspace:*",
-    "@xray/netguard": "workspace:*",
-    "@xray/shared": "workspace:*",
+    "@openhood/analyzers": "workspace:*",
+    "@openhood/detect": "workspace:*",
+    "@openhood/geo": "workspace:*",
+    "@openhood/netguard": "workspace:*",
+    "@openhood/shared": "workspace:*",
     "bullmq": "^6.7.13",
     "chrome-launcher": "^1.2.3",
     "ioredis": "^6.1.1",

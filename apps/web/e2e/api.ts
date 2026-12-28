@@ -1,7 +1,7 @@
 // A stand-in API for the browser tests: answers scan requests, streams events and serves reports.
 
 import type { Page } from '@playwright/test';
-import type { Report, ScanEvent } from '@xray/shared';
+import type { Report, ScanEvent } from '@openhood/shared';
 import { sampleReport } from '../src/sample/harbourline.js';
 
 export const SCAN_ID = 'Ab12Cd34Ef';

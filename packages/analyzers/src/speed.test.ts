@@ -1,5 +1,5 @@
-import { SpeedSectionSchema } from '@xray/shared';
-import { sampleCapture, sampleRequest } from '@xray/shared/testing';
+import { SpeedSectionSchema } from '@openhood/shared';
+import { sampleCapture, sampleRequest } from '@openhood/shared/testing';
 import { describe, expect, it } from 'vitest';
 import { partyOf, speedFromCapture, WATERFALL_ROWS, weightType } from './speed.js';
 

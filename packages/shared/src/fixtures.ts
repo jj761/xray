@@ -1,4 +1,4 @@
-// Sample data for tests in other packages. Imported through '@xray/shared/testing'.
+// Sample data for tests in other packages. Imported through '@openhood/shared/testing'.
 import type { CapturedRequest, RawCapture } from './capture.js';
 import type { OverviewSection } from './sections.js';
 

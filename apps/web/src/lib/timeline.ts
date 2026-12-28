@@ -1,7 +1,7 @@
 // Data for the load timeline at the top of the report: every recorded request as a tick, in three
 // lanes, and the first request to each advertising or analytics company as a named label.
 
-import type { SecuritySection, SpeedSection } from '@xray/shared';
+import type { SecuritySection, SpeedSection } from '@openhood/shared';
 import { hostOf } from './format.js';
 
 export interface TrackerMark {

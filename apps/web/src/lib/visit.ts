@@ -11,17 +11,17 @@ function store(): Storage | null {
 }
 
 export function rememberUrl(scanId: string, url: string) {
-  store()?.setItem(`xray:url:${scanId}`, url);
+  store()?.setItem(`openhood:url:${scanId}`, url);
 }
 
 export function recalledUrl(scanId: string): string | null {
-  return store()?.getItem(`xray:url:${scanId}`) ?? null;
+  return store()?.getItem(`openhood:url:${scanId}`) ?? null;
 }
 
 export function rememberOwn(reportId: string) {
-  store()?.setItem(`xray:own:${reportId}`, '1');
+  store()?.setItem(`openhood:own:${reportId}`, '1');
 }
 
 export function isOwn(reportId: string): boolean {
-  return store()?.getItem(`xray:own:${reportId}`) === '1';
+  return store()?.getItem(`openhood:own:${reportId}`) === '1';
 }

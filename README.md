@@ -1,6 +1,6 @@
-# X-Ray
+# Openhood
 
-X-Ray scans one website address and streams a report into the page section by section: the technology the site runs on, how fast it loads, how its security is configured, and which third-party companies it contacts. Every report has a share link.
+Openhood scans one website address and streams a report into the page section by section: the technology the site runs on, how fast it loads, how its security is configured, and which third-party companies it contacts. Every report has a share link.
 
 Work in progress. This README is expanded as milestones are finished.
 
@@ -51,10 +51,10 @@ one scan per minute; when the wait for Lighthouse would pass 90 seconds the site
 
 Then open http://127.0.0.1:3001/dev/raw, a bare page that starts a scan and shows its raw events.
 
-Integration tests need the compose services and a `xray_test` database:
+Integration tests need the compose services and a `openhood_test` database:
 
 ```
-docker exec xray-dev-postgres-1 psql -U xray -d xray -c "create database xray_test"
+docker exec openhood-dev-postgres-1 psql -U openhood -d openhood -c "create database openhood_test"
 pnpm test:integration
 ```
 

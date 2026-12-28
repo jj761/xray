@@ -1,1 +1,1 @@
-export const packageName = '@xray/api';
+export const packageName = '@openhood/api';

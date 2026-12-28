@@ -1,4 +1,4 @@
-import { guardedFetch, type NetContext, SMALL_BODY_CAP } from '@xray/netguard';
+import { guardedFetch, type NetContext, SMALL_BODY_CAP } from '@openhood/netguard';
 import {
   CRUX_FAILED,
   CRUX_NO_DATA,
@@ -6,7 +6,7 @@ import {
   cruxFromRecord,
   cruxMissing,
   type CruxPart,
-} from '@xray/analyzers';
+} from '@openhood/analyzers';
 
 // Calls the Chrome UX Report API: first for the exact URL, then for its origin when Google has
 // no record for the URL (HTTP 404). The request goes through guardedFetch like every other

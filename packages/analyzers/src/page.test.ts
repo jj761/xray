@@ -1,4 +1,4 @@
-import { sampleCapture, sampleRequest } from '@xray/shared/testing';
+import { sampleCapture, sampleRequest } from '@openhood/shared/testing';
 import { describe, expect, it } from 'vitest';
 import { siteOf, summarizePage } from './page.js';
 

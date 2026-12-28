@@ -66,8 +66,8 @@ describe('checkRobots', () => {
     expect(checkRobots('', '/')).toEqual({ allowedForScanner: true, wildcardDisallows: false });
   });
 
-  it('blocks the scan only when a group names XRayScanner', () => {
-    const txt = 'User-agent: XRayScanner\nDisallow: /\n';
+  it('blocks the scan only when a group names OpenhoodScanner', () => {
+    const txt = 'User-agent: OpenhoodScanner\nDisallow: /\n';
     expect(checkRobots(txt, '/page')).toEqual({
       allowedForScanner: false,
       wildcardDisallows: false,
@@ -79,25 +79,27 @@ describe('checkRobots', () => {
     expect(checkRobots(txt, '/page')).toEqual({ allowedForScanner: true, wildcardDisallows: true });
   });
 
-  it('uses the XRayScanner group and ignores the wildcard group for the scan', () => {
-    const txt = 'User-agent: *\nDisallow: /\n\nUser-agent: xrayscanner\nAllow: /\n';
+  it('uses the OpenhoodScanner group and ignores the wildcard group for the scan', () => {
+    const txt = 'User-agent: *\nDisallow: /\n\nUser-agent: openhoodscanner\nAllow: /\n';
     expect(checkRobots(txt, '/page')).toEqual({ allowedForScanner: true, wildcardDisallows: true });
   });
 
   it('lets the longest matching rule win and Allow win a tie', () => {
-    const longest = 'User-agent: xrayscanner\nDisallow: /a\nAllow: /a/b\n';
+    const longest = 'User-agent: openhoodscanner\nDisallow: /a\nAllow: /a/b\n';
     expect(checkRobots(longest, '/a/b/c').allowedForScanner).toBe(true);
     expect(checkRobots(longest, '/a/x').allowedForScanner).toBe(false);
-    const tie = 'User-agent: xrayscanner\nDisallow: /a\nAllow: /a\n';
+    const tie = 'User-agent: openhoodscanner\nDisallow: /a\nAllow: /a\n';
     expect(checkRobots(tie, '/a').allowedForScanner).toBe(true);
   });
 
   it('treats an empty Disallow as allowing everything', () => {
-    expect(checkRobots('User-agent: xrayscanner\nDisallow:\n', '/x').allowedForScanner).toBe(true);
+    expect(checkRobots('User-agent: openhoodscanner\nDisallow:\n', '/x').allowedForScanner).toBe(
+      true,
+    );
   });
 
   it('matches the path including the query string', () => {
-    const txt = 'User-agent: xrayscanner\nDisallow: /*?session=\n';
+    const txt = 'User-agent: openhoodscanner\nDisallow: /*?session=\n';
     expect(checkRobots(txt, '/p?session=1').allowedForScanner).toBe(false);
     expect(checkRobots(txt, '/p?other=1').allowedForScanner).toBe(true);
   });

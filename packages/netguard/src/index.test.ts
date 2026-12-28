@@ -3,6 +3,6 @@ import { packageName } from './index.js';
 
 describe('netguard', () => {
   it('exports its package name', () => {
-    expect(packageName).toBe('@xray/netguard');
+    expect(packageName).toBe('@openhood/netguard');
   });
 });

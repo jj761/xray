@@ -5,7 +5,7 @@ import type {
   SecuritySection,
   SpeedSection,
   TechSection,
-} from '@xray/shared';
+} from '@openhood/shared';
 import { formatBytes, formatDuration, plural } from '../lib/format.js';
 import { failSentence } from '../lib/messages.js';
 import type { GradeLine, Slot } from '../lib/report.js';

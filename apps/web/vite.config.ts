@@ -22,7 +22,7 @@ function appFallback(): Plugin {
     next();
   };
   return {
-    name: 'xray-app-fallback',
+    name: 'openhood-app-fallback',
     configureServer: (server) => void server.middlewares.use(rewrite),
     configurePreviewServer: (server) => void server.middlewares.use(rewrite),
   };

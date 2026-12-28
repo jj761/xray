@@ -1,6 +1,6 @@
-import { OverviewSectionSchema } from '@xray/shared';
+import { OverviewSectionSchema } from '@openhood/shared';
 import { describe, expect, it } from 'vitest';
-import { sampleCapture } from '@xray/shared/testing';
+import { sampleCapture } from '@openhood/shared/testing';
 import { buildOverview, cookieNamesFrom, type OverviewInput } from './overview.js';
 
 const base = (): OverviewInput => ({

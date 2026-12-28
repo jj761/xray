@@ -7,7 +7,7 @@ const EnvSchema = z.object({
   PORT: z.coerce.number().int().min(1).max(65535).default(3001),
   HOST: z.string().default('127.0.0.1'),
   REDIS_URL: z.string().default('redis://127.0.0.1:6379'),
-  DATABASE_URL: z.string().default('postgres://xray:xray_dev_only@127.0.0.1:5432/xray'),
+  DATABASE_URL: z.string().default('postgres://openhood:openhood_dev_only@127.0.0.1:5432/openhood'),
   LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent']).default('info'),
   /** Scans allowed to wait in the queue. Over this the API answers 503 busy (rule S3). */
   MAX_WAITING: z.coerce.number().int().min(1).default(20),
@@ -23,9 +23,9 @@ const EnvSchema = z.object({
   /** Object storage for screenshots. The defaults match the dev SeaweedFS in infra/. */
   S3_ENDPOINT: z.string().url().default('http://127.0.0.1:8333'),
   S3_REGION: z.string().default('us-east-1'),
-  S3_BUCKET: z.string().default('xray'),
-  S3_ACCESS_KEY_ID: z.string().default('xray_dev_only'),
-  S3_SECRET_ACCESS_KEY: z.string().default('xray_dev_only'),
+  S3_BUCKET: z.string().default('openhood'),
+  S3_ACCESS_KEY_ID: z.string().default('openhood_dev_only'),
+  S3_SECRET_ACCESS_KEY: z.string().default('openhood_dev_only'),
   /** Path style URLs (http://host/bucket/key). SeaweedFS needs it; R2 works either way. */
   S3_FORCE_PATH_STYLE: bool.default(true),
 });
@@ -33,7 +33,7 @@ const EnvSchema = z.object({
 export type Config = z.infer<typeof EnvSchema>;
 
 /** The throwaway credentials of the dev stack (infra/docker-compose.yml). */
-const DEV_SECRET = 'xray_dev_only';
+const DEV_SECRET = 'openhood_dev_only';
 
 /**
  * Settings that are fine on a laptop but wrong on the server: the dev stack's credentials, and

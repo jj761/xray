@@ -1,4 +1,9 @@
-import { isAllowedPort, isIpLiteralHost, isPublicAddress, type NetContext } from '@xray/netguard';
+import {
+  isAllowedPort,
+  isIpLiteralHost,
+  isPublicAddress,
+  type NetContext,
+} from '@openhood/netguard';
 import type { BrowserContext } from 'playwright';
 
 // Defense layer 1 (PLAN.md section 6.7): Playwright route interception on every context.

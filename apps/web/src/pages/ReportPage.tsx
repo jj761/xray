@@ -27,7 +27,7 @@ export function ReportPage() {
     return (
       <main id="main" className="mx-auto max-w-[760px] px-5 pt-10">
         <h1 className="text-xl">The report could not be loaded.</h1>
-        <p>X-Ray did not answer. Check your connection and reload the page.</p>
+        <p>Openhood did not answer. Check your connection and reload the page.</p>
       </main>
     );
   }
@@ -59,12 +59,12 @@ export function ReportPage() {
       {!own && (
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-b border-line px-5 py-2 text-[13px]">
           <a href="/" className="text-[15px] font-semibold text-ink no-underline">
-            X-Ray
+            Openhood
           </a>
           <span className="text-ink-2">
             {sample
               ? 'A made-up report that shows every part of the layout, including missing data.'
-              : 'Someone shared this report with you. X-Ray inspects public web pages and explains what it finds.'}
+              : 'Someone shared this report with you. Openhood inspects public web pages and explains what it finds.'}
           </span>
           <a href="/" className="ml-auto">
             Scan your own page
@@ -74,7 +74,7 @@ export function ReportPage() {
       {own && (
         <div className="flex border-b border-line px-5 py-2">
           <a href="/" className="text-[15px] font-semibold text-ink no-underline">
-            X-Ray
+            Openhood
           </a>
         </div>
       )}

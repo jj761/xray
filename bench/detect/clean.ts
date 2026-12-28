@@ -1,5 +1,5 @@
-import { detectBlockedBySite, dnsForSnapshot } from '@xray/analyzers';
-import type { SignalSnapshot } from '@xray/detect';
+import { detectBlockedBySite, dnsForSnapshot } from '@openhood/analyzers';
+import type { SignalSnapshot } from '@openhood/detect';
 
 // Cleaning applied to every fixture before it is written, because the fixtures are public.
 //
@@ -9,7 +9,7 @@ import type { SignalSnapshot } from '@xray/detect';
 //    Values that name the edge location serving the capture (and so the region it ran from)
 //    are reduced: the colo suffix of cf-ray, Fastly and CloudFront POP names, GitHub's edge
 //    region, the asn, country and edge entries of server-timing, and the local Google domain
-//    ad scripts redirect to (google.com.xx). Words given in XRAY_BENCH_REDACT are replaced
+//    ad scripts redirect to (google.com.xx). Words given in OPENHOOD_BENCH_REDACT are replaced
 //    everywhere, for sites that redirect by location.
 // 2. A document answered with a 4xx or 5xx status is not a usable snapshot: it is an error or
 //    denial page, whether or not the blocked-by-site check recognized the vendor.
@@ -50,10 +50,10 @@ const EDGE_LOCATION: Record<string, (v: string) => string> = {
 
 /**
  * Words that name where the capture ran (a country code, a city, the network's ASN, nearby
- * POP codes), comma separated in XRAY_BENCH_REDACT. They come from the environment so that this
+ * POP codes), comma separated in OPENHOOD_BENCH_REDACT. They come from the environment so that this
  * file does not name the place either. Sites that redirect by location put them in URLs.
  */
-const LOCAL_WORDS = (process.env.XRAY_BENCH_REDACT ?? '')
+const LOCAL_WORDS = (process.env.OPENHOOD_BENCH_REDACT ?? '')
   .split(',')
   .map((w) => w.trim())
   .filter((w) => /^[\w.-]+$/.test(w))

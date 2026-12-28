@@ -1,6 +1,6 @@
 # Security
 
-X-Ray fetches addresses chosen by strangers, so the main risk is server side request forgery
+Openhood fetches addresses chosen by strangers, so the main risk is server side request forgery
 (SSRF): a visitor, or a page we scan, tricking the scanner into contacting something it should
 not, such as the cloud metadata service, the local Redis, or another machine on the private
 network. This page describes the threat model, each defense, and the tests that prove it.

@@ -1,4 +1,4 @@
-import type { RawCapture } from '@xray/shared';
+import type { RawCapture } from '@openhood/shared';
 import { getDomain } from 'tldts';
 
 export interface PageSummary {

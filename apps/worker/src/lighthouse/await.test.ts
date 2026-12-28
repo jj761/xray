@@ -1,4 +1,4 @@
-import type { LighthouseRun } from '@xray/shared';
+import type { LighthouseRun } from '@openhood/shared';
 import { describe, expect, it, vi } from 'vitest';
 import {
   awaitLighthouse,

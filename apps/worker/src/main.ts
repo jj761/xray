@@ -1,12 +1,12 @@
-import { loadRuleDir } from '@xray/detect';
-import { createGeo, loadCdnLists, openDbip } from '@xray/geo';
+import { loadRuleDir } from '@openhood/detect';
+import { createGeo, loadCdnLists, openDbip } from '@openhood/geo';
 import {
   assertNoRelaxedPolicyInProduction,
   benchAllowFromEnv,
   createNetContext,
   SystemDnsRecordReader,
   SystemResolver,
-} from '@xray/netguard';
+} from '@openhood/netguard';
 import {
   DENYLIST_KEY,
   ORPHANS_KEY,
@@ -19,7 +19,7 @@ import {
   scanStreamKey,
   screenshotKey,
   type ScanEvent,
-} from '@xray/shared';
+} from '@openhood/shared';
 import { Worker } from 'bullmq';
 import { Redis } from 'ioredis';
 import { pino } from 'pino';

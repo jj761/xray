@@ -1,4 +1,4 @@
-import type { SignalSnapshot } from '@xray/detect';
+import type { SignalSnapshot } from '@openhood/detect';
 import { describe, expect, it } from 'vitest';
 import {
   cleanFixture,

@@ -3,7 +3,7 @@ import { TextPage } from '../components/Chrome.js';
 export function PrivacyPage() {
   return (
     <TextPage title="Privacy">
-      <h2>What X-Ray stores about a scan</h2>
+      <h2>What Openhood stores about a scan</h2>
       <ul className="pl-5">
         <li>The address that was scanned and the report: the sections, grades and screenshots.</li>
         <li>
@@ -13,7 +13,7 @@ export function PrivacyPage() {
           The addresses of the servers the page contacted, to look up their company and country.
         </li>
       </ul>
-      <h2>What X-Ray stores about you</h2>
+      <h2>What Openhood stores about you</h2>
       <p>
         No account, no cookies and no analytics. To limit how many scans one person can start, your
         IP address is turned into a salted hash, and the salt changes every day. The raw address is

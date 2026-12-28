@@ -3,7 +3,7 @@ import {
   benchAllowFromEnv,
   createNetContext,
   SystemResolver,
-} from '@xray/netguard';
+} from '@openhood/netguard';
 import {
   DENYLIST_KEY,
   LIGHTHOUSE_DURATIONS_KEY,
@@ -11,7 +11,7 @@ import {
   LighthouseJobSchema,
   LighthouseResultSchema,
   type LighthouseRun,
-} from '@xray/shared';
+} from '@openhood/shared';
 import { Worker } from 'bullmq';
 import { Redis } from 'ioredis';
 import { pino } from 'pino';

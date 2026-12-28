@@ -1,5 +1,5 @@
 {
-  "name": "@xray/analyzers",
+  "name": "@openhood/analyzers",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -11,10 +11,10 @@
     }
   },
   "dependencies": {
-    "@xray/detect": "workspace:*",
-    "@xray/geo": "workspace:*",
-    "@xray/scoring": "workspace:*",
-    "@xray/shared": "workspace:*",
+    "@openhood/detect": "workspace:*",
+    "@openhood/geo": "workspace:*",
+    "@openhood/scoring": "workspace:*",
+    "@openhood/shared": "workspace:*",
     "third-party-web": "^0.30.0",
     "tldts": "^7.6.6"
   }

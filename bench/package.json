@@ -1,15 +1,15 @@
 {
-  "name": "@xray/bench",
+  "name": "@openhood/bench",
   "version": "0.0.0",
   "private": true,
   "type": "module",
   "description": "Detection benchmark: site list, signal capture, labels and scoring.",
   "dependencies": {
-    "@xray/analyzers": "workspace:*",
-    "@xray/detect": "workspace:*",
-    "@xray/netguard": "workspace:*",
-    "@xray/shared": "workspace:*",
-    "@xray/worker": "workspace:*",
+    "@openhood/analyzers": "workspace:*",
+    "@openhood/detect": "workspace:*",
+    "@openhood/netguard": "workspace:*",
+    "@openhood/shared": "workspace:*",
+    "@openhood/worker": "workspace:*",
     "zod": "^4.6.7"
   }
 }

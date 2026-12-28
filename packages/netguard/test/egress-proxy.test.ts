@@ -63,7 +63,7 @@ function viaProxy(url: string, headers: Record<string, string> = {}) {
           res.on('end', () =>
             resolve({
               status: res.statusCode ?? 0,
-              blocked: res.headers['x-xray-blocked'] as string | undefined,
+              blocked: res.headers['x-openhood-blocked'] as string | undefined,
               body: Buffer.concat(chunks).toString(),
             }),
           );
@@ -87,7 +87,7 @@ function connectVia(target: string) {
         if (!buf.includes('\r\n\r\n')) return;
         socket.off('data', onData);
         const status = Number(/^HTTP\/1\.1 (\d+)/.exec(buf)?.[1] ?? 0);
-        resolve({ status, blocked: /x-xray-blocked: (\S+)/i.exec(buf)?.[1], socket });
+        resolve({ status, blocked: /x-openhood-blocked: (\S+)/i.exec(buf)?.[1], socket });
       });
       socket.write(`CONNECT ${target} HTTP/1.1\r\nHost: ${target}\r\n\r\n`);
     },

@@ -9,7 +9,7 @@ COPY --chown=node:node package.json pnpm-workspace.yaml pnpm-lock.yaml tsconfig.
 COPY --chown=node:node apps/api/package.json apps/api/
 COPY --chown=node:node packages/shared/package.json packages/shared/
 COPY --chown=node:node packages/netguard/package.json packages/netguard/
-RUN pnpm install --frozen-lockfile --filter @xray/api...
+RUN pnpm install --frozen-lockfile --filter @openhood/api...
 COPY --chown=node:node apps/api apps/api
 COPY --chown=node:node packages/shared packages/shared
 COPY --chown=node:node packages/netguard packages/netguard

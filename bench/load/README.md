@@ -15,7 +15,7 @@ network. It never touches a real site.
 - `analyze.ts`: turns the k6 CSV and the samples into the tables in `docs/benchmark.md`.
 
 The services run under the `load` compose profile with the production limits from PLAN.md
-section 15.2. The bench policy (`XRAY_BENCH_POLICY`) makes the farm network count as public on
+section 15.2. The bench policy (`OPENHOOD_BENCH_POLICY`) makes the farm network count as public on
 port 80 only; production refuses to start with it.
 
 ```sh

@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitest/config';
 
-// Integration tests talk to a real Redis (database 1) and a real Postgres (xray_test).
+// Integration tests talk to a real Redis (database 1) and a real Postgres (openhood_test).
 // Start them with `pnpm infra:up`. Files run one at a time because they share those stores.
 export default defineConfig({
   test: {

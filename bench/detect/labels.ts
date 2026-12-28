@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { CATEGORIES } from '@xray/detect';
+import { CATEGORIES } from '@openhood/detect';
 import { z } from 'zod';
 import { BENCH_DIR } from './sites.js';
 

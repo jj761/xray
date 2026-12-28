@@ -1,1 +1,1 @@
-export const packageName = '@xray/worker';
+export const packageName = '@openhood/worker';

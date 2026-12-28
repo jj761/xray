@@ -2,8 +2,8 @@ import { execFileSync } from 'node:child_process';
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { cpus, totalmem } from 'node:os';
 import { join } from 'node:path';
-import { checkRobots } from '@xray/analyzers';
-import { createNetContext, guardedFetch, SMALL_BODY_CAP, SystemResolver } from '@xray/netguard';
+import { checkRobots } from '@openhood/analyzers';
+import { createNetContext, guardedFetch, SMALL_BODY_CAP, SystemResolver } from '@openhood/netguard';
 import {
   LIGHTHOUSE_MOBILE_UA,
   lighthouseChromePath,
@@ -19,17 +19,17 @@ import { RUNS_PER_SITE, type RunRecord } from './stats.js';
 //
 // It goes round the sites 5 times, one run at a time, and never runs a site twice within a
 // minute. Every run is appended to runs.jsonl as soon as it ends, so the study resumes where it
-// stopped. Sites whose robots.txt disallows XRayScanner are skipped and listed.
+// stopped. Sites whose robots.txt disallows OpenhoodScanner are skipped and listed.
 
 const ROOT = join(import.meta.dirname, '..', '..');
 const SITES_FILE = join(import.meta.dirname, 'sites.txt');
-const DATE = process.env.XRAY_STUDY_DATE ?? new Date().toISOString().slice(0, 10);
+const DATE = process.env.OPENHOOD_STUDY_DATE ?? new Date().toISOString().slice(0, 10);
 const OUT = join(ROOT, 'results', 'lighthouse-variance', DATE);
 const RUNS_FILE = join(OUT, 'runs.jsonl');
 const MIN_GAP_MS = 60_000;
 const PAUSE_MS = 2000;
 const POLICY_URL = 'https://github.com/jj761/xray/blob/main/docs/scanner-policy.md';
-const USER_AGENT_SUFFIX = `XRayScanner/1.0 (+${POLICY_URL})`;
+const USER_AGENT_SUFFIX = `OpenhoodScanner/1.0 (+${POLICY_URL})`;
 
 export function readStudySites(): Array<{ site: string; url: string }> {
   return readFileSync(SITES_FILE, 'utf8')

@@ -1,7 +1,7 @@
 // What the interface says when a scan cannot start or does not finish. Every reason the API and
 // the worker can return has a sentence here; a test checks that none is missing.
 
-import type { ApiRefusal, FailReason } from '@xray/shared';
+import type { ApiRefusal, FailReason } from '@openhood/shared';
 import { formatWait } from './format.js';
 
 /** Reasons the URL intake gives (packages/netguard parse-url), plus a malformed request. */
@@ -24,9 +24,9 @@ export const INTAKE_TEXT: Record<IntakeReason, string> = {
   too_long: 'This address is longer than 2,048 characters.',
   invalid_characters: 'The address contains characters that cannot appear in a web address.',
   bad_scheme: 'Only http and https pages can be scanned.',
-  credentials: 'Remove the user name or password from the address. X-Ray never logs in.',
+  credentials: 'Remove the user name or password from the address. Openhood never logs in.',
   bad_port: 'Only ports 80, 443, 8080 and 8443 can be scanned.',
-  ip_literal: 'This is an IP address. X-Ray scans public sites by name, such as example.com.',
+  ip_literal: 'This is an IP address. Openhood scans public sites by name, such as example.com.',
   bad_hostname: 'This name cannot be a public site, for example localhost or a name with no dot.',
   denylisted: 'The owner of this site asked not to be scanned.',
 };
@@ -48,7 +48,7 @@ export function waitText(reason: WaitReason, retryAfterSec: number): string {
     case 'busy':
       return `Too many scans are waiting. Try again in about ${wait}.`;
     case 'daily_capacity':
-      return `X-Ray is at its limit for today. New scans start in ${wait}. Reports already made still open.`;
+      return `Openhood is at its limit for today. New scans start in ${wait}. Reports already made still open.`;
   }
 }
 
@@ -67,7 +67,7 @@ export const FAIL_TEXT: Record<FailReason, { headline: string; retry: boolean }>
   unsafe_target: { headline: 'the address leads somewhere we may not contact.', retry: false },
   denylisted: { headline: 'the owner of this site asked not to be scanned.', retry: false },
   internal_error: {
-    headline: 'something went wrong inside X-Ray. This is our fault.',
+    headline: 'something went wrong inside Openhood. This is our fault.',
     retry: true,
   },
 };

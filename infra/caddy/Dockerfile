@@ -9,7 +9,7 @@ COPY apps/web/package.json apps/web/
 COPY packages/shared/package.json packages/shared/
 COPY packages/scoring/package.json packages/scoring/
 COPY packages/netguard/package.json packages/netguard/
-RUN pnpm install --frozen-lockfile --filter @xray/web...
+RUN pnpm install --frozen-lockfile --filter @openhood/web...
 COPY apps/web apps/web
 COPY packages/shared packages/shared
 COPY packages/scoring packages/scoring
@@ -20,7 +20,7 @@ COPY docs/scoring.md docs/scanner-policy.md docs/
 # The opt out address is part of the built pages (apps/web, PrivacyPage and ScannerPage).
 ARG VITE_CONTACT_EMAIL=
 ENV VITE_CONTACT_EMAIL=$VITE_CONTACT_EMAIL
-RUN pnpm --filter @xray/web build \
+RUN pnpm --filter @openhood/web build \
   && pnpm exec tsx scripts/csp.ts apps/web/dist /tmp/csp.txt \
   && printf 'header Content-Security-Policy "%s"\n' "$(cat /tmp/csp.txt)" > /tmp/csp.caddy \
   && find apps/web/dist -name '*.map' -delete

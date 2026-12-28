@@ -61,7 +61,7 @@ for (const [status, reason, text] of [
   [429, 'rate_limited', 'You have started several scans in a short time. Try again in 4 min.'],
   [429, 'domain_cooldown', 'Another page on this site was scanned less than a minute ago.'],
   [503, 'busy', 'Too many scans are waiting. Try again in about 4 min.'],
-  [503, 'daily_capacity', 'X-Ray is at its limit for today. New scans start in 4 min.'],
+  [503, 'daily_capacity', 'Openhood is at its limit for today. New scans start in 4 min.'],
 ] as const) {
   test(`a ${reason} answer says how long to wait`, async ({ page }) => {
     await mockApi(page, { submit: { status, body: { reason, retryAfter: 240 } } });

@@ -14,16 +14,16 @@ import {
   type CruxPart,
   type OverviewInput,
   type SecurityInput,
-} from '@xray/analyzers';
-import type { RuleSet } from '@xray/detect';
-import type { Geo } from '@xray/geo';
+} from '@openhood/analyzers';
+import type { RuleSet } from '@openhood/detect';
+import type { Geo } from '@openhood/geo';
 import {
   guardedFetch,
   SMALL_BODY_CAP,
   tlsInfo,
   type DnsRecordReader,
   type NetContext,
-} from '@xray/netguard';
+} from '@openhood/netguard';
 import {
   FAIL_REASONS,
   SCREENSHOT_NAMES,
@@ -34,7 +34,7 @@ import {
   type ScanJob,
   type ScreenshotName,
   type TechSection,
-} from '@xray/shared';
+} from '@openhood/shared';
 import { toFailReason } from './failures.js';
 import type { AwaitOutcome } from './lighthouse/await.js';
 import type { RecordResult } from './record.js';
@@ -344,7 +344,7 @@ function startSpeed(
 }
 
 /**
- * robots.txt policy (docs/scanner-policy.md): refuse only when a group that names XRayScanner
+ * robots.txt policy (docs/scanner-policy.md): refuse only when a group that names OpenhoodScanner
  * disallows this path. A "User-agent: *" disallow is reported, not obeyed.
  */
 async function checkRobotsTxt(

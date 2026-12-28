@@ -18,7 +18,7 @@ describe('loading under plain Node', () => {
         'tsx',
         '--input-type=module',
         '-e',
-        "const a = await import('@xray/analyzers'); console.log(typeof a.speedFromCapture, a.partyOf('https://www.youtube.com/')('https://i.ytimg.com/x.jpg'));",
+        "const a = await import('@openhood/analyzers'); console.log(typeof a.speedFromCapture, a.partyOf('https://www.youtube.com/')('https://i.ytimg.com/x.jpg'));",
       ],
       { cwd: pkg, encoding: 'utf8', timeout: 60_000 },
     );

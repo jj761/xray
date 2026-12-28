@@ -8,7 +8,7 @@ import {
   type FailReason,
   type OverviewSection,
   type ReportSections,
-} from '@xray/shared';
+} from '@openhood/shared';
 import type { FastifyBaseLogger } from 'fastify';
 import type { Redis } from 'ioredis';
 import { keyHash } from './cache-key.js';

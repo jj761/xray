@@ -1,5 +1,5 @@
 import { useEffect, useReducer, useState } from 'react';
-import type { ScanEvent } from '@xray/shared';
+import type { ScanEvent } from '@openhood/shared';
 import { initialLive, reduceLive, type LiveState } from '../lib/live.js';
 
 export type Connection = 'connecting' | 'open' | 'reconnecting' | 'not_found';

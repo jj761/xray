@@ -9,7 +9,7 @@ import type {
   SecuritySection,
   SpeedSection,
   TechSection,
-} from '@xray/shared';
+} from '@openhood/shared';
 
 import { SAMPLE_ID } from './id.js';
 

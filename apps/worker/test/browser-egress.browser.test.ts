@@ -1,5 +1,5 @@
-import { startOrigin, type Origin } from '@xray/netguard/testing';
-import { createEgressProxy } from '@xray/netguard';
+import { startOrigin, type Origin } from '@openhood/netguard/testing';
+import { createEgressProxy } from '@openhood/netguard';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { BrowserPool } from '../src/browser/pool.js';
 import { recordPage, type RecordResult } from '../src/record.js';

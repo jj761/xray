@@ -32,7 +32,7 @@ describe('guardedFetch over HTTP', () => {
     expect(r.ok).toBe(true);
     const seen = origin.requests[0]?.headers;
     expect(seen?.host).toBe(`site.example:${origin.port}`);
-    expect(seen?.['user-agent']).toBe('XRayScanner/1.0');
+    expect(seen?.['user-agent']).toBe('OpenhoodScanner/1.0');
     expect(seen?.['accept-encoding']).toBe('identity');
   });
 

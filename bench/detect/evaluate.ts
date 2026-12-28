@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { detect, loadRuleDir, type LoadedRules } from '@xray/detect';
+import { detect, loadRuleDir, type LoadedRules } from '@openhood/detect';
 import type { Fixture } from './capture.js';
 import { readLabels, readVocabulary } from './labels.js';
 import { score, type Scores, type SiteOutcome } from './score.js';

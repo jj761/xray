@@ -9,7 +9,7 @@ import {
   screenshotKey,
   type ScanEvent,
   type ScreenshotName,
-} from '@xray/shared';
+} from '@openhood/shared';
 import Fastify, { type FastifyBaseLogger, type FastifyInstance } from 'fastify';
 import type { Redis } from 'ioredis';
 import { Counter, Gauge, Registry } from 'prom-client';
@@ -53,18 +53,18 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
 
   const metrics = new Registry();
   const submitted = new Counter({
-    name: 'xray_scan_requests_total',
+    name: 'openhood_scan_requests_total',
     help: 'Scan requests by outcome',
     labelNames: ['outcome'],
     registers: [metrics],
   });
   const sseClients = new Gauge({
-    name: 'xray_sse_clients',
+    name: 'openhood_sse_clients',
     help: 'Open event stream connections',
     registers: [metrics],
   });
   new Gauge({
-    name: 'xray_queue_waiting',
+    name: 'openhood_queue_waiting',
     help: 'Scans waiting in the queue',
     registers: [metrics],
     async collect() {
@@ -73,7 +73,7 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   });
 
   new Gauge({
-    name: 'xray_worker_orphans_total',
+    name: 'openhood_worker_orphans_total',
     help: 'Browser contexts and Chrome processes the worker watchdog had to clean up',
     registers: [metrics],
     async collect() {

@@ -7,7 +7,8 @@ import { memoryStore, screenshotObjectKey } from '../../apps/api/src/storage.js'
 // The 90 day deletion promised on the privacy page, against the real Postgres schema.
 
 const DATABASE_URL =
-  process.env.TEST_DATABASE_URL ?? 'postgres://xray:xray_dev_only@127.0.0.1:5432/xray_test';
+  process.env.TEST_DATABASE_URL ??
+  'postgres://openhood:openhood_dev_only@127.0.0.1:5432/openhood_test';
 
 const NOW = new Date();
 const daysAgo = (days: number) => new Date(NOW.getTime() - days * 24 * 60 * 60 * 1000);

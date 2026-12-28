@@ -9,7 +9,7 @@ import type {
   SecuritySection,
   SpeedSection,
   TechSection,
-} from '@xray/shared';
+} from '@openhood/shared';
 
 export type Slot<T> =
   | { state: 'waiting' }

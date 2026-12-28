@@ -1,8 +1,8 @@
-import { loadRules } from '@xray/detect';
-import { createNetContext, FakeDnsRecordReader } from '@xray/netguard';
-import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
-import { CRUX_NO_DATA, cruxMissing } from '@xray/analyzers';
-import { createGeo, loadCdnLists } from '@xray/geo';
+import { loadRules } from '@openhood/detect';
+import { createNetContext, FakeDnsRecordReader } from '@openhood/netguard';
+import { FakeResolver, startOrigin, type Origin } from '@openhood/netguard/testing';
+import { CRUX_NO_DATA, cruxMissing } from '@openhood/analyzers';
+import { createGeo, loadCdnLists } from '@openhood/geo';
 import {
   decodeEvent,
   SecuritySectionSchema,
@@ -12,8 +12,8 @@ import {
   type ScanJob,
   type SecuritySection,
   type SpeedSection,
-} from '@xray/shared';
-import { sampleCapture } from '@xray/shared/testing';
+} from '@openhood/shared';
+import { sampleCapture } from '@openhood/shared/testing';
 import type { RecordResult } from '../src/record.js';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { httpRedirectOf, runScan, type ScanDeps, type SpeedDeps } from '../src/scan.js';
@@ -138,8 +138,8 @@ describe('runScan: robots.txt policy', () => {
       }
     });
 
-  it('refuses the scan when XRayScanner is disallowed, without loading the page', async () => {
-    robots('User-agent: XRayScanner\nDisallow: /\n');
+  it('refuses the scan when OpenhoodScanner is disallowed, without loading the page', async () => {
+    robots('User-agent: OpenhoodScanner\nDisallow: /\n');
     await runScan(job(), deps());
     expect(events.at(-1)).toEqual({ type: 'error', reason: 'robots_disallowed' });
     expect(overview()).toBeUndefined();
@@ -386,7 +386,7 @@ describe('runScan: quick checks and the recording pass in parallel', () => {
   it('never starts the browser when robots.txt disallows the scanner', async () => {
     origin.setHandler((req, res) => {
       res.writeHead(200, { 'content-type': 'text/plain' });
-      res.end('User-agent: XRayScanner\nDisallow: /\n');
+      res.end('User-agent: OpenhoodScanner\nDisallow: /\n');
     });
     let recordCalls = 0;
     await runScan(

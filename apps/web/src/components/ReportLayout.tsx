@@ -248,7 +248,7 @@ export function ReportLayout(props: {
           </SectionShell>
           <footer className="note border-t border-line py-4">
             IP geolocation by DB-IP, CC BY 4.0. Third-party companies from third-party-web, MIT.{' '}
-            <a href="/methodology">How X-Ray works</a>
+            <a href="/methodology">How Openhood works</a>
           </footer>
         </main>
       </div>

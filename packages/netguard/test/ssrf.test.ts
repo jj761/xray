@@ -267,16 +267,16 @@ describe('SSRF: production refuses the test policy', () => {
 
   it('refuses to start in production when a relaxed policy variable is set', () => {
     expect(() =>
-      assertNoRelaxedPolicyInProduction({ NODE_ENV: 'production', XRAY_TEST_POLICY: '1' }),
+      assertNoRelaxedPolicyInProduction({ NODE_ENV: 'production', OPENHOOD_TEST_POLICY: '1' }),
     ).toThrow();
     expect(() =>
-      assertNoRelaxedPolicyInProduction({ NODE_ENV: 'production', XRAY_BENCH_POLICY: '1' }),
+      assertNoRelaxedPolicyInProduction({ NODE_ENV: 'production', OPENHOOD_BENCH_POLICY: '1' }),
     ).toThrow();
   });
 
   it('refuses the bench policy in production, from the environment or passed directly', () => {
     expect(() =>
-      benchAllowFromEnv({ NODE_ENV: 'production', XRAY_BENCH_POLICY: '172.31.250.0/24' }),
+      benchAllowFromEnv({ NODE_ENV: 'production', OPENHOOD_BENCH_POLICY: '172.31.250.0/24' }),
     ).toThrow(/production/);
     expect(() =>
       createNetContext({
@@ -290,7 +290,7 @@ describe('SSRF: production refuses the test policy', () => {
   it('starts in production with no relaxed policy and allows them outside production', () => {
     expect(() => assertNoRelaxedPolicyInProduction({ NODE_ENV: 'production' })).not.toThrow();
     expect(() =>
-      assertNoRelaxedPolicyInProduction({ NODE_ENV: 'test', XRAY_TEST_POLICY: '1' }),
+      assertNoRelaxedPolicyInProduction({ NODE_ENV: 'test', OPENHOOD_TEST_POLICY: '1' }),
     ).not.toThrow();
   });
 });

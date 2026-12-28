@@ -3,7 +3,7 @@ import {
   LIGHTHOUSE_RUN_TIMEOUT_MS,
   LighthouseResultSchema,
   type LighthouseResult,
-} from '@xray/shared';
+} from '@openhood/shared';
 
 // The scan worker's side of a Lighthouse job (IMPLEMENTATION_PLAN P1). The scan deadline covers
 // everything except Lighthouse. Lighthouse gets its own two limits: how long the job may wait

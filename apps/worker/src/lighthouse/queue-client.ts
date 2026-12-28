@@ -1,4 +1,4 @@
-import { LIGHTHOUSE_QUEUE, type LighthouseJob } from '@xray/shared';
+import { LIGHTHOUSE_QUEUE, type LighthouseJob } from '@openhood/shared';
 import { Job, Queue } from 'bullmq';
 import type { Redis } from 'ioredis';
 import type { SpeedDeps } from '../scan.js';

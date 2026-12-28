@@ -117,9 +117,11 @@ describe('resolvePinned', () => {
 
   it('reads the bench network from the environment only when it is set', () => {
     expect(benchAllowFromEnv({ NODE_ENV: 'development' })).toBeUndefined();
-    expect(benchAllowFromEnv({ NODE_ENV: 'development', XRAY_BENCH_POLICY: '' })).toBeUndefined();
     expect(
-      benchAllowFromEnv({ NODE_ENV: 'development', XRAY_BENCH_POLICY: '10.9.8.0/24' }),
+      benchAllowFromEnv({ NODE_ENV: 'development', OPENHOOD_BENCH_POLICY: '' }),
+    ).toBeUndefined();
+    expect(
+      benchAllowFromEnv({ NODE_ENV: 'development', OPENHOOD_BENCH_POLICY: '10.9.8.0/24' }),
     ).toEqual({ network: '10.9.8.0/24' });
   });
 

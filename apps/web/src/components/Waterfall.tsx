@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import type { SpeedSection } from '@xray/shared';
+import type { SpeedSection } from '@openhood/shared';
 import { formatBytes, plural, secondsFine, withoutScheme } from '../lib/format.js';
 import { useMedia } from './hooks.js';
 

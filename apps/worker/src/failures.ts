@@ -1,5 +1,5 @@
-import type { FailReason } from '@xray/shared';
-import type { GuardFailure } from '@xray/netguard';
+import type { FailReason } from '@openhood/shared';
+import type { GuardFailure } from '@openhood/netguard';
 
 /** Turns a network layer failure into the reason code shown in the report (PLAN.md section 7.3). */
 export function toFailReason(failure: GuardFailure): FailReason {

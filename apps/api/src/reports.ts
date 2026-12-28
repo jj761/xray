@@ -5,7 +5,7 @@ import {
   SECTION_NAMES,
   type Report,
   type ScanEvent,
-} from '@xray/shared';
+} from '@openhood/shared';
 import type { Db } from './db.js';
 
 /** Loads a stored report, validated against the shared schema before it leaves the API. */

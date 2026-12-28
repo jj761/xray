@@ -1,4 +1,4 @@
-import type { LighthouseRun } from '@xray/shared';
+import type { LighthouseRun } from '@openhood/shared';
 import { OPPORTUNITY_AUDITS } from './settings.js';
 
 // From a Lighthouse result (LHR) to the small run record the Speed section uses. The LHR is

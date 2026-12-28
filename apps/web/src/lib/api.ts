@@ -1,6 +1,6 @@
 // Calls to our own API. The browser only ever talks to this origin.
 
-import type { Report } from '@xray/shared';
+import type { Report } from '@openhood/shared';
 import { SAMPLE_ID } from '../sample/id.js';
 
 export type SubmitOutcome =

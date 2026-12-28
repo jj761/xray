@@ -1,8 +1,8 @@
-import { createNetContext } from '@xray/netguard';
-import { FakeResolver, startOrigin, type Origin } from '@xray/netguard/testing';
-import { CRUX_NOT_CONFIGURED, cruxMissing } from '@xray/analyzers';
-import { createGeo, loadCdnLists } from '@xray/geo';
-import { FakeDnsRecordReader } from '@xray/netguard';
+import { createNetContext } from '@openhood/netguard';
+import { FakeResolver, startOrigin, type Origin } from '@openhood/netguard/testing';
+import { CRUX_NOT_CONFIGURED, cruxMissing } from '@openhood/analyzers';
+import { createGeo, loadCdnLists } from '@openhood/geo';
+import { FakeDnsRecordReader } from '@openhood/netguard';
 import {
   LIGHTHOUSE_QUEUE,
   SCAN_QUEUE,
@@ -14,8 +14,8 @@ import {
   type LighthouseRun,
   type ScanEvent,
   type ScanJob,
-} from '@xray/shared';
-import { sampleCapture } from '@xray/shared/testing';
+} from '@openhood/shared';
+import { sampleCapture } from '@openhood/shared/testing';
 import { Queue, Worker } from 'bullmq';
 import type { FastifyInstance } from 'fastify';
 import { Redis } from 'ioredis';
@@ -38,14 +38,15 @@ import { lighthouseQueueClient } from '../../apps/worker/src/lighthouse/queue-cl
 import { runScan, type ScanDeps, type SpeedDeps } from '../../apps/worker/src/scan.js';
 
 // The API, the finalizer and a worker run in this process against a real Redis (database 1),
-// a real Postgres (xray_test) and real object storage (SeaweedFS, bucket xray-test). The
+// a real Postgres (openhood_test) and real object storage (SeaweedFS, bucket openhood-test). The
 // scanned "website" is a local test origin. Chrome is not part of this suite (it runs in the
 // worker image, see pnpm test:browser:docker), so the recording pass is a stand-in that
 // returns a fixed capture and two small images, a little later than the quick checks.
 
 const REDIS_URL = process.env.TEST_REDIS_URL ?? 'redis://127.0.0.1:6379/1';
 const DATABASE_URL =
-  process.env.TEST_DATABASE_URL ?? 'postgres://xray:xray_dev_only@127.0.0.1:5432/xray_test';
+  process.env.TEST_DATABASE_URL ??
+  'postgres://openhood:openhood_dev_only@127.0.0.1:5432/openhood_test';
 const S3_ENDPOINT = process.env.TEST_S3_ENDPOINT ?? 'http://127.0.0.1:8333';
 
 /** The smallest valid WebP file (1x1), with one byte changed per name so the two differ. */
@@ -239,7 +240,7 @@ beforeEach(async () => {
     IP_LIMIT_10MIN: '100',
     IP_LIMIT_DAY: '100',
     S3_ENDPOINT,
-    S3_BUCKET: 'xray-test',
+    S3_BUCKET: 'openhood-test',
   });
   store = createS3Store(config);
   await store.ensureBucket();
@@ -537,11 +538,11 @@ describe('refusals', () => {
 });
 
 describe('robots.txt', () => {
-  it('refuses a scan when the site disallows XRayScanner, and stores the failure', async () => {
+  it('refuses a scan when the site disallows OpenhoodScanner, and stores the failure', async () => {
     origin.setHandler((req, res) => {
       if (req.url === '/robots.txt') {
         res.writeHead(200, { 'content-type': 'text/plain' });
-        res.end('User-agent: XRayScanner\nDisallow: /\n');
+        res.end('User-agent: OpenhoodScanner\nDisallow: /\n');
       } else {
         res.writeHead(200);
         res.end('page');
@@ -658,14 +659,14 @@ describe('health and metrics', () => {
     expect((await fetch(`${baseUrl}/healthz`)).status).toBe(200);
     expect((await fetch(`${baseUrl}/readyz`)).status).toBe(200);
     const metrics = await (await fetch(`${baseUrl}/metrics`)).text();
-    expect(metrics).toContain('xray_scan_requests_total');
-    expect(metrics).toContain('xray_queue_waiting');
+    expect(metrics).toContain('openhood_scan_requests_total');
+    expect(metrics).toContain('openhood_queue_waiting');
   });
 
   it('serves the raw events page outside production', async () => {
     const res = await fetch(`${baseUrl}/dev/raw`);
     expect(res.status).toBe(200);
-    expect(await res.text()).toContain('X-Ray raw events');
+    expect(await res.text()).toContain('Openhood raw events');
   });
 });
 

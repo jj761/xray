@@ -1,6 +1,6 @@
 # Detection rules
 
-X-Ray finds the technologies a site uses with its own rule set in `packages/detect/rules/`. This
+Openhood finds the technologies a site uses with its own rule set in `packages/detect/rules/`. This
 page describes the rule format, field by field, and how the engine turns rules into results.
 The JSON Schema in [`rules-schema.json`](rules-schema.json) is generated from the same zod schema
 the engine loads rules with (`pnpm rules:schema`), so an editor can check a rule while it is

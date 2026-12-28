@@ -1,5 +1,5 @@
 import { spawn } from 'node:child_process';
-import { startOrigin, type Origin } from '@xray/netguard/testing';
+import { startOrigin, type Origin } from '@openhood/netguard/testing';
 import type { Browser } from 'playwright';
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
 import { BrowserPool } from '../src/browser/pool.js';

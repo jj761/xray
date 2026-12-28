@@ -53,11 +53,11 @@ export function parseBenchNetwork(network: string): [ipaddr.IPv4, number] {
   return [v4, prefix];
 }
 
-/** Reads the bench policy from XRAY_BENCH_POLICY. Unset or empty means no bench policy. */
+/** Reads the bench policy from OPENHOOD_BENCH_POLICY. Unset or empty means no bench policy. */
 export function benchAllowFromEnv(
   env: Record<string, string | undefined> = process.env,
 ): BenchAllow | undefined {
-  const network = env.XRAY_BENCH_POLICY;
+  const network = env.OPENHOOD_BENCH_POLICY;
   if (network === undefined || network === '') return undefined;
   if (env.NODE_ENV === 'production') {
     throw new Error('The bench policy cannot be used when NODE_ENV is production');
@@ -76,10 +76,10 @@ export interface NetContextOptions {
   env?: Record<string, string | undefined> | undefined;
 }
 
-const DEFAULT_USER_AGENT = 'XRayScanner/1.0';
+const DEFAULT_USER_AGENT = 'OpenhoodScanner/1.0';
 
 /** Environment variables that switch on a relaxed policy. They must never exist in production. */
-export const RELAXED_POLICY_ENV_VARS = ['XRAY_TEST_POLICY', 'XRAY_BENCH_POLICY'] as const;
+export const RELAXED_POLICY_ENV_VARS = ['OPENHOOD_TEST_POLICY', 'OPENHOOD_BENCH_POLICY'] as const;
 
 /**
  * Production must start with the strict policy only. Called by every app on startup.

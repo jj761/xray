@@ -1,4 +1,4 @@
-import type { LighthouseRun } from '@xray/shared';
+import type { LighthouseRun } from '@openhood/shared';
 
 // Statistics and the decision rule of the Lighthouse variance study, written down before the
 // first run (README.md in this folder, PLAN.md section 9.2).

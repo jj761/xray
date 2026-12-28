@@ -1,8 +1,8 @@
 // Shared setup for the browser tests: a test origin that plays "the website", victim servers
 // that must never be reached, and a scan network context with the test policy.
 import { createServer, type Server, type Socket } from 'node:net';
-import { createNetContext, type NetContext } from '@xray/netguard';
-import { FakeResolver } from '@xray/netguard/testing';
+import { createNetContext, type NetContext } from '@openhood/netguard';
+import { FakeResolver } from '@openhood/netguard/testing';
 
 export interface Victim {
   host: string;
@@ -59,7 +59,7 @@ export function scanContext(originPort: number, extra: Record<string, string[]> 
   });
 }
 
-export const SUFFIX = 'XRayScanner/1.0 (+https://xray.test/scanner)';
+export const SUFFIX = 'OpenhoodScanner/1.0 (+https://openhood.test/scanner)';
 
 /** Pool settings for tests: sandbox on unless the runner cannot provide one. */
-export const SANDBOX = process.env.XRAY_TEST_NO_SANDBOX !== '1';
+export const SANDBOX = process.env.OPENHOOD_TEST_NO_SANDBOX !== '1';
